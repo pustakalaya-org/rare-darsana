@@ -1,0 +1,957 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-christianitycont00ball-text/on-logic-and-rhetoric.html">
+<link rel="prev" href="on-the-terms-soul-and-mind.html">
+<link rel="next" href="on-the-vedas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>On "Logic" and "Rhetoric." - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#on-logic-and-rhetoric_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+On "Logic" and "Rhetoric."
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Christianity contrasted with Hindu philosophy: an essay, in five books, Sanskrit and English: with practical suggestions tendered to the missionary among the Hindus (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="christianity-contrasted-with-hindu-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+Christianity Contrasted with Hindu Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-general-view-of-the-hindu-systems-of-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+A General View of the Hindu Systems of Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="christianity-contrasted-with-hindu-philosophy-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Christianity Contrasted with Hindu Philosophy (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="natural-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Natural Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-the-divine-incarnation.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Doctrine of the Divine Incarnation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-moral-government-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Moral Government of God
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-matter.html" class="md-nav__link">
+<span class="md-ellipsis">
+On "Matter."
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-terms-soul-and-mind.html" class="md-nav__link">
+<span class="md-ellipsis">
+On the Terms "Soul" and "Mind."
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+On "Logic" and "Rhetoric."
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-logic-and-rhetoric.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+On "Logic" and "Rhetoric."
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#on-logic-and-rhetoric_1" class="md-nav__link">
+<span class="md-ellipsis">
+On "Logic" and "Rhetoric."
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+On the "Vedas."
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-the-eternity-of-sound.html" class="md-nav__link">
+<span class="md-ellipsis">
+On "The Eternity of Sound."
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-translation-into-the-languages-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+On "Translation into the Languages of India."
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#on-logic-and-rhetoric_1" class="md-nav__link">
+<span class="md-ellipsis">
+On "Logic" and "Rhetoric."
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="on-logic-and-rhetoric">On "Logic" and "Rhetoric."<a class="headerlink" href="#on-logic-and-rhetoric" title="Permanent link">&para;</a></h1>
+<h2 id="on-logic-and-rhetoric_1">On "Logic" and "Rhetoric."<a class="headerlink" href="#on-logic-and-rhetoric_1" title="Permanent link">&para;</a></h2>
+<p>of this matter suggested</p>
+<p>{_Benares Magazine, 1852, vol.</p>
+<p>viii., p. 251] the following REMONSTEANCE</p>
+<p>WILLIAM</p>
+<p>HAMILTON</p>
+<p>SIR</p>
+<p>HIS</p>
+<p>INJUSTICE TO THE</p>
+<p>HINDIJS.</p>
+<p>The reader may probably recollect the notable paradox</p>
+<p>" there</p>
+<p>Campbell's, is always some that radical defect in a syllogism, which is not chargeable with of sophism known among logicians by the that species name ot petitio principii, or a begging of the question" {Phil, of Rhet,</p>
+<p>This " epigrammatic, vol.</p>
+<p>174). yet unanswerable remark," as Mr. Dugald Stewart styles it, was well answered by Archbishop Whately, when he observed</p>
+<p>{Logic, bk.</p>
+<p>that Dr. Campbell little dreamt, "of course, that his objections, however specious, against the process of reasoning universally lie itself and apply very will therefore, course, those arguments which he is himself adducing.</p>
+<p>should story of the woodman who have been reminded of the had mounted and was earnestly employed tree, in lopping the boughs, that he unconsciously cut off the bough on which he was standing.''</p>
+<p>Sir William Hamilton (in his</p>
+<p>Discussions,</p>
+<p>615) has answered</p>
+<p>"unanswerable"</p>
+<p>epigram this Campbell's, less epigrammatically, but more searchingly, in a passage which we the more transcribe readily, as vindicating what us an will opportunity afford</p>
+<p>" the Sir William</p>
+<p>Hindii</p>
+<p>\:—" Mentally against his syllogism,"</p>
+<p>calls</p>
+<p>He says undeserved disparagement of 142 according order the categorical syllogism, one, its of announcement, is either analytic (A), or synthetic (B).</p>
+<p>if (what inappropriately styled)</p>
+<p>the con- Analytic, clusion be expressed first, and (what are inappropriately then premises stated reasons. styled)</p>
+<p>the its were premises the precede, and, Synthetic,</p>
+<p>He then goes on, in a note, effectuate the conclusion."</p>
+<p>" This, in the first place, relieves the syllogism say,</p>
+<p>The syllogism two one-sided</p>
+<p>Aristotelian vieivs.</p>
+<p>the</p>
+<p>Epicurean</p>
+<p>(or Neoclesian) exclusively synthetic was—for forgotten—exbeen has long syllogism whilst the Hindi! syllogism is merely clusively analytic clumsy these counter forms, being agglutination repetition of the same reasoning nothing but an operose enounced,</p>
+<p>2nd, analytically, synthetically.</p>
+<p>1st, and thought one the syllogism organically stated in an or synthetic form, from the only analytic adopting the one the necessity order other, expression — accommodation the vehicle its</p>
+<p>For the conditions of language require that language. a reasoning be distinguished parts, and these into</p>
+<p>The before and and synanalytic tailed after other. thetic orders of enouncement are thus only accidents of shown the</p>
+<p>This syllogistic process.</p>
+<p>indeed, practice, for our best reasonings proceed indifferently in either order.<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">1</a></sup></p>
+<p>the premises.</p>
+<p>This objection (which has fessecl centuries and least the antiquity three a-half) only applicable to the synthetic</p>
+<p>Aristotelic order of enouncementj which the objectors contemplate as alone</p>
+<p>It does not hold against the syllogism, possible.</p>
+<p>considered aloof from expression; and the accident its being proved easily shown irrelevant this, reference to the synthetic syllogism itself, that it applies only accident external form."</p>
+<p>goes its that the synthetic form of the syllogism say,</p>
+<p>'Is C in A?' the</p>
+<p>"less natural.</p>
+<p>For it be asked,</p>
+<p>' Yes ' (or C surely it is more natural is in A)</p>
+<p>to reply, in B and B in A (or, in A and C in for B for C is B), than to reply, B in A, and C in B</p>
+<p>(or C B and B in A), therefore, C is in A.</p>
+<p>' In point of fact, the analytic syllogism is not only the more is even 'presupposed by the synnatural, must express words, thetic.</p>
+<p>analyse first in thought the organic whole—the mental simultaneity of simple reasoning, and then we may reverse in thought</p>
+<p>Further, we may now the process by a synthetic return. enounce the reasoning but either order certainly, express primary, the essential, analytic is not only more but more direct and order, natural, simple, than express it in the accidental, secondary,</p>
+<p>This avoids the of P. P."</p>
+<p>synthetic.</p>
+<p>objection also p.^., the objection that the syllogism involves a petitio principii.^ how</p>
+<p>Well, consider debars this let first objection, and then we may proceed Campbell's to the of the Hindi!</p>
+<p>Philosophers. vindication</p>
+<p>The of this form synthetic syllogism</p>
+<p>" All things smoking are fiery,</p>
+<p>The mountain is smoking,</p>
+<p>Therefore the mountain is fiery."</p>
+<p>of syllogism contemplated by Dr.</p>
+<p>This is the form Campbell, and he says that here question legged.</p>
+<p>the The question is, whether the mountain be fiery or not and he that you take for the alleges granted^ heg^ dispute, when you lay down the pre-very question</p>
+<p>'''All things smoking [and among these the smokmise, ing mountain]</p>
+<p>seems but are</p>
+<p>This plausible;</p>
+<p>fiery." let us now look analytic form of the same sylloat the gism, which is as follows</p>
+<p>" The mountain is fiery,</p>
+<p>Because it is smoking,</p>
+<p>And all things smoking are fiery."</p>
+<p>expression we form not begin this laying down anything which can be charged with taking</p>
+<p>; we propound for granted the point in dispute affirmitself, and atively, discussion, the point dispute for then assign and then propound reason, condition in the absence of which the reason would avail nothing. The of "avowing in the conclusion what has objection been already confessed in the premises," does not apply to the argument in this analytic form</p>
+<p>; and as the argument this form is none other than the same argument in the synthetic form, neither does the objection really apply to the latter.</p>
+<p>But now, however far the Scotch Philosophers may have gone astray, we should told what there to be like is in all this that the Hindil Philosophers have failed</p>
+<p>Let us follow Sir William through his analysis discern.</p>
+<p>syllogistic process just quoted, and see whether of the there be any one single step in it for which our Sanskrit counterpart, and no "clumsy" books do not supply the counterpart, but something perfectly elaborated</p>
+<p>'' modern least) as ancient Greece or modern Germany (or Athens" either) can oifer us.</p>
+<p>To begin with the beginning.</p>
+<p>Sir William Hamilton, as we have thought, the seen, observes, that, and syllogism organically one only stated analytic and from the necessity of form, synthetic other, in accommodation adopting the one order or the its expression—language."</p>
+<p>Good to the vehicle and have the Hindus failed to discern this ?</p>
+<p>So far from as we that they have endeavoured, and, are far aware, at least as successfully as any that ever attempted it, to embody this organic unity of the syllogism in thought</p>
+<p>When they discuss in a linguistic unity of expression.</p>
+<p>^—i.e.^ to use</p>
+<p>^^ for itself the laws of the mind syllogizing thought^'''' — they</p>
+<p>William's language, Sir notify the organic unity of the process by wrapping the two premises one sentence constructed the</p>
+<p>(viz., last word of the senshape of a period), that, until the is made—or rather no pre-is uttered, no demand tence exists — for tence affirmation negation.</p>
+<p>either stock example above quoted, the pre-reference to the propounded, their unity, mises thought^^^ are thus:—"By by writers on the Nyaya, smoke, invariably attended by fire, this mountain."</p>
+<p>is attended the Sanskrit' (from the</p>
+<p>TarJca-sangraha^ subjoin</p>
+<p>Can Sir "William Hamilton point out, anteriorly p. 39). to his own statement regarding the organic unity of the</p>
+<p>" in thought," any expression, in a European syllogism work, evincing a more thorough conviction of the truth in question than this periodic form of expression adopted the</p>
+<p>Hindiis conveying the premises for their our mind it was noble, and simultaneity ?</p>
+<p>far from unsuccessful, effort to emancipate their exposition of the mental process, in its unity, from those hampering " conditions language,"</p>
+<p>which,</p>
+<p>Sir William marks, "require that a reasoning be distinguished into parts, and these detailed before and</p>
+<p>In a after other."</p>
+<p>" before and nothing detailed 2Jeriod^ strictly, after other." The " yes" or the " no" can no more legitimately last word leave the lips of the till the auditors of the period has been heard, than the bullet can leave the gun process of loading is finished and the trigger before the pulled.'</p>
+<p>us now</p>
+<p>Let</p>
+<p>Sir William next follow his step.<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">2</a></sup><sup id="fnref:p198-2"><a class="footnote-ref" href="#fn:p198-2">3</a></sup> forgotten" Epicurean l^eoclesian syllogism</p>
+<p>''exclusively analytic;"</p>
+<p>and Dr.</p>
+<p>Campbell and Mr.</p>
+<p>Stewart, conversant only with former, may have written the indeed they have) most dismal nonsense on the whole subject ; but have the Hindus done</p>
+<p>Again we reply,—not</p>
+<p>We have seen how the bit of</p>
+<p>Tarka-sangraha (following hundreds of consentient writers), recognized, and sought to symbolize, in language guardedly periodic, the unity of {he syllogism " in thought,"—the " reasoning</p>
+<p>Let us now see how the for one's-self." Hindus</p>
+<p>"the regard analytic and synthetic orders enouncement,—the mere</p>
+<p>' accidents,' "</p>
+<p>Sir William justly observes, "of the syllogistic process;" and let us see whether they failed to discern the fact that " our best reasonings proceed indifferently in either order."</p>
+<p>Let us turn to the</p>
+<p>Veddnta-parihhasJia^</p>
+<p>\:—" Eeasoning</p>
+<p>There section second.</p>
+<p>read follows is divided into that which one's-self, and that which for for another. Of these, that which one's-self has been already for</p>
+<p>; but that which is for another is effected by a described process.</p>
+<p>This process is an aggregate of parts</p>
+<p>; and the only, in the shape of—1st, the proposiparts are three</p>
+<p>[—making and the example the reason, tion,</p>
+<p>Sir William's or more natural, form analytical, of exposi-</p>
+<p>;—or, 2nd, the example [— equivalent to the major tion] premiss—], the application, and the conclusion"-</p>
+<p>[Sir William's synthetical, less natural form].</p>
+<p>And before we let us remark in here, further, passing, that Sir William's parenthetical protests against things being "inappropriately styled"</p>
+<p>the premises, or " inappropriately do not apply styled "</p>
+<p>the conclusion,</p>
+<p>When all to the language of Hindvi philosophers. the matter in question is stated first, as in the analytical</p>
+<p>; when it form, they style it the proposition (pratijnd)</p>
+<p>last, they style it the or issue [nigastated conclusion,</p>
+<p>The</p>
+<p>"clumsy"</p>
+<p>instances of want mana).</p>
+<p>of terminological foresight in Western speculators, thus noticed by Sir William, do not occur in the Indian scientific language, where things are not named from their sejmrahle accidents.</p>
+<p>But why did the author of the</p>
+<p>Veddnta-paribJiashd think it necessary to impress upon his readers long ago analytic and synthetic the essential equivalence of the syllogism, to which forms of the</p>
+<p>Sir William Hamilton attention of Western has found it necessary to call the</p>
+<p>He tells us, when, in continusages in the year 1852 ?</p>
+<p>last quoted, he ation of the passage says that the five members of what Sir William Hamilton calls the " clumsy agglutination," are not, as some Hindii learners by rote might have imagined them to be, indispensable</p>
+<p>" for," to quote the work itself, " since no more than three members are required to set forth the general principle and subject, the other two members its relevancy to the the five-membered exposition] are</p>
+<p>Here, superfluous."^ then, we see that the Hindus were just as well aware as Aristotle, that three members to contain all the sufiice and just of a process reasoning, essentials well three memaware as</p>
+<p>Sir William Hamilton, that these bers may be arranged indifferently in either the analytic</p>
+<p>What, becomes the synthetic order.</p>
+<p>then,</p>
+<p>Sir William's scornful remark that " the Hindu syllogism is merely a clumsy agglutination of these counter forms?" It is irrelevant altogether,—the five-membered exposition, which it alludes to, not being the Hindii syllogism at all, but the Hindii rhetorical exjposition.</p>
+<p>Sir William Hamilthe same ton might, with the same)</p>
+<p>(absolutely propriety, accuse Euclid of a " clumsy agglutination" of the syllogisms, because he begins by analytic and synthetic as a proposition^ and ends by re-stating his proposition</p>
+<p>Sir William very well knows stating it as a conclusion.</p>
+<p>At page that logic and rhetoric are not the same thing.</p>
+<p>says, "Here we 641 must not</p>
+<p>Discussions his confound the logical with the rhetorical, the necessary in</p>
+<p>\: may</p>
+<p>Good thought with the agreeable in expression." we, then, cherishing, as we do, the profoundest admira-</p>
+<p>William</p>
+<p>Hamilton, that he tion</p>
+<p>Sir entreat will for of those who have on this point erred not^ (in imitation before him)</p>
+<p>continue to confound the logical with the rhetorical when of Hindu speaking again writing shown him have</p>
+<p>Hindiis speculation?</p>
+<p>that the have the of Epicurus, the synthetic analytic syllogism of Aristotle, and an expression (not excelled syllogism in precision by any similar attempt that we are aware for his own syllogism " in thought,"</p>
+<p>its organic this to be ignored, and the error of the unity.</p>
+<p>all of Sanskrit literature, misrepresentearlier investigators last received by me, from</p>
+<p>Sir</p>
+<p>[This was written in after a the</p>
+<p>1852, letter, William Hamilton. 1 150 ing the oration as the syllogism/ to be for ever perpetuis not unknown to living</p>
+<p>Sir William Hamilton ated ? successors of the old Indian sages on the banks of the</p>
+<p>But had the unfortunate passage on which we Ganges. have animadverted been the first on which the eye one of these readers alighted, the chance is that it would some way have gone the here confirm impression, the Europeans, though yet that too prevalent, capital iron, had workers in brass and better leave the discusthose whose land was the of things intellectual sion birth-place of philosophy.</p>
+<p>of the foregoing remarks, we quote</p>
+<p>[In justification from the familiar text book, the Tarka-sangraha (Benares, 1852), as follows :—</p>
+<p>THE CHAPTER ON INFERENCE.</p>
+<p>?f^^ q^rfr ^ftmftf?! ^t^-</p>
+<p>TRANSLATION.</p>
+<p>" An induction (anumdna)</p>
+<p>is the instrument of an is knowledge</p>
+<p>(anumiti).</p>
+<p>inference inference that results from syllogizing (pardmarki).</p>
+<p>Syllogizing is the cognizance taking that the subject</p>
+<p>(paksha)</p>
+<p>possesses</p>
+<p>Sec this point oxplaiuod nioic</p>
+<p>^2iul Edition)</p>
+<p>J'uUy the</p>
+<p>English version of tlic</p>
+<p>Tarkc-si/v/raha. what constantly accompanied [by something which</p>
+<p>For example,—the thus seen to belong to the subject].</p>
+<p>hill has smoke—which</p>
+<p>' This taking cognizance that constantly accompanied point where the origifire'—is nates] by instance of] syllogizing apprehending, in connection, an induction and an obser-</p>
+<p>The knowledge vation].</p>
+<p>resulting therefrom, viz., that ' The hill has fire [somewhere about it],' is an inference. ' The being constantly accompanied is such an</p>
+<p>(yjjdpti) invariableness of association as this—that wherever there</p>
+<p>By the is smoke there is fire.</p>
+<p>' subject's possession^ [of constantly accompanied], we mean the something that is fact that there e.Tists—in a mountain, for instance,—that which is constantly accompanied [by something else]."</p>
+<p>REMARKS.</p>
+<p>In order that we may be enabled to trace the analogy which, disguised by differences arising from diversity in the point of view or in the form of expression adopted, must yet necessarily exist between any two expositions of which process, neither is unsound, of the reasoning examine the terms the foregoing passage, let which we as we have rendered, nearly could, equivalents borrowed from the of Europe.</p>
+<p>logic</p>
+<p>The first formal difference that requires to be noticed, the European logic employs the whilst fact that, phraseology founded on classification, the Nijiuja goes work with the terms on which the classification is based. The former kings are mortal because they infers that</p>
+<p>The of men. belong at the to the class latter arrives same inference by means of the consideration that morthe human is present wherever there nature, tality and the human nature wherever there is that of a king.</p>
+<p>"This has argumentative expression, the hill smoke,"</p>
+<p>wrapt there are invariably-fire-attended</p>
+<p>"wherever is smoke the major premiss, there one,</p>
+<p>" this fire," and minor the premiss, there hill</p>
+<p>The smoking."</p>
+<p>to regard these reason for preferring as two constituent parts statement appears of a single is only when simultaneously present to be this, that the mind compel that the premises the inference. When they are stated separately, they are no other than the premises of an Aristotelian syllogism.</p>
+<p>The term which we have rendered</p>
+<p>" the being constantly accompanied," viz., vyiqiti^ means, literally, " per-</p>
+<p>In regard the import vadedness."</p>
+<p>of a proposition which the of Europe logic calls a universal afiirmative, such as " all men are mortal," the Nahjaijika would say humanity pervadedness that there</p>
+<p>(yijapti) mortality ;—and he would proposition thus state the " Where there is humanity there</p>
+<p>In a mortality."</p>
+<p>the predicate or major term conuniversal affirmative, notes the " pervader" {yyd'paka or constant accompanier of that, connoted by the subject or minor term, which is "pervaded" {yyajpya)^ or constantly accompanied by it.</p>
+<p>TRANSLATION.</p>
+<p>" An induction is of two kinds [inasmuch as it may be employed], for one's-self and for another.</p>
+<p>That which is for one's-self is the cause of a private conclusion [in one's own mind].</p>
+<p>For example, having repeatedly and personally observed, in the case of culinary hearths and the like, that where there is smoke there is fire, having</p>
+<p>[of smoke by fire], gathered the invariable attendedness having gone near a mountain, and being doubtful as to it, having seen smoke on the whether there fire mountain, a man recollects the invariable attendedness,</p>
+<p>' where there is smoke</p>
+<p>Thereupon there viz., fire.' the knowledge<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">4</a></sup><sup id="fnref:p205-2"><a class="footnote-ref" href="#fn:p205-2">5</a></sup><sup id="fnref:p205-3"><a class="footnote-ref" href="#fn:p205-3">6</a></sup> of exposition, with a view to the information of another,</p>
+<p>^ inference for the sake of anthen is the process one of</p>
+<p>(1) The mountain has fire in it</p>
+<p>"For example other.'</p>
+<p>it has smoke</p>
+<p>(3) whatever has smoke has (2) because</p>
+<p>(4) and so this has; fire, as a culinary hearth;</p>
+<p>(5) therethis</p>
+<p>[exposition], in consefore aforesaid. quence of the sign [or token] here brought to his notice, the other also arrives at the knowledge that there is fire."</p>
+<p>TRANSLATION.</p>
+<p>" The five members [of this exposition are severally named]</p>
+<p>the proposition (prafijm),</p>
+<p>(2) the reason (hetu), (3) the example (uddharana),</p>
+<p>(4) the application {upanaya and</p>
+<p>^The the conclusion</p>
+<p>(nigamcma).</p>
+<p>' because mountain the proposition fiery,'</p>
+<p>its smoky</p>
+<p>'whatever being smoky,'</p>
+<p>the reason;</p>
+<p>principle founded general proposition is [the fiery,'</p>
+<p>' and on] the example [of culinary hearths and the like]</p>
+<p>this [mountain]</p>
+<p>the application;</p>
+<p>[syllogistic] ' therefore it [the mountain] is fiery,'</p>
+<p>is the conclusion."</p>
+<p>REMARKS.</p>
+<p>The five-membered argumentative exposition has been the object, sometimes of undeserved censure, and some-</p>
+<p>When it is times of commendation equally undeserved. commended, at the expense of the Aristotelian syllogism, on the allegation (see a quotation in Sir G. C. Haughton's Prodromus, p. 215), "that it exhibits a more natural mode of reasoning than is comjDatible with the compressed limits of the syllogism, and that its conclusion is as convincing as that of the syllogism,"</p>
+<p>the commendation based simply misconception of the syllogism thus disparaged.</p>
+<p>other hand, when the censured " a rude form the syllogism,"</p>
+<p>the censure misapplied, because what corresponds to the syllogism is the two-membered expression, which, we have already seen, comprises neither more nor less than the syllogism does whereas the form now under consideration is proposed as the most convenient for communicating our convictions</p>
+<p>Being a matter to others.</p>
+<p>of exposition, it is therefore a question of rhetoric whether the form be, or be not, the most convenient in which to arrange our proposition, our proofs, and our illustrations.</p>
+<p>The five-membered expression, so far as its arrangement is concerned, is a summary of Kanddah views in regard to rhetoric,</p>
+<p>'' an offshoot from logic," (see Whately's Elements of Rhetoric^ p.</p>
+<p>6), and to which, after " the ascertainment of the truth by investigation," belongs " the establishment of to the satisfac-</p>
+<p>Disregarding what is called rhetorical tion of another.''^ artifice, which, his system, would have been out it would have place, been out place in Euclid's Elements of Geometry^ Kanada directs his rhetorician to commence, as Euclid does, by stating the proposition to be proved.</p>
+<p>The reason is next alleged, and then to be instances are to be cited in order to show that the reason is sufficient to establish the fact in regard to all cases</p>
+<p>The certain given then auditor character. 156 reminded that there is no dispute that the in quescase is of the given character, and the oration winds up tion with the re-introduction of the original proposition, the new character of an established conclusion, just Euclid's argument winds up by re-introducing the triumphant proposition with a of trumpets in the flourish shape of a " Quod erat demonstrandum."</p>
+<p>Thus, rhetorically considered, the five-membered expression is a very suitable framework for a straight-forspeech, making no ward argumentative appeal the passions, and not hesitating to table, without exordium, the proposition which it proceeds to establish.</p>
+<p>five-membered expression</p>
+<p>Logically considered, the a combination with deductive of the inductive the</p>
+<p>The instances which led the speaker to an syllogism.'</p>
+<p>of some inductive generalization, are cited [in the shape or not by a suggestive one or other example, followed for the satisfaction of the auditor, in the third rhetorical address; from which circumof the division that those who suppose the init has happened stance oration and of the model tended function of the Aristo be identical, have come, totelic syllogism either regard the oration as an illogical monstrosity, or else fancy that it is a great improvement upon the syllogism. The former misconception that who, those like</p>
+<p>[Historij of Ancient Philosophy^ Eitter vol.</p>
+<p>iv., p. 365), were familiarly conversant with the logic of the schools. The misconception was be looked other the for of those whose notions of the case of the schools logic were derived from Locke's Essay and Campbell's Ehetoric.</p>
+<p>[As well as of the Epicincnu</p>
+<p>See</p>
+<p>;in&lt;l flip Aristotcliiin syllogisiii.</p>
+<p>p. 147.]</p>
+<p>(inte,</p>
+<p>Thus quite say, with Eitter (History unfair that two the of Philosophi/^</p>
+<p>365), five vol. members of Kanada's argument</p>
+<p>" are manifestly superfluous, while, by the introduction of an example in the third, the universality of the conclusion is vitiated as we have example shown, the citation the for, a matter of rhetorical convenience, to bring serves, to the recollection of the hearer instances, in regard which all parties are unanimous, and which are such constrain him admit should the of the universality principle from which the conclusion follows.</p>
+<p>TRANSLATION.<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">7</a></sup><sup id="fnref:p209-2"><a class="footnote-ref" href="#fn:p209-2">8</a></sup></p>
+<p>TRANSLATION.</p>
+<p>" A sign [or characteristic token]</p>
+<p>of three</p>
+<p>{linga)</p>
+<p>1, that which its being</p>
+<p>[a token in virtue of sorts constantly] accompanied [by what it betokens], and absent [when what it would betoken is absent] (anwayathat which vyatireM)]</p>
+<p>token in virtue of its being constantly] accompanied only [and never absent of what through absence the it should betoken, the thing betokened being in this case one everywhere pre-that which</p>
+<p>(kevaldnwayi)</p>
+<p>[a token in sent]</p>
+<p>and, virtue its being invariably] absent only [in the case everything that could be cited addition the subject of the proposition itself] (kevalavyatireJci).</p>
+<p>order],—that which these three is accomillustrate panied and absent</p>
+<p>(anwayavyatireki)</p>
+<p>that which pervaded by [or, in of which there other words, accompaniment variably predicable]</p>
+<p>{anwaya)</p>
+<p>the of what it betokens], and absence part</p>
+<p>(vyatireJca) [on its own part, when what it might betoken absent], as the possession of smoke, when fire is what is to be esta-</p>
+<p>' Where</p>
+<p>[For example], is smoke there blished.</p>
+<p>there the culinary hearth</p>
+<p>[where the fire, fire</p>
+<p>' — here assumed never extinguished]</p>
+<p>there ' pervadedness attendance'</p>
+<p>(anwayavydpti)</p>
+<p>predicable of the token, smoke, that attended</p>
+<p>' Where lire which it betokens].</p>
+<p>there fire not, smoke is not, as in great lake [where is taken for</p>
+<p>'—here there is</p>
+<p>' pervadedgranted that fire cannot be] ness by absence' [vyatireJcavydpti)</p>
+<p>[i.e.^ it is predicable of it will be absent where what smoke, as a token, that would have betokened is absent].</p>
+<p>[In the second place],</p>
+<p>[sign] which is accompanied only that</p>
+<p>[kevaldnwayi) is</p>
+<p>' pervaded by [or, in other words, of which that which is there is invariably predicable] accompaniment only' [on</p>
+<p>' A jar is</p>
+<p>For example the part of what it betokens].</p>
+<p>is:'—here nam cable because a web is cognizable,<sup id="fnref:p211-1"><a class="footnote-ref" href="#fn:p211-1">9</a></sup><sup id="fnref:p211-2"><a class="footnote-ref" href="#fn:p211-2">10</a></sup> ber, a universal negative, because] there is no analogous example the confirmation], in case</p>
+<p>[the cite affirmative] 'What possesses odor universal is different from seeing that earth alone</p>
+<p>[according the others,' to the Nydya] can be the subject a proposition in which odor is affirmatively predicated]."</p>
+<p>TRANSLATION.</p>
+<p>" That, whose possession of what is to be established as the mounis doubted, is called the subject (paJcsha) tain, when its smoking is [adduced as] the the fact reason [for inferring the presence</p>
+<p>That which fire].</p>
+<p>the property in question is called an certainly possesses instance on the same side</p>
+<p>(sapaksJia);</p>
+<p>as the culinary in the same example.</p>
+<p>That which hearth, certainly devoid of the property in question, is called an instance on the opposite side {vipaksha)</p>
+<p>as the great lake, in the same example."</p>
+<p>REMARKS.</p>
+<p>The sapaksha corresponds to Bacon's instantice convenientes " quae in eadem natura conveniunt, per materias</p>
+<p>The vipaksha dissimilimas."</p>
+<p>corresponds the licet</p>
+<p>Novum Orgainstantise "quae natura data privantur."</p>
+<p>2, Aph. XI. and XII. num. Lib.</p>
+<p>ON THE</p>
+<p>"VEDAS."</p>
+<p>[If the Indian missionary be staggered by the conbulky published volumes templation the</p>
+<p>(Sanskiit and English) of the</p>
+<p>Veda, the following remarks, penned in Benares, may first volume in 1851, on receipt of the possibly either satisfy or excite his curiosity.]</p>
+<p>(From the Benares Magazine, for June, 1851).</p>
+<p>Professor Wilson's version of the</p>
+<p>Riff- Veda is a book</p>
+<p>The Friend of India—no be received with thanks. friend to the Sanskrit—with grumbling acknowledgment</p>
+<p>The Friend's opinion, further, that the book admits this. is dryish reading as stands, appears to be the opinion</p>
+<p>Eeflecting upon these of the periodical press generally. facts, it occurs to us that there may be readers who would thank us for something like a bit of the kernel of the volume,—being content to read it as the Lord of Session read the Waverley Novels, which he used to buy for his wife, as they came out, with the understanding that she was to tell him the story.</p>
+<p>In his " Introduction," filled with matter interesting inquirer, Professor Wilson comes to to the philosophical conclusion that the Yedas are very old, though the it is difficult, if not impossible, to say how old they are.</p>
+<p>For our own part we believe the determination of their age to so little likely to be settled between this and be a point the end of the world, that we should almost be tempted, if hard pressed, to profess doggedly the Hindu belief in their existence from all eternity, rather than pledge ouruntil we should question selves to the discussion of the out how much younger have found than eternity the</p>
+<p>The materials for forming an opinion books really are. as to the positive date of the books, are, if possible, more scanty than those which served the antiquary and the for common battle-ground, when they disputed knight to the Teutonic or the classical origin of the Pictish if we language, the only extant word of which was, rightly, pen-vall—which the one declared to be member ^' caput valli," and consequently Latin, while the other — admitting interpretation— insisted was the that " head and the consequently</p>
+<p>Saxon.</p>
+<p>wall,"</p>
+<p>mountain-top "—where " breathe the thin the air there is such a lung-trying lack of respirable matter, ourselves—un-condor-like— have what we sort to whom we</p>
+<p>Presuming relish that the reader for.</p>
+<p>less, we leave this address ourselves has little, if not question,—satisfied the Vedas very and that are old, old maid who happens that, like an be, like Junius, the " sole of her own depositary secret," they are not very give up likely the their age secret withof torture which we nowise out being put a degree feel called upon to apply in the face of the admission on all hands that they are " certainly aged."</p>
+<p>The hymns of the Rig- Veda are in verse.</p>
+<p>Professor "Wilson, pledging himself to of them, literal version writes course</p>
+<p>Almost is heavy all verse prose.</p>
+<p>We shall take when turned into prose.</p>
+<p>the liberty of tui-ning some of the hymns into metre, not copying the measure employing what of the but form original</p>
+<p><em>Scan pages 193–214 of the <a href="https://archive.org/details/christianitycont00ball">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p194-1">
+<p>In the second place, this central view vindicates the syllogism from the</p>
+<p>oljection of petitio</p>
+<p>principii^ which, professing logically to annul</p>
+<p>least to reduce</p>
+<p>logic, or</p>
+<p>syllogistic—the</p>
+<p>tautology,</p>
+<p>idle</p>
+<p>defines</p>
+<p>art avowing in</p>
+<p>conclusion what has been already con-</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>The analytic and synthetic orders of enouncement are, thus, only accidents</p>
+<p>of the syllogistic</p>
+<p>This is,</p>
+<p>process. indeed, shewn in practice, for our best reasonings proceed</p>
+<p>;—but have</p>
+<p>Good again indifferently in</p>
+<p>either order." the Hindus failed to disccm this ?</p>
+<p>Not a bit of it, as we</p>
+<p>The</p>
+<p>Aristotelic syllogism may shall show.</p>
+<p>Sir William observes, "exclusively synthetic," and the "long&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-2">
+<p>Some one may perhaps say—Xay</p>
+<p>; but when you have uttered thus much your period, viz., " by smoke invariably attended by fire," then we may legitimately interrupt you, and deny the</p>
+<p>invariable</p>
+<p>attendedness.</p>
+<p>reply, that you</p>
+<p>this</p>
+<p>Ave</p>
+<p>For anything that you know, before have no legitimate right to do any such thing.</p>
+<p>to run thus— " By</p>
+<p>out, my period might have been intended you have heard me smoke invariably attended by fire this mountain</p>
+<p>not attended, because [I choose to</p>
+<p>You have no pretence to understand me hold that] there is nn such kind of Rmoke." till I finish my period.&#160;<a class="footnote-backref" href="#fnref:p198-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-1">
+<p>this mountain</p>
+<p>arises that</p>
+<p>has</p>
+<p>smoke, which is constantly accompanied by fire.'</p>
+<p>This is called&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-2">
+<p>pondering of a sign' {linga-jmrdmarsa). [by some] the Thence</p>
+<p>knowledge</p>
+<p>'the mountain</p>
+<p>the</p>
+<p>that</p>
+<p>results fiery,' which</p>
+<p>This</p>
+<p>the</p>
+<p>conclusion</p>
+<p>(anumiti).</p>
+<p>the process of inference for one's-self."</p>
+<p>TRANSLATION.&#160;<a class="footnote-backref" href="#fnref:p205-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-3">
+<p>But</p>
+<p>fire from</p>
+<p>after having,</p>
+<p>one's-self, inferred</p>
+<p>for smoke, when one makes use</p>
+<p>of the five-membered form&#160;<a class="footnote-backref" href="#fnref:p205-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>The</p>
+<p>instrument</p>
+<p>[in the making]</p>
+<p>of an</p>
+<p>inference (amimiti)^ whether for one's-self or for another,</p>
+<p>is simply&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-2">
+<p>sign' {lingo)</p>
+<p>therefore an inducthe consideration of a tion {anumdna) [which was previously stated</p>
+<p>to be the instrument</p>
+<p>of an</p>
+<p>inference],</p>
+<p>this consideration</p>
+<p>(just) of a</p>
+<p>sign."&#160;<a class="footnote-backref" href="#fnref:p209-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-1">
+<p>pervadedness there</p>
+<p>absence,'</p>
+<p>[case cognizability and nameableness, because</p>
+<p>everything [that</p>
+<p>both</p>
+<p>and</p>
+<p>can</p>
+<p>conversant</p>
+<p>about]</p>
+<p>cognizable</p>
+<p>[sign] which</p>
+<p>and nameable.</p>
+<p>that</p>
+<p>[Thirdly,</p>
+<p>lastly],&#160;<a class="footnote-backref" href="#fnref:p211-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p211-2">
+<p>pervaded</p>
+<p>that which is absent only (kevalavyatireJci) by [or, in other words,</p>
+<p>of which there is invariably pre-</p>
+<p>only,' [on its part, in the case of whatdicable] absence ever could be</p>
+<p>as an example,</p>
+<p>addition</p>
+<p>to the</p>
+<p>cited,</p>
+<p>For example subject of the proposition itself].</p>
+<p>'Earth</p>
+<p>from</p>
+<p>[of the</p>
+<p>these</p>
+<p>others</p>
+<p>difi'erent</p>
+<p>elements]</p>
+<p>(2) Because</p>
+<p>is odorous:</p>
+<p>(3) What</p>
+<p>different from</p>
+<p>these others is not</p>
+<p>not</p>
+<p>odorous,—as</p>
+<p>example,</p>
+<p>water,</p>
+<p>[for</p>
+<p>odorous]</p>
+<p>(4) But</p>
+<p>not</p>
+<p>not</p>
+<p>this</p>
+<p>[earth]</p>
+<p>odorous]</p>
+<p>is not such [as the other elements,</p>
+<p>(5) Therefore it</p>
+<p>but different from these others].'</p>
+<p>in the third mem-</p>
+<p>Here [we are obliged to employ,&#160;<a class="footnote-backref" href="#fnref:p211-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-the-terms-soul-and-mind.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: On the Terms &#34;Soul&#34; and &#34;Mind.&#34;">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+On the Terms "Soul" and "Mind."
+</div>
+</div>
+</a>
+<a href="on-the-vedas.html" class="md-footer__link md-footer__link--next" aria-label="Next: On the &#34;Vedas.&#34;">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+On the "Vedas."
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
