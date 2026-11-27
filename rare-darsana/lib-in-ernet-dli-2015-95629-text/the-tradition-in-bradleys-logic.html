@@ -1,0 +1,888 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-in-ernet-dli-2015-95629-text/the-tradition-in-bradleys-logic.html">
+<link rel="prev" href="the-cardinal-principle-of-idealism.html">
+<link rel="next" href="motion-and-rest-nagarjunas-refutation-of.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. The Tradition in Bradley’s Logic - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161-the-tradition-in-bradleys-logic" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. The Tradition in Bradley’s Logic
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Of The Eighth Indian Philosophical Congress 1932 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Presidential Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atmanism.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Atmanism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-philosophy-and-the-present-situation.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Indian Philosophy and the Present Situation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-growth-of-ethics.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Growth of Ethics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suggestions-for-a-new-theory-of-emotion.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Suggestions for A New Theory of Emotion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symposium-the-possibility-of-a-new-morality.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Symposium: The Possibility of a New Morality
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symposium-on-the-possibility-of-a-new-ethic.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Symposium: On the Possibility of a New Ethic
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symposium-the-new-morality.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Symposium: The New Morality
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-one-and-the-many.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The One and the Many
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-and-its-object.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Knowledge and its Object
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universal-and-the-particular.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Universal and the Particular
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-epistemological-corollary-to-the-western-psychology-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Epistemological Corollary to the Western psychology of Perception
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-soul-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Soul of Knowledge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-individual-in-kants-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Individual in Kant’s Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cardinal-principle-of-idealism.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. The Cardinal Principle of Idealism
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. The Tradition in Bradley’s Logic
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-tradition-in-bradleys-logic.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. The Tradition in Bradley’s Logic
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-the-tradition-in-bradleys-logic" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 The Tradition in Bradley’s Logic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="motion-and-rest-nagarjunas-refutation-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Motion and Rest: Nagarjuna’s Refutation of
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-realistic-analysis-of-perception.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Realistic Analysis of Perception
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="system-of-ramanuja.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. System of Ramanuja
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="changes-and-the-social-changes-and-brahmasutras.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Changes And The Social Changes and Brahmasutras
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brahmasutra-and-adbyasa-vada.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Brahmasutra and Adbyasa-vada
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cathartic-theory-of-morals.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. The “Cathartic” Theory of Morals
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="value-and-obligation.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Value and Obligation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-idea-of-duty.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. The Idea of Duty
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-practical-outlook-of-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. The Practical Outlook of Indian Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="proofs-of-the-soul-in-tamil-saiva-siddhanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. Proofs of the Soul in Tamil Saiva Siddhanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sarvamukti-a-symposium.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Sarvamukti— (A Symposium.)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="radhakrishnans-theory-of-salvationii.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Radhakrishnan’s Theory of Salvation—ii
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="universal-salvationiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Universal Salvation—iii
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sarvamukti-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. Sarvamukti— IV-
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-office-bearers-for-1932-1934.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF OFFICE-BEARERS FOR 1932-1934
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-members.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF MEMBERS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-the-tradition-in-bradleys-logic" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 The Tradition in Bradley’s Logic
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16-the-tradition-in-bradleys-logic">Chapter 16: The Tradition in Bradley’s Logic<a class="headerlink" href="#chapter-16-the-tradition-in-bradleys-logic" title="Permanent link">&para;</a></h1>
+<h2 id="161-the-tradition-in-bradleys-logic">16.1 The Tradition in Bradley’s Logic<a class="headerlink" href="#161-the-tradition-in-bradleys-logic" title="Permanent link">&para;</a></h2>
+<p>R. N. Kaul.</p>
+<p>Muirhead, entitled</p>
+<p>In a recent publication</p>
+<p>Prof.</p>
+<p>Anglo-Saxon Philosophy* we find Platonic tradition took development thought, masterly analysis of the place in the works of F.H. Bradley beginning from the date</p>
+<p>Pamphlet, which was</p>
+<p>“long his first publication in 1875 out of print and even out of reach in Second-hand-book stores”,</p>
+<p>Prof. Muirhead</p>
+<p>(The presuppositions of Critical History viz.</p>
+<p>work</p>
+<p>Bradley, even early rightly points out that though Hegel’s name is not mentioned, it is not difficult to discover the essentially Hegelian trend of argument. Bradley himthat the essay was suggested to him self tells us in the Preface by reading 0. F. Baur’s "Epochen der Christlichen Q-eschichte~ beschreibung” which work was itself inspired by</p>
+<p>Hegelian with uEthical conception of History. This early work, together</p>
+<p>** which e'Mr. Sidgwick*s Hedonism and the essay on Studies”</p>
+<p>respectively mark the appeared in 1876 and 1877 phase first</p>
+<p>These essays went to form the foundation of Bradley’s thought.</p>
+<p>Bardley was of the contribution that destined to</p>
+<p>Idealistic make towards the Development of British</p>
+<p>Metaphysics</p>
+<p>€i Principles</p>
+<p>2. But with the publication of his of Logic” 1883, a new of Bradley’s thought era history begins.</p>
+<p>monumental work stands that unique It is true history of modern thought in general and development doctrine in England of logical stands particular.</p>
+<p>aloof both among and apart from the general confusion prevailing</p>
+<p>German and English about sphere and writers scope</p>
+<p>In England in particular confusion was of Logic.</p>
+<p>worse confounded writings</p>
+<p>Empiricists such</p>
+<p>Mill and Prof. Bain, and method* psychological which had they from inherited their brilliant predecessors, Locke, Berkely and Hume.</p>
+<p>The use term "idea” in rather loose and vague sense was one of the prevailing confusions. Owing to the psychological attitude prevalent, an idea meant a state of consciousness, a subjective entity existing our heads, and judgment, like</p>
+<p>Association, meant the linking of on the analogy these atoms, of physical or chemical isolated wonder then that logical theories of principles. judgment and inference, current time, fictitious atomism almost matter of course idea crept</p>
+<p>Thus and right, and gave</p>
+<p>Bradley rise disastrous results.</p>
+<p>start by clearing up this confusion in the use was compelled to term and so by the statement that for of the does</p>
+<p>‘idea’ logical purposes we have to take a particular sense</p>
+<p>‘ideas*</p>
+<p>To Explain what makes a three-viz. Symbols.</p>
+<p>he means, he fold distinction between (i) existence</p>
+<p>(ii) content and</p>
+<p>(iii) meaning. Every idea has the first and the second aspect, but with its third aspect meaning,</p>
+<p>Logician that its viz.</p>
+<p>For logic all ideas are used sake concerned.</p>
+<p>signs meaning or sense their significance.</p>
+<p>idea, sign of the idea in the sense of meaning* image, mental</p>
+<p>3. Having thus cleared up the ambiguity in the use of the term ‘idea* Bradley proceeds to define Judgment as the reference of an ideal content general theory reality. was a advance</p>
+<p>Empirical Logic</p>
+<p>Judgment, great current in English thought of the period, and there is no doubt of the new which departure doctrine</p>
+<p>Bradley logical signalises, whether we trace it immediate influence Hegel or to the remote influence</p>
+<p>Platonic tradition as Prof. Muirhead characterises it. Without denying the presence aim of this influence in Bradley’s logical doctrine trace the remnants</p>
+<p>English Empiricism in his paper of Judgment. modified logical theory presence element in Bradley’s thought seems to strike us more and more,, again on passages where he sweeps* and stumble again aside not only the Hegelian doctrine of the identity of thought sugesstion that “our sensuous’ and reality, but also the Platonic presentation may be cannot give facb.”'</p>
+<p>misrepresentation that That famous passage in his Principle of Logic which is perhaps in modern most quoted idealistic literatus frequently empirical and reminder remains striking his</p>
+<p>“That glory world dualistic tendencies.</p>
+<p>if we more end is appearance, leaves the world glorious, feel it is a show of some fuller splendour but the sensuous curtain is a deception and a cheat, if it hides some colourless movement some woof of impalpable atoms, abstraction, or spectral</p>
+<p>Though dragged unearthly ballet of bloodless categories.</p>
+<p>Our embrace them. such conclusions, cannot principles may be true, but they make</p>
+<p>They no more not are reality. that Whole which commands our devotion than some shredded dissection of human warm and that breathing tatters beauty of flesh which our hearts found delightful”.</p>
+<p>4. This change of front, this backsliding, as it were, puzzled and understanding even the most sympathetic his readers.</p>
+<p>99 a criticism uKnowledge and Reality Bosanquet, his</p>
+<p>Principles of Logicy which appeared Mr. F.</p>
+<p>Bradley’s have 1885 writes “If read</p>
+<p>Bradley right, joins thorough understanding of the ideal of knowledge to a peculiar</p>
+<p>, I do not quite know what&#36; impatience of something was ordinary doctrine of that a relativity*.</p>
+<p>only natural hostile critic should suspect Bradley of fast and playing loose with a double standard—on the one hand, that of a stable on the tellectual construction that of correspondence other, with sense-given fact.</p>
+<p>words</p>
+<p>Bosanquet, Bradley ‘fcherishes a deep discontent with any effort resolve reality into an intellectual movement”, rich man may wear</p>
+<p>“Only a a bad coat and only a philosopher of Mr. Bradley’s force should escape suspicion of a crude dualistic realism.”</p>
+<p>(Kn &amp; Reality</p>
+<p>P. 18)</p>
+<p>But we regret to note that even Bosanquet did not hold himself high enough escape from pollution empirical</p>
+<p>Even he, while formulating a theory of judgment in his touch. “Logic” .seems to grant a dual nature to judgment and thought</p>
+<p>All judgments no doubt developments general.</p>
+<p>are of significant contents, but complete nature.</p>
+<p>not their aspect—which They have also another side as ‘my appears judgment’ or ‘your judgment’ qua mine yours respectively. They are mental occurrences or processes and events time</p>
+<p>Bosanquet in the life-history of a sometimes sentient being. distinguishes the two internal or external aspects</p>
+<p>1 “Thus the duration of the judgment as a transition judgment.</p>
+<p>the aspect in time is, so to speak, its external aspect, which, as a whole, it presents when compared with other occurrences in consciousness.*’ 2</p>
+<p>Bosanquet however, that fact, calls these aspects ‘internal’ and ‘external’ shows that he is prepared importance.</p>
+<p>In fact, to give the latter only a secondary logician, he has to disregard it as more or less irrelevant.</p>
+<p>the same</p>
+<p>\: Terminal</p>
+<p>Bradley*8 Logic</p>
+<p>Essays {1922) contrast appears.</p>
+<p>Again, in Bradley we find the same idea implied throughout</p>
+<p>But treatment of judgment.</p>
+<p>in the “Terminal his</p>
+<p>Logic, that we Essays*, added second edition his find a clear and explicit statement about important to see that this view, appearing in an explicit form, in Bradley’s immature latest writings, was not a result of his but thought, and fundamental contrary part essential of his system to which' he clung in his maturest work.</p>
+<p>Logic, Vol.</p>
+<p>Logic, Voi.</p>
+<p>Aspect truth</p>
+<p>“psychical occurrence” i to a particular person. (lpersonal”</p>
+<p>not aspect, confined</p>
+<p>Truth, according</p>
+<p>Bradley, implies necessarily existence, — it must happen and aspect psychical occur mind and must</p>
+<p>But mental event. 5 exist judgments which somehow recognised things are in my events in met head other psychically exist would there obvious because they then objection, upon my seem some depend, extent, least activity. 4</p>
+<p>Bradley seems have found some difficulty more accepting psychical without factor explanation. And mean adds that does not that psychical</p>
+<p>“merely that my mine” existence not activity the “activity of the Universe a differessentially also made on ent shows context that objection assumption</p>
+<p>“whatever is, is mine</p>
+<p>Judgment that only.”</p>
+<p>ground inference not because vitiated inasmuch in and whole works through real its mine</p>
+<p>“And activity and are hence take identified.</p>
+<p>implying personal aspect confinement particular person fundamental error.”</p>
+<p>from an</p>
+<p>Logic compelled important abstract</p>
+<p>Hence truth. aspect special coordinate science, with and ccmplementary to Psychology.</p>
+<p>Thus his mind</p>
+<p>Bradley quite about clear between the judgment and content distinction its judgment every psychical duration.</p>
+<p>psychical must have and deny event ignore duration, commit wholly existence aspect is a serious</p>
+<p>Principles of Logic p.</p>
+<p>612.</p>
+<p>Ibid.</p>
+<p>631.</p>
+<p>/Mrt</p>
+<p>632.</p>
+<p>Ibid.</p>
+<p>615.</p>
+<p>But error. 7 has fundamental importance distinction between of Logic point of view</p>
+<p>Bradley’s antithesis</p>
+<p>And the and of Psychology.</p>
+<p>implication in Bosanquet's that between and aspect of distinction</p>
+<p>‘internal*</p>
+<p>‘external' judgment is worked out by Bradley into the clearly explicit judgment as a that aspect assertion logic, judgment may</p>
+<p>“Every event psychical irrelevent.</p>
+<p>and but taken involve psychical lapse succession, of the judgment existence outside aspect its falls</p>
+<p>Thus compelled from logical”* abstract logic and of judgment, necessary aspect doing, certain a special into position science,</p>
+<p>Psychology, falls with judgment as hand, other deals psychical lapse content and and from meaning.</p>
+<p>abstracting succession,</p>
+<p>“if we Both and and equally could are abstract defective, view which was have of the world wholly intelligible, logical and any truth would the psychical then side own each way, but not only necessary its both would from connection follow also result premises/' 0 comes</p>
+<p>Bradley thus concluintelligible attempt should not</p>
+<p>“struggle with sion that logic final beyond because clearly scope as a difficulties”, its science. special</p>
+<p>The nature naive abstraction realism</p>
+<p>((event implied seems should pause point that moment and nature reflect abstraction, it is doomed which employs and which to remain logic one perpetually special sciences;</p>
+<p>ultimately</p>
+<p>Essays, Truth and Reality,</p>
+<p>403.</p>
+<p>Ibid.</p>
+<p>389*</p>
+<p>Principles of Logic (T,</p>
+<p>612.</p>
+<p>and</p>
+<p>According to Bradley, defective provisional as the rest.</p>
+<p>judgments, Logic only with deals</p>
+<p>‘contents?</p>
+<p>out temporal leaving their aspect, aspect their human happening events occurring soul. But we have</p>
+<p>Does ask supposed question, add temporal anything of our aspect really totality can make judgments and what does out become addition surely ipso facto, content will,</p>
+<p>And, on meaning.</p>
+<p>other hand, does not really can we make any add anything, nor sense out what way turning into fear</p>
+<p>‘content’)</p>
+<p>does if we ask same upon conclusion forced exist what empty and how duration of a process can can study development of contents and study but have from them, meanings, soon abstracted nothing whole find that there study.</p>
+<p>left</p>
+<p>The ‘shadows'</p>
+<p>seems strikingly unreal like shadows. situation our which have been discussion are taken</p>
+<p>‘events’, realm from over into</p>
+<p>‘mind’</p>
+<p>popular physical them.</p>
+<p>and conception rising of the sun setting argued that my ‘thinking* and are physical events, argument about analogous mental philosophical</p>
+<p>But move out soon this native realism event. which nakes physical event independent happening any mind world</p>
+<p>( whether physical there have removed not that conceive find there could foundation possibly creating only new mental event a happening that fiction, viz.</p>
+<p>independent</p>
+<p>Just there nature in soul.</p>
+<p>the meaning apart from event</p>
+<p>‘rising of the sun’</p>
+<p>called is no conceiving mind, has similarly there of my independent aspect</p>
+<p>‘thinking* particular thought, meaning from and of the thought apart significance</p>
+<p>Hegelianism — a</p>
+<p>Bradley’s distrust possible reason for Bradley's distinction.</p>
+<p>whole seems Indeed, situation fantastic that might have been suspected that not worth while and wasting time had one’s labour in discussing it nob been that thinkers</p>
+<p>Bradley and</p>
+<p>Bosanfact like among who been have champions quet, greatest Modern shadows</p>
+<p>Philosophy these and illudispelling have themselves unconsciously prey sions, fallen</p>
+<p>And them.</p>
+<p>seems would that repay one’s labour, if one could of a trace origin confusion writof such ings distinguished thinkers.</p>
+<p>What, have been aim and then, could purpose in maintaining Bradley, untenable distincinstance, of judgment between two might aspects tion</p>
+<p>( though suggested course suggestion only what and taken surmise should worth that one which reasons consciously unconsciously matter was</p>
+<p>Bradley influenced his irreconcilable</p>
+<p>Though</p>
+<p>Hegelianism, never claims have distrust mastered system</p>
+<p>Hegel’s yet perfectly, far what seemed to him understood could not accept that system . 10</p>
+<p>‘‘Unless thought stands part essential something beyond mere that intelligence, falls some thinking* not used with strange implication was meaning never that part word, scruple forbids believe that lingering reality still can ever purely notion rational that existence same and understanding could strikes cold materialism our ghostlike dreariest principles may</p>
+<p>They more but they not are true, reality.</p>
+<p>which commands make than some whole our that devotion,</p>
+<p>Principles ofLogic</p>
+<p>; Preface to First Edition, that warm of human and shredded tatters is dissection beauty which our hearts found breathing delightflesh full.””</p>
+<p>Individuality by attempt preserving save of judgment the temporal aspect of Thought and Reality in Bradley general relation and paper,”</p>
+<p>Bosanquet outside scope here we see how have that attitude was respond but far seems that Bradley theory of judgment.</p>
+<p>their sible was anxious of finite judgments, retain individuality qua and system absolute of ‘judg-</p>
+<p>‘mine*</p>
+<p>‘yours*,</p>
+<p>And found mere ments.</p>
+<p>purpose, that distincone judgment and another between were content tions not enough.</p>
+<p>that our judgments, being true and from one fragmentary, are another different finite and and through that finite diversity if we</p>
+<p>Absolute Judgment of the manifested, yet identity only, we cannot one regard content distinction as</p>
+<p>‘my* judgment between and ‘yours/ judgdistinguish ment has an not qua mine, but qua ‘judgment individuality and manifesting pronoun content* personal finite</p>
+<p>When becomes any purely ultimate irrelevant sense. Bradley emphasised temporal judgment, aspect seems to me that he was really anxious to preserve its personal</p>
+<p>And appears that Bradley's aspect intact.</p>
+<p>sight first was</p>
+<p>Because to rob the suspicion not wholly unjustifiable. personal pronoun of all meaning for the Absolute Reality seems</p>
+<p>; and if we most</p>
+<p>Pantheism abstract falling into finite minds as ‘sheer appearances* we are in danger of regard rich complexity which they contribute to the Absolosing</p>
+<p>And would condemn Bradley for lute system.</p>
+<p>one surely Recoiling from such a horrible situation,</p>
+<p>Ibid* &gt; PP.</p>
+<p>590-591.</p>
+<p>See below §§52 anJ</p>
+<p>Individuality a matter of</p>
+<p>Failure of the attempt. content and system.</p>
+<p>But it seems that here again it was a confusion which led which Bradley to take recourse to a theory not only involves him in difficulties, but does not even help him in the least</p>
+<p>And have here achieving his end.</p>
+<p>face question ‘Does the temporal aspect of judgment contribute to indiviits</p>
+<p>Does it help to make more</p>
+<p>Absolute richer duality</p>
+<p>And the answer, if we concrete V face question, clear ‘No</p>
+<p>It is a confusion to think that Individuality lies something something which cannot</p>
+<p>‘unique’ or ‘arbitrary’</p>
+<p>And judgment, if it had reduced to a ‘universal content’. supposed aspect of being an event, apart from being a content</p>
+<p>Absolute not possibly enrich that could fictitious</p>
+<p>It seems an instance of the old uniqueness.</p>
+<p>fallacy setting</p>
+<p>The individual the individual over against universal.</p>
+<p>being,without any reduced arbitrary whimsical thus system and coherence.</p>
+<p>has been pointed out</p>
+<p>But, does not Bosanquet, true individuality consist in denial universality, on of such law and system; while other true not mean sheer or bare hand, does repetition uniformity.</p>
+<p>meaning</p>
+<p>“empty not therefore, eccentricity” Individuality, and quite compatible but a coherent self-contained system, is</p>
+<p>Uniformity.</p>
+<p>our with</p>
+<p>Universality completest types of individuality, such as a work highly organised art having something society, it is obvious that the different parts and unique own, to form the nature distinctive their system, from which they value and of the whole derive their importance.1*</p>
+<p>And it and obvious true that our less judgments retain their importance and value</p>
+<p>Absolute Reality—not as arbitrary and eccentric, but development system or meanings.</p>
+<p>Thus, if w«^ of a coherent contents finite judgments, are to safeguard the individuality of our</p>
+<p>Principle of Individuality and Value,</p>
+<p>98, 105, 120.</p>
+<p>mind does not argument from their being events in the finite</p>
+<p>And here we have again note that help us in the least.</p>
+<p>who</p>
+<p>Bosanquet have done most to dispel Bradley and to their own doubts about individuality have failed to be true doctrines in this matter of “'psychical proceses'l</p>
+<p>What nature anybody aware of it ?</p>
+<p>“What</p>
+<p>The next question, then, asked is exactly is the psychical process which we have assumed to be an aspect in the making of a judgment anybody aware it and</p>
+<p>It may of what aware"</p>
+<p>be assumed precisely if so,</p>
+<p>I am</p>
+<p>I am that when not aware of the ‘process of judging,</p>
+<p>I am</p>
+<p>What apprehending problem judging' before me, a question of complex and</p>
+<p>For content meaning. me, qua judging and apprehending, the process of that judging</p>
+<p>But it may retorted that though does not exist at all. am too much engaged the problem before me with notice the ‘process’ of the mind, it does not prove that process</p>
+<p>And judging does not exist at subsesubject, to my judgment and reflect upon quently return can and which changes detect incidents, constituted</p>
+<p>And from judging.</p>
+<p>apart ‘psychical process* subsequent reflection of my own, psychologist can reflect on my judgment in my mental and incident history in so doing, he is studying the ‘psychical process* of my judging. In this way, it might be can understand surely said, nature of ‘psychical process’ and can study changed into a new reflection</p>
+<p>'process*</p>
+<p>An infinite pursuit• judgment</p>
+<p>But in all this there is apparently a confusion.</p>
+<p>The process of judging in my mind is and singular process and unique the psychical events or facts which are its parts are the uneiqu of my and singular steps in the unique and singular process</p>
+<p>But when I subsequently turn back and judging.</p>
+<p>reflect my judgment or when psychologist studies</p>
+<p>‘psychical process* in me, in each case the object studied is a new</p>
+<p>‘object’, and again with content, logical fresh its</p>
+<p>Supposing the content of my previous judgment complexity. to be P, we subsequent judgment, study wanted, of that we process of judging but instead</p>
+<p>‘psychical</p>
+<p>And judgment meaning this judgment find a again, must there according to the theory, psychical process;</p>
+<p>when the new but look</p>
+<p>‘psychical process* judgment meaning Q, we a judgment moaning shall find Thus we are committed bo an infinite pursuit, in which at every and supposed our grasp step, the</p>
+<p>‘psychical process’</p>
+<p>eludes</p>
+<p>And leaves us in possession fresh content*.</p>
+<p>‘logical pursuit is by its very</p>
+<p>For nature self-defeating.</p>
+<p>out set to study the “living process of a judging mind*, but in making removed mind it an have from of study, object whose process it was, and in so doing, it has ceased same it Our study is now directed “upon a lay figure, a thing process*’ 14 of straw and stuffing, caricature living Thus the supposed psychical process of judgment exists neither for me, when actually judging or subsequently reflecting upon my judging, nor for the psychologist who sets out study And we can safely say that in the sense in which we have been taking it, there is no such thing: or at least if there it cannot be known, and much less made an object of study.</p>
+<p>not make any abstraction.</p>
+<p>Logic does</p>
+<p>The transition to an examination of Bradley*s complementary assertion about psychology.</p>
+<p>Thus Bradley's contention, from that</p>
+<p>Logic abstracts aspect of judgment lapse and psychical succession, falls</p>
+<p>H. Joachim on</p>
+<p>'‘Psychical Process”</p>
+<p>Mind,</p>
+<p>1909.<sup id="fnref:p217-1"><a class="footnote-ref" href="#fn:p217-1">1</a></sup></p>
+<p>whatsoever</p>
+<p>There ground.</p>
+<p>can plausibility</p>
+<p>For judgment maintaining event that soul. judgment is nothing but development content universal of truth and finite judgments have towards whole coherent their importance in proportion to the richness of their contents, or to the contribution that they have to make</p>
+<p>Absolute</p>
+<p>Thus</p>
+<p>Judgment in with system.</p>
+<p>Logic entirety deals its and not in one from aspect abstracted rest.</p>
+<p>follows which that Logic is not a special science, sense employ other sciences are called special latter sublet legitimate abstractions define their</p>
+<p>Whether with</p>
+<p>Metaphysics matter.</p>
+<p>iaentitied or not is a question which requires further consideration, which which is beyond the scope of this paper, but grounds and from Bradley rejects Logic as abstract defective ultimate point of view are surely baseless.</p>
+<p>Concluding Remarks</p>
+<p>Thus the suspicion of empirical tradition</p>
+<p>Bradley’s Logic which was entertained the beginning of this</p>
+<p>The part of Hegel’s has been thoroughly paper, confirmed. teaching which was most</p>
+<p>Bradley was unsatisfactory for place that was claimed for thought not merely apprehenhuty in some sive exclusive sensey constitutive reality. And this side of Hegel the new</p>
+<p>Logic which resulted gave to the world viz. a Logic of Thought-Determinations which were at once the stages by which the Absolute Reality unfolds</p>
+<p>This could not but be the mind itself to itself.</p>
+<p>distasteful of Bradley who to that extent always remained an empiricist his Logical doctrine. Nagarjuna’s Refutation of</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0219.jpg" alt="Page 219 of the scan: a picture, a plate or a page with little text." loading="lazy" width="560" height="830">
+<figcaption><strong>Scan page 219.</strong> Page 219 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 206–219 of the <a href="https://archive.org/details/in.ernet.dli.2015.95629">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p217-1">
+<p>[ This paragraph and the last are based on the above</p>
+<p>article. ]&#160;<a class="footnote-backref" href="#fnref:p217-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-cardinal-principle-of-idealism.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. The Cardinal Principle of Idealism">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. The Cardinal Principle of Idealism
+</div>
+</div>
+</a>
+<a href="motion-and-rest-nagarjunas-refutation-of.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. Motion and Rest: Nagarjuna’s Refutation of">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. Motion and Rest: Nagarjuna’s Refutation of
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
