@@ -1,0 +1,549 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-00709451-82702-emory-edu-text/part-ii-the-logic-of-mahadinnaga.html">
+<link rel="prev" href="chapter-ii-introduction-of-logic-into-china-and-japan.html">
+<link rel="next" href="part-iii-critical-notes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. PART II. THE LOGIC OF MAHADINNAGA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-part-ii-the-logic-of-mahadinnaga" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. PART II. THE LOGIC OF MAHADINNAGA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Hindu logic as preserved in China and Japan (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publications.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLICATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-history-of-the-development-of-hindu-logic.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I. HISTORY OF THE DEVELOPMENT OF HINDU LOGIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-introduction-of-logic-into-china-and-japan.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. INTRODUCTION OF LOGIC INTO CHINA AND JAPAN
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. PART II. THE LOGIC OF MAHADINNAGA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-ii-the-logic-of-mahadinnaga.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. PART II. THE LOGIC OF MAHADINNAGA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-part-ii-the-logic-of-mahadinnaga" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 PART II. THE LOGIC OF MAHADINNAGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-iii-critical-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART III.— CRITICAL NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-part-ii-the-logic-of-mahadinnaga" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 PART II. THE LOGIC OF MAHADINNAGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-part-ii-the-logic-of-mahadinnaga">Chapter 3: PART II. THE LOGIC OF MAHADINNAGA<a class="headerlink" href="#chapter-3-part-ii-the-logic-of-mahadinnaga" title="Permanent link">&para;</a></h1>
+<h2 id="31-part-ii-the-logic-of-mahadinnaga">3.1 PART II. THE LOGIC OF MAHADINNAGA<a class="headerlink" href="#31-part-ii-the-logic-of-mahadinnaga" title="Permanent link">&para;</a></h2>
+<p>PART II. THE LOGIC OF MAHADINNAGA.</p>
+<p>Chapter I. General Plan. § 8. Divisions of Dinna's System. — The logic of Dinna and Camkara we have seen to be the best developed system of Hindu logic, and it is with this that we are chiefly concerned in the present monograph. Before Dinna we have found a lack of systematic treatment. It is a system, then, which Dinna developed and which Camkara perfected. Camkara says in the beginning of his work,1 " Demonstration ^ind refutation and their respective fallacies are used in a,^ ment with a second person, while intuition, the secondary idea and their respective fallacies are for self-understanding, — such is the logical principle of all ancient authors." That is, from the point of view of the debater, he divides all arguments into two kinds, — (i) those which are addressed to another for the purpose of convincing, and (2) those which one uses in one's own thought for the purpose of winning to certainty. Each of these two is subdivided into four, making in all the so-called " Eight Great Divisions." These are 1. Demonstration. — Proof is necessary when others do not understand or believe an assertion. Therefore the reasoning to convince an opponent is one kind of argument. This is called demonstration. 2. Refutation. — Disproof of an assumed thesis, or at least a mere destruction of proof, is another kind of reasoning. But apart from the point of view of debate there is no difference between this and the preceding type. It is only in practical logic that such a distinction would be made. 3 and 4. Fallacies. — A disputant is liable to make a falla-<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">1</a></sup></p>
+<p>Divisions of Dinna's System. treated the two kinds separately, the so-called "Socmock's Fourteen Fallacies," being fallacies of refutation. 5. Intuition. — When one receives an impression, external or internal, one has knowledge in its first stage, — one has an intuition. Intuition is the first step to the understanding of the world or of self, and intuition can be advanced as a reason. 6. Secondary Idea. — When a pure sensation or impression is made the material of mental activity, so that its form is changed, it is called a secondary idea. Of this we shall speak in detail later.1 7 and 8. Fallacies. — These last two are also subject to fallacies or misunderstandings. Such are the general divisions of the treatment of logic by Dinna and £amkara, and we shall follow their order as closely as may be in the following treatment of their system. &gt;Vid. I24.</p>
+<p>Chapter II. On Demonstration. § 9. Terms and Propositions. — The Thesis consists of the subject and the predicate. Neither the one nor the other taken by itself is the point of disputation ; 1 only when they are combined together in the form of a proposition have we a matter for discussion. If the statement is made, " Sound is eternal," it is understood by the disputants that there is such a thing as sound and that some things are eternal. The author of the " Great Commentary" 2 refers to the terms as the " Thesis-parts," and the combination in the proposition, the "entire Thesis." The distinctions of Aristotelian logic between negative and affirmative, universal and particular propositions, are also to be found in Hindu logic.3 § 10. Subject and Predicate. — The subject of the Thesis is called " object : " it is the object of which something is asserted. The predicate is called the " significance : "* it is a meaning which is given to the object by the proposition whose predicate it is. Subject and predicate stand in a three-fold relation to each other. (1) When the subject is uttered by itself it merely calls our attention to a certain object, but if the predicate be uttered it effects a double change, (a) it particularizes the meaning of the subject, and (&amp;) it includes the subject under a larger genus.5 For example, in the judgment, " diamonds are combustible," the predicate out of all the attributes possessed by diamonds particularizes their combustibility, and also places diamonds in the class of combustible things.<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">2</a></sup></p>
+<p>Terms and Propositions. (2) The predicate is called "mode," because by its utterance a particular way of thinking of the subject is determined, but on the other hand the subject must have the attributes connoted by the predicate,1 that is, the subject must have the " mode " contained in itself. Hence the subject is called "mode possessor." In other words, the proposition is looked upon as a process of analyzing the subject, separating a certain attribute from the others possessed by the subject, and this attribute is to be the " mode" in which we are to think of the subject presented in a given proposition.2 (3) Lastly, the subject is said to be "differentiated" and the predicate to "differentiate." For in the Thesis the predicate differentiates the subject from that from which it is heterogeneous.3 When diamonds are said to be combustible, they are separated from the class of non-combustible matter. Neither Dinna nor £amkara offers a clear analysis of the import of the proposition, or develops a definite theory of the judgment, but these views of subject and predicate give us some data from which we may construct their theory. A more complete analysis of their meaning is offered in a later portion of the present monograph.* § 11. The Thesis. — As already stated, the Thesis furnishes the theme for disputation. Propositions may be divided into four classes5 with respect to their fitness to serve as Theses (1) Universally accepted truths. — A truth that is self-evident or that is universally accepted by human opinion has no value as a Thesis, for it requires no proof. (2) Dogma. — The theory or teaching of a certain school is one kind of universally accepted truth within that school. (3) Implied truth. — When implied in it needs no further proof. The Thesis is not perfect so long as all that is implied in it is not expressed. (4) Individual opinion. — Only an opinion which could excite the disagreement of an opponent could serve as the basis for dispute. If an assertion is of a kind to which no objection is made no proof of it is needed. An assertion which may be questioned is always "made of one's choice." Thus a Thesis is any truth not accepted by the opponent but thrown open to doubt. It is not, as one might think,1 a new truth. It may be well known to him who makes the assertion and tries to demonstrate it, only his opponent has not yet accepted it. As £amkara says,2 " By reasoning, the truth not yet understood by the inquirer is opened and pointed out." The method by which this is done is to show how the truth of the Thesis can be derived from already accepted truth. The relation of Thesis and Reason is, of course, the central problem of Hindu logic as it is of all logic. § 12. The Reason. — When for the assertion "Socrates is mortal," the reason be given " because he is a man," the latter proposition is called the Reason for the former, which is called the Thesis. It is supposed in every Reason that the validity of the Thesis depends on and can be proved by the truth of this statement. Hence, first of all, a Reason valid for the proof of a Thesis must be a truth accepted by all.3 If not, the Thesis will be a house built upon the sand. Furthermore, since the Reason is presented in order to prove the given Thesis, it must be a statement about all of that of which something is asserted in the Thesis. For if there be any part of the subject of the Thesis left untouched by the Reason, then that part of the subject of the Thesis can never be proved. Therefore, in general, the connotation and denotation of the<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">3</a></sup></p>
+<p>The Reason. subject of the Thesis must not be diminished in the Reason.1 To prove a Thesis " mS is P," the Reason must be of the form " mS is H."2 A subject whose denotation could be expressed by the form " (m-)-x)S " would not invalidate the Reason, although x would be of no service in the proof; but if its denotation were expressed by "(m — x)S," it would never prove that the predicate belonged to another class, "mS." Thus in Hindu logic the form of the Reason is fixed ; it takes the subject of the Thesis for its own, the distribution remaining undiminished. The new element introduced into the Reason is the Middle Term, or as the Hindu logicians called it, Hetu. The whole value and weight of the Reason depends upon this element, and it is upon the problem of the Middle Term that Dinna continually dwells. § 13. The Example. — There is no more inappropriate name in Hindu logic than " Example," applied as it is to the major premise. To understand the use of such a term we must remember that previous to Dinna" s time the major premise was replaced by an enumeration of homogeneous and heterogeneous examples from which one was to draw the analogy. It was due to Dinna's own influence that these particular instances took the form of universal proposition serving as a major premise. He retained for this proposition, however, the old name of "example." It would have been better had Dinna changed the name for that part of his syllogism, but since he did not, nor any of his successors, we shall retain the traditional term throughout the present monograph, designating the major premise as " Example " with the capital E, an analogical example as " example " with the small e. Example in this latter sense is still retained by Dinna, but only as an aux- 'Throughout this essay, S stands for the subject of the Thesis (minor term), P for the predicate (major term), and H for the predicate of the Reason (middle term). And here m means any quantification of the term, m-j-x a greater, and m — x a less extension than m. iliary to the understanding of the thing demonstrated, not as an essential element of reasoning. As has already been pointed out, the Hindu logicians regard all things as divided into two classes with respect to any attribute A, namely those which are homogeneous with and those which are heterogeneous from A. Dinna makes use of both Homogeneous and Heterogeneous Examples to assist the understanding of the hearer.1 Thus —</p>
+<p>All diamonds are combustible,</p>
+<p>For all diamonds are carbon,</p>
+<p>And all carbon is combustible, as graphite, but no non-combustible matter is carbon, as gold. I. Homogeneous Example. — Before Dinna's introduction of the major premise, it was deemed necessary that the examples given in the reasoning should by their connotation be homogeneous with the predicate of the Thesis, and also with Hetu. When it was said</p>
+<p>Diamonds are combustible, because they are carbon, like graphite, charcoal, etc., it was intended to point out that things of this kind were both carbon and combustible. They were, then, homogeneous with the predicate of the Thesis and with Hetu. Graphite in being carbon and at the same time combustible, was thought by the old logic of Muchak and Seish to furnish the connecting link between the property of being carbon and combustibility. But when Dinna's attention was once directed to this problem, he did not feel that the enumeration of other cases such as graphite, charcoal, etc., which, we find, are things that are both carbon and combustible, was adequate ground for the assertion that diamonds were also combustible, being carbon. He says, "The connotation of the major term (combustibility) must inevitably be in Hetu (carbon) in a proof of the Thesis,2 IP. C., 14. Cf. Examples in G. C, 3:1-17; P. C., 12-15; z- G., 3:51-83; 4:1-9.</p>
+<p>The Example. and to show this inevitability we must assert that all that which is Hetu (carbon) has the connotation of the major term (combustibility). So long as we cannot assert this we have not furnished a complete proof for the Thesis (diamonds are combustible)."1 Thus he thought it necessary to introduce a universal proposition to take the place of the analogical examples, and he gave us a new syllogistic form</p>
+<p>" Diamonds are combustible,</p>
+<p>Because they are carbon,</p>
+<p>And all carbon is combustible."8 His rule for the formation of the new Example is, " Take the middle term for the subject and the major term for the predicate."3 If the Thesis and Reason are respectively</p>
+<p>All S is P</p>
+<p>All S is H, then according to this rule the Example for the syllogism should be</p>
+<p>All H is P, never " All P is H," and if the Example cannot be made to conform to this formula, the reasoning is not sound. 2. Heterogeneous Example. — Although the Homogeneous Example is all that is necessary in the proof of a Thesis to show the inevitable relation between Hetu and the major term, yet it would be still safer reasoning,* thought Dinna, were we sure that no likeness whatever exists between Hetu and the heterogeneous major (H and non-P).5 Hence he introduced as auxiliary to the major premise, the Heterogeneous Example. For instance, in our previous illustration the Heterogeneous Example would be " No non-combustible matter is carbon," — in symbolic form, " No non-P is H." The form ID. C., 13; G. C.,3:9.<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">4</a></sup> that Dinna prescribes for the Heterogeneous Example directs the reasoner to take "the heterogeneous major term for the subject and Hetu for the predicate of the universal negative proposition."1 3. Analogical Examples. — To these universal propositions forming respectively the homogeneous and heterogeneous Examples, Dinna adds, as a relic of past theories, a series of analogical examples whose purpose is purely didactic, — to furnish a hint, as it were, of the inductive process by which the universal proposition serving as an Example was obtained. So then, so far as deduction is concerned, the propositions necessary to the proof are only three. The Heterogeneous Example and both kinds of analogical examples have some interest for the art of debate, but none for the science of reasoning.* § 14. TJu Syllogism. — We have now examined the syllogism of Dinna and £amkara in its parts. It is necessary that we should look at it as a whole for our better understanding of what is to follow. And first of all, let us review the rules of syllogistic reasoning and put them in as compact form as possible. Rules of the Syllogism. — I. A syllogism has only three necessary elements : Thesis, Reason and Example. II. The distribution of the subject of the Thesis should be kept unaltered in the Reason. III. (a) A Homogeneous Example should take Hetu for its subject and the predicate of the Thesis (the major term) for its own predicate. (b) A Heterogeneous Example should take the heterogeneous major for its subject and the negative Hetu for its predicate. IV. The Examples should always be universal propositions; the Homogeneous a universal affirmation ; the Heterogeneous a universal negation. &gt;D. C., 13; G. C, 3:9. «D. 12, 14. These rules need no further explanation. From them we obtain the following Corollaries. — I. There is only one form of the syllogism. This form is — mS is P mS is H</p>
+<p>All H is P. This follows from the requirements of all syllogistic rules. II. Three terms and only three can be used in the syllogism. Two of them are included in the Thesis (by Rules II and III). The one other term that can be used is Hetu. III. The Thesis is to be proved by the Reason and the Example. In these the distribution of the major and minor terms must be the same as in the Thesis (by Rules II and III). IV Hetu is always distributed at least once, namely, in the Homogeneous Example (by Rules III a and IV). Thus, although the Hindu rules of syllogistic form are originally few in number, they embrace all the scholastic rules with the exception of the superfluous rules respecting particular and negative premises.1 The most interesting thing to be noticed in the Hindu syllogism is its symbolic form. We may turn to consider the<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">5</a></sup> relation of this to the Aristotelian division into figures and the scholastic division into moods. 2. Figures and Moods. — Corollary I tells us that the fixed form of the syllogism is mS is P mS is H</p>
+<p>All H is P. And I am not aware that Dinna or any other Hindu logician studied the different positions in which the middle might occur. They seem to have regarded the form Barbara as typical of all syllogistic reasoning. And yet it may be that this disregard of the other moods of the syllogism was not altogether an oversight. The scholastic doctrine of moods and figures depends upon the classification of judgments as affirmative and negative, universal and particular. Although, as we have said, these differences of type were recognized by the Hindu logicians,1 it may be that they regarded them as unessential. For example, their distinction between the heterogeneous and the homogeneous made it particularly natural for them to treat a universal negative proposition as though it were affirmative, — a practice common enough in post- Aristotelian logic. Thus they would have to identify the negative judgment " No A is B " with the affirmative " All A is non-B." Again, it is possible to treat a particular judgment as universal, for, as some of our moderns have pointed out, a term undistributed with respect to one class, is distributed with respect to another possible class. " Some A's " are all the A's that are meant by the " some." That is, if " some A's " mean Aj, A,, A3, though not other A's, such as A4, A5, etc., then "Some A's" means all these A's and not any<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">6</a></sup></p>
+<p>The Three Phases of Hetu. with the subject. According to Dinna's formula, if we were to reason "some S is P because some SisH," the word" some" used in the reason must be acceptedly the same "some" as that which is used in the thesis. It is conceivable that Dinna and f amkara may have gone through some such reasoning as this, although in their extant works no such discussion appears, and on the whole it is more probable that they did regard the matter in this way than that, with all their subtlety, they should have failed to detect the possibility of different moods of the syllogism. For, of course, the division of the syllogism into moods, although resting on the distinction between figures (a question of the position of Hetu), was only capable of elaboration in case the four proposition-forms, A, E, I, O were recognized. The moods of the post-Aristotelian logic yield no other example than Barbara of the mood AAA. The temptation to classify syllogisms in terms of figure and mood — for by many of the moderns this is regarded as a mere temptation — is less potent in the Indian than in the Aristotelian logic for the further reason that the former was a logic of proof, not a logic of deduction. The universal affirmative proposition having once been recognized as typical, and the Theses being always presented in that form, it follows that no other form could be advanced for the reasoning. Thus, in the Hindu logic only one figure and one mood of the syllogism is possible. The Hindus, it would seem, were thus fortunately saved from the " falsche Spitzfindigkeit der vier syllogistischen Figuren." §15. The Three Phases of Hetu. — The doctrine of the phases of Hetu is a discussion of the relations of exclusion and inclusion that can exist between the middle, the major, the minor, and the heterogeneous major term. Dinna enumerates three characteristic relations of this kind. 1. First Phase. — It is stated in the reason that S is H, hence there must be some kind of relation existing between the H and the S, and whatever the import of the proposition "S is H " may be, this much is certain, — thatH is said about the whole of S, not of a part of it merely. The Reason was given to establish the Thesis, and if H is said about the part only of S, then the Reason is only valid for that part of S, and consequently the applicability of the predicate to the whole of S cannot be proven by it. In the reasoning, " All diamonds are combustible because they are carbon," if being carbon is true only of some diamonds, then that " some " and not " all " are shown to possess the property of combustibility. Thus Hetu, in order to prove that S is P, must be about as many things as are included in S : hence Dinna declares that H is the predicate of the total S,1 The failure to establish this relation between Hetu and the subject of the Thesis, results in the fallacy of the illicit minor. 2. Second Phase. — Since there is a relation between S and H, it follows that if there be any relation between H and P, it is possible that the relation between S and P could be found. This relation between H and P is furnished by the Homogeneous Example, which states " H is P." If A = B and B = C, then a priori A = C. So the relation of H with P is another important step in the proof of the Thesis, and this phase of Hetu was Dinna' s second object of study. Whatever the import of the proposition may be, it is evident that H which carries P in or with it is connected with P by the Example, and unless this connection of H with P is invariable, the fact that S is P can never be proved. If combustibility does not necessarily follow from the property of being carbon, diamonds, although they are carbon, may not be combustible. Combustibility may be an attribute of things other than carbon, but must at least apply to carbon. Hence Dinna declares that H must necessarily be included in the<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">7</a></sup></p>
+<p>The Three Phases of Hetu. class of things homogeneous with P 1 We have noticed in the treatment of the so-called " Nine Reasons " of Socmock, that two correct Reasons were mentioned (the second, " all homogeneous and no heterogeneous," and the eighth, " some homogeneous and no heterogeneous").2 That is to say, H sometimes includes all of the P-homogeneous element, and sometimes only part of it, but never any P-heterogeneous element. So Dinna was careful not to say that all, or the total P is inseparable from H, only that H should be always some P. 3. Third Phase. — The third phase is concerned with the relation that must exist between Hetu and the Heterogeneous Example, between H, then, and non-P. The non-P, says Dinna, must be totally absent from H. Suppose, for example, that some carbon is not combustible; the proof will then be impossible, for diamonds may be that part of carbon which is not combustible. If H be non-P as well as P, the question as to the class to which any individual case of H may belong is not uniquely determined. To summarize the doctrine of the three phases of Hetu we find 1. Hetu appears in the Reason as a predicate including the total subject of the Thesis. 2. The principle of inference in the Reason depends upon the inseparability of Hetu from that which is included in the predicate of the Thesis. Here we find Dinna's doctrine of inference. With this principle he replaced the analogical examples with the new Example, — with this principle he introduced a new logic. 3. Hetu has nothing whatever in common with the P-heterogeneous world. The moment it takes a step into it, proof has become invalid. »D. 12, 14; p. 9; G. C, 2:10 "Vid. §3. In Hindu logic reasoning is said to be fallacious in four ways with respect to the first phase of Hetu, in six ways with respect to either the second or the third, and in four ways with respect to both the second or the third phase, making fourteen altogether. The Fourteen Fallacies will receive a detailed discussion in Chapter IV.</p>
+<p>On Refutation. 1. The Syllogistic Metltod. — This method of refutation is to present a syllogism which can prove a proposition contradictory to a given Thesis.1 Thus when it is argued,</p>
+<p>" Dry bread is better than wisdom,</p>
+<p>Because it is better than nothing,</p>
+<p>And nothing is better than wisdom." it may be refuted by another syllogism,</p>
+<p>" Dry bread is not better than wisdom,</p>
+<p>Because it is a material thing,</p>
+<p>And no material thing is better than wisdom." in which the opponent, having seen the double sense of the word '' nothing," used as Hetu in the demonstration, has avoided the use of such ambiguous word and has shown how the true reasoning ought to be presented. 2. The Detective Method, — When one cannot construct a syllogism supporting the contradictory Thesis, it is sufficient to point out the defect in the demonstration, to an unaccepted Reason or Example, or to some fallacy in the way in which the statements serving as Reason or Example are employed.2 That is to say, it is sufficient to point out any error or fallacy in the argument of proof in order to effect a refutation. This method, however, does not necessarily disprove the truth of the Thesis, it only leaves it unsupported. By either of these two methods the opponent can be brought to a conviction of the unsoundness of his position. id. g.,8-13. &gt;D. 8-13, 19-20.</p>
+<p>Chapter III. On Refutation. § i 6. Proof and Disproof . — All arguments, from the wrangling of children to the disputation of philosophers, have for their end either the proof or the disproof of a Thesis. The nature of arguments advanced in proof has been considered in the preceding chapters. We turn now to the analysis of arguments urged in disproof of a Thesis. There is, to be sure, no difference between the two for a logic of inference. It is a practical logic which insists upon such a distinction. And even Hindu logic, practical as it is, takes little notice of the theory of disproof after the time of Dinna and Camkara. It was a respect for tradition that made these reformers accord an independent treatment to the reasoning of disproof. Respecting propositions, syllogistic constructions, and inference, nothing new could be developed from the study of the doctrine of refutation. A proof is the establishment of a Thesis, and disproof is the destruction thereof. Hence arguments urged in proof and in disproof cannot both be correct. Disproof is possible only when a fallacy is inherent in the proof. So it is said, " The domain of refutation is co-extensive with the fallacies of demonstration." 1 If a Thesis be proved by a perfect reasoning, it is impossible to disprove it. Sophism and eloquence may assist in carrying the impression of disproof to the vulgar, but to do this is not the aim of Hindu logic which, however practical, is not sophistical. § 17. Refutation. — When an argument is urged in disproof it is called an argument in refutation. In refutation, then, it is necessary to discover some defect in the opposing demonstration. And when any fallacy is found in the proof, then there are two ways of undertaking refutation.2 'G. C, 1:19; Z. G., 2:3. admitted in Aristotelian logic. The Hindu logicians, however, understood by fallacy any fault which is connected with argumentation. Having detected types of proposition which could not offer proper subject-matter for proof, they naturally regarded it as possible for the mere statement of a Thesis to be fallacious.1 Thus in his Dvara-taraka-gastra Dinna gives five examples of fallacious Theses.2 These are also treated by f amkara in his Praveca-taraka-castra.3 1. Thesis contradictory to intuitional facts. — A Thesis is a proposition advanced for proof, but if it be in flat contradiction to a fact it cannot be proved, for proof, after all, is to be based upon facts, which cannot be contradictory in themselves. Thus to say that sound is inaudible is to commit the fallacy of pre-senting as a Thesis a statement contrary to fact. 2. Thesis contradictory to secondary ideas. — A secondary idea, as I shall later explain at greater length,4 is an idea somewhat less immediate than a bare intuition, i. e., an idea connected with an intuition by thoroughly habitual associations. If I see the sun going down in the west, I glean from the perception that evening is coming. The idea of the approaching evening is a secondary idea, being derived by some mental activity from a newly received intuition of the setting sun. If at such a time I make the statement, " It is a beautiful morning," the statement is as patent an absurdity as though I had said "The sun is not setting." It is thus unfit to serve as a thesis. 3. Thesis contradictory to the public understanding. — A proposition which fails to convey an intelligible meaning cannot<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">8</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">9</a></sup><sup id="fnref:p59-3"><a class="footnote-ref" href="#fn:p59-3">10</a></sup></p>
+<p>Chapter IV On Fallacies. § i 8. General Doctrine and Classification. — Any defect in reasoning, whether in a proof or in a disproof, makes it fail to attain its end. Such failure must result if a disputant arrive at a conclusion contradicting a plain fact, or if his reasoning be based upon an arbitrary assumption, or if the reasoning be of an illogical nature. In all such cases as these he fails to demonstrate or to refute the Thesis, and hence can never convince his opponent.1 Such reasoning is defective, and the defect is called a fallacy. Defective reasonings, says Kwei-ke,2 are of two kinds : (i) those which contain defective language, and consequently fail to convince the opponent ; (2) those which are logically imperfect, and thus fail to prove or disprove the Thesis. But of whatever kind the defect may be, it must be contained in one or more of the propositions. Camkara thought it convenient to divide fallacies into (1) the fallacies of the Thesis (nine); (2) of the Reason (fourteen); and (3) of the Example (ten).3 In all, then, there are thirty-three recognized fallacies, but if we consider the combinations of the fallacies of which a syllogism may be guilty, the number is greatly increased. Of this kind the Thesis is said to possess 9,216,* the Reason 117,5 the Example 84,* in all then 9,417 fallacies. Fortunately it is unnecessary to treat all the "Ten Thousand Fallacies" in order to understand Hindu logic, and we may confine ourselves to the thirty-three chief kinds. § 19. Fallacies of the Thesis. — That a fallacy can be involved in the mere presentation of the Thesis, is not, of course, 'D. C., 15 ; G. C, 3:18 ; Z. G. 4:10. aG. C, 2:21. »D. C., 15-33. «G. C, 4=5 *t- •G. C, 5:19 seq. •G. C, 6:5-6, 9.</p>
+<p>Fallacies of the Thesis. be a perfect Thesis. If the assertion is in opposition to the public belief, it often fails to convey its meaning to the public, and in so far as this is so, it is an imperfect Thesis. But Dinna adds that such a proposition can be made a perfect Thesis by prefixing some such phrase as "I maintain that." For example, " I maintain that women and money are abominable things." 4. Thesis contradictory to one's own doctrine. — Inconsistent assertions are also said to be fallacious, for they serve as their own refutation. Dinna gives as an example the judgment " Sound is eternal." This is only contradictory for the VaiQeshika philosophers ; it is for this school an insane, rather than a self-contradictory Thesis in the modern sense. 5. Thesis contradictory in itself. — A self-contradictory proposition, such as " No assertion is true " is suicidal. Such a proposition admits of no proof and needs no disproof. The next four fallacies of the Thesis are not found in Dinna's work, but only in Camkara's. This is one of the very few additions made by later philosophers to Dinna's system. It will be remembered that Dinna said, "The terms used in the Thesis must be accepted by all ;" if not, there must be a question as to the meaning of the terms before one can proceed to prove the Thesis. Upon this principle of Dinna's teaching,1 £amkara developed the following : 2 6. If a disputant wishes to prove that "God is almighty," and if his opponent questions the very existence of God, then the Thesis is not a fit subject for proof until at least God's existence is admitted by the opponent. Such a Thesis is called a Thesis with an unaccepted subject. 7. If the predicate of the Thesis is in question, the Thesis is said to be one with an unaccepted predicate. 8. And if both subject and predicate are questioned, then the Thesis is one with both parts unaccepted. id. C., 1 ; G. C, 1:33. »P. 17-n. 9. The last fallacy of the Thesis is of quite a different character from the preceding. If in the first fallacy it was regarded as absurd to maintain as a Thesis a statement directly contradictory to fact, so in the last fallacy it is maintained to be equally absurd and fallacious to offer as a Thesis a statement which everyone would accept as a plain statement of fact.1 No less absurd than to propose the Thesis " Sound is inaudible" is it to propose the Thesis "Sound is audible." In proof, a universally accepted truth is treated as an imperfect Thesis. Summary. — The nine fallacies of the Thesis are not fallacies in the Aristotelian sense. They do not point out reasons which ought not to be given to establish a statement, but statements which ought not to be reasoned about. If they are propositions which are not sound (i, 2, 4 and 5), or not intelligible as a whole (3), or in their parts (6, 7 and 8), or if they do not need any demonstration (9), they cannot be regarded as good Theses. § 20. Fallacies of the Reason. — Dinna enumerated fourteen fallacies of the Reason. These he classed into three groups with reference to the phases of Hetu. The first four are those which are defective in the first phase of Hetu, the next six are those which are defective in either the second or the third phase, and the last four are those which are defective in both the second and the third phases. 1. The four " Unaccomplishables." — If Hetu in the Reason does not apply to the individuals devoted by the subject of the Thesis, the Reason cannot perform its function of proving the Thesis : it is set an " unaccomplishable " task. If it is denied by both disputants that Hetu is true of that of which something is said in the Thesis, then the Reason can neither prove nor disprove the Thesis. In the reasoning—<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">11</a></sup></p>
+<p>Fallacies of the Reason.</p>
+<p>Sound is non-eternal,</p>
+<p>Because it is visible, Hetu "is visible" is not true of sound. If this lack of truth is recognized (1) by both sides, the Reason is said to be unacceptable for both ; (2) if by one side only, unacceptable for one. (3) Even when the truth of Hetu predicated of the subject of the Thesis is merely doubted but not altogether denied, the Reason cannot accomplish its function. In this case it is said to be impotent through doubt. (4) If the existence of that of which Hetu is predicated is questioned, the Reason cannot be given, on the same ground that the Thesis was regarded as fallacious when the existence of its subject was not admitted. This is called the fallacy of impotence due to the subject. In various ways, then, the four fallacious reasons are those in which Hetu is not admitted to be true of the subject. 2. The six " Uncertainties." — In these the fallacy consists in violating the canons of Hetu either in its second or in its third phase. In the second phase it is required that H shall be some P and in the third phase that it shall be no non-P Uncertainty arises when the Hetu is either (1) All P and all non-P (Socmock's first relation), 1 (2) No P and no non-P (Socmock's fifth relation), (3) Some P and all non-P (Socmock's seventh relation), (4) All P and some non-P (Socmock's third relation), (5) Some P and some non-P (Socmock's ninth relation). The fourth and sixth possible relations of Socmock are omitted from this classification. Evidently the relations, H = no P and all non-P, and H = no P and some non-P would not result in an " uncertainty " respecting the truth of the Thesis, but would amount to its disproof. They violate both the phases of Hetu and belong therefore to the next group of fallacies mentioned by Dinna. •Vid. 2 3. Of the five "uncertainties" that have been enumerated, the first and the second are the only ones which require explanation. In the first, it is seen that H includes the whole of P and the whole of non-P and corresponds, therefore, to what in modern symbolic logic would be called the Universe of Discourse. An example of such a syllogism is the following:</p>
+<p>Sound is eternal,</p>
+<p>Because we can know it, in which all that is knowable is supposed to include both the eternal and the non-eternal. The second " uncertainty," that in which H is neither P nor non-P, gives rise to some difficulty. If, as is usual in Hindu logic,1 the Universe of Discourse is not distinguished from the Universe, it does not appear that any term could be given which would lie outside of both P and non-P. In this sense the only illustration of Hetu which could commit this fallacy would be a meaningless or a self-contradictory term. If, however, we consider the Universe of Discourse to be of narrower extent than the whole universe, such a fallacy could readily be illustrated. Thus, if we said</p>
+<p>A stone is immortal,</p>
+<p>Because it is inanimate, we could well consider " inanimate " to lie outside of the disjunction mortal and immortal. But, of course, "immortal " is not equivalent to the "infinite" term non-P. It seems more probable, however, that this fallacy was mentioned by Dinna for the sake of completeness and symmetry. (6) The sixth type of " uncertainty " is of no little interest in that it contains the first recognition of the possibility of antinomous reasoning and indicates the sense in which such reasoning was treated as fallacious. An " uncertain opposi- Cf. p. 23.</p>
+<p>Fallacies of the Reason. Hon " arises when both a Thesis and its contradictory (anti-thesis) are supported by what seem to be valid reasons. As one example, £amkara gives the following Vaigeshika against Mlmamsa,</p>
+<p>" Sound is non-eternal,</p>
+<p>Because it is a product." Mimamsa against Vai^eshika,</p>
+<p>" Sound is eternal,</p>
+<p>Because it can be heard always." And £amkara thought both arguments logically correct, yet to be classed as defective because they lead to contradictory conclusions.1 3 The Four "Inconsistencies." — In these fallacies Hetu is imperfect both in its second and third phases. We are no longer left in doubt as to the truth of the Thesis, but its contradictory is actually proved by the given Reason. These four "inconsistencies " are the following: (1) Hetu inconsistent with Predicate : Thus in</p>
+<p>" Sound is eternal,</p>
+<p>Because it is a product,' ' Hetu " a product " is inconsistent with the Predicate of the Thesis, " eternity." Therefore by reason of being a product the non-eternity, not the eternity of sound, would be proved. We have here the analogue of the remaining "relations" mentioned by Socmock, namely, " H= no P and some (not all) non-P." (2) But frequently the baldness of this fallacy is hidden by the use of an ambiguous term in the predicate of the Thesis. Then, it is said, the Thesis must be understood in its implied meaning, and when its predicate is inconsistent with Hetu the Reason is pronounced inconsistent -with the implied Predicate. (3) Dinna includes as a third case the one in which Hetu is inconsistent with the expressed Subject. Such an inconsistency, taken alone, is a breach of the rules governing Hetu in its first phase, and as such has already been classified among the " unaccomplishables." But now this inconsistency is apparently considered with respect to the effect it may have upon the relation between Hetu and Predicate, i. e., as introducing errors in the second and third phases of Hetu.1 f amkara gives as an example the following bit of reasoning of the Vaiceshika school</p>
+<p>" Generality is neither substance, quality, nor action,</p>
+<p>Because it depends upon one substance and possesses quality and action." But, to give an example more intelligible to those who are not familiar with the Vaiceshika philosophy, we might take the following</p>
+<p>Substance is eternal</p>
+<p>Because it is a product. In this case Hetu "a product" is inconsistent with the nature of the Subject " substance." At the same time the two propositions which if true would establish the Reason valid in the second and third phases of Hetu are both false. It is false, namely, that "All products are eternal," and that " There are no non-eternal products." (4) The last "inconsistency" arises when Hetu is inconsistent with the implied Subject. &lt; Summary. — We may sum up, then, the fallacies of the Reason as follows : The first three of the " unaccomplishables " represent the cases in which H is not admissible of S.<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">12</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">13</a></sup></p>
+<p>Fallacies of the Reason. If the Reason expressed the true relations between S and H we should have</p>
+<p>" S is P, non-S is H." As a formal syllogism this would commit one of the fallacies of " negative premises " recognized by scholastic logic. The last " unaccomplishable " is one which is not recognized as a fallacy in Aristotelian logic, but the discussion as to how far a categorical judgment ought to imply the existence of its subject is one which has an important place in modern logical doctrine.1 Excepting the sixth or last of the " uncertainties " (which is only a fallacy of debate, for f amkara himself admitted its logical correctness and did not mean it to be regarded as a formal fallacy), all the other " uncertainties " may be represented in the following scheme whereas it should be includes P (the second phase)</p>
+<p>excludes non-P (the third phase). The first, third, fourth and fifth of the " uncertainties " are of the former kind : the second is of the latter. The first type evidently commits the fallacy recognized in Scholastic logic as " undistributed middle :" the latter type has no exact analogue in Scholastic logic. The last four, the " inconsistencies " are of two kinds. The If the facts were truly stated, the syllogism would be</p>
+<p>SisP</p>
+<p>S is H,</p>
+<p>H is non-P, and a fallacy of negative premise would be committed. The last two " inconsistencies " must, as already explained, be distributed among the other types. Thus we have found that some of the fourteen fallacies of the Reason are analogous to the Scholastic fallacies of negafive premise and undistributed middle ; some could not be classified among recognized types, while a few others are not true logical fallacies, but forms to be avoided in debate. § 21. Fallacies of the Example. — The fallacies of the Example are ten in number. The word " example " in its widest sense includes, as we have already seen, both homogeneous and heterogeneous Examples and the analogical examples discussed in Chapter II. The fallacies of the Example are violations of the Rules III a, b and IV there laid down to govern the use of the Example. I. Fallacies of the Homogeneous Example — The first three are those of analogical examples and the other two are of the Example. ( 1 ) An example which fails to support the homogeneous Example because the analogy is absent,</p>
+<p>" Sound is eternal,</p>
+<p>Because it is without form, like atoms." In this example " atoms " cannot serve as an analogue under the homogeneous Example because they do not share the characteristic trait of being "without form." This is called the fallacy of excluded Hetu. (2) In the same way, if the analogical examples are not homogeneous with the predicate of the Thesis, they cannot serve to illustrate the Reason. Thus, of Hindu logic. I shall, I fancy, be excused from examining in this connection the " ten thousand " subdivisions of them. § 22. Fallacies of Refutation. — Before leaving the subject, however, one subsidiary class of fallacies should be considered. The thirty-three already enumerated and examined were treated by Dinna and Camkara as fallacies of demonstration in contradistinction to certain other fallacies affecting refutation. This latter class requires brief notice. Of course, fallacies, as fallacies of inference, are of the same nature whether their object be to prove or to disprove the Thesis. In every reasoning Hetu must have its three phases perfect : Reason and Example must fulfill the conditions already analyzed. Unless these canons of reasoning are observed a fallacy is committed, whether to the end of proof or of disproof. But as we have had frequent occasion to notice, Hindu logic is not a pure logic, but a practical logic, and a practical distinction is to it a real distinction. Hence Dinna enumerates fourteen fallacies which may be committed in the course of the disproof of a valid Thesis,1 and the relation between the fallacious refutation and the sound demonstration is expressed in the formula " The fallacious refutation signifies the truth of the demonstration."2 These fourteen fallacies Dinna ascribes to Socmock.3 They are those which we have already examined* and which consequently require no further analysis in this connection. It is interesting to note that the fourteen fallacies of refutation are not mentioned in Camkara' s Pravega-taraka-castra, nor in Kwei-ke's Great Commentary From this we may infer that the tendency of Hindu logic was towards the purification of the science and the elimination of merely practical elements.<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">14</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">15</a></sup><sup id="fnref:p69-3"><a class="footnote-ref" href="#fn:p69-3">16</a></sup><sup id="fnref:p69-4"><a class="footnote-ref" href="#fn:p69-4">17</a></sup></p>
+<p>Fallacies of the Example.</p>
+<p>" Sound is eternal,</p>
+<p>Because it is without form, like a perception,' ' in which "perception" is not "eternal" and cannot serve as an example. This is called the fallacy of excluded Predicate. (3) When an analogical example commits both these fallacies it is called excluded both. (4) In the foregoing section it was said that Dinna regarded the inference as invalid unless Hetu and the predicate of the Thesis could form the subject and the predicate respectively of a universal proposition. Such a proposition is the one completely satisfactory Example, and the lack of it is regarded as a fallacy — the fallacy of absence of connection. (5) In the presentation of the Example, should the subject and predicate exchange!places, a breach of Rule III a is committed, and the fallacy of undistributed middle is involved. Its formula would be</p>
+<p>S is P.</p>
+<p>S is H,</p>
+<p>Pis H. To this Dinna gives the name of the inverted affirmation of the Example. 2 Fallacies of the Heterogeneous Example. — These fallacies are, mutatis mutandis, the same as the preceding five. They include then the case of (1) included predicate; (2) included Hetu; (3) both included; (4) absence of disconnection; (5) inverted negation of Heterogeneous Example.1<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">18</a></sup></p>
+<p>On the Data of Reasoning. intuition only in so far as it may be separated from the object desired and treated as a condition of mind : love, hatred, etc., are spoken of in the same way. Thus an intuition refers to a mere fact of consciousness. As such it is individual and contains no universal elements, and finally, it always comes through the senses, either internal or external, and is passively received. § 24. Secondary Idea} — Any idea which shows an elaboration of the passively received intuition, Dinna calls a secondary idea. Thus an abstract idea resulting from comparison is a secondary idea.2 So also, if an intuition is analyzed into parts, as the sum of these observed parts it is no longer a mere intuition but has become a secondary idea.8 Or a judgment formed by the comparison of two ideas,* or a third judgment obtained by the comparison of two judgments,5 all such contents as involve mental activity are included in the class of secondary ideas. A secondary idea is, then, any idea, observation or comparison which contains more than a passively received impression. It will be seen that in this account no effort is made to discuss the psychological and epistemological problems that might naturally be expected to arise at this point. All that Dinna and £amkara care to do is to show in what ways one's own understanding must precede argumentation. It is as representing stages in the attainment of this understanding that the terms intuition and secondary idea are introduced. De-<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">19</a></sup></p>
+<p>Chapter V. — On the Data of Reasoning. § 23. Intuition.1 — Dinna says,2 " Demonstration and refutation are to communicate to others the reason for the Thesis and to convince them of its truth, but for self-understanding and the discovery of truth we are dependent upon intuition and secondary ideas." The intuitions and secondary ideas may thus be called the materials of our reasoning, and since neither demonstration nor refutation could be conducted save in terms of such materials, Dinna treats them in connection with these processes.3 The logical works of Dinna and Camkara give us little insight into their epistemology. We must accept without discussion their distinction between a bare intuition, on the one hand, and a complete idea on the other. Any impression derived from the "outer or inner worlds" is, as merely received in consciousness, an intuition.4 But if it be put into a class with other impressions already existing in consciousness, or if any step is taken by the subject which implies more than passive reception on his part, the impression is no longer classed as a bare intuition.5 An intuition is treated as an individual fact. Should a universal be derived from several intuitions, this general notion is no longer an intuition.6 All intuitions come through the senses,7 external as well as internal,— color, sound, etc., as well as desire. But desire is an 'In strict translation, Genryoh may be rendered "real quality," i. e., the impression just as it is received from the real object and before it has undergone any change due to subjective activity. *D. 17 a; p. 33-34. »D. 17. 'D. 17 b; P.?.,33-</p>
+<p>On the Data of Reasoning. the most highly developed Hindu logic that is preserved in China and Japan, derived from the works of Mahadinnaga and Camkara. We saw in the introduction that logic in the Nyaya philosophy is styled "the gate to truth," and consequently opens the only way to the highest bliss. So Dinna concludes his Dvara-taraka-castra with the words,</p>
+<p>" As an antidote to intellectual poison, this Gate of the supreme Nyaya is opened.</p>
+<p>Let all outside wanderers come from the false doctrines to the Truth."</p>
+<p>False Data. does not assert that intuition is directly a material for reason, but only that the secondary idea is,1 so that an intuition in order to become a basis of reasoning must be worked over by a subjective activity and become a secondary idea. § 25. False Data — When Dinna speaks of impressions being received by an intelligent mind, he of course refers to the healthy mind, or " right mind," as £amkara puts it.2 Kwei-ke adds the comment that the soundness of the sense organs must be included among the normal conditions. It is not to me evident that Dinna had any intention to exclude abnormal sense organs when he spoke of the intelligent mind, although it is possible that he might take for granted "an intelligent mind, of course, with normal bodily conditions." However, that may be, Kwei-ke's comment would lead us to the conception of false intuitions,3 although the criterion of the true intuition is not discussed. A false intuition, though it may be properly elaborated, leads to a wrong secondary idea,* and a true intuition if it receive the wrong kind of elaboration will result again in a wrong secondary idea.5 Still worse, if false intuitions receive wrong elaboration. In any case we have false secondary ideas, which when used in reasoning must fail to support the Thesis.6 As materials of reasoning Dinna and £amkara mention only intuitions and secondary ideas7 and ignore dogma, which it will be remembered the earlier masters had included. This is a step in the direction of the universality of the science, for the dogma of a certain school of religion or philosophy holds good only within that school. § 26. Concluding Remark — Thus we have briefly reviewed<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">20</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">21</a></sup> Nor is Hetuvidya a rhetoric of disputation. In the work of Miroc, greater attention was paid to the art of debate than to the science of reasoning, but in the New System of Dinna we have seen that the use of sophisms and eloquent special pleadings was not sanctioned. The subject-matter of the science was no longer mere beauty of language, but sound use of reason. It was to prove and to disprove that disputants were supposed to struggle, not to carry conviction or to shatter belief. Dinna's system was, to be sure, still practical in its outcome, and especially so in its treatment of fallacy, yet it was not more so than the Topics or the Sophistic Refutations of Aristotle. However practical it may have been, so long as the subject-matter of Hetuvidya was reasoning itself, and not the language used in reasoning or the arts necessary to carry conviction, it was a logic, not a rhetoric nor an art of debate. Finally, Hetuvidya is a realistic or material logic, for it asserts the objective validity of correct reasoning. That is, turning to experience for the verification of an asserted premise, Hetuvidya holds that if the two premises be verified in this way, then the conclusion of our reasoning will square with experience no less. But it does not try to explain why this should be so by classing inference among the "forms" of human thought and supposing these to exercise a "constitufive" influence on experience. Hetuvidya does not seek to determine the forms of thought in the sense in which the transcendental logic of Kant does so, nor even in the sense in which the formal logic of such partial Kantians as Hamilton, Mansel and Thomson pretends to do so. Dinna and £amkara do not appear to have been interested in the epistemological question as to why a syllogism will conduct us to objective truth. That it will do so they bluntly assert, but the problems which have led others to develop a doctrine of the " forms of thought " do not appear to have occurred to them. If the word " formal " be applied to a study of reasoning merely to point out that the</p>
+<p><em>Scan pages 42–75 of the <a href="https://archive.org/details/00709451.82702.emory.edu">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p42-1">
+<p>cious argument in both of these processes ; and Camkara has&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>JP. C., 5-6; G. C, 1:25 seq.</p>
+<p>»G. C, 2: 6; 3:1.</p>
+<p>»G. C, 3:10.</p>
+<p>«G. C, I: 26 seq.</p>
+<p>[Skt.] C, 1:27; Z. G., 2:19 seq. a Thesis is admitted, it is a mistake to think that another truth 'G. c, 1:27; Z. G., 2: 21. s This treats all propositions as expressions of analytical judgments, — judgments that analyze what is given in a perception. 3G. C, 1:21; Z. G., 2:21-22. &lt;Vid. Note IV. 6G. C, 1:24&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Cf. Murakami in his Immyo, p. 219.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>His illustration in D. C., 12, is about the non-eternity of sound, and the Ex-</p>
+<p>ample is "All products are non-eternal." 3D. C., 13; G. C, 3:9.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>To compare the rules of the syllogism in scholastic logic 1. Every syllogismhas three and only three terms, — compare Corollary II from Rules II and III. 2. Every syllogism contains three and only three propositions. See Rule I. 3. The middle term must be distributed at least once, and must not be ambigu-</p>
+<p>ous. Corollary IV, Rules III a, b, IV. 4. No terms must be distributed in the conclusion which were not distributed in one of the premises. Corollary III, Rules II, III a, b. 5. From negative premises nothing can be inferred. Rule II, cf. also 6. If one premise be negative, the conclusion must be negative ; and con-</p>
+<p>versely, to prove a negative conclusion one of the premises must be negative. This is absent in Hindu logic. 7. From two particular premises, no conclusion can be drawn. Rule II ; cf. also 15 (2). 8. If one premise be particular the conclusion must be particular. This is absent in Hindu logic. more or less. It is a question as to whether " some A's " should be treated as part of the genus A, or as the whole of the species " some A," and Hindu logic prefers the latter way of dealing&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>In Section 9, I said that these distinctions are recognized in Hindu logic, for I find them in Kwei-ke's Commentary (G. C, 3:10). But Dinna in his D. &lt;p. does not seem to trouble himself with them.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>&gt;D. 3, 5, 6, 8; P. C., 8; G. C, 2:6 seq. The word "mode" is used for "predicate." ( Cf. Section 9. )&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Cf. Sidgwick's "unreal" propositions, which are insusceptible of proof, on the principle that " a judgment is a thesis only when capable of expression in intelligible language and while the need for proof is felt." Such are tautologous propositions, self-contradictory propositions and propositions which fail to convey intelligible meaning. — Fallacies, Part I, Ch. II, Section 1. &gt;D. Q., 2seq.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>P. liseq.&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-3">
+<p>Vid. 72 seq.&#160;<a class="footnote-backref" href="#fnref:p59-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>Cf. Hume, Treatise on Human Nature. B. I, P. III,? 16. " Next to the ridicule of denying an evident truth, is that of taking much pains to defend it."&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>S is P, The reasoning as advanced is</p>
+<p>Sis H."&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>Such an effect is of course accidental, so that we have here, not a new fallacy, bnt a combination of some already noted. relation of Hetu to the predicate in the first kind may be represented schematically Cf. Venn, Symbolic Logic; Bosanquet, Logic, etc.&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>D. C., 20 seq. 2G. C, i: 19; Z. G. 2: 3. This, of course, could only be true in case the&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>syllogistic method " (p. 18) were employed to disprove the refutation. The&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-3">
+<p>detective method " might confine itself to pointing out an "uncertainty," and contenting itself with thus demonstrating the lack of proof, need not establish the truth of the contradictory.&#160;<a class="footnote-backref" href="#fnref:p69-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-4">
+<p>Chapter I, 3. We have thus passed in brief review the thirty -three fallacies&#160;<a class="footnote-backref" href="#fnref:p69-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>This last case is not merely the interchange of the subject and predicate of a universal negative proposition ; such simple conversion could, of course, involve no fallacy. The error referred to may be illustrated schematically thus</p>
+<p>SisP</p>
+<p>S is H</p>
+<p>H is P</p>
+<p>Non-H is non-P. The last line should be</p>
+<p>Non-P is non-II. monstration and refutation are instruments for the communication of understanding to others. It is to be noticed that Dinna •A more literal translation of Hiryoh is "compared quality," i. e., any intuition which has received some modification through subjective activity (as comparison, etc. ) This I rendered as " secondary idea," to avoid any confusion with&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>idea" in its widest (e. g. Lockian) sense. aD. 18. »D. 19. 'D. 18. «D. 19.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>G. C, 6: 15.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>P. C.( 35-</p>
+<p>•PC., 35-&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-ii-introduction-of-logic-into-china-and-japan.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. CHAPTER II. INTRODUCTION OF LOGIC INTO CHINA AND JAPAN">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. CHAPTER II. INTRODUCTION OF LOGIC INTO CHINA AND JAPAN
+</div>
+</div>
+</a>
+<a href="part-iii-critical-notes.html" class="md-footer__link md-footer__link--next" aria-label="Next: PART III.— CRITICAL NOTES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+PART III.— CRITICAL NOTES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
