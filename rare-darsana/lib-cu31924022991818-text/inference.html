@@ -1,0 +1,857 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-cu31924022991818-text/inference.html">
+<link rel="prev" href="aphorism-v.html">
+<link rel="next" href="on-words.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. INFERENCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-inference" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. INFERENCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Çlokavārttika (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glokayarttika.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOKAYARTTIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="clokavartika.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CLOKAVARTIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. APHORISM II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. APHORISM III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. APHORISM IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. APHORISM V
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. INFERENCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="inference.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. INFERENCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-inference" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 INFERENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-analogy.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ON ANALOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-apparent-inconsistency.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON APPARENT INCONSISTENCY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-negation.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ON NEGATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chirasupa.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHIRASUPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sambandhikshepa.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. sambandhIkshEpa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-sphota.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ON SPHOTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spho-a-akrti.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SPHO'A-AKRTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="akrti-apoha.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. AKRTI — APOHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apoha.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Apoha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vanavdda.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Vanavdda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vanavsda-sambandhakshepa-parlhara.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. VanavSda — Sambandhakshepa-parlhara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="citrak9hepa-parthara.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. citrak9hepa-parthara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vada.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ATMA-VADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphoeisms-ti-to-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. APHOEISMS TI TO XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxiv-to-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. APHORISMS XXIV to XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oh-sunxencb.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. OH SUNXENCB
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxvii-to-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. APHORISMS XXVII to XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tbe-teda-has-no-authofe.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TBE TEDA has no AUTHOfe
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-inference" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 INFERENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-inference">Chapter 6: INFERENCE<a class="headerlink" href="#chapter-6-inference" title="Permanent link">&para;</a></h1>
+<h2 id="61-inference">6.1 INFERENCE<a class="headerlink" href="#61-inference" title="Permanent link">&para;</a></h2>
+<p>the oliaracter of the Middle term with the Major term. To the ' Pervaded ' (Middle term) belongs the function of bringing about the conception (of the Major term), and the ' Pervader ' (the Major term) is held to be the subject of the conception (arrived at through the Inference).</p>
+<p>5. Because the ' Pervaded ' is that which, in space and time, is either the equal or less in comparison with another ; and that which is equal or more is the ' Pervader ';</p>
+<p>6. therefore it is only after the ' Pervaded ' has been recognised, that its ' Pervader ' can be cognised ; otherwise there would be no such relation between them as that of the ' Pervader and the Pervaded ' ( i.e., that of Invariable Concomitance).</p>
+<p>7. Though it is a fact that the ' Pervaded ' is (sometimes) cognised as the ' Pervader ; yet even if its greater extensioa (in time and space) may not be contradictory, it could not (in that particular form) bring about the conception of the ' Pervaded. '</p>
+<p>8. This is found to be the case in the instance of the ' cow ' (pervaded) and the 'horned animal' (Pervader)); where the 'cow' being the 'Pervaded' gives rise to the conception of the 'Pervader' 'horned animal.'</p>
+<p>9. Therefore even in such cases, where both members may in certain cases be accepted as the ' Pervader ' and the ' Pervaded, ' it is the character of the ' Pervaded ' alone, and never that of the ' Pervader,' that forms part (as the cause) of cognition.</p>
+<p>10-11. Thus then that form of the ' Pervaded ' which brings about the conception of the ' Pervader ' is precisely that alone which has at some previous time been perceived, at a definite time and place, as located in one substrate, and which is subsequently perceived, exactly in the same form, in another substrate.</p>
+<p>12-13. The Invariable Concomitance of two general objects is recognised through a repeated cognizance (of their concomitance), and through the removal of all doubt as to their difference (non-concomitance). At times (there is an invariable concomitance) of particular objects also ; as for instance, the perception of the appearance of the constellation of<sup id="fnref:p267-1"><a class="footnote-ref" href="#fn:p267-1">1</a></sup><sup id="fnref:p267-2"><a class="footnote-ref" href="#fn:p267-2">2</a></sup></p>
+<p>13-16. In the cognition of an Invariable Concomitance the cause is a certain property, with regard to which there is such a notion as that ' it is only when this exists that such and such a thing can exist ' ; (properties) other than this only tend to add support to concomitances brought about by other means. And we do not admit of any ascertainment of concomitance on the perception of only such properties as these latter.</p>
+<p>15-16. Those that employ such (secondary properties) for the accomplishment of their conclusions are frequently led away by the discrepancies of counter-arguments, that crop up quite easily in their way.</p>
+<p>16-17. These persons are also open to the faults of ' contradiction of the scriptures,' ' and contradiction of their own ends ' ' (self-contradiction), ' ' unheard of argumentations ;' and such illogical argumentations should be avoided by all reasonable men.</p>
+<p>17-18. Animal-slaughter is sinful, simply because it is prohibited. In the absence of such prohibition, the mere fact of its being ' animal slaughter ' could not prove it to be sinful.</p>
+<p>18-19. The falsity of all ideas is based on two causes (the discrepancy in the means of arriving at the idea, and the subsequent cognition of some idea setting aside the former) ; and the arguments asserting the facts of an Idea being an idea, and of having an origin, are of no use (in proving the falsity of any Idea).</p>
+<p>19-20. The capacity of leading to Heaven belongs to sacrifice, &amp;c., when performed by the first three castes ; and hence it cannot be ascribed to those that are performed by the (Judras, on the sole ground of these latter being performed by human beings, just like the former ones.</p>
+<p>20-21. Deatruotibilifcy is based on the facts of having a beginning in time, and on that of being made up of certain constituent parts ; and it can never be based upon such facts as that of being cognised after a certain effort on the part of the agent.</p>
+<p>21-22. In the same manner the facts of belonging to a class, and being sensual (belonging to a certain organ of Sense) are common to all existing things (eternal as well as non-eternal) ; and hence, who else, except the Naiyayika, could bring forward these, as arguments for proving the non-eternal ity of Sound (or Word) ?</p>
+<p>22-23. Therefore that, which by its very capability has been found to be the means of proving the existence of another, can be said to be the means of bringing about its conception, — and not that which comes to be related to it by mere chance.</p>
+<p>23. By means of the double mention of the words ' one member ' is mentioned the Minor term which forms one of the members of the relation.</p>
+<p>24. If ' smoke, ' &amp;c., were not related to others (the Major and Minor terms) they could, by themselves, be ' a member ' (of the relation) and it is the ' Paksha ' (Minor terra) alone that contains both members (of the relation) partaking of the character of both the conceived (the Pervader) and the means of (another) being conceived {i.e., the Pervaded).</p>
+<p>25. With regard to the unascertained factor (Fire, f.i.) the Minor term (Mountain) forms the object to be conceived ; while in relation to the ascertained ('smoke') it is the means of the conception (of another); and it may be mentioned either separately or identically, according to the wish of the speaker</p>
+<p>26. As an instance of the mention of the Minor term in a form co-extensive with its correlatives, we have " non-eternal, because it is originated" and " the smoky is fiery" ; and as an instance of the Minor term mentioned in a form separate from them, we have " there is fire in the mountain, which is smoky."</p>
+<p>27. It is the Minor term as qualified by the Major term that forms the object of Inference. Independently of it (the Major term), the Minor term can never be the object of Inference.</p>
+<p>28. The qualifying (Major term) by itself cannot form the object of<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">3</a></sup><sup id="fnref:p269-2"><a class="footnote-ref" href="#fn:p269-2">4</a></sup><sup id="fnref:p269-3"><a class="footnote-ref" href="#fn:p269-3">5</a></sup><sup id="fnref:p269-4"><a class="footnote-ref" href="#fn:p269-4">6</a></sup> Inference, because it is already known. Nor can the qualified (Minor Term), or both the Major and Minor Terms, taken singly or collectively, be the object of Inference, independently of the other.</p>
+<p>29. If any of these singly were the object of Inference, then we could not have any one member as the predicate (Linga) ; nor could we have any relation of this with the Major term (expressed in the Major premiss)</p>
+<p>30. E.g., ' causedness' is not a property of ' non-eternality' ; nor is there any relation between these and ' sound ' ; nor lastly is there any relation between these two themselves.</p>
+<p>31-32. Nor is any relation possible between the subject and predicate, taken each independently by itself, inasmuch as the relation is neither mentioned by name nor signified by the genitive affix. Nor is any predication of the relation with the Middle term exemplified ; nor can it have two forms partaking of the character of the ascertained (Sadhana), as well as of the unascertained (Sadhya).</p>
+<p>32-33. Therefore the denotation of the possessive affix (i.e., the</p>
+<p>89.30 If " non-eternality" (as the qualiSoation or the predicate) irere the object of Inference, then, in that case, " cansedneBs" not being a property of it, the Middle Term (" Cansedneaa ") would cease to be a part of the Minor term (" non-eternality") ; and under such circumstances, no Inference could be possible. If again, "Sound "alone were to be the object of Inference, then we could not predicate any relation between this (" Sonnd") and " Causedness," because there is no such proposition as that —<sup id="fnref:p270-1"><a class="footnote-ref" href="#fn:p270-1">7</a></sup> relation) can be the object of Inference, not independently by itself, but only as implied (in the qualified Minor term).</p>
+<p>33. As for instance, in the case «f such words as " Dandi " and the like (the man with the stick) there being a cognition of the qualified object (the man with the stick), the relation (qualification) is recognised only as its necessary concomitant.</p>
+<p>34. Therefore these two (Subject and Predicate) are to be conceived of only as in the forms of the qualification and the qualified. The relative predominance (of these two) is by some people held to be optional</p>
+<p>35. According to these theorists the qualification (non-eternality) of an object {sownd) is recognised by means of another qualification {causedness) ; and there is no definite specification as to which is the qualification and which the qualified.</p>
+<p>36. In reply to this, some people assert that if the qualiSed object be the qualification, then it would become the secondary factor ; and as such, its relationship with the qualities of the middle terra, would not be quite cleflr.</p>
+<p>37-38. It is only in its primary character that the qualified object is connected, through a sentence, with the qualification. And ir is only when no relationship with the qualification is possible, that it is assumed to be with the qualified subject. Or we could add the clause " of Sound " (to Causedness).</p>
+<p>38, At the time of the recognition of an universal affirmative proposition, the secondary character of the qualification, which is mentioned separately, is not a fault.</p>
+<p>39. If the Fire, as qualified by the place (mountain), were to be accepted as the qualified subject, then we could not have the definition, of Paksha (Minor Term) given below. Because such qualification of Fire could only be in the following seven forms : —</p>
+<p>40-42, (1) 'The Fire, that has been seen in some place or other, exists' ; (2) ' the pre-experienced Fire exists in space ' ; (3) ' Fire is related to this (mountain)'; (4) ' the Fire that has been, seen is connected with this.' (5) ' This Fire is connected wiih space.' (6) ' This Fire is</p>
+<p>SS.87 If the conclusion were in the form — '' Anityatwam Qabdagatam " — then the Qaida would be only a secondary element ; and as such, it could not very clearly be connected with the Middle Term, " Causedness." It is only an unnecessary complication to assert any relation with the qualified object. And again, the simple premiss — " KrtaJcatvit" — will have to be changed into — " yatah Qahdasya KHaTcatvam, " — an unnecessarily cumbrous process.<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">8</a></sup> 188 gi-OKAVABTIKA. connected with some former space' ; or (7), This Fire is qualified by this place.'</p>
+<p>42-45. Among these, in the first two, we have the fault of proving the proved (redundancy) ; and in the rest, self-contradiction. (3) There can be no invariable concommitance of the particular space with every Mre in existence. (4) Nor is any such concomitance possible of a formerly seen Fire witii the present space ; (5) Nor can the particular Fire be qualified by all space. (6) Nor can it be qualified by any former space. And (7) how can it be asserted (before the Inference has been completed) that ' this Fii-e is qualified by this particular place,' when apart from the particular place, there is no such specification as this ' Fire '?</p>
+<p>45-46. And in the present case it is the place (mountain ) which is perceived before the Fire ; and since it is already perceived at the time of the perception of the Fire, it cannot be taken as the qualification.</p>
+<p>46-47. As for the place, mountain, in as much as its form, is perceived apart from, and prior to, that of the Fire, it is no fault to have another recognition of it as qualified by Fire.</p>
+<p>47-48. For these reasons we conclude that it is the subject, as qualified by the property, that forms the object of Inference ; and such, in the present case, is the place as accompanied by Fire. Some people however attribute (the character of the object of Inference) to the ' smoke. '</p>
+<p>48. Objection : " As in the case of ' Word' so in the present case also, it may be the qualification itself that is the object of the Linga (Middle Term)."</p>
+<p>49-50. Not so : because in the case of the Linga, there cannot be an assumption of a multitude of applications ; because it cannot be the object of Inference ; and the subject too is one that has been previously<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">9</a></sup></p>
+<p>IHPKEENCE. 189 perceived. As a matter of fact the object of Inference is the subject as qualified {by the Fire) ; because this alone is such as has not been previously perceived.</p>
+<p>50-51. Objection : " If ' smoke' were the subject qualified, then the Middle Term would become a part of the Minor Term."</p>
+<p>Reply : It is not so ; because the object of Inference is a particular ' smoke,' whereas the Middle Term is in the general form, the class ' smoke.'</p>
+<p>51-52. If the character of the means of right knowledge be attributed to the ' smoke' , or to ' its conception,' or to the ' remembrance of its connection,' then there would be an identity of the objects with the final result, through its action (i.e., the action of the smoke, &amp;c.), as has been described before(in the case of Sense- Perception).</p>
+<p>52-53. " But the author of the Bhashya holds that it is the cognition of the object that is the means of right knowledge." True ; but the uncertainty, spoken of (by the Bhashya) as attaching to the case of Sense- Perception, applies equally to all Means of Right Notion.</p>
+<p>53-54. One, who wishes to prove by Inference something that he has learnt by Inference, must first of all lay down the Minor Premiss, as explained above.</p>
+<p>54-55. It is with reference to the subject (Minor Term), that the property of the predicate (Major Term) is laid down ; and by means of</p>
+<p>60.61 This is an objection against the Naiyayika theory of the " Smoke " being the object of Inference. " Smoke " is the Middle Term ; and if it be made the Minor Term also, this woald bring about an absurd admixture. The reply to this objection ia based upon the ground that the object of Inference is a particular " Smoke " in the mountain, while the Middle Term is the general " Dhumatwa."</p>
+<p>61.62 The action of smoke and the rest tends towards the recognition of the object of knowledge ; and thus there is an identification of the Object of the Means with that of the Result. In the chapter on " Sense-perception," with a view to this identity between the Means and the Result, the Bauddha has declared the " Idea " alone to be both the Means and the End (of Perception) ,■ and in that place it was pointed out by him that exactly the same would be the case with Inference also. Consequently the reply that was given to the Bauddha, in the previous chapter, would serve our purpose, also on the present occasion : viz : " Such identity directly contradicts the universally accepted distinction between Causes and Effects" ; and again — " Who can rightly uphold any identity of the axe with the cutting ? "</p>
+<p>68.61 " Such being the view of the Bhashya, how can you hold that there is an uncertainty with regard to the smolee, its cognition, the rememberance of its connection, &amp;o. p " True, but in the section on Sense-Perception, the Bhashya expresses itself in doubtful language : " Buddhirvd janma va, &amp;o. " ; and this uncertainty applies to the case of every Pramdna.</p>
+<p>63.61 An argument is that by means of which one seeks to prove something to another J and such an argument is made up of the Conclusion, the Reason, and the Instance ; and the Conclusion consists of the mention of the Minor Term (Mountain) f.i.) as qualified by the Major Term (Fire) ; and it is this that ought to be laid down first. 190 ^LOKAVARTIKA. this preilication, what is implied is the preclusion of only such propertiea as are contrary to the said predicate, and not of those that are compatible with it.</p>
+<p>55-56. The addition of the phrase " not in proximity " serves to set aside two things : (1) definite recognition (by some other easier means) of the object in the same form in which it is sought to be proved by the Inference ; and (2) recognition (by some easier means) of a form contrary to that sought to be proved.</p>
+<p>56-58. Because that which has already been ascertained some way or the other does not stand in need of any other Means of right Knowledge. That is to say, if an object has been definitely known beforehand in the same form (as that which is sought to be proved by Inference), then this Proof becomes useless. And if object has been known (by more trustworthy means) in a form contrary to the one sought to be proved, then there is no room for another proof. Because even before the appearance of the source (of Inference), its object will have been snatched away (by another and stronger proof).</p>
+<p>68-59. In the case of all the six means of right knowledge — Sense-perception and the rest — if an object is ascertained by means of one of them, then it is by means of the same that the functioning of another means of Eight Notion is barred ; because in such cases there can be no option.</p>
+<p>59-60. The imperceptibility of Sound, &amp;c., is contradicted by Sense-perception ; and the assertion of their being not amenable to the Sense of audition is contradicted by Inference.</p>
+<p>60-61. Amenability to the sense of audition is not cognised by means of Sense-perception ; it is cognised by means of affirmative and negative premisses, with reference to the case of the deaf, &amp;o.</p>
+<p>61-62. The contradiction of Verbal Testimony is three-fold— with<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">10</a></sup> reference to (1) Present declaration, (2) Former declaration, and (3) a universally recognised fact.</p>
+<p>62-63. (1) " I have all my life been silent" is contradicted by the mere assertion. (2) If all assertion be declared to be false, then the very mention of the subject of the proposition (" all assertion") makes it self-contradictory. ( 5) In the assertion " Because I was born therefore my mother is barren," there is self-contradiction in the mention of the reason (" because I was born").</p>
+<p>64i-65. ( 2 ) To the Bauddha the assertion of the eternality of ' word' is contradicted by his previous assertion (of the momentary character and non-eternality of all things.) And (3) he who denies the fact of the moon being signified by the word " Candra " is contradicted by the idea of the moon derived by all men from that word.</p>
+<p>65-66. If any one were to argue, to one who is cognisant with the form of both the ' cow ' and the ' gavaya,' that " there is no similarity between the ' cow ' and the ' gavaya' " — he would be contradicted by " Analogy."</p>
+<p>66-68. If anybody were to argue, with reference to Caifcra who is alive and whose existence in the house is ascertained, that ' he is not outside the house', he would be contradicted by " Apparent Inconsistency" (based on Negation) ; so also the arguing of the non-burning power of Fire (which woald contradict " Apparent Inconsistency" based on Sense- Perception) ; the arguing of the non-denotative power of a word (which would contradict " Apparent Inconsistency " based on Inference); the arguing of the non-existence of the Sense of Audition (which would also contradict " Apparent Inconsistency " based on Sense-perception) ; and lastly, the arguing of the non-eternality of word (which would contradict " Apparent Inconsistency " based upon another " Apparent Inconsistency ").</p>
+<p>68-69. There is contradiction of " Verbal Apparent Inconsistency," when eating during the day having been denied by a trustworthy person eating at night be also denied by means of arguments. And there is contradiction of " Negation" if the existence of (such non-entities as) " hare's horns " be argued to exist.</p>
+<p>70-7 J. Thus has been exemplified the contradiction of the relation of the qualification (Predicate). We are now going to describe the contradiction, with regard to all the means of right knowledge, of the natural form and specific property of the Predicate, the Subject, and both of these (taken together), denoted respectively by direct assertion, and indirect implication.<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">11</a></sup></p>
+<p>9L0kav1etika.</p>
+<p>71-72. If one were to argue, from the existence of certain pieces of burnt straw in ice, that the Ice contains fire, then its specific property ' heat ' would be contradicted by the cold, which is directly perceptible by the Sense of Touch.</p>
+<p>72-73. ' The prescribed (animal-slaughter) is a Sin, inasmuch as it produces a certain degree of pain to the killer) ' — in this argument the mention of " prescribed Siu " contradicts itself ; and similarly its specific property, of bringing about pain, also stands self-contradicted.</p>
+<p>74-75. In the assertion " all cognition is unreal", lies the contradiction of both, by its form and specific property ; inasmuch as it is also the cognition of these that is proved to be unreal (by the general statement); the specific properties here contradicted are momentariness and Absolute unreality.</p>
+<p>75-76. By the mention of " the perception'of one member " (in the definition of Inference laid down in the Bhashya), are set aside such cases where there is doubt, non-cognition and contrary conviction in the mind of either one or both, of the disputants.</p>
+<p>76-77. In such instances as " Fire cannot burn, because it is cool," " word is non-eternal, because it is amenable to the sense of sight, and the like," — there is a contrary conviction in the minds of both disputants.</p>
+<p>77-78. If the facts of " being caused," and " being a property " be brought forward by others as reasons against the Mimansaka, (with a view to prove the non-eternality of Sound) then the reasons would be contrary to the firm conviction of one of the disputants (the person addressed, i.e., the Mimansaka) ; and if such reasons be brought forward by the Mimansaka himself, then they would be contrary to the conviction of the person addressing (i.e., the Mimansaka himself).</p>
+<p>78-79. If in any case, ' smoke ' be doubted to be " fog " by one or both of the dispuants, then it would be three-fold " Asiddha." Such are the forms of the direct contradiction (of the Middle Term).<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">12</a></sup><sup id="fnref:p276-2"><a class="footnote-ref" href="#fn:p276-2">13</a></sup><sup id="fnref:p276-3"><a class="footnote-ref" href="#fn:p276-3">14</a></sup><sup id="fnref:p276-4"><a class="footnote-ref" href="#fn:p276-4">15</a></sup></p>
+<p>79-80. These would be the different forms of the contradiction (of the Middle Term as based on that) of its substratum (i.e., the Minor Term, the subject of the conclusion), inasmuch as even if the Middle Term be known by itself, it does not actually serve as the Middle Term until it comes to be predicated, or related to the Minor Term.</p>
+<p>80-81. In the case of the argument " the soul is omnipresent, because its action is found everywheie," we have a Middle Term whose substratum (the soul) is not accepted by the Bauddha ; and with regard to which there are doubts even in the minds of ordinary people.</p>
+<p>81-83. Since there can be no processes on mere verbal non-acceptance, therefore it is only the assertions of such facts as are known by both parties to be false that can be accepted as fallacies in an argument.</p>
+<p>Any other reason will have to be accepted as valid, if the other party proves it to be so (to impartial umpires) ; but incase that the invalidity of the Reason be pi'oved by the first party, it will constitute a discrepancy in the argument of the other disputant.</p>
+<p>83-85. The two causes of a fallacious Reason, Doubt and Contradiction, are set aside by the mention of " JnatasambandhaJi." For only three are the grounds of Doubt, or uncertainty ; (1) when the Middle Term exists in the Major Term as well as in its contradictory, (2) when it does not exist in either (existing only in the Minor Term), and (3) A case where in one member (of the conclusion, either the Major or the Minor Term) exist two contradictory attributes.</p>
+<p>85-86. In the case of such Major Terms (predicates of the conclusion) as " eternal "" not arising from an effort," "caused by effort," and " eternal," — such Reasons, (respectively) as " knowable," non-eternal,"</p>
+<p>19.80 It is only as related to the Middle Terra, and thereby forming the Minor Premias, that the Middle Term can be accepted as such.</p>
+<p>8L.SS This is to guard against aach unreasonable disputants as would bring forward the fact of their own non-acceptance of the Reason, as an argument against all that they may find to be going against themselves. By this safeguard, the disputants can bring forward only such facta as are universally recognised as forming part of the theory that they may be upholding.</p>
+<p>83.86 (1) is a case of " Sadharana " (2) that of " AsadMrana " and (3) that of Viruddhavyahhicdn.</p>
+<p>86.38 The first syllogism is : " Word is eternal, because it is knowable ; " but knowability exists in eternal objects, like the Soul, &amp;o., and also in non-eternal objects, like the j'ai', &amp;o., and thus it is Sadharana (_ov Common, Too Wide). The second syllogism is thus : " Word is not caused by an effort, because it is non-eternal ; " but here, noneternality is such as is found in the jar as well as in the Lightning, the former of which is brought about by the effort of the potter, while the latter is not caused by any effort. The third syllogism is thia : " Word arises from effort, because it is non-eternal ; " in this too we have the same fallacy as in the last. The fourth syllogism is ; " Word is eternal because it is immaterial," where too immateriality ia auch aa ia found in eternal things like Space, &amp;o., and also in non-eternal things, like Action, &amp;o,</p>
+<p>9L0KAVARTIKA. " non-eternal," and " not endowed with a form" (Immaterial), are common to both (the Major Term and its conti-adictory). [ " Non-eternality " has to be taken twice in the former half].</p>
+<p>86-87. Ill the case of the argument " earth is eternal, because it is endued with smell," we have an " uncommon " Middle Terra ; and it is a cause of uncertaiaty inasmuch as it is wanting in one of the grounds of certainty.</p>
+<p>87-89. The " common " Middle Term too is a cause of doubt, inasmuch as it is found to give rise to a dual notion (those of the Major Term as well as its contradictory), and because two contradictory notions cannot belong to the same subject. So also in the case of the " uncommon," wherever (either in the Major Term or its contradictory) it does not exist, by means of the negation of that, it would point to the contradiction of the negation of both ; and as such it would become a cause of doubt.</p>
+<p>89-91. The fact of these being causes of doubt, refers only to certain particular objects, because with reference to certain other objects these are found to lead to certain definite conclusions, through negative and affirmative concomitance, — as for instance, in the case of proving " absence of action " by " immateriality," and in that of the " presence of smell " being ascertained in a certain particular form of earth ; and such Reasons<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">16</a></sup><sup id="fnref:p278-2"><a class="footnote-ref" href="#fn:p278-2">17</a></sup><sup id="fnref:p278-3"><a class="footnote-ref" href="#fn:p278-3">18</a></sup></p>
+<p>inPeeenCe. 196 serve the purpose (of proving certain conclusions with regard to another particular form of earth).</p>
+<p>91-92. Where the non-perceptibility of air is sought to be proved by the absence of shape — we get at the idea of the perceptibility of Air from the fact of its being felt by touch ; and in this case, we have the concomitance of contradictions ( Perceptibility and Imperceptibility).</p>
+<p>92-93. Some people call this " JUtyanlara." Others again call it " common " in parts, or "uncommon" in its totality.</p>
+<p>93-94. When the conclusion of a certain argument is negatived by the aforesaid means of right notion (Sense-perception, &amp;c.), — then from the refutation of this argument, we have a definite conclusion (based on the arguments whereby it has been negatived), because this latter itself has not been negatived.</p>
+<p>94-96. Sometimes, two Reasons though giving rise to Doubt, when taken separately, each by itself, yet on being combined, lead to a definite conclusion (as in the case of proving a certain object to be a post) we have the terms " Vertical height " and " presence of crows." Two such reasons, as are not mutually contradictory, are able to lead to a definite conclusion, both severally as well as collectively. Therefore it is only such Reasons taken severally as are mutually contradictory that have been declared above to be causes of uncertainty.</p>
+<p>96. The contradictory character (Viruddhata) of the Middle Term has been said to be six-fold, four-fold, or one only (by diiferent theorists).</p>
+<p>97. When the conclusion — either the directly expressed or the one implied — is negatived by the Reason, (then we have its contradictory). In the case of the proving of ' eternality ' by ' causedness,' we have the contradictory character of the Reason based on the contradiction of the predicate of the conclusion (because ' causedness ' is opposed to ' eternality').</p>
+<p>98-100. We have the contradiction of a particular form of the</p>
+<p>92.93 When one of the two contradictories exist, in parts, in the " Sapaksha " and the " Vipaksha," it is a case of the "Common ;" and when both of them do not exist anywhere in common, then we have the " Uncommon."</p>
+<p>94.98 Simply Vertical Height by itself is not able to ascertain whether a certain object is a post or a mon ; so also the mere fact of the presence of the crow is not enough for the ascertainment of the post. But when the facts are taken together, then they lead to the definite conclusion that it is a post. " Not mutually contradictory, &amp;c." — such as the presence of smoke, and that of a smell arising from lurning—both of which lead to the conclusion as to the presence of Fire.<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">19</a></sup> 196 9L0kav1rtika. predicate (Major Term) -when we have an argument such as — " the shape of a word has a meaning even before the ascertainment of its connection with its recognised meaning, — because it has an affix, — as after (the ascertainment of its recognised meaning)." In this case, the implied conclusion is that a word has its meaning restricted to its shape ; while " afterwards," the word with an affix is found to have a meaning other than the shape; therefore even before the recognition of such signification, the word cannot have its signification apply to its shape,</p>
+<p>100-102. In the case of such arguments as — " Samavaya (Inievence) is distinct from Substance, &amp;c., — because with regard to it we have the notion that ' it is here,' — as for instance, ' conjunction ' (Samyoga) in such cases as 'this jar is here' " — we have the proof of the " absence of Samavaya " in the shape of " Conjunction" (Samyoga). Thus in this case we have a Reason directly contradicting the form of the subject (" Samavaya").</p>
+<p>102-103. In proving the unity of ^'Samavaya," like " Satta" (existence), we will have the contradiction of a particular property (unity) of the Subject ; because, liire " Samyoga " we have a diversity (of " Samavayas").</p>
+<p>103-104. When one is proving to the Sautrantika the fact of the eternal existence of the Self, by reason of its being impartite, like the Aka^a, — "we have the contradiction of the forms of both (Subject and Predicate).</p>
+<p>104-105. Thei'e is contradiction of the specific characters of both (Subject and Predicate) when there is such an argument as — " The eye, &amp;c., are for another's (Soul's) purpose because they are made up of a coglomeration of parts, like a hed, &amp;c."</p>
+<p>105-106. In the " bed " we always have " coglomeration " and " the being for another's purpose," where both are with regard to material objects ; and hence by this example (of abed) we cannot prove "the being for another's purpose " with regard to the Soul or Self (which is immaterial) ; and thus we have a contradiction.</p>
+<p>106-107. What is sought to prove is the fact of ( " eye, &amp;c.,") being for the purpose of an impartite (Soul or Self). While, what the argument proves is the material (or partite) character of the Soul. And further,<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">20</a></sup></p>
+<p>tNFERENCE. 197 there would be aiiotliev unwished for conclusion — viz., the fact of the ' eye,' &amp;c., not being the evolutions of " Self-consciousness."</p>
+<p>107-108. The instances of the similaiity and dissimilarity of the Predicate (Major Term) are cited with a view to describe the invariable concomitance of the Reason with the Predicate.</p>
+<p>108-109. And it i^ with reference to the Reason that the Major Terra is predicated. It is the " Dharma" which is the pei-vaded Subject, and the pervader is the other (i.e., the " Dharmi ").</p>
+<p>109-110. The characteristics of the Subject are— (1) the mention beginning with " which," and (2) mention previous (to that of the Predicate) ; and those of the Predicate are (1) mention by " that," and (2) " eva" (definite).</p>
+<p>110-111. As a matter of fact, a word denotes its meaning, independently of the wish of the speaker ; and the fact of such meanings being the causes of the conclusion depends upon the power of invariable concomitance alone.</p>
+<p>111-114. Hence when, not knowing this (peculiarity of Invariable concomitance), the speaker wishes to lay down mere association (of the Reason with the Major Term), or when by mere perversity of his attachment to a contrary conclusion, he does not lay down the invariable concomitance of the Reason, or even when desiring to make a mention of it, he does not use the proper words suited to that purpose, e.g., " in the jar exist causedness and destrtictihility " or " the destructible is invariably concomitant with the caused," — then in such oases the character of tiie Reason would belong not to what is desired to be so, but to something else which, is altogether undesirable as the Reason. Therefore that which is meant to be the Reason must be mentioned, as being invariahly conco-<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">21</a></sup> 198 ^LOKAVARTIKA.</p>
+<p>114-116. Even when the reasoning is correctly laid down, the sentence fails to give the desired meaning rightly, on account of the absence (in the Instance) of —(1) the Major Term, (2) or the Middle Term, (3) or both the Major and the Middle Terms, or (4) invariable concomitance,— e.gr., "Sound is eternal, because it is shapeless, — like (1) action, (2) atom, (3) a jar, and (4) Akapa." And to one who denies the existence of this last (Akafa) (apart from a mere negation), the Minor Term (Sound) itself becomes a non-entity ; and thereby too the Instance fails in its purpose.</p>
+<p>117. Even if the positive existence of Akapa be admitted, though it is mentioned as endowed with both eternality and shapelessness ; yet finding, in the case of Action and the like, shapelessness not concomitant with eternality, we can have no invariable concomitance of the Reason, — hence the preclusion of the argument.</p>
+<p>118-121. When by invariable concomitance, (affirmative instance of) similarity has been mentioned, the mention of an instance of Dissimilarity is not required. (1) When, even on the mention of the instance of similai ity, the questioner, having his mind turned to mere association, does not notice the invariable concomitance ; or (2) when he does not even look for instances of similarity ; or (3) when the speaker himself mentions only simple association, or (4) when there is contradictory affirmation; then (in such contingencies), with a view to counteract these, our end is accomplished by ( an instance of) dissimilarity, which serves to remove all preconceived notions to the contrary. And in this, the " Reason " is helped, to a certain degree, by the aforesaid " mere association."</p>
+<p>121-122. The relation of invariable concomitance (of the pervader and the pervaded), subsisting between the negatives of any two entities, is found to be exactly the reverse of that subsisting between the entities themselves.</p>
+<p>122-124. For instance, the existence of "smoke" being invariably concomitant with that of " Fire " the absence of " fire " would be precluded</p>
+<p>114.115 (1) In the argument " Sound is Eternal, because it is shapeless, like Action," the instance — Action — is devoid of eternality (Major Term). (2) If Atom be the Instance, then we have an instance that is devoid of the Middle Term ; as an Atom is not shapeless. (3) If jar be the Instance, then inasmuch as the jar is neither shapeless nor Eternal we will have an absence of the Major and the Middle Terms. (4) If Aka9a be instanced, then we have a total failure of invariable concomitance itself ; since the Sautrdntika holds the AklQa to be nothing more than a negation of covering ; and so by citing Akaga as the Instance, we make the Minor Term, " Sound," a non-entity ; and thence the premisses themselves fall to the ground entirely. The failure of Invariable Concomitance is further shown in K. 117.</p>
+<p>118.181 With this begins the consideration of Instances of Dissimilarity.</p>
+<p>122.184 Positive : " Wherever there is smoke, there is fire — i e., there can be no smoke without fire." Negative : " Wherever there is no fire there is no smoke, — i.e., an oases of absence of fire are pervaded by cases of absence of smoke " In the former "Smoke"isthe concomitant of "fire"; while on the latter, "the absence of fire " is the concomitant of the " absence of smoke.'" from that (" smoke"), and would co-exist with the absence of " smoke,'' and thus become the invariable concomitant of this latter (non-smoke). Conversely the " absence of Fire " being invariably concomitant with " absence of smoke," " smoke " would be precluded from " absence of Fire " ; and thus having no room anywhere else, it would become the invariable concomitant of " Fire."</p>
+<p>124-125. When " existence " and "absence" are both mentioned (in the instance of dissimilarity) as being the pervader (yyapaha), then we can not assert the preclusion of the " Vipaksha " absence of Fire, which is the ascertained substrate of the absence (of the Major Term), from the " pervaded " (smoke).</p>
+<p>125-127, Therefore when the existence of fire is sought to be proved by the presence of smoke, — it is always proper to assert the " absence of Fire "to be the invariable concomitant of the " absence of smoke," and not otherwise. (Because) when there is (assertion of) mere association, or when there is contradiction of the premis.ses, — then either the matter in question is not helped, or something quite to the conti'avy comes to be proved by it.</p>
+<p>127-128. (Nor is the matter in question helped) when the meaning (of the instance) is devoid of both together or one by one, e.g., " That which is non-eternal has shape, as ' atom,' ' Conception,' and ' Aka9a.' "</p>
+<p>128-129. For the accomplishment of the invariable concomitance (of the Middle Term) with the Major Term, we have the assertion of the<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">22</a></sup><sup id="fnref:p283-2"><a class="footnote-ref" href="#fn:p283-2">23</a></sup><sup id="fnref:p283-3"><a class="footnote-ref" href="#fn:p283-3">24</a></sup> -00 pLOKAVAKTIKA. negative I'elation (of the Middle Term with the negation of the Major Term ) For one who is not cognisant with this (negative relation), the Middle Term is not invariably concomitant with the Major Term (i.e., he can have no Major premiss).</p>
+<p>129-130. Therefore even where association is perceived, we cannot have all objects of the class as the predicate (of the conclusion) ; because mere association is no relation, and by itself it cannot constitute invariable concomitance.</p>
+<p>130-131. (As for example) though the " jar" is accepted as endowed with shape and non-eternalitii, yet it ciinnot be accepted as the instance, because, in the case of " Action," &amp;c., we find that there is no invariable concomitance (between the presence of shape and non-eternality).</p>
+<p>131-132. Though with reference to Inference a negative Instance is required in the argument, — (1) because of its being accepted by all (both parties, the Bauddha and the Mimansaka), and (2) because of the non-perception (of a certain thing) being much easier, — yet this fact alone is not able to preclude (affii'mative Instances) from forming a part of an Inferential argument, reasons for which will be detailed in the section on " Words " (in considei-ing " Apoha").</p>
+<p>133. There would be no chance of the comprehension of negations, because there is no invariable concomitance among them. And since there is such a thing as " SamSnya " (class, generality, homogenity) among objects, therefore we could comprehend, in this, an invariable concomitance (of the particulars).</p>
+<p>13i. Some people hold that even after a general affirmative instance has been cited, it is equally necessary to state a negative instance, for the pui-pose of a definite preclusion (of piopositions contrary to the Premisses).</p>
+<p>135. "When (the invariable concomitance) of the Middle Term in the Major Term has been ascertained by means of the affirmative instance, it implies the preclusion (of the Middle Term) from every other</p>
+<p>I29.i&gt;0 In the case of the instance, " That which is not eternal is not shapeless as the jar, ^c." — we can lay oar hands upon the association oi the two negations in certain cases ; but even then the instance will not suffice to prove the eternality of everythiii"' (of Sound, f.i.) by reason of shapelessness ; inasmuch as though some shapeless things, as Akii^a — are eternal, yet there are shapeless things — Actions f.i. — that are not eternal.</p>
+<p>ISO.SI Because Action is shapeless and yet non-eternal.</p>
+<p>I3i.82 The Banddhas hold that it is only the negative instance that has to be brought forward and not an affirmative oue. In an affirmative instance, they urge, it is extremely difficult to get at any general proposition— such as " all cases of existence of smoke are accompanied by cases of presence of lire." In fact it is impossible to have any idea of "all smoke" — past, present and future. On the other hand, all negative propositions are easily comprehended.</p>
+<p>188 That there ia such a thing as " SSmiinya'' will be proved in the seotion of<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">25</a></sup></p>
+<p>INPBBENCE. 201 thing (which is an absurdity generally) ; therefore (a negative instance) serves the purpose of restrioting the preclusion to a definite object (the absence of the Major Term)."</p>
+<p>136. This has not much significance because this is already implied in the mention of the Minor Term (in the conclusion) as it is only the negation of the pervader from which the pervaded is always precluded.</p>
+<p>137. It is for this reason that when the whiteness of cloth is asserted, there is a preclusion only of such properties as are contrary to " whiteness," and not of others, like " length," &amp;c. We could apply the same law to the case in question.</p>
+<p>138. " The double form of Inference is not possible ; because just as the relation of jire and smoke is known by Sense-perception, so also is that of motion and approach (so both are of the same kind).</p>
+<p>139. " If it be urged that these {motion and approach) are not cognised by Sense-perception in the case of the sun, then (we reply that) nor (is the existence of fire and smoke) cognised (by Sense-perception) in the place before us (the Mountain). If it be urged that the concomitance of fire and smoke has been so cognised elsewhere (in the culinary hearth), then (we urge) in the case in question also, we cognise (the concomitance of motion and approach) in Devadatta, by means of Sense-perception.</p>
+<p>140. " If it be urged that (in the case of the sun) there is the necessity of another substrate of the Middle Term, and in this lies its character of being the Samanyatodrshta Inference, — then (we urge), the same case holds with ' Fire and Smoke.' "</p>
+<p>140-142. Hence (in order to meet the above objections) that alone should be called a case of " Sense-perceived relation," where it so happens that in the case of two particular forms of objects — such as the ' fire '</p>
+<p>158 The expression, " the mountain is fiery " is meant to preclude the negation of fire alone. That " fire exists " does not necessarily mean that the fire alone exists -^ but simply that the fire itself exists.</p>
+<p>138 This Karika begins a series of objections to the following passage of the Bhashya. " Tat tu dwividham, pratyakshato-drishtasamiandham samdnyatodrishiasamiandhanca, tatrapratyakshatodrishtasambandham yaihd dhunidkrtidari^andt agnydkrtivijndnamf sdmdnyatodrishtasambandham yathd Devadattasya gatipurvakan degdntaraprdptimupalukshya ddifyagatismaranam."</p>
+<p>189 That is to say, then too, the two inferences cited cannot but belong to the same class.</p>
+<p>140 The meaning is that if the upholder of the Double Theory asserts that he has perceived the concomitance of motion and approach to a new place, in the case of Devadatta, and accordingly he infers (from the special case noticed before) the concomitance . of motion m general with approach in general, and then refers back this general conclusion to the particular case of the Sun, which latter inference thus comes to have the character of the Sdmdnyatodrishta Inference ; — the Bauddha would retort that the same way he said with regard to such oases as have been cited as instances of the Pratyakshatodristhta Inference. 202 pLOKAVARTIKA. produced by burning dried coivdung and the ' smoke ' issuing from that particular fire — there is recognition of particulars alone ; and then subsequently even when the observer lias gone to another place, he happens to recognise the existence of "fire" by means of (a remembiance of) the particular ' smoke ' noticed before.</p>
+<p>142-143. On account of his former cognition (of the concomitance of 'File' and 'Smoke') such a person suspects the existence of ' fire ' •whenever he sees any 'smoke,' and finds (on inspection) that in every case, (his suspicion is justified and) ' fire ' does exist. The frequent repetition (of such suspicion and its subsequent verification) gives rise to a definite general premiss (that ' the existence of smoke is always accompanied by the existence of fire'). It is the cognition of such particular relations that has been laid down by Vindhyavasin.</p>
+<p>J44. Since the relationship of the Minor and Major Terms rests in the class, through some specification of it, therefore the particular form is not mentioned (in the Bhashya).</p>
+<p>145. Though 'fire' and ' smoke' (other than the particular forms of these forming the subject of the argument) may be cited as forming an example of a " Samanyatodrshta" Inference, yet the example of the ' sun ' has been cited here, with a view to pure " Samanyatodrshta."</p>
+<p>146. The fact of " Saiiianya " being an object of Sense-perception, has already been proved, and hence it is that the " Samanya " comes to be recognised as an entity. And now we lay down reasons (inferential) in support of both these facts {i.e., the fact of " Samanya " being a distinct entity, and its amenability to Sense-perception).</p>
+<p>147. The inference of ' Fire ' from " Smoke " has a distinct entity for its object, — because it is a means of right notion other than negation, — like auditorjr cognition with regard to such objects as are amenable to, and in close proximity with, the particular Sense-organ.</p>
+<p>It* The Karika anticipates the objection that if the example just cited is based upon the cognition of a particular form, why does the Bhashya mention the word<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">26</a></sup></p>
+<p>148. ' Samanya is a distinct entity,' and is amenable to Sense-perception, — because it is a cognisable object other than negation, — like the specific character of an object.</p>
+<p>149-153. (1) Since there can be no Inference without the Middle Term, and ( 2) since no one accepts as the Middle Term anything other than the ' Samanya,' and (3) since no nncognised Middle Term can lead to anything, — therefore for one, (the Banddha), who admits of no ' Samanya ' apart from the Inference, there is no other way (out of the aforesaid threefold difficulty) except having recourse to an Inference (for the purpose of having a recognition of a 'Samanya' to be utilised in another Inference). But this Inference too could only be brought about by a Middle Term associated with the notion of a' Sam.anya'; and this (Middle Term, ' Samanya') too, being only an object of Inference, could be conceived of only by means of another Middle Term through an inferential argument, and so on. If such be the course of assumptions, then, there being an endless series of Major and Minor Terms, Middle Terms and Inferences with regard to a single object (" Samanya"), even thousands of seons would not suffice for the recognition of a number of objects (by means of Inference).</p>
+<p>154. " Even if the Middle Term be a Samanya we could have its cognition from something else." If this be urged, then (we ask) — Is this ' something else ' a correct means of right notion ? or is it purely false ? If the former, then foi'm the same source you could also have the cognition of the Major and Minor Terms also.</p>
+<p>155. And thus you would have the complete annihilation of Inference itself ; inasmuch as the idea of ' Samanya ' would be got at by means of other proofs (and that of particular forms is of course due to Sense-perception).</p>
+<p>156. If (however you stick to the second alternative, then), the idea, of the Major and Minor Terms, arrived at through a Middle Term recognised by means of an incorrect means of knowledge, would always be a false one, — like the notion of ' fire ' derived fi-om the perception of ' fog.'</p>
+<p>157. " But just as the Remembrance (of the relation between the</p>
+<p>16* The Bauddha adds : " We have the notion of the specific character of an object by Sense-peroepbion ; and this gives rise to the specification of the particular object; and it is this specification that appears to have the character of Sense-perception, (thought in reality it is not so). And from this specification we can have the notion of a Middle Term, even if it be of the nature of your Samanya."</p>
+<p>From the same source, ^c. " The Bauddha does not admit of any proofs besides Inference and Sense-perception.'' If that "something else" be dependent upon the contact of the senses, it becomes Sense-perception, pure and simple ; it not, then we could arrive at the notions of the Samanya of the Major and Minor Terms exactly in the same way as th.at of the Middle Terra.</p>
+<p>167 That is to say, just as a Remembrance, which is not a proof, brings about true cognition of Major ai4 Minor Terms ; so also the notion of the Middle Term, though 204 giOKAVARTIKA. various terms), though in itself not a correct means of knowledge, becomes the means of arriving at the correct notion of the Major and Minor Terms; so would also the notion of the Middle Term (be a means of arriving at a coriect inference)."</p>
+<p>168. There (in the case of Remembrance), to the previous cognition (which is the origin of the Remembrance) belongs the character of a correct means of knowledge ; and the purpose of Remembrance lies in the mere recalling of that previous cognition.</p>
+<p>159. For the comprehension of the Middle Term, no means (of knowledge) is possible ; and in the absence thereof, Remembrance can in no way apply in this case.</p>
+<p>160. If anyone urges that the comprehension of the specification of an object has the character of ' Remembrance,' inasmuch it is not different (from the comprehension of the specific character of an object, which, in the opinion of the Bauddha, is a matter of Sense-perception) ; — then verily, such a person will also have the power of having a Remembrance of the son of a barren woman !</p>
+<p>161. Nor can the specific character of an object be the cause of the cognition of its " Samanya " ; because we have never perceived any invariable concomitance of the former with the latter.</p>
+<p>J62. And, further, the comprehension of the relation (of concomitance) of the specific character would make this character a ' Samanya,' like " causedness " ; specially as no unique (specific, asadharana) object exists, or has ever existed before.</p>
+<p>163. Nor can the character of a Middle Term belong to one which (like the specific character of an object) is devoid of specification and (hence) unnameable, — without previous recognition.</p>
+<p>164. Even such particular properties as are specified cannot become itself not true (aa having its origin in a false means of knowledge) oonld bring about a oorreot Inference.</p>
+<p>168 The true character of the proof of Remembranoe is denied, only beoanse it refers only to snoh objects as have already been recognised. Though it is unable to have an independent object of its own, yet it owes its origin to it correct recognition of a real object, at some previous time ; and when it succeeds in recalling that object correctly, it becomes a correct means of knowledge. Hence the similarity cited in the last Karikii does not hold good ; and the position of the Bauddha remains as weak as ever.</p>
+<p>181 The cognition of the specific character of an object is not always accompanied by that of the " Samanya " or class to which it belongs. Therefore the truth of the former cannot belong to the latter.</p>
+<p>188 The specific character of an object could produce a notion of the Samanya, only if it could be the Middle Term j but this it cannot be j beoanse of the specific character of an object, no relation can be asserted. If any relationship be asserted, then it would become a, " Samanya," like " KrtaJcatwa."</p>
+<p>18* When specified properties cannot form the Middle Term, without being related, how can unspecified entities be so ? If neither the specific object nor the Samanya be the Middle Term, then the Ideas cannot be so ; because of their being unrelated. the Middle Term, unless they are related (to something else). And for the same reason even the idea of these (unrelated) entities cannot be the Middle Term.</p>
+<p>165. And if the Middle Term be accepted to be of the form of a ' Samanya,' then you have the same endless series (K. 149-153). If any relation perceived in connection with something else (be admitted as giving rise to the Inference of a ' Samanya,' other than the one with reference to which the relation has been cognised) then any and everything will give rise to the cognition of anything (there being no restricting agency).</p>
+<p>166. Tlie recognition of the relationship of the Major and Minor Terms ought surely to be looked for (in all cases of Inference). But, prior to the action of Inference, the Bauddha can have no idea of it.</p>
+<p>167. Nor is a knowledge of the Middle Term possible, through mere impression (Vasana) ; for (in that case) the cognition of the Major and Minor Terms too would be arrived at in the same manner, and not through the three-membered argument (in the form of an inferential syllogism).</p>
+<p>168. Where the Middle Term is a negative one, it cannot be an object of Inference, since it is amenable to other means of knowledge (Sense-perception) ; hence the aforesaid discrepancy does not apply to it.</p>
+<p>169. One, to whom cognition of the Major and Minor Terms arises from a Middle Term, which is cognised by Sense-perception, — for such a one, there is nothing more to be desired.</p>
+<p>170. Even in a case where the cognition of the Major and Minor Terms is due to an inferred Middle Term, — the first Middle Term must be one that has been cognised by Sense-perception.</p>
+<p>171. In (such Middle Terms as) " causedness " and the like, the character of the Middle Term belongs either to the action (of being caused) or to the agent (the ' potter ' f.i. ) ; and both of these being amenable to Sense-perception we have not to look for them (for the accomplishment of the cognition of the Middle Term).</p>
+<p>172. Similarly Verbal Testimony and Analogy, &amp;c., being based on "Samanya," any discrepancy in the cognition of it ("Samanya") causes discrepancy in all of them.</p>
+<p>173. Thus then, for all the means of right knowledge, it is necessary</p>
+<p>188 There can be no recognition of any relationship between nnreooguised Samanyas of the Middle Term and the Major and Minor Terms ; and these Samanyaa<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">27</a></sup> to be preceded by Sense-percepfcioii. And " Samanya" must be amenable to Sense-perception; since there would be no other means of cognising it.</p>
+<p>174. Or else, how could even a particular object, (cow, f.i.). be said to be amenable to Sense-peiception, when in comparison to other objects (i.e., its own constituent parts), it is also said to be a " Samanya."</p>
+<p>175-1 V6. For instance, colour, &amp;c.,' are all " Samanya" in comparison •with " Blue, Red, &amp;c." ; these latter again have the character of ' Samanya ' in comparison with particular forms of themselves (different forms of Blue, &amp;c.) ; these particular forms again would be " Samanya ; " so on and on, till we come to atoms ; for the coloui- of even a binary compound is common to the two atoms composing it.</p>
+<p>177. There is no process (of reasoning) based upon the final atom as a specific entity ; nor does amenability to Sense-perception belong to it, either singly, or in masses.</p>
+<p>178. Those that are not cognised separately, cannot be comprehended as a whole either ; nor is it possible for distinct (atoms) to be the object of the cognition of non-difierence.</p>
+<p>179. And again, for the Bauddha there is no such thing as a concrete whole ; and it is not possible always for all people to have their cognitions brought about by an object which is non-existing.</p>
+<p>180. Then too, there can be no concrete whole without many individuals belonging to the same class. Therefore even when these (atoms) form a concrete whole, their atomic character remains unaltered.</p>
+<p>181. And thus it is proved that even in an invisible object (atom) you have a " Samanya " (the class " atom"). Because it is only in what we call a " Samanya " that there is an idea extending over a number of homogenous objects, even if we do not hold them to form one concrete whole.</p>
+<p>182. Just as we have the sensual comprehension of a " Samanya "</p>
+<p>118 Inference of the rest are all based upon Senae-pereepfcion.</p>
+<p>171 Then, says the Bauddha, we will have the final atom as a pure particular entity, which could be amenable to Perception ; and this would forna the basis of all subsequent Inferences, thus sailing clear of the rock of endlessness urged in K. 149 153. The Karika meets this assertion of the Bauddha.</p>
+<p>ns The objection is that that though atoms are not visible singly, Masses of them will be clearly visible, like masses of Sand. The Sense of the reply is that the grains of sand are such as are distinctly seen individually, which cannot be said of atoms.<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">28</a></sup></p>
+<p><em>Scan pages 267–290 of the <a href="https://archive.org/details/cu31924022991818">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p267-1">
+<p>Krittika " gives rise to the notion of the proximity of (its neighbour) "Rohini."&#160;<a class="footnote-backref" href="#fnref:p267-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-2">
+<p>As in ths case of the argument — " non-eternal, because, caused " — a case where both are equally co-extensive, and both may be the " pervader " or the " Pervaded ;" Even if we admit the greiiter extensivenesa of any one of these, though this will not be contradictory, yet any snoh member of greater extensiveness could not always give rise to the conception of another of lesser extensiveness ; because the former can exist even in the absence of the latter.</p>
+<p>10-11 The smoke has previously been perceived to co-exist with Fire, in the culinary hearth ; and subsequently, it is perceived in the mountain,— and instantly gives rise to the idea of the Fire existing in the mountain. 1».16 The objection, that the Karika is meant to meet is that " if the pervaded be admitted to lead to the inference of the pervader, then the mere fact of its being a slaughter would lead to the inference that the slaughter of animals in the sacrifices is sinful ; because there is a concomitance between Sinfulness and Slaughter, in the case of Brahmana — slaughter and the like." The sense of the reply is that such concomitance i s not admissible ; because we have no such general proposition, as that "whenever there is sin, there is slaughter.'' The property that must be admitted as the basis of concomitance, in the case in question, must be the character ofheing prohibited ; because no one can deny the truth of the assertion that '' whenever there is sin, there is aUo something that is prohibited in the scriptures." The basis of concomitance, in all cases, mast be such as is capable by itself of being directly connected with the Major Term. Such however is not the case with Slaughter, because even in its absence, we come across sinfulness— e.g., in wine-drinking, &amp;c. 16.n "Contradiction of scripture" — e.g., in the case of the alleged sinfulness of animal sacrifice in the " Agnishtoma." 17.18 This cites an example of the " contradiction of scriptures.'" 18.19 This gives an example of " Self-contradiction." 19.ao Some people might urge the argument that " sacrifices performed by pidraa lead them to Heaven, because they are performed by human agents, like the sacrifices performed by the higher castes." Besides being fallacious in itself, such an argument would be directly contradictory to facts laid down in lUo scriptures. 20.81 The fact of heing cognised ia urged as a proof of the destractibility of&#160;<a class="footnote-backref" href="#fnref:p267-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>Words" ; and the Karika meela this argument.</p>
+<p>ii.ii That is to say, that alone could be regarded as such meana, with regard to which we have such a notion as that — " when this exists, that must exist" — e.g., in the case of " being prohibited," and " sinfulness," where we have a definite general proposition : " Whatever is prohibited is sinful."&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-2">
+<p>Consisting of both, It must partake of the nature of both.&#160;<a class="footnote-backref" href="#fnref:p269-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-3">
+<p>" Fire " (in the mountain) ia not known by anyother meana save that of Infer-</p>
+<p>ence; while the ' smoke' is seen by the eye. " separately " i.e., apart from the two mem-</p>
+<p>bers. " Identically" — i.e., in a form co-extensive with them.&#160;<a class="footnote-backref" href="#fnref:p269-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-4">
+<p>All the members of the syllogism are already known ; and it is only the definite relation between the Major and Minor terms that forms the object of Inference.&#160;<a class="footnote-backref" href="#fnref:p269-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-1">
+<p>wherever there is cous^dnes*, there is also sound." Lastly ,if the '" non-eternality of Sound" (both conjointly), were the object of Inference, then we could not find any instance of the predication of any relation between the Middle Term ( " Causedness") and the " non-eternality of Sound." Because, in the case of all other caused entities — the jaVf &amp;c.— we find a relation predicated between a caused entity and a n&amp;n-eiernal entity, and not between a caused entity and a ncm-eternal sound.</p>
+<p>tl.SS The conclusion is not in the form " Parvatasya agnihoor as " Agniparvataaamhandho'sti." Says the Nydyi ratndgara. " The mere existence of Selation cannot be the subject of Inference ; because it has already been previously ascertained. Nor does Relation possess of a two-fold character of the Sidhana and the Sadhana Ob-</p>
+<p>ject and the Means), whereby, having made " Relation" the Minor Term we could prove the fact of its being endued with Fire. Because a Relation, in general, can never be endued with Fire ! and as for any particular Relation, inasmuch as none such can be arrived at, previous to- the Inference itself, it cannot be the Minor Term." And the Kdgika : " Is the Relation to be proved as a mere entity, or as qualified by some property ? The mere existence of any object can never be the object of any Inference and Relation has not, like the Monntain, adnal form of the asteriained and the non-ascertained. Therefore Relation can never be the object of Inference."</p>
+<p>S2.83 The theory accepted is that it is the Minor Term as related to, or qualified by, the Major Term, that forms the object of Inference. And it is true that no such qualified conclusion is possible without a qualification. Therefore it is held that such a qualification is the o-bjeet of Inference, not by itself, but only as the implied necessary accomplishment of the conclusion. And since the other members of the oonclnsion are already known, therefore it is only qualification (or the special relation)— but this only as forming part of the qualified eoMcZwsion— that constitutes the object of Inferonee pure and simple.&#160;<a class="footnote-backref" href="#fnref:p270-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>This Karika anticipates the following objection : " In the case of the proposi-</p>
+<p>tion, ' whatever is caused is non-eternal,' the relation perceived would be with the primary, ' Sound,' and not with the secondary, ' non-eternality," The sense of the reply is that in this case, inasmuch as the word " non-eternality" is mentioned again (apart from the conolusion), we have its connection with the permias complete ; and the secondary position that it occupies in the conclusion, is no fault. «.46 (1) That the Fire exists does not stand ia need of proofs. The same is the case with the (2). (3J Certainly, the particular space in qaestion cannot contain all the Fire that exists in the world. (4) The Fire seen elsewhere cannot reside in the place in question. (5) The Fire seen now cannot occupy all the space in the world. (6) No former space can be occupied "by the Fire seen at the present time. (7) Inasmuch as the Fire is not perceptible by the sense, and as such, is not capable of being designated as " this Fire," it is not possible to have as the object of Inference, " the Fire as qualified by a particular place."&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>That is to say, as in the case of a word — f.i. " cow" — though there is an idea of the class ' cow' as defined by the individual cow, yet the Mimansakas accept the force of the word to lie in, the class alone ; so, in the same manner, in the present case also the force of the Linga may be accepted to lie in the qualification, Fire, alone, and not in the place as qualified by Fire.</p>
+<p>49.60 The sense of the reply is that the qualification, Fire, is perceived only at the time of the recognition of its relation with the Subject j and as such, it can serve to qualify the Subject, which is remembered at that time. Consequently it cannot bo assumed that like a " Word, " the " Linga '' has its force iu the " qualification." Nor can the Linga be said to have any such application in the Subject, either : because the Subject is such as has already been previously perceived, by some other moaus.&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>66.(5 The Bhashya speaks of " Asannikrshte'rthi luddhih" ; and by this is meant the tact that any object, which, in a definite form, is known beforehand by some easier means (Sense-Perception f. i.) in that very form it cannot be the object of a more compli-</p>
+<p>cated means of knowledge (f . i.. Inference) ; and also that if an object, in a definite form, is cognised previously by a stronger means of cognition (Sense-perception) then the same object, in a form contrary to this, can never be the object of a weaker means (Inference).</p>
+<p>6S.68 " Snatched away, ^c." — The source of Inference consists of the perception of the Middle Term and the rememberanoe of Invariable concomitance, &amp;o., &amp;c. ; and before these are accomplished, the Object of Inference will have been already proved either in the afarmative or in the negative — by some other stronger proof, (Sense-Per-</p>
+<p>ception) ; and in that case, there will be no room for the action of Inference.</p>
+<p>M-80 An Inference is set aside by another Inference, only when the latter happens to be simpler in its process and more direct and easier of comprehension than the former.</p>
+<p>60.61 " i)eo/."— Affirmative premiss : " Wherever there is Sense of Andition, a sound is heard, as in the case of ordinary people." Negative premiss : " Where there is no Sense of A ndition, there is no perception of Sound ; as in the case of the deaf." »S.8S The examples of the three-fold contradiction of verbal authority are : (1) on&amp; who says " I am silent" contradicts himself ; (2) If " all assertions are false," the assertion of the speaker also is false ; (3) If one is born, his mother cannot be called&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>barren," 71.78 This la the oontradiotion of a, particular property of the Predicate. 12.18 This is the contradiction of the form and the specific property of the Subject.&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>Contradicts its own form.'' — Because what is enjoined cannot be sinful. " Specific property, 8/'c." — Because what has been enjoined cannot bring pain to one who does it.</p>
+<p>74.76 Specific properties contradicted, Sj'c." — Because by the general statement, " all cognitions are false," the cognitions of momentariness and unreality would also become false.</p>
+<p>16.76 Uptill now, it has been proved that the mention of the word " Asannihrshta," in the definition laid down in the Bhashya, serves to preclude all mistaken forms of conclusion. And with this Karika begins the treatment of the Fallacies — " Asiddha,"&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-2">
+<p>Anaikiintika " and " Viruddha." And first of all it is shown that the mention of&#160;<a class="footnote-backref" href="#fnref:p276-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-3">
+<p>Skade9adar9anat" serves to set aside, from the definition, all forms of the Fallacy of&#160;<a class="footnote-backref" href="#fnref:p276-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-4">
+<p>Asiddha."</p>
+<p>78.11 Since no dispatant will admit that that Fire is cool, or that Sound is amenalio to the function of sight, therefore the Middle Term is contrary to the notion of both.</p>
+<p>78.79 " Therefore, .j'c," i.e., the doubt resting in one disputant, and in both disputants.&#160;<a class="footnote-backref" href="#fnref:p276-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>88.87 Since " Odour " resides in the Earth alone. The grounds of certainty are fl) " Existence of a substrate other the Minor Term,'' (2) " Non-existence in any place where the absence of the Major Term has been ascertained." In the " Common " or&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-2">
+<p>Too Wide " Reason, though the former ground is present, the latter is not ; while in the " Uncommon," we have the latter, and not the former.</p>
+<p>81.89 The " Uncommon" has been called the cause of uncertainty, in accordance with the Bauddha theory ; and the Vartika has in another place, negatived the fact. The " Common " is a cause of doubt, not because it leads to a false conclusion, but because such a Middle Term cannot rightly lead to any conclusion at all. The fact is that since it is seen in both, it leads to the remembrance of both its substrates ; and the remembrance of two mutually contradictory subjects bars the due ascertainment of either, and as such becomes a cause of doubt. While in the case of the " uncom. mon," it is found in no other place save the Minor Term, — i.e., neither in the Major Term nor in its contradictory, — and so brings about the idea of neither ; and as such, it cannot be said to be a cause of doubt.</p>
+<p>89.91 In the case of the proving of " eternality," the reason of Immateriality is one that exists in such things as Action, &amp;c., which are non-eternal; hence the Rea-</p>
+<p>son does not serve to preclude such things as " wherein the absence of the Major Term has been ascertained ; " and as such, it becomes a cause of doubt ; when however we proceed to prove " absence of action,'' the reason of Immaterality becomes such as is not found in anything that has any action ; and as such we have the negation of the absence of the contradictory of the Major Term ; and hence it leads to a definite con-</p>
+<p>clusion. In the same manner, the presence of " Odour " gives rise to a doubt, when&#160;<a class="footnote-backref" href="#fnref:p278-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-3">
+<p>Earth " is made the Minor Term : but when a certain particular form of " Earth " (the jar, f.i.) is the Minor Terui, then, inasmuch ns we have the affirmative concomi-</p>
+<p>tance of the presence of Odour in other particular forms of Earth, it gives rise to a (^eflnite conclusion,&#160;<a class="footnote-backref" href="#fnref:p278-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>Contradiction of the Predicate.</p>
+<p>93.100 " Implied conclusion" — because when a word has been ascertained to have its purpose of signification satisfied, with reference to its shape, then there is no fur-</p>
+<p>ther necessity of admitting any other signification. " Cannot have its signification, Sfc." —thus the fact of the shape of the word having a meaning becomes contradicted by the reason, " presence of affix," which proves the presence of meanings other than the fc/iape which is the contradiction of a particular property of the Predicate : viz., the fact ot the shape of words having meanings. 100.108 The contradiction of the form of t)ie Subject of the conclosion (Minor Term). The reason here assigned as proving the existence of the " Samyoga " is foand to prove&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-1">
+<p>Samyoga " which is not Samavaya.</p>
+<p>103.104 Because to the Sautrantika, the Akdga is nothing more than the " absence of covering; " AkS9a being a mere non-entity, there can be no chance of its eternality. Thus then, by means of the same example, the Reason (impariiteness) would negative the form, as well as the eternality ot the Self, — in a case where the former is the Sub-</p>
+<p>ject and the latter the Predicate of the conclusion.</p>
+<p>106.101 " Self-consciousness." — In the Bed, the coglomeration ia snoh as is invariably concomitant with gross materiality, which is devoid of all taint of the evolution of mitant (with the Major Term). self-consciousness. Thns then, the Eeason — the presence of a coglomeration of parts — would come to prove, though example of the Bed, that the eye, &amp;c., have nothing to do with the evolutions of Self-oousoiousnesa — a conclusion not quite palatable to theSarikliya. lOT VVith this begins the consideration of the discrepancies of exemplification. 108.109 In the syllogism, " non-eternal, because caused," " causedness " is the Reason, and " non-eternality " the Major Term ; and the example in its support is — " whatever is caused is non-eternal, as ihejnr," where " whatever is caused" is the Subject and&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>non-eternal " the Predicate.</p>
+<p>IIO.UI A consideration of the Subject and the Predicate is necessary, inasmuch as it is on the expressive power of words alone that the denotation of meanings depends ■ and only such meanings or Objects can be used as Reasons in an argument, as are found to be invariably concomitant with the Major Term.</p>
+<p>111-114 " J,ai/ down mere association, 8fc." e.g., " Word is non-eternal, because it la caused, (for instance) in a jar, ' destructihility , is causedness. " Contrary conclusion, ^c, &amp;a., &amp;c,, &amp;o., not suited, &amp;o." — for example, " Destructihility is concomitant with caused-</p>
+<p>ness." When such is the case, then causedness ceases to be the Eeason, the character whereof passes over to Destructihility. And for the purpose of precluding such false argumentations, a correct statement of an Instance is necessary.&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>I24i.l36 When, in the instance of Dissimilarity, the Vydpaka is the negation of that which is the Vydpaka in the original argument — i.e., in the case of the proposition&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-2">
+<p>where smoke is, fire is " — if, in the instance be asserted the proposition that " where there is absence of fire there is .absence of smoke," then we cannot get at the preelasion of the "absence of fire" from "smoke," — i.e., we cannot have the proposition that&#160;<a class="footnote-backref" href="#fnref:p283-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-3">
+<p>where fire is not, smoke is not."</p>
+<p>126.S7 " It is ahoays, Sfc" — It is necessary to assert thnt " where fire is not, smoke is not."</p>
+<p>121.28 " Both"— i.e., the negation of the Reason, and the negation of the Major Term. In the case of the argument " Sound is eternal because it is shapeless," if, as an instance of dissimilarity, be cited the proposition that " that which is not eternal is also not shapeless, as an atom "—we have the instance devoid of the negation of the Major Term ; inasmuch as the atom being eternal, it is impossible to speak of its absence. If " Conception " were cited as the instance, then we would have the instance devoid of the negation of the Reason ; because Conceptions being shapeless, it is im-</p>
+<p>possible to assert the absence of shapelessness with regard to it. The instance of AkaQa would be devoid of the negation of both the Reason and the Major Terms; inasmuch as the Aka9a being both eternal and shapeless, it would be impossible to assert the absence, either of eternality, or of shapelessness with regard to it.</p>
+<p>128.i9 With this begins the consideration of the Fallacy of Deficient Premisses— £tt. Deficiency of invariable concomitance. When such is the case, the premisses them-</p>
+<p>selves become impossible, and hence there is no need of citing any instance of dissimi-</p>
+<p>larity ; for in the absence of the premisses themselves, no amount of instances could help as to arrive at the correct conclusion.&#160;<a class="footnote-backref" href="#fnref:p283-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>Akvti." And when there is such a thing, the difficulty of the onmprehension of the general affirmative proposition vanishes.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>Akrti " (Class) P The sense of the reply is that though the instance cited is that of a particular fire, yet it has been cited with a view to the class ('' Fiie"), in which the parti-</p>
+<p>cular fire is contained.</p>
+<p>H6 Though the example of another Fire, &amp;o., would do well enough ; yet the case of these is intermixed with the Prntyakshatodrshta, which aspect it generally bears in ordinary parlance. While in the case of the Sun, we have an example of the pure Sdmdiiyatodrshta, unmixed with any apparent flnge of the Pratyakshatodrshta.</p>
+<p>116 This is levelled against those who deny the "Samanya" as an entity. In the section on Sense-perception, the Samanya " has been proved to be a, distinct entity in the section on " Akrti."</p>
+<p>141 For instance, any cognition of Sound, produced by the organ of audition, has got, for its object, a distinct entity, Sound, The same may be said with regard to Inference also. This argument is aimed against those Biiuddhas who deny the faot of any Inl'erenoe having a distinct entity for its object, " Amenable " and "in olose proxi-</p>
+<p>mity," &amp;o., have been added, in order to preclude all chance of mistake.&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>cannot, in your opinion, be cognised without Inference. Therefore there is the same endless series of Inferences as pointed out in Karikas 149-153.</p>
+<p>188 If negation were not amenable to Sense-perception, and if it were an object of Inference, then the cognition of one negation would depend upon that of another and so on, ad infinitum ; so the aforesaid fault of endlessness would apply here also.</p>
+<p>no That is to say, the luferenceof the Middle Term (of the argament in question) must have a Middle Terra that has been cognised by Sense-perception.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>Nor is it, ^e." Those that are distinct cannot be comprehended as identical.</p>
+<p>119 The Bauddha holds to the existence of parts and denies the existence of n viholR constituted by these parts. Hence a collection of atoms, considered as one concrete whole, is not admitted by him ; and hence he cannot reasonably base all coucepfcions upon this non-entity.</p>
+<p>182 This anticipates the following : " We may have sensuous perception of such as avayavi (concrete whole ) ; but how can there bo any such oouoeptiou of the class cow as inhering in an individual cow ? " The sense of the reply is that the nature of percep-</p>
+<p>tion is identical iu both those cases ; and bo there can bo no difloience.&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="aphorism-v.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. APHORISM V">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. APHORISM V
+</div>
+</div>
+</a>
+<a href="on-words.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. ON WORDS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. ON WORDS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

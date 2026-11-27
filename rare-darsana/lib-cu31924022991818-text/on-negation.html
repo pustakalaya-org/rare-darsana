@@ -1,0 +1,676 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-cu31924022991818-text/on-negation.html">
+<link rel="prev" href="on-apparent-inconsistency.html">
+<link rel="next" href="chirasupa.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. ON NEGATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-on-negation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. ON NEGATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Çlokavārttika (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glokayarttika.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOKAYARTTIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="clokavartika.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CLOKAVARTIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. APHORISM II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. APHORISM III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. APHORISM IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. APHORISM V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inference.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. INFERENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-analogy.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ON ANALOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-apparent-inconsistency.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON APPARENT INCONSISTENCY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. ON NEGATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-negation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. ON NEGATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-on-negation" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 ON NEGATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chirasupa.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHIRASUPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sambandhikshepa.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. sambandhIkshEpa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-sphota.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ON SPHOTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spho-a-akrti.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SPHO'A-AKRTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="akrti-apoha.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. AKRTI — APOHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apoha.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Apoha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vanavdda.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Vanavdda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vanavsda-sambandhakshepa-parlhara.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. VanavSda — Sambandhakshepa-parlhara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="citrak9hepa-parthara.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. citrak9hepa-parthara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vada.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ATMA-VADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphoeisms-ti-to-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. APHOEISMS TI TO XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxiv-to-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. APHORISMS XXIV to XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oh-sunxencb.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. OH SUNXENCB
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxvii-to-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. APHORISMS XXVII to XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tbe-teda-has-no-authofe.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TBE TEDA has no AUTHOfe
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-on-negation" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 ON NEGATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-on-negation">Chapter 10: ON NEGATION<a class="headerlink" href="#chapter-10-on-negation" title="Permanent link">&para;</a></h1>
+<h2 id="101-on-negation">10.1 ON NEGATION<a class="headerlink" href="#101-on-negation" title="Permanent link">&para;</a></h2>
+<p>ON NEGATION. 243</p>
+<p>88. All these and such like cases would be inexplicable, if " Apparent Inconsistency " were not different from " Inference." If, even when having such a distinct form and character, the name " Inference " be given to it, then you may have your wish.</p>
+<p>Thus ends the Chapter on " Apparent Inconsistency."</p>
+<p>(Section 9).</p>
+<p>ON "NEGATION."</p>
+<p>1-2. In the case of an object where the aforesaid five means of knowledge do not function towards the comprehension of th.e existence of that object, we have Negation as the sole means of cognition. The ascertainment of the non-contact (non-existence) of an object depends upon the validity of this (Negation; as a means of cognition.</p>
+<p>2-4. The non-existence of curd in milk is called " Prior Negation " (Pragabhava) (1) ; the non-existence of milk in the curd is called " Destruction " (Dhwansa) (2) ; the negation of the horse, &amp;o., in the cow, and vice versa, is known as " Mutual Negation " ( Anyonyabhava) (3) ; the lower portions of the hare's head, being devoid of hardness and a supernumerary growth in the form of horns, is called " Absolute Negation" (Atyantabhava) (4).</p>
+<p>5-6. If Negation were not accepted as a (distinct) means of cognition, then we would have the existence of curd in milk, of milk in curd, of the jar in a piece of cloth, of horns in the hare, of intelligence in the earth, &amp;c., of shape in the Soul, of odour in water, of taste in fire, of form together with these two in the Air, and of tangibility and these three in the Akafa.</p>
+<p>7-8. Nor again could we have any usage with regard to the differentiation of causes and effects, &amp;c., if Negation were not classified into<sup id="fnref:p327-1"><a class="footnote-ref" href="#fn:p327-1">1</a></sup> those of different kinds, such as Prior Negation, &amp;c. Nor again is such classification possible with regard to a non-entity. Therefore Negation must be an entity. For what is the negation of an effect, other than th^ existence (continuance) of the cause ?</p>
+<p>9. Or again, Negation must be an entity, like the cow, &amp;c.,-because it is capable of forming the object of the notions of collective affirmation and differentiation ; and also, because it is an object of cognition.</p>
+<p>10. Nor can it be asserted at will (withoat any grounds for so doing) that such a notion is only an (incorrect) imposition, or that it is a mistaken notion ; therefore the fact of the character of general and particular belonging to Negation cannot be said to be false.</p>
+<p>11. By means of the word " Pramanabhava" (in the Bhashya) is meant the non-appearance of " Sense-perception " and the rest. And this is either a particular modification of the Soul, or the cognition of another object.</p>
+<p>12. With regard to an object, which is ever both extant and non- JB ODiy this prior nearation of the curd wherein lies its character as an effect. No sooner does the curd come into the existence than the milk ceases to exist ; and it is in this subsequent destruction of the milk that lies its character as the cause. The other examples of negation shown above would be impossible if we did not admit of the aforesaid classiiioation of negation. And since no classification is possible for a nonentity, therefore we conclude Negation to be an entity ; the more so, because the negation of an effect consists only in the e^iftence of the cause, i.e., so long as the cause continues to exist there is a negation of the effect.<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">2</a></sup></p>
+<p>ON NEGATION. 245 eoctant with reference to its own form and that of another object respectively, some people cognise only certain forms at certain times.</p>
+<p>13. We have the comprehension of the cognition of that form, which has come into existence, and with reofard to which there is a desire (on the part of the agent) for comprehension, and it is by this that the cognition is named.</p>
+<p>14. But during all this time the other form continues (latent) helping the cognition of its counter-entity. Because in the cognition of each of these Tve always have the touch of the other.</p>
+<p>15. The ascertained definite notion of positive existence — such as " this is (the jar) and nothing else " — is not possible, without a tinge of the cognition of the absence of everything else.</p>
+<p>16. Nor is the cognition " it (jar) does not exist" possible, without a notion of the object itself ; for there can be no cognition without an objective substratum.</p>
+<p>17. " Sense-perception " and the vest apply to such cases where thei'e is a comprehension of the positive (extant) form of an object; where, however, the object of comprehension is the negative form, the only action of these (Sense-perception) consists in their non-appearance.</p>
+<p>18. The idea that " this is not " is never brought about by menus of the Sense organs ; because the Sense-organs are capable of having contact with positive forms only.</p>
+<p>19. " Well, you have asserted that ' non-existence ' is non-different from ' existence ' ; hence the Sense-organs could have contact even with non-existence." Not so ; because we do not admit of an absolute identity between the two (what we do admit of is only comparative non-difference); as in the case of colour, &amp;c.</p>
+<p>■20. Even when there is an identity of the object (as in the case of a fruit, which is only one), we admit of a certain difference among its properties, colour, taste, odour, ^c. And the comprehension of these exis-<sup id="fnref:p329-1"><a class="footnote-ref" href="#fn:p329-1">3</a></sup><sup id="fnref:p329-2"><a class="footnote-ref" href="#fn:p329-2">4</a></sup><sup id="fnref:p329-3"><a class="footnote-ref" href="#fn:p329-3">5</a></sup><sup id="fnref:p329-4"><a class="footnote-ref" href="#fn:p329-4">6</a></sup> 24G 91'0'^'A'^iKTiKA. tence non-existeiice depends upon (the) (appearance of the one) and disappearance (of the other).</p>
+<p>21. The ground of difference, too, is found to be this : In the comprehension of existence we have contact of the senses as the means, while that of nnn-existence is independent of such contact,</p>
+<p>22. Of colour, ^c, too, some people explain in the difference to be based upon the difference in the means of their (respective) comprehension ; — just as in the case of one and the same person having the character of Son (with regard to his father) a.nd father (with regard to his Son).</p>
+<p>23. (According to us) the difference among colour, ^c., is always based on mere cognition. They cannot be held to form a composite whole on the ground of the identity of their location.</p>
+<p>24. Colour, Taste, Sfc, are held to be one, on the grounds of their being entities and properties, — and as being both identical with the substance and each of these again is held to be different from the other, when considered individually in its own specific character.</p>
+<p>25. In the same manner, if, in the case in question, we had not the difference based upon a similar consideration of the individual specific character of each {existence and non-existence), then in other places we could not have any idea of the positive and negative characters of a cognition.</p>
+<p>26. When there is a contact (of the Sense) with the object, then we have a cognition of its form and the notion that it is. On the other hand,<sup id="fnref:p330-1"><a class="footnote-ref" href="#fn:p330-1">7</a></sup><sup id="fnref:p330-2"><a class="footnote-ref" href="#fn:p330-2">8</a></sup><sup id="fnref:p330-3"><a class="footnote-ref" href="#fn:p330-3">9</a></sup><sup id="fnref:p330-4"><a class="footnote-ref" href="#fn:p330-4">10</a></sup></p>
+<p>ON HEQATION. 247</p>
+<p>27. After the object (the place where the jar is not) has been perceived (by the Eye), and the counter-entity (the jar) has been remembered, then follows the notion that it (thenar) is not, which is purely mental (and as such) independent of the Sense-organa.</p>
+<p>28. Having (at first) seen the mere form (of a place), and latterly happening to remember a little of it, if one is asked as to the non-presence, in that place, of another object, he at once becomes cognisant of such non-presence (by means of " Negation " pure and simple).</p>
+<p>29. Nor (in the case of Negation) do we find the character of Inference ; because there is no Middle Term. If it be urged that " we have for such term, the positive form (of the object whose existence is denied)," then (we reply) this cannot be, because the positive form does not form an object of cognition at that time.</p>
+<p>30. There is an appearance of the cognition of the negative form only when the positive form does not form an object of cognition. When,</p>
+<p>87 This anticipates the following objection : " The Eye perceives the place, and Negation brings about the idea of the non-existence of the jar; how, then, could we have the notion of this non-existence as qualifying, or residing in, the particular place ? " The sense of the reply is that the process may be thus explained : (1) The place is seen by the Eye ; (2) the jar (which has been seen before, and which could have been seen if it had been present) is remenabered j (3) then there follows a purely mental process which gives rise to the notion of the non-existence of the jar. The qualified notion of such non-existence in a place can be explained as having been brought about by the collective action of all the aforesaid three processes.</p>
+<p>88 A person has passed the morning at a certain place ; and all along he notices only the bare place, and nothing else enters into his mind. And in the afternoon he is asked if a tiger had been to that place in the morning. He calls up the place in his mind, and at once becomes cognisant of the fact that no tiger had been to the place • and he replies to the same effect. Here we find that the non-existence of the tiger had not been cognised while he was at the place ; in fact, no idea of the tiger had entered his head, so he could not have realised its absence at that time. Nor is the place before his eyes, when the question is put to him. Therefore the idea of the non-existence of the tiger that he now has cannot be said to be due to the action of the senses; nor can it be said to be due solely to the non-perception of something that could have been perceived if it were present (it is specially against this alternative of the Naiydyzha that the present Karika is levelled); because this would be the cause of such notion of the tiger's absence as would appear at the time the person was at the place. As a matter of fact, however, in the above Instance, we find that so long she was there the idea of the tiger never entered his head ; and so the non-perception of the perceptible cannot be the cause of his subsequent cognisance of the tiger's absence, which must, therefore, be admitted to have been the result of " Negation" pure and simple, as aided by the former percepiton of the place and the slight remembrance of it in the afternoon.<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">11</a></sup><sup id="fnref:p331-2"><a class="footnote-ref" href="#fn:p331-2">12</a></sup> OQ the other hand, the positive form has been coguised, then there can be no cognition of the negative form.</p>
+<p>31. Nor can this ( positive form) be the predicate of the Minor premiss, as in the case of the Word. And, again, no positivity is held to be concomitant with all negativity.</p>
+<p>32. Even if we come across such a case as where the existence of one thing (place) is accompanied by that of another Cjar), even then, we may also come across a case where in the same case (of the existence of the place) we find the non-existence of another (jar).</p>
+<p>33. In a case where the non-existence of an object has never before been cognised, even in th at case, we find that the comprehension of its non-existence is independent of any conception of invariable concomitance.</p>
+<p>34. If there be a cognition of the relation of invariable concomitance of the exiRtence of any object with the non-existence of another object, then we would have the comprehension of everything in the world by means of such invariable concomitance.</p>
+<p>35. Even when the existence of one object has been comprehended all people do not necessarily have an idea of the non-existence of every other object ; and thus, this being a case of non-coucomitance, the cognition of existence cannot serve as the Middle Term.</p>
+<p>36. When any relation is comprehended, it is necessary that the members related should be cognised. And by what means would you have the cognition of non-existence (which you assert to be related by invariable concomitance, to existence) ?</p>
+<p>37. At that time (i.e., prior to the comprehension of the relation) the cognition of the member related could not be due to the Middle Term (because it has not yet been recognised as such). Hence the cognition of non-existence must be asserted to be due to some other means of knowledge (besides Sense-perception, Inference, &amp;c. ).<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">13</a></sup><sup id="fnref:p332-2"><a class="footnote-ref" href="#fn:p332-2">14</a></sup><sup id="fnref:p332-3"><a class="footnote-ref" href="#fn:p332-3">15</a></sup><sup id="fnref:p332-4"><a class="footnote-ref" href="#fn:p332-4">16</a></sup></p>
+<p>ON NEGATION. 24D</p>
+<p>38-39. " The non-appearance of Sense-perception and the rest, would consfcitate the Middle Term." There caa be no relation between this (non-appearance) and any paj'h'citZar case of non-existence. Then, there would be a distinct relation between this and non-existence in general. But non-existence tu general is not capable of bringing about any cognition. And inasmuch as there is non-coucoraitanoe of this (non-appearance) with the particular cases, how could these be comprehended by means of that non-appearance) ?</p>
+<p>58.89 This objection emanates from the Bauddha, and his position is thus outlined in the Nydya-ratnakard : " If that which is capable of being seen at a place happens to be not seen, then it cannot be existing in the place j and since I do not see a jar here (which I should have seen if it had existed), therefore it does not exist here at this time. This is only a natural inference. Non-perception is nothing more than the perception of one of the two objects of a relation ; as, in the case of the place and the jar, we see the place alone ; and this constitutes the absence of the jar. Thus then this uon-peroeptioii being only a phase of perception, we oannot have the endless series of negations urged above j because the perception of one of the two members of a relation is cognisable by means of the Sense-organs ; and this is held to be identical with the absence of the other member (the jar ) ; for the sake of such usages as have been shown above. For these reasons, the non-appearance of Sense-perception can very well serve as the Middle Term, in the case of Negation. Or the inferential process may be otherwise explained. The existence of a visible object is always accompanied by its perception ; consequently, the absence of perception mast mean the denial of existence." The sense of the reply is thus explained : The absence of the jar cannot be rightly inferred from the mere negation of Sense-perception, &amp;c. Because such a premiss could only lead to the inference oE a general non-existence. While as a matter of fact, there never is any notion of such non-existence in general (which could be possible only at the time of the Universal Dissolution) ; the cognition of non-existence always rests in some particular case of non-exiatenoe ; and this oannot be inferred from a general negation, &amp;c., inasmuch as even when the jar exists, we have a general form of negation (in the negation of the cloth). Then the non-perception of the jar may be the Middle Term. Bnt we ask — -what is this non-perception of the jar? If it is, as you say, only the perception of the iare place, then this latter is a general assertion, and is possible daring the existence as well as the non-existence of the jar ; and aa such cannot lead to the inference of the absence of the jar. Then, the perception of one of the two members cannot serve aa the Middle Term ; because we have such perception of one member, also when both the members are perceived. If the non-existence of the jar be explained as the non-perception of the jar, — then, at the time of the inference of such negation, and also at the time of the comprehension of the affirmative premiss, we would stand in need of a series of non-perceptiona, one after the other, ad infinitum ; and aa in the cognition of the Middle Term, so also in that of the Minor Term, we would have the same endlessness J because you seek to prove the absence of the visible object by means of the absence of its perception ; this absence of perception also, being an absence, could be cognised (according to you) only by means of another absence ; and so on, ad infinitum. For these reasons, we must admit that the non-appearance of Sense-peroeption, &amp;c., is the means of the cognition of Negation, by itself, and not by being made the Middle Term of an inferential argument j and when this has once been admitted, then upon this basis you can raise any amount of inferential fabric,</p>
+<p>40-42. Anythirigjtbat is not fully known cannot serve as the Middle Term. If it be urged that this (non-appearance) is well known, — then (we reply that) this too, being a negative entity, could have been cognised only by means of another negative entity (i.e., another non-appearance), as the Middle Term ; this latter Middle Term too would have been comprehended by means of another, — for nothing that is uncognised could ever be the Middle Term ; and this cognition too could only be by means of another Middle Term ; — i.e., the Middle Term and so on, we would have an endless series (of Middle Terms). In the case of the Negation of the Minor Term too, we would have the same endless series. Therefore (in order to avoid this endlessness) you will be forced to admit of a restingplace where this (non-appearance, a negation) itself would be the means of cognition, even in the absence of a Middle Term.</p>
+<p>43-44. An effect, in the shape of the notion ' it is not,' is seen to proceed directly from the non-appearance of Sense-perception, &amp;c. ; and it is for this reason that we accept the fact of this non-appearance being the means of the cognition, because of its immediate (and invariable) preceence. You (the Bauddha) hold that cognition to be inferential which is brought about by means of the threefold relation (the two causal, and one natural) ; and certainly a case of non-appearance (a negation) does not stand in need of a cause (and hence no causal relation is possible in the case in question).</p>
+<p>45. If it be asked " how can negation be a means of cognition ? " (we reply) of what form is the object thereof ? Just as the object is negative, so would the means of cognising it be also negative.</p>
+<p>46. Just as in the case of a positive entity, nothing negative can be the means of its cognition ; so in the case of a negative object, nothing positive could be the means of its cognition.</p>
+<p>47. There is no royal command to the effect that only a positive entity can be the means of cognition. The character of being the means of cognition would, in the case of both (positive and negative entities), rest upon the fact of their bringing about definite concrete cognitions of their respective objects.</p>
+<p>48-49. If you deny the fact of negation being a means of cognition, simply on the ground of its being a negative entity, taking your stand on the belief that in all cases it is only a positive entity that has been seen to be the cause, — then, in that case, a negative entity (non-appearance) could not be either a Middle Term, or an object of any cognition. And under such circumstances, you could not explain the common usages shown above.</p>
+<p>50. Neither the non-appearances of other means of cognition, nor a</p>
+<p>48.M " Threefold relation."— The Bauddhas hold that nil luferenoe is based upon only three relations : (1) that of the cause with the effect, (2) that of the effoot with the cause, and (3) that based upon the speoifio nature of the things concerned.</p>
+<p>ISO " The place, Src., " because the place is seen, and is amenable to visual perception.</p>
+<p>ON NEGATION. 251 negation, can be the property (or predicate of any thing). Tlie place, where we have the negation (of the jar), is not related to this (non-appearance).</p>
+<p>51. The non-appearance may be related to something else, that is not near (us at that time). But this something else cannot be the object of cognition,— because it is devoid of the character of predicate as well as that of the subject.</p>
+<p>62. There would be a relation of this (non-appearance) with Negation, inasmuch as it has a negation for its object. But this fact of negation being an object depends upon a comprehension of the negation ; and when this (negation) has been comprehended, nothing is left that could be the object of the Inference (having the ' non-appearance " as the Middle Term).</p>
+<p>53. Between the two there is no other relation, such as conjunction or Inference. Thus we see that so long as Negation is not comprehended, the character of the predicate cannot belong (to ' non-appearance, &amp;c.'); and when this has been comprehended, then your inference would become redundant (as proving what has already been comprehended, even before the comprehension of the premises).</p>
+<p>54-55. (1) The absence of the other five means of cognition differs from these, " Sense-perception," &amp;c., — because it is denoted by the "Word " Negation," — just as among the objects of cognition (by the six means of cognition), the object of " Negation " is negative, while those of the other fire are positive entities. (2) Negation (or non-existence) is cognised by a means similar to itself (i.e., Negative), — because it is an object of cognition,— just as positive entities. Therefore " Negation" must be distinct from all things positive.</p>
+<p>56. That all actions do not become related to all the results, that all sacrifices do not become related to all the subsidiaries, and that all these subsidiaries do not become related to one another, — all this is cognised by means of this (Negation).</p>
+<p>57. Thus, by means of arguments, as well as by Verbal testimony, the six means of cognition have been differentiated and defined in the Bhashya. Besides these (six) two other means of cognition are accepted by some people. But these are included in the aforesaid six. Hence the sixfoldness of the means of cognition is established.</p>
+<p>68. The notion of " hundred " as existing in the " thousand "—explained as being due to " Probability " — is only brought about by the fact of the invariable concomitance (of a hundred with a thousand) ; and as<sup id="fnref:p335-1"><a class="footnote-ref" href="#fn:p335-1">17</a></sup><sup id="fnref:p335-2"><a class="footnote-ref" href="#fn:p335-2">18</a></sup> 252 9L0KAVARTIKA. Buch, ifc is identical with. Inference. And much of what is known in the world as " Tradition " is not always true ; and whatever happens to be true that does not differ from " Valid Testimony."</p>
+<p>Thus ends the Chapter on Negation.</p>
+<p>Section 10.</p>
+<p>CITRAKSHEPA.</p>
+<p>1. In the first instance, our opponents (the Bauddhas, &amp;c.), had objected to the Vedic passages appertaining to supernatural results (as Heayen and the like ) ; whereas in the present passage it is passages appertaining to worldly results (acquirement of cattle, &amp;o.), that are objected to, — and this too by the author of the Sutra.</p>
+<p>2-3. " (1) Passages, treating of the Citra sacrifice, &amp;o., as leading to Buch results as the acquirement of cattle, &amp;c., are false, — because, though they treat of perceptible objects, yet no such objects are actually perceptible. And again, that which is so (treating of perceptible objects, and found to be devoid of any such objects) is always found to be false, — just as the assertion of a liar that ' there are fruits on the river bank,' when no such fruits are found to exist.</p>
+<p>4-5. " (2) And again, the Citra sacrifice cannot lead to the acquirement of cattle, — because it does not bring about such a result at the time of its performance, as do bath and feeding, &amp;o. Or, (3) the acquirement of cattle cannot be the result of the Citra sacrifice, — because it is not seen to exist at the time that the sacrifice is performed, — like Heaven, and the pleasures of satisfaction. As a negative instance for both these syllogisms we may have pleasure attending upon shampooing.</p>
+<p>6. " If it be urged that immediate sequence is not mentioned (in the passage OitrayS, yajsta pnfulidmaTi),' — we deny this, because such immediate consequence is clearly implied by the assertion ; and it is also signified by implication, which also forms part of the Word.</p>
+<p>I " At first,"— i.e., when the validity of the Veda was questioned. {Tide supra). This refers to the Bhashya passage—" Sense-perception and the rest are the means of right oognition ; bnt how is the Word, &amp;o., &amp;o." The former objection was aimed at the passages mentioning superphygioal results, and emanated from opponents. The present objection however is aimed at the passages speaking of worldly results, and is made by the author of the Vritti to proceed from the aphorism itself.</p>
+<p>S.5 " Absence, ^c, "—i.e., catties are not seen to follow immediately after the sacrifloe.</p>
+<p>4-6 Bath and Feeding produce results at the time of their accomplishment. Heaven, &amp;c., are not found to exist when the 'Citra' sacrifice is performed ; and as such cannot be said to be its effects. The same may be said also of such results as the acquisition of cattle, &amp;o. Pleasure is felt at the time that the shampooing is done. But such is not the case with the Citrii sacrifice and the acquisition of Cattle.<sup id="fnref:p336-1"><a class="footnote-ref" href="#fn:p336-1">19</a></sup></p>
+<p><em>Scan pages 327–336 of the <a href="https://archive.org/details/cu31924022991818">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p327-1">
+<p>All that we want to prove ia that the form and character of Apparent Inconsis-</p>
+<p>tency are distinct from those of Inference. This having been satisfactorily proved, if even then, you persist in calling it " Inference," you may do so. The word may be explained as that which is the means of something cognised after (or in the waTie of) some-</p>
+<p>thing else {Anu—pafcSt, mlyate anena) ; ami when thus explained, the name " Anumana" js applicable to all the means of right notion. And as such, we have no objection to the name being given to Apparent Inconsistency.</p>
+<p>1-2 Says the Bhashya : " Negation too, being an absence of all other means of notion, gives rise to the notion it exists not with regard to a remote object." To this an objection is raised : " That which consists of the absence of the means of right nobion cannot itself be the means of right notion " ; and with a view to this objection, we explain the word " Pramanabhava" (absence of the means of right notion) as the absence (or non-applioationj of the aforesaid jive Pramanas. By means of these five objects as cognised as existing, while by means of Negation they are cognised as non-exitting.</p>
+<p>1-8 This Karika is levelled against those who hold that Negation being a non-entity can never be a means of right notion ; the onrd does not exist while the milk lasts, it&#160;<a class="footnote-backref" href="#fnref:p327-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>If Negation be accepted to be a particular modification of the Sonl, — i.e. fin the present case), the negation of the particular modification of the Soul in the shape of the sensuous perception of the jar, — then, such negation cannot but be accepted as a means of right notion ; inasmuch as it brings about the cognition of the non-existence of the jar ; and the effect of this means is the knowledge that the jar does not exist. If however, this cognition of non-existence, arising with regard to a distinct object in the shape of the absence of the jar, be called " Negation," then the effect thereof would be the acDeptance or abandoning of the object, &amp;o., &amp;c. The meaning of the aforesaid Bhashya passage would thus come to be this : " The absence of Sense-perception and the rest giving rise to the idea that it is not, constitutes ' Negation,' which is a distinct (the sixth) means of right cognition."</p>
+<p>la Every object has a double character : with regard to its own form, it exists (i.e., as jar, a jar exists) ; while with regard to the form of another object, it does not exist (i.e. and as cloth the jar does not exist). Both forms are equally entities ; sometimes people cognise the one and sometimes the other. This is levelled against the objection that, inasmuch as there is no such independent entity as Negation, apart from the bare condition of the ground (i.e., as the non-existence of the jar in a particular place is none other than the place devoid of the jar), and this latter is amenable to Sense-perception, there is no room left for any other independent means of cognition in the shape of Negation. The sense of the reply is that the fact of the non-existence of the cloth in the jar simply means that the Cloth in its non-existent form inheres in another object, the jar, and as such, produces the cognition of its non-extant form in the jar. And certainly this non-existent form of the cloth could never be cognisable by means of Sense-perception, &amp;o. Hence we obtain a distinct and independent object for Negation, as a distinct means of cognition.&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-1">
+<p>When the jar has appeared in its extant form it becomes ooguiaed, and the cognition is called the " cognition of the jar." When, on the other hand, it ia the non-existent form of the jar that has appeared in connection with a particular place, we have a cognition of this non-existent form ; and this cognition is called the " cog-</p>
+<p>nition of the absence of the jar " ; and this latter cognition is the object of Negation.&#160;<a class="footnote-backref" href="#fnref:p329-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-2">
+<p>In the cognition of the jar, an idea of the absence of the jar ever continues latent, helping (by its negation) the cognition of the jar itself, and the cognition of the absence of the jar is admittedly accompanied by an idea of the jar itself.&#160;<a class="footnote-backref" href="#fnref:p329-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-3">
+<p>Just as Colour, Taste, &amp;o., are each different by themselves, but are considered non-different), as co-hering in the same substance.&#160;<a class="footnote-backref" href="#fnref:p329-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-4">
+<p>Just as in the case of Colour, &amp;o., there is difference in reality (though there is al^o a seeming identity), so also in the case of existence and non-existence ; though they are really different, yet they seem to be identical inasmuch as both of them inhere in the same object. The difference between the two is also proved by the fact that one of them (enstence) is comprehended when it has appeared and the other (non-exintence) has disappeared, and vice versd. the notion it is not is due to the absence of such contact.&#160;<a class="footnote-backref" href="#fnref:p329-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-1">
+<p>Some people hold that colour is cognised by the eye and odour by the uoBeJ; and In this lies the difEerenoe of colour from odour. Just as the character of the Son is cognised with reference to the Father, and that of the Father with reference to the Son, so, in the same manner, we could have the difference between existence and non-</p>
+<p>existence (as correlative entities).</p>
+<p>SS They are different simply because they are cognised to be different. " They cannot, 8rc." — This is levelled against the objection that '' if anoh be the case, then we would have an eternal difference between colour and taste, and between existence and non-</p>
+<p>existence ; and the idea of identity could be explained aa being due to the fact of their existing in one and the same place ; and thus forming a single composite whole, which is cognised as the object (fruit, f.i.) " The sense of the reply is that this is not correct, inasmuch as an independent object forming the substratum of properties has been proved to have an independent existence apart from its properties {tnde Chapter on&#160;<a class="footnote-backref" href="#fnref:p330-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-2">
+<p>Sense-perception ").&#160;<a class="footnote-backref" href="#fnref:p330-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-3">
+<p>If between enstence and non-existence we do not accept both difference and non-difference, in accordance with the aforesaid considerations, then, with regard to one and the same object (jar f.i.), we could not have the cognitions of both its existence and non-existence, as based respectively upon its positive and negative forms.&#160;<a class="footnote-backref" href="#fnref:p330-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p330-4">
+<p>The form of the place, being in contact with the sense, is at once comprehended; and the same place being (in the shape endowed with the presence of the jar) not in such contact, we have the notion that the iplace is devoid of the jar, and so on. The Nydya-ratnahara enters into a lengthy discussion as to the various relationships of this non-existence.&#160;<a class="footnote-backref" href="#fnref:p330-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>" M that time— i.e., when its non-existence was cognised. That which is not cognised cannot constitute the Middle Terra.&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-2">
+<p>At the time that the object is cognised to exist, it cannot be cognised to be non-extant.&#160;<a class="footnote-backref" href="#fnref:p331-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>This is levelled against the view that the existence of the place (and not that of the jar) may be accepted to be the Middle Term. The sense of the reply is that it has been already shown (in the ohnpter on " Word ") that the Word cannot be the property of its denotation ; and the same process of reasoning may be employed to show that so long as the non-existence of the jar has not been cognised, the existence of the place can-</p>
+<p>not be cognised as qualifying it. Beoanse in the absence of the substratum where would the qualification subsist ?&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-2">
+<p>Though the presence of the place may be found in one case to be concomitant with the absence of the jar, yet at another time we could find the jar existing in the same place. No invariable concomitance between the two is possible.&#160;<a class="footnote-backref" href="#fnref:p332-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-3">
+<p>If, without any restrictions, the concomitance of ttie existence of the cloth with the non-existence of the horse were to be accepted as a means of obtaining a notion of the non-existence of the jar, then such an unooutrolled premiss would [Skt.] au universal solvent, bringing about the notion of everything in the world.&#160;<a class="footnote-backref" href="#fnref:p332-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-4">
+<p>Whenever we perceive a place it is not necessary that we must directly biuMinie cognisant of the absence of everything else. Tlina, thou, we find that no case of exis-</p>
+<p>tence is invariably conuomitant with nou-existouoe in geuornl.&#160;<a class="footnote-backref" href="#fnref:p332-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-1">
+<p>A positive entity cannot be a subject having a negative entity for its predicate nor can it be the predicate of a negative subject ; because the two are mutually contradictory.&#160;<a class="footnote-backref" href="#fnref:p335-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p335-2">
+<p>" Verial testimony,"— i.e., on the authority of Jaimini, who has enunciated only six means of right cognition.&#160;<a class="footnote-backref" href="#fnref:p335-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p336-1">
+<p>The sense of the objection to the objections is that the above arguments fall&#160;<a class="footnote-backref" href="#fnref:p336-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-apparent-inconsistency.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. ON APPARENT INCONSISTENCY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. ON APPARENT INCONSISTENCY
+</div>
+</div>
+</a>
+<a href="chirasupa.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. CHIRASUPA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. CHIRASUPA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

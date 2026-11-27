@@ -1,0 +1,753 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-cu31924022991818-text/on-words.html">
+<link rel="prev" href="inference.html">
+<link rel="next" href="on-analogy.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. ON WORDS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-on-words" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. ON WORDS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Çlokavārttika (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glokayarttika.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOKAYARTTIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="clokavartika.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CLOKAVARTIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. APHORISM II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. APHORISM III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. APHORISM IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. APHORISM V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inference.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. INFERENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. ON WORDS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-words.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. ON WORDS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-on-words" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 ON WORDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-analogy.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ON ANALOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-apparent-inconsistency.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON APPARENT INCONSISTENCY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-negation.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ON NEGATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chirasupa.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHIRASUPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sambandhikshepa.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. sambandhIkshEpa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-sphota.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ON SPHOTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spho-a-akrti.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SPHO'A-AKRTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="akrti-apoha.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. AKRTI — APOHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apoha.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Apoha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vanavdda.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Vanavdda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vanavsda-sambandhakshepa-parlhara.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. VanavSda — Sambandhakshepa-parlhara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="citrak9hepa-parthara.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. citrak9hepa-parthara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vada.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ATMA-VADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphoeisms-ti-to-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. APHOEISMS TI TO XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxiv-to-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. APHORISMS XXIV to XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oh-sunxencb.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. OH SUNXENCB
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxvii-to-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. APHORISMS XXVII to XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tbe-teda-has-no-authofe.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TBE TEDA has no AUTHOfe
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-on-words" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 ON WORDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-on-words">Chapter 7: ON WORDS<a class="headerlink" href="#chapter-7-on-words" title="Permanent link">&para;</a></h1>
+<h2 id="71-on-words">7.1 ON WORDS<a class="headerlink" href="#71-on-words" title="Permanent link">&para;</a></h2>
+<p>ON WORDS. 207 that extends over certain bomogenous objects (as forming a concrete whole), so we would also have a similar perception of a " SSmanya " that inheres in each individual.</p>
+<p>183. The Mimansakas, again, do not necessarily admit the existence of atoms ; and so upon that ground yon cannot postulate the falsity of a perceived entity.</p>
+<p>184. One, who would deny the visible concrete whole, by means of invisible atoms, would also assert the absence of the hare, through its horns !</p>
+<p>185. It is only when the existence of a concrete whole is established as a fact, that the existence of atoms is postulated, and that simply as a means for the accomplishment of the idea of the whole.</p>
+<p>186. Therefore an object is to be accepted, just as it is always perceived,— be it either as a " Samanya" or otherwise (specific entity).</p>
+<p>187. In comparison with the genus (Samanya) "Being," the class ' cow,' comes to be accepted as a specific entity. Therefore one who holds the specific entity to be amenable to Sense-perception, need not deny the existence of the ' Samanya ' (Genus).</p>
+<p>188. If it be urged that " it is not as a genus (' Samanya ' ) that a ' Samanya ' is perceived by the Sense," — then (we reply) Is there any such idea of any object perceived being a specific entity ? (The fact is that) whatever a person comprehends can be spoken of in both ways (i.e. as a class and as a specific entity).</p>
+<p>Thus ends the chapter on Inference.</p>
+<p>(Section 6.)</p>
+<p>ON WORDS.</p>
+<p>(Vkrbal Authority.)</p>
+<p>1. Ohj. " While treating of Sense-perception, &amp;c., what should be laid down is the definition of Verbal Authority in general ; how is it then that the definition of Scripture has been put forward (in the Bhasliya)</p>
+<p>les If the perception of atoms militate against the theory of concrete wholes formed of these atoms, then we can safely say that the postulating of atoms is by no means !i necessary element ia our theory. We admit of the atom, merely as a hypothesis to explain the existence and formation of concrete wholes.</p>
+<p>1 69 Jnst as we do not ahoays have a recognition of the coiu as a class ; so too we do not always have the recognition of the unspecified specific entity. Hence if the mere non-recognition of the Samanya as such be sufiicient ground for denying its Sense-perceptibility, then, on the same ground we coald also deny the Sense-perceptibility of the unspecified specific entity (accepted by the Bauddha). For<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">1</a></sup><sup id="fnref:p291-2"><a class="footnote-ref" href="#fn:p291-2">2</a></sup> 208 fLOKAViETIKA. SO hurriedly — (i.e., without Verbal Authoi'ity in general having been defined) ?</p>
+<p>2. " To leave off the definition of the generic term and then to mention the definition of the specific term is a most absurd process ; for this reason too the definition of Scripture should not have been given (now).</p>
+<p>3. " The cognition of an object produced by the knowledge of words, mentioned without any specification, cannot be the definition of a particular form of Verbal Authority (Scripture).</p>
+<p>4. " ' Scripture ' is the name given only to such ' words ' — either caused or eternal — as lead, either to the activity or to cessation from activity of certain human agents.</p>
+<p>5. " If there be a description of the form of any (action), that too becomes ' Scripture,' inasmuch as it forms an integral part of the ' word,' as leading to the activity or otherwise of the person addressed.</p>
+<p>6. " Since it is only when the BhuvanS, is praised (or decried) that there is activity or cessation fi'om activity ; therefore it is to that alone that the name ' Scripture ' can correctly belong, and not to mere words."</p>
+<p>7. Uep. The author of the Bhashya has got to explain the fact that the Means of Knowledge need not be examined ; and it is only in the course of this that he lays down the definitions of these ; and so he does not chatter away about things that are not directly essential to his own Scripture (Veda).</p>
+<p>8. If he were to lay down the definition of ' word ' as occurring in ordinary human parlance, it would not have served any purpose of one wishing to explain the Veda.</p>
+<p>9. The definition of " Sense-perception" has been given, because it is of use in the deciphering of letters, &amp;c., at the time of learning the meaning of the Scripture.</p>
+<p>10. Since it would have served no purpose to define such words as occur in ordinary pai-lance, as " bring the cow," &amp;c., therefore the definition has been stated in a form suitable only to the ' words ' constituting the Scripture.</p>
+<p>11. Since there can be no specific term without its corresponding generic term, therefore after having exemplified the specific, it is always easy to get at the definition of the generic term.</p>
+<p>12. Even the generic form (the cognitions of objects by means of words) is here restricted to the specific form (Scripture) ; because of the peculiar context. It has already been laid down that " Codana " (urging) •and " Upade9a" (Exhortation) are both (synonymous with) " ^astra " ( Scripture).<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">3</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">4</a></sup></p>
+<p>ON WORDS. 209</p>
+<p>13. Just as the word"Codana" refers to the " Vedic codana " alone, so the words " the meaning of words " and " cognition of objects " (occurring in the definition given in the Bhashya) refer to those ocouring in the " Scripture'' only.</p>
+<p>14. "Sense-perception and the rest " have been declared to be no proper subjects of enquiry ; and since "Scripture" is included therein the fact of its being no subject for enquiry is implied in the same declaration.</p>
+<p>15. The Bauddhas and the Vaifeshikas declare this (" Verbal Authority ") to be included in " Inference." The Sankhyas hold the two to be distinct, but do not lay down any adequate grounds of difEerence.</p>
+<p>16-17. They declare that the ground of Inference is that the specification of sentences and final letters {of words) endowed with impressions of foregoing ones — and the desire to utter, are not found in the case of (the terms of an Inference) " Smoke, &amp;o." But here they are encountered by a double fallacy : (1) " Vaidharmyasama " (the similarity of dissimilarity), and (2) " Yikalpasama. " (The similarity of doubt). Even among Inferences of such objects as " smoke," " non-eternality," " Horned-ness, " &amp;c., there is a difEerence ; but that does not make any difference in their common character of " Inference.",</p>
+<p>18. So long as any discrepancy in the tripartite character (of Inference) is not shown, one who would speak only of very slight points of difference, would become open to refutation.</p>
+<p>19. (They urge that) " in the case of words we have cognitions in accordance with optional usage, which is not the case with smoke, &amp;c.";<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">5</a></sup><sup id="fnref:p293-2"><a class="footnote-ref" href="#fn:p293-2">6</a></sup><sup id="fnref:p293-3"><a class="footnote-ref" href="#fn:p293-3">7</a></sup> 'i-l-t) ^LOKAVAliTIKA. but here also, we have Self-contradiction with reference to signs made by the different parts of the body.</p>
+<p>20. As a matter of fact, gestures of hands, &amp;c., are capable of expressing correct meanings, when their meanings have been previously settled ; consequently these meanings come to serve as the middle terms (helping to arrive at a correct conclusion by means of Inference).</p>
+<p>21. In the case of " dependence upon man" (as a ground of difference ) too, we have the same Self-contradiction ; for in that case, there would be no truth in words and Vedic sentences (none of which depend upon human option).</p>
+<p>22-23. " The recognition of relation " (between words and their meanings, urged as a ground of difference) is also found to be peculiar to the case of the different forms of Inference : in the case of Verbal Authority the relationship depends upon human agency (the utterances of a trustworthy person are true) ; that of ' smoke ' and ' fire ' rests upon (sameness of) ;place ; and another case (that of the rise of the oceantide on a fullmoon night) rests upon (the peculiarity of) time. In fact the fact of depending upon human agency is made, by the Bauddhas, a ground for asserting the non-difference of " Verbal testimony " from Inference— basing their assertion upon the invariable concomitance between " trustworthy assertions" and " correct assertion."</p>
+<p>24. The difference of only a few such words as " apurva," and the like (words whose relations are not perceived by any means save that of Verbal Authority, and which therefore cannot in any way form subjects of Inference) is not enough for asserting the difference of all ('Verbal testimony ') ; nor are these few words distinguished from such words as " Horse, &amp;c.," because both have the common character of being words.</p>
+<p>25. A word, whose relation (with objects and meaning) has not been recognised, cannot express anything. Therefore the absence of any relation (with regard to these few words) cannot serve to differentiate them from Inference.</p>
+<p>26. Nor can a difference (between Verbal testimony and Inference) be asserted on the ground that in the former there is identity of form among " word," " its meaning," and the " idea of these"; because this (identity) has been fully refuted (in the Chapter on Sense-perception).</p>
+<p>M.23 The mere difEerenoe of the ground of expressiveneaa is no sure sign of<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">8</a></sup></p>
+<p>OS WUELS. 211</p>
+<p>27. With a view to the case of reflections (in the mirror), the argument (based upon identity of form) becomes doubtful. A person understands his own face to be exactly like the reflection that he sees in the mirror ; but that does not preclude this cognition from being a case of Inference.</p>
+<p>28. Even if the cognition of the similarity of the face with its reflection be accepted to be a case of direct Sense-perception, we will find the argument contradicted by other instances ; e.g., when from footprints in the sand, we infer the identity of the prints with the feet of persons that may have passed by that way.</p>
+<p>29. By a single sentence uttered but once, there cannot be an indication of many meanings (simultaneously) ; therefore the mere fact of a word expressing contradictory and non-contradictory meanings, cannot serve as a ground for asserting its difievence (from Inference);</p>
+<p>30. because (in the case of Inference too) we find the same thing with regard to the Middle Term, both when it is a true Reason, and when it is not. If it be urged that " since there is contradiction, there can be no Inference," — then, for thn same reason, you too could have no Scripture (on account of the contradictory significations of words).</p>
+<p>31. In whichsoever sentence we have only one meaning, there we cannot but admit of an identity with Inference ; and certainly if a sentence is uttered only once, the meaning desired to be conveyed cannot but be one only.</p>
+<p>32. The fact of the appearance of many ideas, as forming the denotations of words whose meanings have not been ascertained, is present also in the case of such Middle Terms as are not very explicit (in their applications) ; therefore that cannot form a ground of difference.</p>
+<p>33. The noM-raention of an Instance (in the case of "Verbal Testimony," as a ground of its difference from Inference) is found to be too wide, inasmuch as it is found to be the case in (Inferences from) ' smoke,' &amp;c., where the Middle Term being too well known, the Instance is not cited.</p>
+<p>21 The experience of common people is that they cannot see their own face<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">9</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">10</a></sup><sup id="fnref:p295-3"><a class="footnote-ref" href="#fn:p295-3">11</a></sup></p>
+<p>34. In the case of a word not often used, people stand in need of the rememberance of some object related to it (in order to comprehend it rightly) ; and with regard to which word, one comes to remember that " this word had been used in such and such a sense."</p>
+<p>35-37. Here, the arguments, that the opponent brings in support of identity (of Verbal Authority with Inference), have not been refuted (by the Sankhya in giving proofs of the difference of Verbal Authority from Inference). (These arguments are) : "Verbal Authority is identical with Inference, (1) because of the existence of affirmative and negative premises ; (2) because in the case of Verbal Authority (as also in that of Inference) cognition is preceded by the recognition of a certain relation, due to the previous sensuous perception of one of the members; (3) because, not touching objects of Sense-perception, it is a means of knowledge other than Sense-perception; (4) because its object is a Samanya; and (6) because it refers to all the three points of time (past, present and future), — exactly like the Inference of Fire from smoke."</p>
+<p>38. Certain Mimansakas seek to prove the difference (of Verbal Authority from Inference) on the ground of the difference in the object (of Verbal Authority) ; since, they argue, Scripture has its application in such cases as are not touched by the former two (means of knowledge Inference and Sense-perception).</p>
+<p>39. But, in that case, no Verbal Authority could belong to human utterances. " Be it so." Then by what means will you have the cognition of the meaning ? " From the idea present in the speaker's mind (inferred from his utterance)." But from where do you get at this ' speaker's idea ' ?</p>
+<p>40. This idea cannot be the characteristic mark (and hence the Reason, Middle Term) of the meaning of a Word : nor can this (meaning) in any way be the characteristic mark of the speaker's idea. By means of these is brought about the cognition of particular objects; and hence the character of Inference (which always has a ' Samanya' for its object) must belong to it.<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">12</a></sup></p>
+<p>ON WORDS. 213</p>
+<p>41. Therefore when the meaning of the speaker is not amenable to Sense-perception, &amp;c., then (in that case) even a human utterance becomes a Verbal Authority for the listener.</p>
+<p>42. (Says the Bauddha) " Even then, you (the Mimansaka of K. 38) fail to prove that the meaning of the Scripture is not an object of Inference. For there too Tve have the Word as the characteristic (Middle Term), just as ' smoke ' is of the ' fire.'</p>
+<p>43. " The mere fact of its not being an object of Inference, does not prove it to be the object of no other means of knowledge; for certainly, the mere fact of ' colour ' not being an object of the sense of Hearing, does not prove it to be imperceptible by the organs of Sense."</p>
+<p>44-45. Under the circumstances, some people of our own party, not caring to trouble themselves with the subtleties of argumentation, admit that " Verbal Authority " is a particular form of Inference, and as such, the means of obtaining a notion of Duty ; for in the case of Duty (which is yet to come) what has been denied (by the Bhashya) to be the characteristic Middle Term is only one in the form of an object (and not in that of a word).</p>
+<p>45-46. (To these people we reply) : "Well, we do not object to your desire to call " Verbal Authority " by the name of " Anumana." If, however, there be an identity of form and character between Verbal Authority and Inference, then the knowledge due to the Veda ceases to have any validity, because this latter has not got the character of Inference.</p>
+<p>47-48. In human utterances, it happens to be endowed with validity, on account of its similarity to Inference, inasmuch as (in that case) you have the concomitance of " trustworthy assertion " and " correspondence to the real state of things," as the basis of the inferential argument. In the case of the Veda, oa the other hand, since there is no trustworthy personality attached to it, and as such there being no concomitance<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">13</a></sup> (recognised), the character of Inference cannot apply to it, and it ceases to be valid.</p>
+<p>49. " Even the accepted truth (as perceived by other means of knowledge) of even one part of the Veda, would give it the character of Inference : F.i. ' The passages treating of Agnihotra, &amp;c., are true, because they are Veda, like the passage declaring ' deftness ' of the God of Wind (which is found to be true in ordinary experience) ' " ?</p>
+<p>60. It will not be so, because the argument fails in the case of the passage which declares the sun to be a post ; or again, the Agnihotra passages too would come to have a subsidiary character, like the passage " The sun is the post." And further (if Verbal Authority be accepted to be a form of Inference) then there would be no end to the counter-arguments (proving the invalidity of the Veda), as described before (under Sutra 2).</p>
+<p>51. For these reasons it is only when Verbal Authority, in the Veda as well as in human utterances, has its validity apart from the character of Inference (which is sought to be thrust upon it), that the validity of the Veda can be established.</p>
+<p>52. For the same reason too we cannot have the fact of being the exhortation of a trustworthy person, as a definition of " Scripture " ; because in the Veda, there is no possibility of any trustworthy speaker ; and in the case of ordinary human utterance too, Validity cannot rest solely upon that fact.</p>
+<p>63. This has been explained before (under Sutra 2). Therefore the idea that is produced by Verbal testimony must have its validity in itself, — provided that its contradiction is not perceived (by other and simpler means of right knowledge).</p>
+<p>64, The only similarity that this (Verbal testimony) has with In-<sup id="fnref:p298-1"><a class="footnote-ref" href="#fn:p298-1">14</a></sup><sup id="fnref:p298-2"><a class="footnote-ref" href="#fn:p298-2">15</a></sup><sup id="fnref:p298-3"><a class="footnote-ref" href="#fn:p298-3">16</a></sup></p>
+<p>ON WOEDS. 215 to prove the two to be identical ; hence it is that we also consider this question (of the validity of Words) here.</p>
+<p>55-56. Of the characteristic Middle Term (of an Inference) and of the Word, we find the objects to be entirely different : ib will be shown hereafter that the Word has a ' Samanya ' for its object ; and it has been already proved that the Minor Term is an object endowed with a particular qualification. Therefore, so long as it has not got such a qualified object for its object, Verbal Authority cannot be (called) Inference.</p>
+<p>57. In the case of Verbal authority, anything other than the " Samanya" belongs only to the sentence ; even when no second word is uttered it is always inferred through the force (of the uttered word).</p>
+<p>58-59. If it be urged that " even in a single word, we have the denotation of a certain object, as characterised iy a certain Number, 8fc." — (we reply) such is not the case with " Avyayas " (Indeclinables). Even where these (Number, &amp;c.,) are denoted, they only qualify the particular individual (and not the whole class ) ; because the action, signified by a different word (the verb), belongs to the Individual (and it is with reference to the verb that the Number of the nominative is determined).</p>
+<p>69-60. Even in the case of sentences where, such (qualified) words as "Goinan " (' one who has cows ') are used, — though the word is qualified, yet it cannot serve as the Minor Term of an inferential argument, because it is already a definitely established entity. Specially as (in the case of such words) the denotation is only so much as has been previously ascertained (and hence there can be no ground for the interference of Inference). to be " asannikrishta." Consequently it is not necessary for us to prove the difference of Word-cognition from Inferential cognition. Still, since the Bauddha has laboured hard over the identification of Word-cognition with Inference, we cannot but spare a little space for its consideration.</p>
+<p>66.66 " Hereafter "—i.e., in the Chapter on " Akriti."<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">17</a></sup> 216 yLOKAVARTIKA.</p>
+<p>61-62. Even in this case however, there is a difference (from the qualification of the terms of a syllogism), inasmuch as there is a difference between the meaning of the noun (" Go, " cow ) and that of the (possessive) affix (" Matnp "), Nor is there (in the case of the word) a cognition of the qualification and that of the qualified object, independently, each by itself. And again, in the case of Inference, the cognition of the object with a qualification is preceded by that of the object itself; whereas in the case of the Word, the case is quite the reverse.</p>
+<p>62. {Objection): "Bat wherefore is not the "Word" made the Minor Term (object of Inference), as with regard to its having a definite meaning (as the Major Term) ? "</p>
+<p>68. In that case the Reason (Middle Term, " Qabdatwa") would be a part of the conclusion. It is only when a particular ' smoke ' (the one seen issuing from the mountain) is the Minor Term, that the class ' smoke ' in general, is made the Reason (Middle Term).</p>
+<p>64-65. We cannot (in the same manner) have " ^abdatwa " (the class ' word ' in general) as the Reason ; and that there can be no such class as " Gofabdatwa " will be shown later on. It is only the one particular individual (word) (and not a class) that can serve as the Reason. If it be urged that " it can be so through the difference in the manifesting cause of the same word (as forming the Eetu, and as forming the Minor Term)"; (we reply) we are cognisant of no idea (of any such difference based upon difference of the manifesting agency).</p>
+<p>65-66. And again, what sort of specification can you have in the case in question ? It cannot be one either of time or of space. If it be</p>
+<p>81.82 And henoe the whole need not be taken as one word. " Nor is there, Sfc." : — in the oaae of an inferential argament, the smoke, for instance, is perceived by itself j and so also is the Mre, and so again the Mountain. Whereas in the case of the Word "Oomdn" the word cannot bring about any separate cognition of the signification of the possessive affix by itself. And again, Sfc^ The Motintain is recognised before its qualification (the existence of Fire) ; while in the case of the word " Qoman " we have the cognition of the Cow before that of the person ipossessing the cow.<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">18</a></sup><sup id="fnref:p300-2"><a class="footnote-ref" href="#fn:p300-2">19</a></sup></p>
+<p>ON WORDS. -217 urged that " it is taken as specified by the cognition of its meaning," then (we ask) what then is left behind that would form the subject of Inference ?</p>
+<p>66-68. Nor is any such power, as that which causes the meaning to be cognised (inferred) as belong to &amp;nj partwdar (word). No such power can belong to a part of the particular object, as it does to (a part of) the class ' Fire.' Because power can belong to the class alone ; and for the Minor Term and the Middle Term too, you cannot but have the Glass; hence Inference cannot apply to the case of words as endowed with a certain meaning.</p>
+<p>68-72. And again, how do you define the fact of " Word " being the property of the Minor Term ? As a matter of fact, there is no relationship except that of action and agent. The King being the supporter of the man, we have the expression " the King's man " ; the tree exists in the branches or the iranehes in the tree ; hence " the tree's branches "; in a place occupied by Fire, we have the agency of smoke, with regard to the action of existence. In all such relations as the causal and the like, there is always a certain action. And until the form of the relation has been recognised, there can be no such assertion as that " the relation exists " ; nor, in the absence of a relation, is the " Qenitive-Tatpnrusha" possible; therefore the fact that the Word is " pakshadharma " (property of the Minor Term) can never be rightly ascertained.</p>
+<p>73-74. When (in the above manner) all other relations have been precluded (from the compound ' pakshadarma '), if some people were to assert the fact of Word being the pakshadharma (property of the Minor</p>
+<p>68.88 If that which is inferred be not the meaning, but a, power to make the meaning comprehended, then — we aak — to what factor does this power belong ? If it belong to the word " Cow " then we become open to all the objections urged in K. 63 et sea. In the case of " Fire," the class has been found to extend over all individual Fires ; hence the remembrance of the Fire and the Smoke in the culinary hearth leads to the inference of the existence of iire in the mountain. There can, however, be no such pervasion in the case of an individual, which therefore can never be the object of Inference. " Tou have the same, Sfc. " Since a Samdnya (class)—" Word "— alone is your Minor Term ; and the Middle Term—" ^abdatwa " is— also a Samdnya; so also is the Major Term. In such a case, then no Inference is possible.</p>
+<p>68.n« In an Inference, there are three factors ; with regard to the Middle Term : (1) the fact of its having a relation with the Minor Term, and thus constituting the Minor Premiss j (2) its existence, in common with the Major Term, in a certain substratum, and thus constituting the Major Premiss and the Instance ; and (3) Non-existence in a place, where the Major Term never exists, and thus helping the formation of the Major Premiss. Karikas 68-84 prove that in the case of " Word " as the Middle Term, the first factor is not applicable ; Karikas 85-95 set aside the application of the second factor, and Karikas 95-98 that of the third. " Genitive Tatpurusha " ; the compound word " Paishadharma," we can analyse as " paksliasya dharmah."</p>
+<p>13.14 " Like negation" — i.e., just as absence is held to be the object of negation. Term, Meaning) in consideration of the relationship, that the word bears to the meaning, via., that the meaning forms its object — as in the case of ' negation,' — then those people too will have to explain in what manner the Word has the Meaning for its object. There is no coexistence in place or time, &amp;c., between the two ; nor is there any proximity (of the one to the other).</p>
+<p>75. For these reasons the fact of the Word having the Meaning for its object can be explained only by the fact that the Word brings about an idea of which the particular thing (denoted by the word) is the object; and in this " bringing about " alone lies the action (that would justify any relationship between the two).</p>
+<p>76. Thus then the expressiveness of the Word (with regard to the particular meaning) having been previously established, such a ' pakshadharma ' cannot be the means of the cognition (of the meaning) ; and hence for this reason too, there can be no Inference.</p>
+<p>77. (Because) the fact of the Word being a property (of Paksha) would rest upon its expressiveness (of the meaning) ; and its expressiveness would depend upon the fact of its being the property (of the Paksha in order to fulfil the conditions of Inference), — and thus there is a mutual interdependence ; and hence this assumption, too, will not hold water.</p>
+<p>78-79. Such people as are not cognisant of the relationship (that the Word bears to the Meaning), do not know the Word apart from its form (ss heard) ; and hence there is nothing else on which the notion of the Word being a ' pakshadharma ' could be based ; for certainly it is not on the mere shape of ' smoke,' &amp;c., that their character of " pakshadharma," Is based.</p>
+<p>79-80. Nor can the character of " pakshadharma " depend upon any previous relation. For even if this relation (of Smoke and Fire) has not been previously recognised, one has the notion that this mountain has " smoke in it," which asserts the fact of smoke (Middle Term) being the 'property' of the mountain (Paksha). And it is in this point alone that lies the difference (of pakshadharma) from the second factor (sapakshasattwa).</p>
+<p>19.80 " The relation of the Word with the meaning has been recogniaed by some other people beforehand j and this might serve as the bases of Pakshadharmata.'' This cannot be : because, even if the relation of the Smoke and Fire, &amp;o., &amp;c., &amp;o. It is in this point, ^c." Since the Pakshadharmati (i.e., the relation predicated in the Minor Premiss) does not depend upon any previous recognition of the relations of the Middle Term j therefore it is upon this ground alone that it differs from the Sapakshasatta {i.e., the relation predicated in the Major Premiss), which does not depend upon the recognition of any relation at the present time, — being as it is, only a general statement of relations between the Middle and Major Terms, perceived beforehand • whereas the Minor Premiss is the statement of the particular relation that the Middle, Term bears to the Minor Term.</p>
+<p>ON WORDS. 219</p>
+<p>81. In this case (of Inference with regard to Word), since the Minor Premiss (pakshadharmata) is nothing more than the previously recognised relation {i.e., the Major Premiss) ; and since there is no relation previous to the recognition of the Meaning, therefore, such a Minor Premiss can never be any means (of getting at the Meaning of a Word).</p>
+<p>82-83. Nor (in the case of Word) is the Minor Term previously cognised ; therefore there can be no Minor Premiss based upon it ; (in the case of the inference of _/?re from sino/ce) however the place ' Mountain,' is such as has been known, prior to the recognition of its property {smoke). And that (meaning) which is here assumed to be the Minor Term, is also the one which is sought to be cognised by means of Inference.</p>
+<p>83-8-1. And so long as that (Minoi- Terra) has not been cognised, the predicate cannot be ascertained ; and if it be such as has been already cognised before even the Minor Premiss has been ascertained, what else remains, that would be learnt by means of the Inference got at by means of the subsequently cognised Minor Premiss.</p>
+<p>8.5-86. Nor can you ascertain any affirmative concomitance of the Word with the Object ( Meaning ) sought to be proved by Inference. For it is by means of a certain action that we arrive at the notion of the concomitance of anything e.g., where smoke is, there the presence of Fire, as an invariable concomitant, is clear ; but we have no such certain idea that ' whenever word is, meaning is sure to exist. '</p>
+<p>87. For the meaning is not recognised as being concomitant with the word, either in time or place. If it be urged that " Word being eternal and all-prevading, we can always have an idea of such concomitance" then (on that ground) we would have (the notion of concomitance with word) of everything (and not only of the one definite meaning).</p>
+<p>88. In this way, the Word being omnipresent, and (for the same reason) there being no negation with regard to it, every word in existence would bring about the notion of all things in the world.</p>
+<p>89-90. Thus then, there being no affirmative concomitance, either in time or place, if some one were to assert the cognition of the (form of the) Word as concomitant with the cognition of the Meaning ;— then (we reply) even this (concomitance) does not exist ; because we find that, even without any idea of the Meaning, there is a cognition of the Word, — in the case of illiterate people.</p>
+<p>81 The Minor Premiss is not any advance upon the Major Premiss, towards par-<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">20</a></sup><sup id="fnref:p303-2"><a class="footnote-ref" href="#fn:p303-2">21</a></sup></p>
+<p>91. (If it be urged that) " we may assume such concomitance, when the Word is repeated (to the person not comprehending its meaning the first at utterance " ;— (we reply) in some instances we find that even if the Word is repeated a hundred times, its Meaning is not comprehended, r</p>
+<p>92. (ObjecHon). " But we have a clear case of concomitance, in a place where the words are such as have their relations (with meanings) definitely ascertained." (Reply). Well, if the relation be ascertained prior to the comprehension of the comcomitance, then such concomitance cannot be held to be the means of getting at the idea of the meaning.</p>
+<p>93-94. It is an acknowledged fact that Inference owes its origin to invariable concomitance. But when the concomitance proceeds after the expressiveness of the Word ( with regard to its Meaning) has been recognised, how can such concomitance be said to be the cause of the cognition of such expressiveness ?</p>
+<p>95. Therefore it must be admitted that the expressiveness of a Word is recognised independently of any such concomitance. Whereas (in the case of Inference) prior to the cognition of the concomitance of smoke (with fire), we do not get at the notion of the presence of this (smoke) bringing about the cognition of the presence of fixe.</p>
+<p>96. If there be the recognition of a negative relation between the idea of the Word and the Meaning not yet known ; even this, occurring afterwards, cannot be the means of bringing about the recognition of the meaning.</p>
+<p>97. The relation, that we will lay down as being the means of the ascertainment of expressiveness, will have both affirmative and negative bearings ; but these (affirmative and negative relations)cannot belong to the recognition of the Meaning (of Words).</p>
+<p>98. Thus, as to Sense-perception, so to " Verbal testimony " too, the character of Inference cannot belong ; (1) because it is devoid of the three</p>
+<p>91 " Bund7-ed times. "—The present day readers of the Veda repeat the whole of it like a parrot, and this too, very often j but they do not comprehend its meaning.<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">22</a></sup><sup id="fnref:p304-2"><a class="footnote-ref" href="#fn:p304-2">23</a></sup></p>
+<p>ON WORDS. 221 factors, and (2) because an object like that of Inference is precluded (from being the object of " Verbal testimony").</p>
+<p>99. It is only when the " Word " is accepted as a means of knowledge that, we can discuss (as above) its difference or non-difference (from Inference). But, as a matter of fact, the meaning of a word is not recognised by means of the cognition of the ' word.'</p>
+<p>100. Because a word when used, is used with reference to four kinds of objects : (1) object directly perceptible by the senses, (2) object not in contact with the Sense-organs, (3) object that is previously known and (4) object that is not previously known.</p>
+<p>101. The word, that is used with reference to (3) the object that is already known (Ac), that which is perceived directly by the senses, is used only with regard to objects that are already cognised (by other means) ; and thus, there being nothing more denoted by the Word, all that it does is to describe (what is already known, and hence is not, by itself, a means of knowledge).</p>
+<p>102. With regard to (4) an object not known before, there is either no knowledge (produced by the Word), or there is a cognition pf mere relationship (between Word and Meaning). This ' Relation ' is not the meaning of the word ; and that which is the meaning (of the word) is got at by other means of knowledge.</p>
+<p>103-104. In the case of (2) an object which is not in contact with the senses, and which is not known, there can be no idea of the meaning expressed (by the Word). And in the case of an object which is behind the Senses, but known, we can have only a remembrance. And since it is only to objects already cognised (by other means of knowledge) that Remembrance applies, it cannot have the character of an independent means of knowledge. Because such character (of the means of knowledge) depends upon the means leading to the specification (oi' determination, of something not so determined by any other means).</p>
+<p>105. " Inasmuch as it brings about an independent determination at the time (of remembrance), wherefore should not we assert the character of an independent means of knowledge to belong to Remembrance, as we do Recognition (Pratyabhijna) ? "</p>
+<p>106. By means of Remembrance we cognise only so much as has<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">24</a></sup> been previously determined ; but ,in accordance therewith we hare no idea of the existence of the particular object (remembered), at the time of remembrance.</p>
+<p>107. The Word too does not differ from the means of remembrance, inasmuch in the case of that too, that which is expressed is nothing more (than what has been previously determined by other means of knowledge). If there be anything more that happens to be cognised, it cannot be expressed by the Word.</p>
+<p>108. Even though cognition by means of the word be an object of Inference, yet inasmuch as Verbal authority is attributed (by us) to the meaning of a sentence, it does not touch the position of those who assert " Verbal testimony " to be a distinct means of knowledge (apart from Inference), (i.e.. We, the Mimansakas).</p>
+<p>109. Since in the case of the meaning of a Sentence, the cognition is produced by means of the meanings of words (making up the Sentence), without the recognition of the relation (of invariable concomitance) necessary in Inference, — therefore it (recognition of the meaning of a Sentence) must be held to be distinct (from Inference), like Sense-perception.</p>
+<p>110. This Reason (the fact of the meaning of a sentence being arrived at by means of the meaning of words contained therein, without the recognition of invaiiable concomitance) will be established in the Chapter on "Sentence" (Sutra, Adhyaya II). And none of the arguments urged by others (in support of the identity of Verbal Testimony with Inference), can apply to the case of a cognition brought about by a Sentence.</p>
+<p>111. It was only on account of not having perceived any Sentences with definite meanings, that finding cognition to be brought about by the mei'e cognition of the meanings of words, the Bauddhas and Vai^eshikas, — being afraid of the difference from Inference being established (if cognition by means of a Sentence were accepted),- — have laboured hard to prove the identity of the " Cognition by Word " with " Inference."</p>
+<p>Thus ends the Chapter on Words.</p>
+<p>(Section 7.)</p>
+<p>ON ANALOGY.</p>
+<p>1-2. " Being asked by the town-people " ' like what is a gavaya ' .''</p>
+<p>HI If cognition by means of a Seiiteuoe be admitted, then there can be no question of the identity of Verbal Authority with Inference. It is for this reason that the Bauddhas purposely evade this fact, and only seek to establish the identity of " Word '' with " Inference," — hoping thereby to prove such identity of " Verbal Authority " aUo which would, therefore, have to be rejected as a distinct means ot right notion.<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">25</a></sup></p>
+<p><em>Scan pages 291–306 of the <a href="https://archive.org/details/cu31924022991818">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p291-1">
+<p>these reasons, we conclude the fact to be that all that we perceive is perceived in a two-fold character — i.e., (1) an unspecified abstract idea of Mini/, and (2) the tiling as belonging to a particular class, and endowed with certain properties.&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-2">
+<p>Bhasliya : " ^'astram rahdavijnSnat asanniJir^te'rthe vijndnam."&#160;<a class="footnote-backref" href="#fnref:p291-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>e.g., " Arthavada passages.''&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>The definition of Word in general would not serve any purpose of the Mimansftka. la " Context. "— Since the defltiitiou is given in the course of a conaideratiou of CoAima, which is synonymous with Scripture. [Skt.] As the generic term " Codatia" is restricted to the specific term Vedic " Codana," BO the genenio term in the given definition would refer to the specific term&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>Scripture."</p>
+<p>16.n " Similarity of dissimilarity " " The Bauddha argnes : " Verbal Authority is nothing but a case of Inference ; because it is brought about by affirmative and negative premises ; just like the idea of fire obtained from a sight of the smoke. The Sankbya meets this by a counter-argument : " Smoke, &amp;c,, are devoid of any verbiil specification which is present in Verbal Authority ; and on account of this vital difference between them, the two processes can never be identical." This, however only serves as a counter-argument, and does not quite refute the Bauddha reasoning.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-2">
+<p>Similarity of douit " : Even the production of cognition by means of afiirmative and negative premises is, in part, devoid of verbal expression ; e.g., the cognition of fire from smoke ; while in certain oases it is accompanied by such expression ; as in the case of Verbal Authority. Thus one part becomes Inference, while the other does not, (For Yaidharamyasama and FiiaZyasama, See Gautama's Nyaya-Sxitras). "That does not, ^c." — The mere fact of the presence of a point of difference does not necessarily make them different in class.&#160;<a class="footnote-backref" href="#fnref:p293-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-3">
+<p>Signs and gestures are understood to express something ; and surely there ia no articulate utterance in this case, the meaning being comprehended by means of pre-concerted signs. difference ; aa even in various oases of avowed Inference, the basis of each Inference is peculiar to itself. '' Basing their assertion, ^c." The argument being : " Trustworthy assertion is true, because it is in keeping with the real state of things.'"&#160;<a class="footnote-backref" href="#fnref:p293-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>Even such words as " Apurva " and the like stand it need of the cognition of certain relations, without which they cannot give any meaning. Thus then, if they have no relations, they cannot express any meaning ; and if they have relations, they become included in Inference. directly, it is only its reflection that they perceive in the mirror ; and in the case of the hand, &amp;o., they find that the reflection io the mirror tallies exactly with what tljey see with the eye ; and from this fact they infer that the face too mast be exactly like the reflection in the mirror.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>The perception of " smoke,'' proves — (1) the existence of fire, (2) its heat, (3) its capacity to barn, and (4) origin from fael — all at one and the same time. This is the case when the Reason is valid. In the case of an invalid reason, also — e.g., ' Soand is eternal, becaase it is caused' — we fiad that the argument as stated proves the eternality of Sound, while the same reason, through well-ascertained invariable concomitance also proves its non-eternal character. Therefore the mere fact of express-</p>
+<p>ing diverse and contradictory meanings cannot serve as a ground for asserting any absolute difference between Verbal Testimony and Inference.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>e.g., when the presence of Smoke has not been quite ascertained.&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-3">
+<p>" Not cited " — as also in the case of Inferences employed for one's own conviction. 8i " The word had been used, ^c," — and only then ia the meaning of the word daly comprehended. And this is a case of pure Inference : " This word has snob and Bnch a meaning, because (I remember that) knowing people had used it in that sense — exactly like the word ' cow.' " 86-81 The instance in each of the five syllogisms is the same : " the Inference of the existence of fire from the perception of smoke." In the case of (2) — in Inference we have a sensuous perception of the Smoke, which leads to the rememberance of the invariable concomitance between Smoke and Fire, as perceived in the culinary hearth. In the case of Words also, we have a sensuous perception (auditory) of the word, and then follows the rememberance of the concomitance of this word with a, certain sensation.&#160;<a class="footnote-backref" href="#fnref:p295-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>"From where, ^c," — without understanding the constant relationship between the Word and its Meaning, how oould you get at any notion of the idea present in the mind of the speaker ?&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>Therefore it is only when the idea of the speaker has not been duly recognised by Sense-peroepfcion thai his utterance can have any verbal authority ; and not that the recognition of the speaker's idea produces the recognition of the meaning of his utterance.</p>
+<p>M.iS In the case of Duty, 8fc. — The Bhashya has laid down the fact that, in the case of Duty, which is yet in the future, and not amenable to Sense-perception, there can be no Inference. Hence if Verbal Authority were made only a special form of Inference, then the Veda would cease to be an authority for Duty. With this objection in view, these " some people of our own party " seek refuge in the assertion that " it is only a Middle Term of an objective form that has been denied with regard to Duty; and as we can hold the Wori, to be a Middle Term applicable to the case of Duty, there can be no contradiction."</p>
+<p>46.46 If you give up all the necessary ingredients of Inference, then Verbal Authority comes to be called " Anumana " only in name ; and as the word "Anumana " only means a " cognition, following upon certain other cognition," we do not object to this name being applied to Verbal Authority. ference, is that both are valid. The opponent has however tried hard&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-1">
+<p>" Subsidiary character, Sfc" In the case of the deftness of Air (as declared ia the (Jruti passage '' Vdyurva Kshepishthd devata "), we find it to be true, because it tallies with other means of cognition. Therefore in the case of the Agnihotra passage also, we would have to admit its truth, on the ground of the results tallying with the results obtained by other means of knowledge. And thus these passages would come to be only secondary passages, laying down the exoellenoes of objects cognised by other means of cognition. Jnst as the passage " The Sun is the post " is accepted as laying down a peculiar excellence of the Sun. " Counter arguments " : — these are des-</p>
+<p>cribed in fall under Aphorism 2, — and these have been refuted on the sole ground of the Veda being self-evident, and as such depending, for its validity, upon nothing else save its own inherent strength. If, however, it is admitted to be only a form of Inference, then all the arguments, urged by the Bauddha against the authority of the Yeda, would rebound with doubled vigour, utterly damaging the cause of the Mimansa philosophy.&#160;<a class="footnote-backref" href="#fnref:p298-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-2">
+<p>The definition given in the Bhashya is the only oorreot one.&#160;<a class="footnote-backref" href="#fnref:p298-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-3">
+<p>Verbal Testimony is twofold : in the form of Word, and Sentence. The Word has been precluded by the qualification " asannikrishta," in the definition given by the Bhashya j inasmuch as the Word being before us, perceived by the Eai-, cannot be said&#160;<a class="footnote-backref" href="#fnref:p298-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>This anticipates the following objection : " A word is also found to denote a qualified object ; as for instance, when one aska — ' who is going' ?— the reply is : ' The King ' ; the meaning of the reply being — " The King is going.' " The sense of the Karika is that the instance cited is one of the use of a Sentence, and not of a Word, the reply being really in the form of a complete sentence ; " The King is going." The wanting words are inferred from the force of the Nominative ending in " Raja," which stands in need of a verb, to complete its nominative signification.</p>
+<p>68.69 The cZass la always one ; the difference of Number belongs to the individual, which, according to our theory, is not directly denoted by the Word, which denotes only the Class.</p>
+<p>69.60 " Cannot he the Minor Term" — It 13 only a known object, sought to be proved as having a property not yet known, that can be the Minor Term in au inferential argument. In the case in question, however, prior to the utterance of the Word, nothing is known ; and when the Word has been uttered, the qualified object is at once recognised ; and there is nothing left to be proved, which could form the Major Term of any Syllogism.&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-1">
+<p>The syllogism being : " Qabdo'rthavdn (the Word has meaning) Qabdatwdt (be-</p>
+<p>cause it is a Word), Ohatapatddivat (like the words ghata, pata), ^c."</p>
+<p>64.86 What we have got to prove here is the presence of a definite meaninst ; and certainly the class " Qabdatwa " cannot,, in any way, help to prove such presence. " It is only, ^c. " — It is only the particular word in question that can be asserted as the hetus and inasmuch as this is also the Minor Term, the objection, I'l'z , the anomaly of the Middle Term (or the Minor Premiss) being a part of the conclusion — remains untouched&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-2">
+<p>It can be so, ^c." — the difference in the manifesting agency of the Word in the two places will suffice for all the difference that is necessary for the argument.</p>
+<p>66.86 What sort of specification is asserted with regard to " Word " as the Minor Term ? " What remains," ^c— all that is sought to be proved is that such and such a word has got such and such a. meaning ; and so, when, before the conclusion of the Inference has been arrived at, the Word is recognised as having a definite mean-</p>
+<p>ing, there is nothing more left to be cognised, for the sake of which we should have recourse to Inference.&#160;<a class="footnote-backref" href="#fnref:p300-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>tioularisation. 8J.85 " That which, ^c." — If the object sought to be cognised by means of the Inference be already previously cognised, what is the nse of the Inference ? 8».84 " Cannot 6e ascertained " — i.e., we can have no Minor Term.&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-2">
+<p>Illiterate persons quite rightly comprehend the form of the word only by the Ear, but they may not understand its meaning.&#160;<a class="footnote-backref" href="#fnref:p303-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>The negation cannot be in the form — " where there is no object, there is no word denoting it "; beoanse though Rama himself does not now exist, the word con-</p>
+<p>tinues all the same. If the negative premiss be in the form— " Where there is no idea of the meaning there is no idea of Word," — then this becomes untrue, with regard to illiterate persons. If it be asserted that the premiss holds with those who know of the relation between the Word and its Meaning, — then, in that case, there being no other relation save that of expressiveiiess, the negative premiss based upon this appears only after its purpose (i.e., the recognition of the expressiveness of the Word) has been fulfilled J and as such, it becomes useless, as a factor in the bringing about of the recognition of the meaning of the Word.&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-2">
+<p>The three factors of Infareuoe having buen proved to be inajiplicable to the case of Verbal authority.&#160;<a class="footnote-backref" href="#fnref:p304-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>In our opinion, it is the Sentence, and not the Word, that ia, the means of cogni-</p>
+<p>tion. In that case, there can be no occasion for the above discussions.</p>
+<p>10» " By other means, ^c' — The object denoted by the Word is cognised by means of Sense-perception, and not by that of the Word.</p>
+<p>1"' At the time that the object ia remembered, it is not perceived by any other means of knowledge.</p>
+<p>108 " Recognition" proves the existence of the object at the partionlar time ; and ai such it is held to be a " Pramana "; whereas at the time that we remember an object we do not know whether ut that time, the object exists or not.&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>Says the BhSshya : " Uxamdnamapi ,sB(J.cfi/am asannikfshte^ rthe huddhimutvadayati yatha gavayadar(,-anam gosmaranasya," (Analogy also is similarity and brings&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="inference.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. INFERENCE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. INFERENCE
+</div>
+</div>
+</a>
+<a href="on-analogy.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. ON ANALOGY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. ON ANALOGY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

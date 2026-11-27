@@ -1,0 +1,691 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-cu31924022991818-text/on-analogy.html">
+<link rel="prev" href="on-words.html">
+<link rel="next" href="on-apparent-inconsistency.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. ON ANALOGY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-on-analogy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. ON ANALOGY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Çlokavārttika (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glokayarttika.html" class="md-nav__link">
+<span class="md-ellipsis">
+GLOKAYARTTIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="clokavartika.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CLOKAVARTIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. APHORISM II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. APHORISM III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. APHORISM IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. APHORISM V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inference.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. INFERENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. ON WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. ON ANALOGY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-analogy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. ON ANALOGY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-on-analogy" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 ON ANALOGY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-apparent-inconsistency.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ON APPARENT INCONSISTENCY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-negation.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ON NEGATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chirasupa.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHIRASUPA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sambandhikshepa.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. sambandhIkshEpa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-sphota.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. ON SPHOTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spho-a-akrti.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SPHO'A-AKRTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="akrti-apoha.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. AKRTI — APOHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apoha.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Apoha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vanavdda.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Vanavdda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vanavsda-sambandhakshepa-parlhara.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. VanavSda — Sambandhakshepa-parlhara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="citrak9hepa-parthara.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. citrak9hepa-parthara
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vada.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ATMA-VADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphoeisms-ti-to-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. APHOEISMS TI TO XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxiv-to-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. APHORISMS XXIV to XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oh-sunxencb.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. OH SUNXENCB
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxvii-to-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. APHORISMS XXVII to XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tbe-teda-has-no-authofe.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TBE TEDA has no AUTHOfe
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-on-analogy" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 ON ANALOGY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-on-analogy">Chapter 8: ON ANALOGY<a class="headerlink" href="#chapter-8-on-analogy" title="Permanent link">&para;</a></h1>
+<h2 id="81-on-analogy">8.1 ON ANALOGY<a class="headerlink" href="#81-on-analogy" title="Permanent link">&para;</a></h2>
+<p>ON ANATiOQT. 223 if the forester says that a ' gavaya is jast like the cow ' — then we have what is commonly known as " Analogy." According to the view of pabara however, this is nothing apart from " Verbal testimony " ; and hence ' Analogy ' is explained in a different manner.</p>
+<p>3. Because in the above instance the object (of Analogy) is got at by means of the personal recognition of a man, and is also recognised as explained by him, hence it is ' Verbal testimony ' pure and simple.</p>
+<p>4-5. How can any validity belong to the recognition of an object by means of (the perception of) another object similar to it,— such recognition being exactly similar to remembrance brought about by constant pondering, &amp;c. ? In other cases {e.g., that of Fratyabhijna, Recognition) the object is specified by diffierent time, place, &amp;c. ; it is not so in the case of the instance cited, because here the cow is remembered only as being in the town.</p>
+<p>6-7. According to some people, — the name ' Analogy ' belongs to the cognition of the gavaya in the forest, when belonging to such people as have heard the assertion of the similarity of the cow to the gavaya, — such cognition being tinged by an idea of similarity with the cow. In this case too, in the case of the gavaya we have Sense-perception, and in that of ' Similarity ' we have mere remembrance.</p>
+<p>7-8. " Bnt in the recognition of the object as tinged with similarity, there can be neither remembrance, nor any application of the organs of Sense." Well, if the perception of the gavaya Aoes noi produce any ideas over and above that which is due to the previous assertion of the forester, then such recognition would be nothing more than remembrance ; and as such being mere repetition (of a former cognition), it could have no validity.</p>
+<p>9. If there is anything in excess (of the former assertion), it is only such as is amenable to Sense-perception ; because it has already been proved that so long as there is contact of the Sense-organ with the object, the cognition that we have is Sense-perception.</p>
+<p>10-11. Invalidity attaches to the factor of remembrance, as diiferenabout the ooguition of an object not in contact with the senses ; e.g., the sight of the gavaya reminds one of the cow).</p>
+<p>*-6 The definition given in the Bhashya means that when one object, on being produced, produces the recognition of another object similar to it, then we have what is called Analogy. Against this it is urged that this would only be a case of remembrance. Fratyabhijna (Recognition) is considered valid only because, over and above the mere recognition of the object, it cognises the object as being the same object that was perceived before, but occupying another place and time in the present. There is, however, no such fresh specification in the case of the gavaya and the cow,</p>
+<p>'-T In order to avoid the objection urged above, these people &amp;&amp;&amp;" tinged, Sfc," as a fresh specification, on which they rest the validity of Analogy.<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">1</a></sup> tiated from the factor of Sensuous perception. Even the fact of a knowledge of the assertion of similarity is not of much help, inasmuch as this (recognition of similarity) Iiappens also in the case of such people as have never heard of the assertion of similarity, but having known the cow, happen to see the gavaya in the forest.</p>
+<p>12. If it be urged that " in the case of such people there is no idea of the name ' gavaya' " — (we add) the name is not the object ; and this (the object gavaya) is completely recognised by them (as resembling the cow).</p>
+<p>13. Nor then can the relation, between the word (' gavaya ') and its meaning (the object, animal), be said to be the object of recognition; because when the object, (animal, gavaya), has been ascertained to resemble the cow, the relation of the animal with the word (' gavaya' ) is recognised by the help of the previous assertion of the forester.</p>
+<p>14. Nor can it be urged that in the forest, there is a recognition (PratyalMjna) of this fact (of " gavaya" being the name of the particular animal) ; becaase the denotations of words being beyond the Senses, the present instance cannot be anything more than mere Rememberance.</p>
+<p>15. The factor of Sense-perception has been proved to enter also into the case of such cognitions as are intermixed with Verbal expressions. it ; the factor of Sense-perception that enters into it, in the shape of a perception of the object before the eye, cannot bat be valid. Bat the invalidity attaches to the factor of remembering something that has gone before. The specification — " the remembrance of such people as have heard the assertion of similarity," — too, does not add any validity to the remembrance, because we have notions of similarity, even in the case of such people as have no idea of the said assertion, and yet recognise a similarity of the well-known cow with the gavaya, whenever this latter happens to be seen in the forest.<sup id="fnref:p308-1"><a class="footnote-ref" href="#fn:p308-1">2</a></sup><sup id="fnref:p308-2"><a class="footnote-ref" href="#fn:p308-2">3</a></sup><sup id="fnref:p308-3"><a class="footnote-ref" href="#fn:p308-3">4</a></sup><sup id="fnref:p308-4"><a class="footnote-ref" href="#fn:p308-4">5</a></sup></p>
+<p>ON ANALOGY. 225 Therefore you must mention some peculiar transcendental object, eadovved with resemblance, to be the subject (of Analogy).</p>
+<p>16. And further, -when you accept the fact of Sense-perception having the character of a positive function, how is it that Resemblance cannot be cognised by means of that, just as '' class, &amp;c.," are.</p>
+<p>17. For those also who hold the theory of unspecified abstract perception, this cognition of resemblance is a semblance of Sense-perception. But they attach no validity to it, inasmuch as according to them, there exists no such thing (as Resemblance).</p>
+<p>18. The fact of " Similarity " (or Resemblance) being a positive entity, however, cannot be denied ; inasmuch as it consists of the presence, in one class of objects, of such an arrangement (or coglomeration) of constituent parts as is common to another class of objects.</p>
+<p>19. The similarity of constituent parts, between the lotus-leaf and the eye, would rest upon the fact of the presence, in one object, of parts of the same class as those in the other.</p>
+<p>20. Thus then Similarity comes to be of different kinds, inasmuch as it can rest upon one, two or three of the following points — birth, property, substance, action, power and specific character.</p>
+<p>21. These properties themselves do not constitute Similarity; nor again is it the multiplicity (or repetition) based upon these (properties). It is only the " class," or "genus," &amp;c., as qualified by multiplicity (or repetition), that is cognised as similar. and such an idea may be amenable to Sense-perception. In the case of one who knows of the prevfoQS assertion, the factor of verbal expression cannot be so amenable; and ifc is for the sake of this that we have recoarse to Analogy." The sense of the reply as given in the Karika is, that we have just shown how the factor of Sense-perception enters into the latter case also. Therefore in order to establish Analogy, as an independent means of knowledge, the Naiyayika, will have to assert the existence of a peculiar object, which ressembles an object that has been seen, and which cannot be perceived by the senses. But such an object does not exist ; therefore the Nyaya theory falls to the ground.</p>
+<p>16 The Bauddha holds Sense-perception to belong to a specific abstract entity (" Swadliarma ") alone, devoid of all concrete specifications. So he can very well deny resemblance to be an object of Sense-perception. The Naiyayika however holds<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">6</a></sup><sup id="fnref:p309-2"><a class="footnote-ref" href="#fn:p309-2">7</a></sup><sup id="fnref:p309-3"><a class="footnote-ref" href="#fn:p309-3">8</a></sup><sup id="fnref:p309-4"><a class="footnote-ref" href="#fn:p309-4">9</a></sup><sup id="fnref:p309-5"><a class="footnote-ref" href="#fn:p309-5">10</a></sup> 226 fLOKAVAHTIKA.</p>
+<p>22-23. If it be asked — " how then do you explain the similarity of twins ? " — (we reply) we accept it because we actually see it so ; — how strange, that you should ask such a silly question ! For Similarity belongs sometimes to many, and sometimes only to a few ; and this peculiarity does not in any way affect the fact of similarity being a positive entity.</p>
+<p>23-25. These classes have their end, in the end (or destruction) of their substrates. Then the fact is that, inasmuch it inheres in innumerable (many) substrates, the destruction of any one of its substrates does not lead to its utter annihilation. But this fact does not necessitate the hypothesis that all classes are eternal ; nor do we accept the utter annihilation of any class, inasmuch as every class has got its substrate somewhere (even when many of its substrates have disappeared).</p>
+<p>26. And Similarity differs from the {classes) in that it rests upon a coglomeration of classes ; whereas the classes appear also severally among objects of Sense-perception.</p>
+<p>27. In such cases too as where we recognise the similarity of parts, we have the Similarity resting upon the fact of the homogenity between the parts of each of these parts.</p>
+<p>28. Thus then, we shall have a Class devoid of Similarity, at a point (in an atom) where there can be recognition of identity with anything else.</p>
+<p>29. In a case where we have the recognition of a single class as belonging to the principal objects themselves (and not to the parts), there we have a notion (of identity) such as " this is that very thing "; and where there is difference, there we have the notion of Similarity only.</p>
+<p>30. " What would be the class, in a case where we recognise similarity in pictures " ? There too we have the resemblance of the various earthly colours, &amp;o.</p>
+<p>31. From among colour, taste and odour, we have the resemblance of one or other, in different places. It is not necessary thatthe notion of Similarity should rest upon absolute resemblance in all the parts.</p>
+<p>Sa.SS " If similarity lies in the Class, how can you explain the similarity of twins " ? The reply is given jocularly. " This peculiarity "—of belonging, at times to many, and at times to a few only.</p>
+<p>%i.%b " Substrates " — i.e., the individuals constituting the Class.</p>
+<p>S9 That which gives rise to a notion of similarity constitutes sadr^ya. In a case where we recognise a class—" cow" f.i.— pervading over principal wholes, we have the notion of identity. It is only when the principal classes " cow " and " gavaya" differ from one another, that we have a notion of Similarity.<sup id="fnref:p310-1"><a class="footnote-ref" href="#fn:p310-1">11</a></sup><sup id="fnref:p310-2"><a class="footnote-ref" href="#fn:p310-2">12</a></sup><sup id="fnref:p310-3"><a class="footnote-ref" href="#fn:p310-3">13</a></sup></p>
+<p>ON ANALOGY. 227</p>
+<p>32. In the earth, &amp;c., all these (colour, odour, &amp;c.), naturally exist (always) ; but one or other of these is perceived according as they become manifested in the various manifestations of it.</p>
+<p>33. Nothing, that is a non-entity even in potency, can ever be brought into existence. Properties are not difEerent from their substrates ; nor are they identical with them ; they occupy a middle position.</p>
+<p>34.. Thus then, Similarity having been'proved to be a positive entity, •whenever it happens to be in contact with the Sense of sight, — be it perceived in one or both of the members (between whom Similarity is cognised)— , the fact of its being an object of Sense-perception is not disputed.</p>
+<p>35. Like a Class, Similarity too exists wholly in each of the two members ; therefore even when the corresponding member is not seen at the time, a notion of Similarity is possible.</p>
+<p>36. Hence though (^in accordance with the Naiyayika explanation) in the case in question, the recognition of Similarity follows upon the rememberance of the cow, — yet since Sense-contact at the time lies in the ' gavaya' (seen at the time), therefore the Similarity must be an object of Sense-perception.</p>
+<p>37. For this reason, it is the member remembered, recognised as qualified by similarity, that forms the object of Analogy ; or it may be the Similarity as qualified by that member.</p>
+<p>38. Though Similarity is recognised by Sense-perception, and the ' cow ' is remembered, yet the ' cow as qualified by similarity,' not being recognised by any other means. Analogy comes to be recognised as a distinct means of right knowledge.</p>
+<p>39. H.g., the place (mountain) is seen by the eye, and the ' fire ' is remembered (as being concomitant with smoke) ; and yet since the object to be cognised is a qualified one (the mountain as containing the fire), therefore the character of a distinct means of right knowledge is not denied to Inference.</p>
+<p>40. In a case where a notion of similarity is brought about by means of objects that are not really similar, we have only a (false) semblance of similarity.<sup id="fnref:p311-1"><a class="footnote-ref" href="#fn:p311-1">14</a></sup><sup id="fnref:p311-2"><a class="footnote-ref" href="#fn:p311-2">15</a></sup><sup id="fnref:p311-3"><a class="footnote-ref" href="#fn:p311-3">16</a></sup><sup id="fnref:p311-4"><a class="footnote-ref" href="#fn:p311-4">17</a></sup></p>
+<p>41-4.2. This is said to be a false semblance of similarity, because it is sibseqnently set aside by an idea to the contrary, e.g., the similarity of an elephant in a stack of hay ; in which case when one is sufficiently near the stack, he realises that there is no real similarity between the stack and the elephant. That notion of similarity, which is not set aside eren on close proximity to the object, is a case of real Similarity.</p>
+<p>43-44. This (Analogy) is not Inference ; because in it we have no assertion of any relation of the Middle Term {i.e., we have no premises) • Prior to there cognition of Similarity (by means of Analogy) , the similarity is not known as a property (and as such cannot be asserted to qualify any terms) ; since that which is perceived in the ' gavaya' cannot bring about an Inference (of its existence) in the cow.</p>
+<p>44-45. That (similarity) which resides in the cow, cannot be the Middle Term ; because it (the similarity of the cow) forms part of what is to be proved. The ' gavaya ' too (as qualified by similarity) cannot be the Middle Term, because it is not in any way related (to the Minor Term, the 'cow,' — and so there can be no minor premiss). Even the similarity (of the gavaya in the cow) has not been perceived by all men, as being invariably concomitant with it (the cow).</p>
+<p>46. In a case wherever only one object (cow) has been seen (by the person), whenever the other ( the ' g'aj;a2/a ' ) happens to be seen in the forest, the cognition of this latter is produced simultaneously with that of similarity (between that object and the one seen before).</p>
+<p>47. If the ' cow ' be asserted to have the character of the Middle Term, because of the concomitance of the class ' horn, &amp;c.,' (in the ' gavaya ' which is seen) ; — even that we deny ; because the action of recognition of the class ' horn, &amp;c.,' ends with the mere recognition of the ' gavaya ' (^as similar to the cow).</p>
+<p>48. Even if there were any idea (of the cow) produced by these</p>
+<p>41.46 It is the similarity, in the cow, of the gavaya, that is the true object of Analogy ; whereas that which is perceived by the eye is the similarity as located in the gavaya ; and the latter could not give rise to any Inference that woald bring about any idea of the similarity in the cow.</p>
+<p>46-46 " Even similarity, ^c." — This anticipates the objection that there is a relation between the cow and the gavaya, namely, that of similarity, and the assertion of this relation would constitute the Minor Premiss of the inferential argument. The sense of the reply is that the cow has not been recognised by all men to be invariably concomitant with the jrauaj/a. Hence though there is a relation, there can be no such concomitance as is necessary for an Inference.</p>
+<p>♦I Analogy cannot be said to be a form of Inference, because it is found to function even in a case where none of the two members have been perceived by the eye. Even one, who has never seen the gavaya before, when he sees it for the first time, he at once recognises its similarity with the cow, even though this latter is not before him at that time.<sup id="fnref:p312-1"><a class="footnote-ref" href="#fn:p312-1">18</a></sup></p>
+<p>ON ANALOGY. 229 (horns, &amp;c.), it would be devoid of any notion of similarity; because the ' cow ' is similar, not to horns, &amp;c., but to the gavaya.</p>
+<p>49. Having got at the notion of similarity (of the cow in the g'ai'aj/a), following upon the recognition of horns, &amp;c , — the idea of the 'cow' (as being similar to the g'c(«;a2/a) is brought about by that of the gavaya.</p>
+<p>60. If the fact of the similarity of the parts (horns of the cow with those of the (/auaya) be brought forward, — then (we say that) we would have an Analogy of these parts) ; and certainly the existence of the cow is not inferred in all cases where horn, &amp;c., are seen to exist.</p>
+<p>51. For, one who would infer thus, would only be landing upon mistaken notions ; and the idea of the cow as existing in the village is nothing more than rememberance.</p>
+<p>52. Analogy being thus proved to be distinct from Inference, — there being no concomitance (of the factors of procedure, fire, ^c), with the passages enjoining the " Saurya," &amp;c., — how could mere similarity bring about the association oi fire, Sec, (with the " Saurya ") ? — In this lies the use of Analogy.</p>
+<p>53. In the case of the corn " Vrihi," kept for the sacrifice, being spoilt (or stolen), we have the use of the " Nivara," &amp;c., which latter are the recognised substitutes of Vrihi, simply because they are similar to it. This too forms an instance where Analogy has its use.</p>
+<p>53-54, In a case where a substitute is denoted by the subsidiaries, if by means of others (not subsidiaries) we get at something which is<sup id="fnref:p313-1"><a class="footnote-ref" href="#fn:p313-1">19</a></sup><sup id="fnref:p313-2"><a class="footnote-ref" href="#fn:p313-2">20</a></sup><sup id="fnref:p313-3"><a class="footnote-ref" href="#fn:p313-3">21</a></sup><sup id="fnref:p313-4"><a class="footnote-ref" href="#fn:p313-4">22</a></sup> more like the original (than the one denoted by the subsidiaries), — then the former, which has only a slight similarity becomes false, on the ground of its greater dissimilarity. And further, we have a quicker recognition of the second (i.e., that which has greater similarity), even in the absence of any idea of the former (i.e., that which has only a slight similarity) ; and it is for this reason also that it is set aside (in favour of the one which has greater similarity).</p>
+<p>Thus ends the Chapter on Analogy.</p>
+<p>(Section 8.)</p>
+<p>On Apparent Inconsistency.</p>
+<p>1. A case, — where, in order to avoid the contradiction (or irrelevancy) of any object ascertained by means of any of the six means of right notion, an unseen object (or fact) is assumed, — is known to be one of " Arthapatti " (Apparent Inconsistency).</p>
+<p>2. " Unseen" means ' not cognised by any of the^iye means of i-ight notion ' ; because that produced by " Verbal Authority " has been declared to be apart from the " seen " (perceived) ; inasmuch as this latter (Verbal Authority) comprehends also the means of cognition (fabda) [whereas the other five comprehend only the object of cognition], and in this lies its difference from the other five.</p>
+<p>3. (1) The assumption, of the burning power of fire, based upon the facts of its burning a certain object ascertained by means of Sense-perception (constitutes an example of the first kind of " Apparent Inconsistency"); and (2) the assumption of the mobility of the sun, based upon the fact of his movement from place to place, which is ascertained by means of Inference (is an instance of the second kind of Apparent Inconsistency based upon Inference).</p>
+<p>4 (3) Apparent Inconsistency based upon " Verbal Authority " will be explained hereafter. (4) The assumption of the fact of the comprehensibility of the ' covv' (as similar to the gavaya), based upon the fact of the ' cow ' having been perceived by ' Analogy ' to be similar to the gavaya (is an instance of Apparent Inconsistency based upon Analogy).</p>
+<p>5 The assumption (5) of the eternality of words is based upon the fact of the expressive power of words, which is ascertained by means of " Apparent Inconsistency " (resorted to) for the purpo se of the definition of tiic denotation of words.<sup id="fnref:p314-1"><a class="footnote-ref" href="#fn:p314-1">23</a></sup><sup id="fnref:p314-2"><a class="footnote-ref" href="#fn:p314-2">24</a></sup><sup id="fnref:p314-3"><a class="footnote-ref" href="#fn:p314-3">25</a></sup><sup id="fnref:p314-4"><a class="footnote-ref" href="#fn:p314-4">26</a></sup></p>
+<p><em>Scan pages 307–314 of the <a href="https://archive.org/details/cu31924022991818">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p307-1">
+<p>" It has been proved " — under " Sense-perception." 10.11 Even in the case flf Eemembrauce, invalidity does not attach to every part of&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-1">
+<p>The Nyaya theory — that the object of Analogy is the recognition of the denota-</p>
+<p>tion of the name " gavaya " — is here controverted. No sooner has the man seen the gavaya, and found it to resemble the cow, tlieu he remembers the previous assertion of the forester, and from that he directly concludes that the object that he has seen resembling the cow, must be the "gavaya'' that the forester had described. Thus then, we find that the recognition of the name " gavaya " is due to pare Verbal Authority, the assertion of the forester, and the element of Analogy does not enter into it.&#160;<a class="footnote-backref" href="#fnref:p308-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-2">
+<p>Then" — i.e., in cases where the person knows of the previous description by the forrester.&#160;<a class="footnote-backref" href="#fnref:p308-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-3">
+<p>In Pratyahhijnd, there is a present factor of Sense-perception, upon which its validity rests. The opponent seeks refuge in this fact, and says that the man has known the name " gavaya" to belong to something that resembles the cow, and hence as soon as he sees such an object i:i the forest, the name flashes upon him, the factor of the perception of the animal lending validity to the remembrance ot the name. To this it is replied, that the denotation of the name can never be amenable to Sense-perception, and hence the idea of the name must be a pure case of Remem-</p>
+<p>brance, and as such, it could not have any validity.&#160;<a class="footnote-backref" href="#fnref:p308-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-4">
+<p>Objection. " One who is not cognisant with the previous assertion of the forester has an idea of the gavaya resembling the cow, unmixed with any notion of words • the Class to be amenable to Sense -perception ; so he cannot very well deny the fact of Resemblance being amenable to it.&#160;<a class="footnote-backref" href="#fnref:p308-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>" Semblance, Sfc." — because it is qualified and concrete.&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-2">
+<p>That is to say, where the Similarity lies, not in the fact of the objects themselves resembling each other in the arrangement of their constituent parts, but in that of the parts, severally, of each of the two objects.</p>
+<p>SO " Of birth," e.g., Agni and Fire both have their origin in Prnjapati's mouth.&#160;<a class="footnote-backref" href="#fnref:p309-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-3">
+<p>Property " — as, in the case of two pictures. " Substance " — as in the case of two men wearing similar jewels. " Action" — as between the kite, bird — and the Cyena sacrifice.&#160;<a class="footnote-backref" href="#fnref:p309-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-4">
+<p>Power " — as between the Lion and Devadatta. " Specific character "—as between the Panchdvattanarafansa sacrifice and the second Praydja.&#160;<a class="footnote-backref" href="#fnref:p309-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-5">
+<p>Similarity is an inherent relation, and as such, it rests in the Class, and not in mere Property.&#160;<a class="footnote-backref" href="#fnref:p309-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-1">
+<p>Because in the picture, we have not got the members of the human body;&#160;<a class="footnote-backref" href="#fnref:p310-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-2">
+<p>colours, ^c." — we have, in the picture, a resemblance of posture, colour, &amp;o.&#160;<a class="footnote-backref" href="#fnref:p310-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-3">
+<p>This anticipates the objection that, in the picture, there is no odour or any other such property. The sense of the reply is that Similarity can rest even upon the resem-</p>
+<p>blance of a single property ; and in the picture we have many resemblances, such as those of colour and the like.&#160;<a class="footnote-backref" href="#fnref:p310-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-1">
+<p>As a matter of fact, odour, &amp;o., also exist in the picture, but are not manifested.&#160;<a class="footnote-backref" href="#fnref:p311-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-2">
+<p>That is, that which does not exist in the cause, can never be brought about, o.f. Sankhya Karika 9. " Properties." — This is in reply to the question, — " Is similarity difEerent from, or identical with, its substrates " ?&#160;<a class="footnote-backref" href="#fnref:p311-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-3">
+<p>Whether the cow and the gavaya be both seen at the same time, or only one of them be seen at the time of the cognition of similarity.&#160;<a class="footnote-backref" href="#fnref:p311-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p311-4">
+<p>The Nyaya theory having been set aside, it must be admitted that the defini-</p>
+<p>tion given in the Bhashya is the only true one. It is not the similarity of the gavaya that is the object of Analogy, which pertains to the cow, as remembered at the time, and recognised as similar to the gavaya that is directly perceived by the eye.&#160;<a class="footnote-backref" href="#fnref:p311-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p312-1">
+<p>"Mere recognition, [Skt.] — The presence of horns leads to the recognition of the fact of the gavaya being similar to the cow ; and there it ends. So it can have no influence in the recognition of the similarity of the gavaya, in the coio, which is the real object of Analogy.&#160;<a class="footnote-backref" href="#fnref:p312-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-1">
+<p>The horns might recall the cow, but they cannot in any way bring about the idea that the cow is similar to the gavaya, which is only possible when the similarity of the cow has been perceived in the gavaya.&#160;<a class="footnote-backref" href="#fnref:p313-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-2">
+<p>{) First of all, we have the perception of the horn ; then (2) follows the recog-</p>
+<p>nition of the similarity of the cow, in the gavaya ; and then (3) lastly, appears the notion of the similarity of gavaya (seen now) in the cow, that had been seen before. Thus then, there being an interval between (1) and (3), the former cannot be said to be the direct cause of the latter. " Cases " — of the perception of the gavayir., for instance.&#160;<a class="footnote-backref" href="#fnref:p313-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-3">
+<p>That would give rise to a notion of the similarity of the horns, &amp;c., and not to that of the cow.</p>
+<p>S2 If the horn alone is perceived, and the similarity of the gavaya to the cow is not recognised, then alone could the former be the Middle Term for the Minor Premiss of your Inference. But in that case, there being no recognition of the similarity of the gavaya to the cow, we could have no notion of the similarity of the gavaya, in the cow. All that we could have would be a notion of the cow as we knew it in the village; and this would be a case of rememberance only. Thus then, the notion of the similarity of the gavaya, in the cow remains untouched by your Inference. And as it is this simi-</p>
+<p>larity that we hold to be the object of Analogy, this cannot but be accepted as a dis-</p>
+<p>tinct means of right cognition.&#160;<a class="footnote-backref" href="#fnref:p313-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p313-4">
+<p>No such concomitance being recognised, we could have no Inference. No other means of cognition is applicable in the case. Between the " Agngya " and the&#160;<a class="footnote-backref" href="#fnref:p313-4" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-1">
+<p>Saarya " there is the similarity of having a common Deity. Therefore the proper-</p>
+<p>ties and appurtenances of the"Agneya" o:ui be said to apply themselves to the&#160;<a class="footnote-backref" href="#fnref:p314-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-2">
+<p>Saurya " only through Analogy.&#160;<a class="footnote-backref" href="#fnref:p314-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-3">
+<p>" Five " — leaving out Verbal Authority.&#160;<a class="footnote-backref" href="#fnref:p314-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p314-4">
+<p>This is Arthapatti based upon another Arthiipnttij it is explained in the follow-</p>
+<p>ing Karikfi.&#160;<a class="footnote-backref" href="#fnref:p314-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-words.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. ON WORDS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. ON WORDS
+</div>
+</div>
+</a>
+<a href="on-apparent-inconsistency.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. ON APPARENT INCONSISTENCY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. ON APPARENT INCONSISTENCY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
