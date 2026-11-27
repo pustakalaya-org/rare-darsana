@@ -1,0 +1,782 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-vedantaphilosoph00abherich-text/prana-and-the-self.html">
+<link rel="prev" href="knowledge-of-the-self.html">
+<link rel="next" href="search-after-the-self.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. PRANA AND THE SELF - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-prana-and-the-self" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. PRANA AND THE SELF
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedanta philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spirit-and-matter.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SPIRIT AND MATTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-of-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KNOWLEDGE OF THE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. PRANA AND THE SELF
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="prana-and-the-self.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. PRANA AND THE SELF
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-prana-and-the-self" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 PRANA AND THE SELF
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="search-after-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SEARCH AFTER THE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="realization-of-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. REALIZATION OF THE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="immortality-and-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. IMMORTALITY AND THE SELF
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-prana-and-the-self" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 PRANA AND THE SELF
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-prana-and-the-self">Chapter 3: PRANA AND THE SELF<a class="headerlink" href="#chapter-3-prana-and-the-self" title="Permanent link">&para;</a></h1>
+<h2 id="31-prana-and-the-self">3.1 PRANA AND THE SELF<a class="headerlink" href="#31-prana-and-the-self" title="Permanent link">&para;</a></h2>
+<p>least two thou- Since period, sand years before</p>
+<p>Self-knowledge has</p>
+<p>Christ, been the theme</p>
+<p>India not only sages and philosophers, but the highest also ideal</p>
+<p>Most of the early Hindu monarchs of kings. were, indeed, the great spiritual teachers the country, although they did not belong to</p>
+<p>Brahmin</p>
+<p>There the caste.</p>
+<p>prevailing idea that the Brahmins were the only teachers</p>
+<p>Truth spiritual the beginning, while ruling and the fighting were duties confined to the Kshatriya or warrior caste.</p>
+<p>Yet in the great epic Mahabharata is told that some the Brahmins fought combattles, manded army and showed the remarkable powers, courage and ability, though they did become not the rulers country.</p>
+<p>T-TSl-</p>
+<p>Bhagavad of Drona and read llio</p>
+<p>Gilfl. Krip&amp;ch^rya, who were</p>
+<p>Brahmins birlh, yet who became noted generals, ser'ed battlefield, and were the the teachers the it was known Kshatriyas in mih'lar}- science as other hand, we that lime.</p>
+<p>the find</p>
+<p>Upanishads and the the epics that the Kshatriyas were the teachers the first Brahmins in higher spiritual truths; Krishna, Rama,</p>
+<p>Buddha</p>
+<p>The were</p>
+<p>Kshatriyas.</p>
+<p>all being caste, were Kshatriyas, the warrior bound by duly to protect the country, govern and enemies the nation, the establish fight justice and the reign of peace, righteousness among the people.</p>
+<p>They were entitled, however, not only to become soldiers, commanders the army and sit on but the throne, impart Self-knowledge likewise all sincere and earnest souls. The Hindu rulers of those early days were</p>
+<p>They the monarchs not to-day.</p>
+<p>like life as something that had a meaning, garded and for thcra this early existence w-as not worth</p>
+<p>PRANA AND</p>
+<p>TFIE SELF.</p>
+<p>that meaning had been living until realized. Even age that early these royal seekers those who perform after truth that the felt knowing without duties their daily lives who are and what they they are reality, dwelling are absolute</p>
+<p>Theredarkness. fore, after fulfiUing their duties as Kshatriyas and rulers of the country, they still found time enough devote themselves the pursuit of Self-knowledge. There</p>
+<p>Hindu monarch great</p>
+<p>Vv-as</p>
+<p>India, by name Divodisa, who ancient lived</p>
+<p>Benares was the Indian Athens in Benares.</p>
+<p>It was the seat of education, of those days. and the center of religion, science and philos-</p>
+<p>From ophy.</p>
+<p>had prehistoric ages been the cradle of oriental civilization and culture. Even of Buddha, the time five hundred was years before</p>
+<p>Christ, the stronghold</p>
+<p>Hindu philosophy and and religion; Buddha could not have done anything if he had not been able convince the learned</p>
+<p>Divod^a, scholars</p>
+<p>Benares.</p>
+<p>this famous had and powerful</p>
+<p>Benares, son, ruler who became renowned defeating his is said that he even confiercest enemies.</p>
+<p>mythological gods</p>
+<p>Dcvas, quered the the chapter the the third bright spirits. Kaushitaki Upanishad is a story which there describes how this young prince, Pratardana, courage and prowess conwonderful his all the great ones on the human plane quered then came and the abode of the ruler of the Devas. According to Hindu mythology, Indra, the became</p>
+<p>Thunder, the god the ruler righteous works and Devas through wishis mighty dom.</p>
+<p>son</p>
+<p>Pratardana, the the king Divodasa, went to the abode of Indra, dwelling in his heaven, with a desire to contold how he had quer destroyed him. his enemies and vanquished the Devas.</p>
+<p>Indra was somewhat dismayed the sight great a hero, and did not know how he ought receive him and what should him.</p>
+<p>hearing the descripafter please victories, Indra his powers and said tion</p>
+<p>*'I am with pleased</p>
+<p>Pratardana:</p>
+<p>well</p>
+<p>Choose thee and wish to give thee a boon. a boon and I will be happy to grant it to thee." The thou answered:</p>
+<p>thyself prince choose that boon for me which thou deemest man."</p>
+<p>did not most beneficial for he knew know for what but that ask, v/hich would be most there was something mind</p>
+<p>Having the his helpful ail.</p>
+<p>dwelling people v/ho are thought that self-delusion and who do not iomorance and ought understand nature</p>
+<p>Being, the true make would something have that their</p>
+<p>'* Grant me life worth that said:</p>
+<p>living, for a man." boon which thou thinkest best</p>
+<p>"That thou must is not right; Indra replied:</p>
+<p>no one who chooses, choose thine own boon;</p>
+<p>The another."</p>
+<p>prince chooses for insisted, saying: "The boon chosen by me is no boon</p>
+<p>He would for me."</p>
+<p>choose because he not not know what would be most helpful did mankind,</p>
+<p>Indra.</p>
+<p>therefore left rillLOSOPIIY.</p>
+<p>"I am bound by Then him,</p>
+<p>Indra said</p>
+<p>I must be true to my words, my promise and highest boon</p>
+<p>I must grant thee the that all mankind." would be helpful and useful to "Know me highest and only;</p>
+<p>that the</p>
+<p>Know me, my for man. most true helpful meant powers, not Self."</p>
+<p>his this, not his glory, but his real Self—that which signified by all such expressions</p>
+<p>He who mine,"</p>
+<p>and</p>
+<p>"thou, thine."</p>
+<p>thee, unbounded has known tnie</p>
+<p>Self gains this</p>
+<p>If he commits any wrong, that wrong power.</p>
+<p>The knower him. does not</p>
+<p>Self alTect is the greatest of all, he is greater than kings, greater than the mightiest emperor;</p>
+<p>possesses all the virtues that are described in the world and nothing can Scriptures the make him fall from the of Self-knowlglor&gt;'</p>
+<p>Then</p>
+<p>Indra</p>
+<p>Self-knowledge praised edge.</p>
+<p>"I have conquered the saying:</p>
+<p>all those demons who mons, have destroyed one hundred had heads, heads.</p>
+<p>three have done many but deeds, these cruel all affect me, horrible could not because acts the knowledge the Supreme possess</p>
+<p>Self.</p>
+<p>performed many inhuman Although have deeds, yet see my glory, strength, and power; not a single hair of my head has been injured</p>
+<p>He who knows me by them.</p>
+<p>thus is never harmed life by any neither his sinful act, murder nor the theft his father, mother or a wise Brahmin.</p>
+<p>If he about to commit the expression terrible sin,</p>
+<p>Thus change."</p>
+<p>face does not</p>
+<p>Indra his mean praised</p>
+<p>Self-knowledge.</p>
+<p>did not that the knower of</p>
+<p>Self should ever perform inhuman such and all sinful, cruel deeds. He wanted to show the power that</p>
+<p>Self-knov/ledge than any other power greater anywhere that exists the world;</p>
+<p>that purifies the heart and soul of the worst sinner and washes most the horrible off sins that a human being can commit.</p>
+<p>The murder of either father, mother, or both, or the revered these unpardonable spiritual master, all sins cannot corrupt</p>
+<p>Divine power the</p>
+<p>Self-knowledge, souls purifies all tlic who possess</p>
+<p>Indra</p>
+<p>Self-knowledge, said: After praising "I am Prina, know me as Prana,</p>
+<p>Worlife. ship me the conscious the source</p>
+<p>Self, is the Sanskrit word for</p>
+<p>Priina intelligence."</p>
+<p>and arc insepaintelligence life-force;</p>
+<p>life wherever there there rable;</p>
+<p>intellilife, in some form</p>
+<p>"Meditate on gence or other.</p>
+<p>life and</p>
+<p>Pr&amp;na,</p>
+<p>Life inteUigcnce.</p>
+<p>and immortality Prana life;</p>
+<p>life</p>
+<p>Here we must understand mortality life."</p>
+<p>is immorlife never</p>
+<p>Life that dies.</p>
+<p>itself tal and indestructible;</p>
+<p>it cannot change.</p>
+<p>life growing from</p>
+<p>Life not less see life.</p>
+<p>is always the same whether or in the abstract</p>
+<p>The outwardly. not expresses itself pressions may is one but the life-force var}',</p>
+<p>When we do not see the and unchangeable.</p>
+<p>life we is dead;</p>
+<p>but say manifestation</p>
+<p>Ver)' few people can life-force does not die.</p>
+<p>Where death canunderstand this.</p>
+<p>life</p>
+<p>We may is bom, say child not exist.</p>
+<p>PRANA AXD THE is not but the child grows, the child h'fe it were subject to birth to growth; subject it would it would be changeable, and growth,</p>
+<p>That which we life-force call mortal.</p>
+<p>decay and death;</p>
+<p>these free from all birth, forms through place the changes take which the immortal life-force manifests itself. We speak as growing, or a plant of a child the very beginning the but from life-force of some other the same;</p>
+<p>manifestations the appear attended, powers with life the ways various stages different evolution or growth of the animal or vegetable organism. "Prana as long is immortality;</p>
+<p>life, life as the Prana dwells in the body, so long there</p>
+<p>By Prana one obtains immortality life.</p>
+<p>If we know what world."</p>
+<p>true the other is, and feel that we are one with life and life then we can inseparable from that realize does not are immortal, because die, life</p>
+<p>If we it does not proceed from non-life.</p>
+<p>trj;</p>
+<p>life, going back to trace the origin</p>
+<p>IMIILOSOPIIY.</p>
+<p>as wc can, wc agination far never shall able cause discover non-life its something dead.</p>
+<p>Life always proceeds from from has existed the beginningless life. past, and we cannot think ever being its to death destruction;</p>
+<p>therefore siil)jcct</p>
+<p>But long manieternal.</p>
+<p>life-force itself through a body, the body appears fests is the sccondar}' expression living;</p>
+<p>this</p>
+<p>Here we do not think true life-force.</p>
+<p>of the</p>
+<p>Prana, form but life-force the moves and does certain work.</p>
+<p>c sav, "lie</p>
+<p>"His long," lived lifetime consisted so many years, three or four score;"</p>
+<p>all these however, expressions, secondary signify the of Prana. manifestation</p>
+<p>Life primar}''</p>
+<p>its</p>
+<p>When is immortal.</p>
+<p>that Prana or sense life-force expresses organs are itself, tlicn tlic the senses perform their functions, alive, the mind and thinks, the intellect acts. Again this Prana or life-force is inseparable from cannot separate intelligence;</p>
+<p>intelmakes from ligence the force every-</p>
+<p>The move. thing has the universe</p>
+<p>Self two powers, which express themselves as intelligence and of Prana the activity life-</p>
+<p>Intelligence that force.</p>
+<p>the source of consciousness;</p>
+<p>is no there</p>
+<p>English term by which we can express is called</p>
+<p>"Prajna."</p>
+<p>Sanskrit cannot trans-</p>
+<p>"knowledge,"</p>
+<p>knowledge lated because means understanding, which function the intellect;</p>
+<p>but Prajna to the source refers all knowledge and consciousness.</p>
+<p>"He who knows me Indra continued: one with life (Prana) and intelligence (Prajna), immortal, and indestructible unchangeable, has Hfe to its fullest extent on this earth, and after death resides in heaven and enjoys</p>
+<p>Here Indra used the word everlasting life. " "Prana"</p>
+<p>but the young prince for life-force, thought that he must have meant sense-powers, because used</p>
+<p>Pra.na also signify the power of hearing, smeUing seeing, tasting or touching, the power of speech, the powers seizing, moving, excreting and generating, and</p>
+<p>I'HILOSOI'HV.</p>
+<p>all the organs of the body perthat by which form</p>
+<p>Therefore, functions.</p>
+<p>said:</p>
+<p>their "Some say that all the Prinas or sense-powers become one;</p>
+<p>for otherwise no one could see, same and time. hear, speak, the think, After having become one, each of the senses</p>
+<p>Thinking that perceives separately." Prina was signified the activities of the senseto know wanted these organs,</p>
+<p>He mainparticularly meant by Indra. was or Prana was although tained life one, that performed the sense-organs their funcstill</p>
+<p>Two sensetions separately succession.</p>
+<p>same moperceptions not occur the ment, there must be a minute interval of time</p>
+<p>For instance, when we see a between them.</p>
+<p>and hear sound apparently the sight same show proper time, analysis that will one followed the sensation the other;</p>
+<p>cannot have various perceptions simul-</p>
+<p>According to the phychologists of taneously.</p>
+<p>India, mind ancient perceives the objects</p>
+<p>When one one sensation time.</p>
+<p>senseremain organ performs others function, its may infinitesimally quiet;</p>
+<p>the interval we may grasp with ordinary not small, in succession leaving still they attention, rise between them a very minute interval of time. So the young prince did not understand what sense-activity was particular referred kept Indra.</p>
+<p>After raising question, this silence. Indra replied:</p>
+<p>true that these all senses perform their functions at certain intervals and that each one of them but is great;</p>
+<p>force which there another nevertheless</p>
+<p>That force higher than all the sense-powers. is preeminent among other powers."</p>
+<p>all the power not seeing hearing that makes</p>
+<p>Blind and deaf persons do alive.</p>
+<p>The see and not but hear, they still live. power of speech does not manifest itself in a dumb man, yet he</p>
+<p>A man may live alive.</p>
+<p>the power of smelling, having lost tasting or</p>
+<p>Infants and touching.</p>
+<p>live though deidiots prived the thinking-power mind.</p>
+<p>the rillLOSOrHY One may not liavc memory, still one</p>
+<p>^vill bo tiiis shows that that which called</p>
+<p>All living.</p>
+<p>i.s not the same as the power makes one alive of seeing, hearing, speaking, smelling, lasting, man may touching thinking.</p>
+<p>Again, his arms and may not be able lose seize still we do not call him dead.</p>
+<p>The anything, loss of one's legs or other organs of work does not, as we see around us, destroy the life-force the }Inkhya</p>
+<p>Pr^na.</p>
+<p>Therefore,</p>
+<p>(higher)</p>
+<p>distinct from power the the life-force</p>
+<p>Yet at the same perception or sense-activnty. time these sense-organs will not perform their if they are separated from functions the life-force. The life-force or Miikhya Prana someindependent but thing the sense-powers, upon dependent the sense-powers are lifeunman i-</p>
+<p>Where</p>
+<p>Prana. giving life-force may remain the sense-organs perfect, fest, but any there not expression the will sense-powers form perception the a dead man may</p>
+<p>The eye sensation.</p>
+<p>the optic nerve may be in good conperfect, cells may normal the brain dition, but as is not working the state, life-force that body, the sense-organs must remain dead, without performing functions, without their</p>
+<p>Thus we producing any sensation.</p>
+<p>can see sense-organs remain active that all the in the body because Prana, the source of all activity, there, and because the governs life-force and regulates the</p>
+<p>Therefore, senses.</p>
+<p>all</p>
+<p>"One should the Vedas worship is said: Prana, the life-force, which keeps the universe</p>
+<p>If you can understand what that alive. "</p>
+<p>lifeis you have understood the secret of the force universe as well as that which keeps you alive. All the and anatomists, scientists, evolutionists are tr}dng to know the nature of that have but they succeeded? life-force, Some say is a molecular attraction, others believe that is the result of physico-chemibut are of what they cal forces;</p>
+<p>they sure</p>
+<p>What progress has science made in her say? attempt find out the source life-force? Science has rejected the idea that the h"feis independent force the mechanical forces nature;</p>
+<p>but she cannot definitely tell cause</p>
+<p>There have been the vital cnerg}-. debates and discussions on this subject among the scientists different countries all times;</p>
+<p>problem</p>
+<p>If we the unsolved.</p>
+<p>still can understand the life-force of the universe we have understood the living God;</p>
+<p>because, says</p>
+<p>Vedanla, that inseparable life-force from the Being who is worshiped as God. What</p>
+<p>He who is God ?</p>
+<p>keeps everj'thing whom and upon depend alive, other all sense-powers and activities, the functions- of</p>
+<p>" Prana the gross physical body.</p>
+<p>Indra said: alone having animated body makes this</p>
+<p>What rise up.</p>
+<p>It alone is the conscious Self.</p>
+<p>and</p>
+<p>PrS.na</p>
+<p>Prajna, self-consciousness; what self-consciousness</p>
+<p>Prina.</p>
+<p>also They both the body together and live</p>
+<p>"That gether they pass out of it."</p>
+<p>is the life same</p>
+<p>Have you our self-consciousness." seen where was self-consciousness there</p>
+<p>Wherever there impossible. life?</p>
+<p>must there life; self-consciousness self-</p>
+<p>You consciousness and are inseparable.</p>
+<p>life may self-consciousness say there how you know and plants; trees it because they have no brain ? not there ? They may not have the same self-consciousthose who have but brain, ness that</p>
+<p>How have nerves kind. they their you know plant does not feel?</p>
+<p>sensitive such dogmas the theologians that All life is granted by the Creator to human beings alone, who would glorify His name, no longer</p>
+<p>Even the appeal to-day, scientists like Ernst Haeckel, are beginning to realize that every plant has its soul, that every cell has its own atom and that every has soul;</p>
+<p>life, its wherever there is soul there is also intelligence,</p>
+<p>It may be exthe source of self-consciousness.</p>
+<p>it may be latent or waiting pressed imperfectly, for proper manifestation still wherever there is is some and kind there intelligence; life wherever there is intelligence there must be life.</p>
+<p>I'lIII.oSorilY As we sec living; creatures, when all life* gone, self-consciousness also j^one, when abeyance, either state life swoon, when faintness or life-force llie the form of orranic (Iocs not manifest itself functions sense activities, self-conscious-</p>
+<p>Then Indra ness at that time remains latent. said: "When a man goes into the deep sleep state, where he sees no dream whatever, his mind is enveloped, as is absolutely rest,</p>
+<p>Sometimes with were, ipjiorance."</p>
+<p>veil Vshcn you wake up sleep you after dreamless feel as thourrh you have come out of a realm in that state of sound sleep of deep ijmorar.cc know what becomes your you sense powers activities,—the sccin.r^, hearin,;:',</p>
+<p>They remain</p>
+<p>Pi ana, they latent fm.cUinfT?</p>
+<p>and refuge that back take life-force.</p>
+<p>then When remains inactive, the life-force</p>
+<p>In deep also become other powers inactive.</p>
+<p>anything. sleep we do not speak, see or smell If there be the noise of a am rinht near our our mird car we do does not neither hear, and imagine;</p>
+<p>mental think physical all come and powers remain out potential,</p>
+<p>The we wake up.</p>
+<p>first awakening visible dreamless sleep</p>
+<p>(Susactions.</p>
+<p>vital not hupti), however, the entirely life-force separated from the of the body, central part subconscious because the the activity Prana then manifested the heart beat, digestion and the the circulation, force which causes</p>
+<p>If that spirator}- process.</p>
+<p>and motion lungs the heart the stops,</p>
+<p>Prana separation there absolute the from the organs, then we do not wake.</p>
+<p>This sleep we become one</p>
+<p>But in deep is death. with Prana, which absorbs all our conscious waking and they the activities, state all organs; return respective the senses their and begin perform then perceive their functions. Indra illustrates this by saying: "And when he awakes, then as from a blazing fire sparks shoot all directions, so the sparks of forth the various sense-powers proceed each toward place and come with contact external its</p>
+<p>When a spark takes possession objects.*' the eye illumines the object the sight, comes and form another spark out color; and organ hearing, then the falls what sound.</p>
+<p>Similarly illumines call proceed from Pr^na sense-powers other like</p>
+<p>The mind another spark sparks.</p>
+<p>itself performs mental various functions." But "when a person is going to die, being ill weakness and and faintness, falling into all back source;</p>
+<p>sense-powers their the then people say 'His mind has departed,' he</p>
+<p>Then cannot hear or see, speak or imagine.</p>
+<p>As the he becomes one with Prana alone." Pr^na leaves the body takes with all the dependent upon arc sense-powers, The dying man carries with him the powers of seeing, hearing, smelling, tasting, touching, seizing, moving, generatspeaking, excreting, ing and the power of thinking as well as self-and sub-</p>
+<p>All the forces consciousness.</p>
+<p>vital organs also conscious the are activities when</p>
+<p>Prana withdrawn body.</p>
+<p>leaves the Along with these the objects, like color, sound, odor, etc., that are illumined by the senses, are also taken away. When the power of seeing, for example, is drawn away all colors and all forms, which can be perceived by the eye, go with presently that the objects shall see inseparable from the senses are these sensewhen powers;</p>
+<p>withdravn, the latter are the taken with them. objects are the all sounds and words which we utter be stopped, the power of speech will remain latent, then and with all the names which can will go illumined by the power</p>
+<p>For speech. the same reason, when the power of smell perception and withdrawn, the sensation all accompany and odor thoughts, all memory, and percepts, concepts, volition ideas disappear when mind and intellect cease</p>
+<p>This absolute and complete one-to be active. ness with Prana happens at the time of death.</p>
+<p>Prana and Since self-consciousness are separable, and since together they in the live body and a man top^cthcr Ihcy go out is said to be dead.</p>
+<p>this state powers which have been All these organic withdrawn with Prdna remain with him after death and he manifests them in another form.</p>
+<p>of waking after deep the state sleep and mental physical forces sparks rise like from burning after the sleep fire, powers come death from the out latent all manufacture Prina, organs and other per-</p>
+<p>What form their functions respectively.</p>
+<p>sense- ^ manufactures that force the is the Prina or organs?</p>
+<p>life-force, which potential form contains the desires, all and impressions tendencies the previous existence. When the the senses, activities objects, become reveal their latent, senall and consequently ceases sations stop, the</p>
+<p>The relative existence sense-objects.</p>
+<p>Self is the center of intelligence and consciousness.</p>
+<p>the Prana clothed with life-force, of which manifests portion itself subjectively as sense-powers, while other portions express the sensation. themselves objects cannot without perception objects exist sense-powers being perceiving related the only the subjects exist subjects, similarly such long they are related the objects. Here we should remember the truths which have already learned:</p>
+<p>the sensethat powers depend upon Pr4na or life-force, that Pr^na and are identical, self-consciousness and related sensations that objects are they cannot as independent because exist</p>
+<p>There will be no the powers of perception.</p>
+<p>if our power of sight be color in relation to us that which we the same</p>
+<p>For reason dead. call sound only exists in relation to the power be shown it can hearing.</p>
+<p>Similarly that which we the external objects perceive are inseparable from our sensations of them, and in turn depend upon our sense-powers. these An object of perception may be compared to is made a cloth which a piece cloth. out threads with the thread identical (for what b a piece of cloth but threads woven perception, being together?) so object woven together of sensations and sense-powers</p>
+<p>The threads with them.</p>
+<p>of senidentical sations and sense-powers, again, are twisted</p>
+<p>The whole</p>
+<p>Pr^na. out of the forces universe, therefore, depends upon Prana or self-consciousness;</p>
+<p>Self the center the uniof each one verse well the center foundation inseparable the life, from</p>
+<p>Pra.na, and the producer senseall powers.</p>
+<p>Indeed,</p>
+<p>Self the origin the phenomenal universe. Again that</p>
+<p>PrS.na said this self-many, consciousness not but one. The is the same in you as the life-force lifein me and force others.</p>
+<p>life-force</p>
+<p>The one, self-consciousness one.</p>
+<p>self-the same you consciousness also in me and living creatures.</p>
+<p>all one throughout can only the universe. infer from nature external signs the self-individuals and comother consciousness our own. pare with Self-consciousness the root all lies</p>
+<p>For knowledge.</p>
+<p>without self-consciousness speech does not make known any word; do not perceive</p>
+<p>Without self-consciousness</p>
+<p>When our the ear cannot reveal any sound.</p>
+<p>centered upon one parself-consciousness not object see things ticular may</p>
+<p>For contact with our eyes.</p>
+<p>close lie instance, when you are looking at something street, other objects may pass intently on the by in front of you, but you do not notice them though your eyes are there.</p>
+<p>with sounds, when your mind is concentrated on one particular sound you do not hear other sounds; a person may be calling, but you do not hear so when your mind concentrated on idea, you do any particular thought not or have any smell other hear, see, taste without sensation.</p>
+<p>short, self-consciousin succession and ness, no thoughts can rise nothing can be known.</p>
+<p>Therefore, is said: "That which real seer wc must know;</p>
+<p>is the we must not to know the speech try or the words, we must know the speaker, the</p>
+<p>Self.</p>
+<p>Who Where speaker?</p>
+<p>Find the out.</p>
+<p>man</p>
+<p>Find the seer?</p>
+<p>Let out. find out what speech let him is, but find out</p>
+<p>Let no man find out what sight the speaker.</p>
+<p>Let no man let him find out the seer. is, but let him know the find out what sound is, but hearer." Scientists are trj-ing to find out what sound to know who is, but they do not care is the</p>
+<p>Vedanta hearer.</p>
+<p>philosophers, the conthe bottom they do trary, things;</p>
+<p>care whether or not sound not the vibra-</p>
+<p>In order to become a sound any tion of air. kind must vibration our related power our power hearing;</p>
+<p>hearing be withdrawn who will hear the sound? what is the use of wasting our time in trying to know what sound us know</p>
+<p>First let the nature sense-powers, then true the the Knower source, and ultimately their</p>
+<p>"Let no man try find sense-objects. all let him know the knower out of food, tastes to know what no man</p>
+<p>Let try tastes.</p>
+<p>know him and the pain pleasure are, let</p>
+<p>Let no man pleasure and knower pain.</p>
+<p>to discover what joy or happiness let try him know the knower of joy and happiness. Let no man try to know the thought, let him know</p>
+<p>These objects of percepthe thinker. tion have reference to Prajna or self-conscioussubjects or sense-powers have ness, and the</p>
+<p>Objects have relation to reference to objects.</p>
+<p>are related objects;</p>
+<p>subjects subjects, be no there would were objects there</p>
+<p>For on either side subjects, and vice versa. alone nothing can be achieved."</p>
+<p>is described by Indra as Self-consciousness</p>
+<p>This the wheel of a chariot. the center chariot and body the outer circumferthe ence of the wheel is made up of sense-objects, the spokes are the sense-powers, which reveal on which and the nave, the these objects, is the Pr^na, the spokes are fixed, life-force. Thus the objects arc placed on the subjects and</p>
+<p>The (spokes)</p>
+<p>the subjects</p>
+<p>Pr^na. Prdna or life-force, which is inseparable from and intelligence self-consciousness, perishable, immortal, and blessed, that is the</p>
+<p>True Self true Self.</p>
+<p>is not increased by good</p>
+<p>The sins of acts, or decreased by evil deeds. the world do not corrupt or change the nature</p>
+<p>The this true true</p>
+<p>Self neither</p>
+<p>Self. virtuous nor is always but</p>
+<p>Divine sinful, and perfect.</p>
+<p>Good and evil deeds affect the the doer and actor, and bring return ego, results which the ego the reaps.</p>
+<p>shall have understand good and that all evil works are dependent upon self-consciousness</p>
+<p>The source of conand life-force or Prina. sciousness and intclhgence the guardian of all phenomena of the producer of the world, is "my universe, and the that true</p>
+<p>Self." "And</p>
+<p>Self-knowledge help this will all humanity and path immortality the perfection, which leads to the abode of peace and happiness." "May the all our functions minds, works of our bodies and activities of our SENSES PLEASE THE AlMIGHTY BrAHMAN, WHO</p>
+<p>MAY WE NOT IS DESCRIBED IN THE VeDANTA;</p>
+<p>may we FORGET Him;</p>
+<p>realize His presence IN us; may we not be forsaken by Him; may qualities adorn our souls and all Divine bring peace to our minds. "Peace, Peace, Peace be unto us all."</p>
+<p>Chkndogya Upanishad.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0098.jpg" alt="Page 98 of the scan: a picture, a plate or a page with little text." loading="lazy" width="511" height="784">
+<figcaption><strong>Scan page 98.</strong> Page 98 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 69–98 of the <a href="https://archive.org/details/vedantaphilosoph00abherich">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="knowledge-of-the-self.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. KNOWLEDGE OF THE SELF">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. KNOWLEDGE OF THE SELF
+</div>
+</div>
+</a>
+<a href="search-after-the-self.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. SEARCH AFTER THE SELF">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. SEARCH AFTER THE SELF
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
