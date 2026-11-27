@@ -1,0 +1,1436 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-in-ernet-dli-2015-180621-text/part-fifth.html">
+<link rel="prev" href="part-fourth.html">
+<link rel="next" href="notes-on-siva-sanhita.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. PART FIFTH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-part-fifth" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. PART FIFTH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yoga Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-philosophy-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. YOGA PHILOSOPHY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-second.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART SECOND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-third.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART THIRD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-fourth.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PART FOURTH
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. PART FIFTH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="part-fifth.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. PART FIFTH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-part-fifth" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 PART FIFTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-siva-sanhita.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON SIVA-SANHITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-part-fifth" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 PART FIFTH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-part-fifth">Chapter 5: PART FIFTH<a class="headerlink" href="#chapter-5-part-fifth" title="Permanent link">&para;</a></h1>
+<h2 id="51-part-fifth">5.1 PART FIFTH<a class="headerlink" href="#51-part-fifth" title="Permanent link">&para;</a></h2>
+<p>i'he Devi (209) said</p>
+<p>Lord, Oh</p>
+<p>! Deva, Oh</p>
+<p>Beloved</p>
+<p>Sankanl^ much obliged if you would please shall tell</p>
+<p>Yoga</p>
+<p>Please the hirlderAnccs</p>
+<p>Practit^e.</p>
+<p>those who them as yearn for explain a favour to the sublnne Truths.</p>
+<p>Mahadeva thus replied</p>
+<p>Devi, hear me mention them</p>
+<p>\: the princi'</p>
+<p>which obstructs Man pal thing in his passage towards</p>
+<p>Mukti yearning the for worldly enjoyments, or, Bhoga.</p>
+<p>Company of females, and wealth are bed^ mockeries as compared with Mukti.</p>
+<p>Chewing pan enjoyment riding carriages, (l)etel-leaf), much wealth, as well as these,</p>
+<p>RohJ, silver, copper, diamonds, precious stones, e.ssences, cows, learning and the power of arguing, dancing, singlbina (209A)</p>
+<p>possession of ornaments, ing,'</p>
+<p>flutes, and Mi*idanga other elephants, horses animals for riding, all these hinder</p>
+<p>Yoga-practice. Every of Bhoga should be recognised as variety will now &lt; Tuse the explain obstruction. obstructions affecting^Yoga.</p>
+<p>The Bighnas or Obstruction^ dnd the</p>
+<p>Bath sacred waters,</p>
+<p>Vorship irl Regulation of duties according to the Stars, Home, Brata subjugation the</p>
+<p>Fasts, silence, repeated meditation, the teaching senses, Mantras, unenvious disposition, the conJ;truCtion and Houses, reservoirs for water the perform-</p>
+<p>Yajma and ance other pilgrimage, rites, management of property protection and all these mentioned</p>
+<p>Bighnas</p>
+<p>Obstructions are Yoga-Practice.</p>
+<p>Best-eyCd, lislen to the</p>
+<p>Biglinas that come after and belong region bf to the</p>
+<p>Intellecnumber and seven consist of tion these are the knowledge cleansing of Antakaran the</p>
+<p>(212), body of motion and tubes of the in the vessels organs, movements and that of contraction of the recognition the various the the sides, avenues the selection of food for the senses, organs of digestion.</p>
+<p>will purif^dng the internal now explain the food necessary for the latter.</p>
+<p>and pow-</p>
+<p>Eat food of succulent nature</p>
+<p>Now explain dered smooth ginger.</p>
+<p>will like the signs which indicate complete Samadhi.</p>
+<p>the desire for good company remaih</p>
+<p>Let men.</p>
+<p>and afraid of bad you with constantly is also needful that you should know the nature light and heavy substances during your respir* .‘f ion.</p>
+<p>On the four varieties of Yoga.</p>
+<p>These are the four varieties of Yoga</p>
+<p>2. Hatha Yoga,</p>
+<p>3. Laya Yoga</p>
+<p>I. Mantra Yoga,</p>
+<p>The</p>
+<p>Raja Yoga and</p>
+<p>4. Raja Yoga.</p>
+<p>destitute of a dual meaning.</p>
+<p>Disciples toq are of four varieties:</p>
+<p>I. Mridu, 2. Madhya, 3. Adhimatraand 4. Adhi-</p>
+<p>Of these rnatratama.</p>
+<p>again four the last the being best the principal of these.</p>
+<p>the last, capable easily crossing the ocean this world.</p>
+<p>The attributes of a Mridu</p>
+<p>Disciple.</p>
+<p>He who labours sick, abuses little, is dull, his Adept Teacher, avaricious, gourmand sinning, married, mercurial, fickle, dependant on others, very is knowm as a Mridu and weak cruel, unrighteous</p>
+<p>Mantra-Yoga not fit to learn the Disciple. and after twelve years’ practice when success in</p>
+<p>Mantra-Yoga is ensured, he can be allowed to practice Hatha-Yoga for which he then becomes tit.</p>
+<p>Attributes of a Madhya Disciple.</p>
+<p>The</p>
+<p>Affable temper, never taking oifcnce, desirous^ of doing good deeds, loving in speech, firm in these make up the mind and all works;</p>
+<p>present in Madhya</p>
+<p>The Adept Teachers become</p>
+<p>Disciple. * acquainted and teach ^them characters witii their proper time such liatha-Yoga.At the disciple learns the Laya-Yoga and becomes fit for Mukti.</p>
+<p>The attributes of a Adhimatra Disciple.</p>
+<p>who firm purpose, capable of understanding and practising Laya-Yoga, independent nature, strong determination, kind, magnanimous, lenient, truthful, strong, loving Samadhi and everything pertaining</p>
+<p>(Samadhi), revering one's Adept Teachers and engaged in constant practice of Yoga.</p>
+<p>known as an Adhimatra gets disciple, control over the Siddhis by constantly practising this Yoga for six</p>
+<p>The preceptor is to teach such consecutive years. a disciple this Hatha-Yoga with its various appurt cnaYices and sections. The attributes of an Adhimafratama'Disciple.</p>
+<p>He who is very strong, energetic, beautihaving neither ful, bold, learned, fear doubt, fresh, young in ago, eating much, not controlling and for every senses, pure, his fearless, lit giving away anything demanded work, protection to the needy, calm, always affording good contented, behaviour, lenient, virtuous, having soft voice and speech, undisturbed, having paying</p>
+<p>Devas adequate reverence, to the faith, when company, from not feeling well free working and secret practising the diseases,</p>
+<p>\: such required rites regularly disciple lit for of Yoga and is known as four kinds all the Adhimatratama gets</p>
+<p>Siddbi</p>
+<p>Disciple.</p>
+<p>after practice and that with three year’s regular</p>
+<p>The Adept</p>
+<p>Teacher, out any whatever.</p>
+<p>doubts should without any hesitation, teach such a disciple all these four Yogas.</p>
+<p>The Pratikopdsana.</p>
+<p>Parbutty, hear me explain the above.</p>
+<p>unseen The as the seen well results can be</p>
+<p>Hence obtained with its help.</p>
+<p>constant pracits</p>
+<p>Whoever practises is necessary.</p>
+<p>this imparts tice thos^ who have good the purity fortune behold him.</p>
+<p>\:— Lift</p>
+<p>This is thus practised your eyes upwards and look the bright sun -without winking and conceive in Him the reflected rays of</p>
+<p>During the process no pain or the Great Iswara.</p>
+<p>the image of</p>
+<p>; gradually injury occurs will be self reflected in the Akasa perceived as then the reflected« image of the</p>
+<p>Iswara will shine absorbing the whole in His ‘‘Oneness” or “Aloneness” (213).</p>
+<p>Daily perception of the image of Self in the Akasa span of increases the</p>
+<p>Life that the pangs of Death are never felt.</p>
+<p>The</p>
+<p>Akasic reflection</p>
+<p>Self, the when rightly realised In^age of its entirety, self in the Akasa, gives control over the Vayus</p>
+<p>; which means can easily go anywhere that the</p>
+<p>Disciple</p>
+<p>Time and distance obstructions liked, Space never do avail against him.</p>
+<p>practice well</p>
+<p>Yoga that</p>
+<p>Its</p>
+<p>Paramatma ultimately lead</p>
+<p>Existence then would and</p>
+<p>Pure</p>
+<p>Abstract</p>
+<p>Intellection, glimpse only of which is represented by the Phy^ sico.psychical</p>
+<p>Existence</p>
+<p>Pleasure which the human Mind sometiiftes perceives hut not often.</p>
+<p>it when preparing</p>
+<p>Practise for the follow-</p>
+<p>\:—A journey, and ceremonies, ing marriage, rites danger, deeds of penance and deeds for increasing Virtue.</p>
+<p>results when</p>
+<p>Mukti constant perception the* Human</p>
+<p>Self-Image realized</p>
+<p>Ego, within nothing else but a portion itself</p>
+<p>’this of the Great Science of Yoga and only an</p>
+<p>Adept can acquire this and no other.</p>
+<p>The imprisonment of Vayu by</p>
+<p>Kumbhak by the along with the closure of both the ears two thumbs, both eyes with the the forefingers, the nostrils with the middle-fingers and the mouth two during the ring-fingers</p>
+<p>Yoga-practice causes a brilliant-light to appear to one's self.</p>
+<p>This perception</p>
+<p>Light, self even, a moment, removes and heaps of sins tor facilitates the attainment of Nirvana,</p>
+<p>The</p>
+<p>Yoga removes practice this the</p>
+<p>Atma. ins and one's self with llie nearly unifies disciple becomes from repeated inearfree rjie this Yoga</p>
+<p>Constant and secret practice of</p>
+<p>' .llication in Brahma, though the disciple</p>
+<p>The next step in the practice the reali* is my especial nation of Nad-sanchara (214).</p>
+<p>This favourite Yoga, it is elective without delay and entitles one to Nirvana.</p>
+<p>So keep it carefully secret..</p>
+<p>Yoga</p>
+<p>This removes gloom from this</p>
+<p>The Sansara.</p>
+<p>signs indicating success in it are</p>
+<p>There is heard as follow sound at the outset like the humming of honey-intoxicated bees, next is heard the sound of a flute, then is perceived the sound emitted by the</p>
+<p>Vina (215), then the sound resembling of a bell and the tinkling lastly the thunder roar of the fearful the terrific ears. The capable of fearlessly fixing disciple, his</p>
+<p>Laya and tention roar thence this attains to to Mukti.</p>
+<p>this Roar nullifies</p>
+<p>Constant attention external and internal objects and a sort of oblivion or annihilation ensues.</p>
+<p>When the different qualities this all Yoga arc learnt and brought under the subjugation the Will, the disciple ceases generating Karma and with him lies then the power to unify himself with the Absolute Intellect.</p>
+<p>No other</p>
+<p>• Asana</p>
+<p>]My, beloved is better than Siddhasana, no obtained force equal to that Through Kumbhak, no Mudra equals Khechari, no Laya also can</p>
+<p>Nad or Roar and compete with the the consequent unification or annihilation (216).</p>
+<p>The end of Pratikopasana.</p>
+<p>the Mooladhar Padma.</p>
+<p>My beloved shall now speak the</p>
+<p>A disciple thoroughly condition known as Mukta.</p>
+<p>from sins even knowing can on free attain to this supreme condition.</p>
+<p>The disciple has at first to pray to Isvvara, then seated</p>
+<p>Asana, should learn the this Yoga esoteric from his</p>
+<p>Adept princij)les Teacher, who should impart its knowledge to him only when he should be pleased with the</p>
+<p>Disciple’s constancy and Truthfulness.</p>
+<p>is the duty of the wise to please these (217) Adept Teachers and then to learn this Yoga from them with care</p>
+<p>Devotion of body ahd soul should placed under</p>
+<p>Mahatmas the disposal of these</p>
+<p>The wi^e should keep disciple himself to my pure,</p>
+<p>Brahmins and then come satisfy the temple where happy with t an learn h('art the principles of this Yoga, beneficial by itself.</p>
+<p>The</p>
+<p>Yogi then</p>
+<p>Praktan-body offers his when he, attains to the</p>
+<p>Preceptor and (218) to his God-like body which succeeds the first, he learns this Yoga.</p>
+<p>\:—The dis-</p>
+<p>The procsss is thus described</p>
+<p>Padmasana ciple should in a loV place, the sit in the two</p>
+<p>Nadis(2iy)</p>
+<p>issuing, from the</p>
+<p>Intellectual consciousness.</p>
+<p>this Yoga makes one</p>
+<p>Practice of feel the constant presence of</p>
+<p>Absothe. Reflection of the</p>
+<p>His Existence then only occurs lute Intellect, ill Pleasure and Intellect, and not both</p>
+<p>Absohite practically in Time and Space.</p>
+<p>The con.stant practice brings the disciple</p>
+<p>There doubt the control</p>
+<p>'of the</p>
+<p>'Siddhis.</p>
+<p>Vayu, for a that he attains &lt;;ommand over the time he practises it gradually.</p>
+<p>The Vayu removes sins.</p>
+<p>Daily practice his median then</p>
+<p>Nadi of knowsure to enter ledge (220).</p>
+<p>the to the practice entitles disciple</p>
+<p>Its</p>
+<p>Devas can walk through the respect of.tkc three Worlds when commanding the Siddhis.</p>
+<p>whatever method the subjugation of the Vayu be practised, the disciple gets the</p>
+<p>Siddhi known</p>
+<p>The</p>
+<p>Yogi as*Bigraha without wise fail. lives in his own Atma and plays there also (221),</p>
+<p>This Yoga is very secret in nature, please this to .every one who wishes do not teach for Those who their minds and are have controlled this and only regular are entitled habits, theni you, should teach.</p>
+<p>Mind having the</p>
+<p>Seated</p>
+<p>Pudmasana, and placconcentrated on the throat cavity (222), tongue of the</p>
+<p>Palate, the the root ing the to feel the appetite for •disciple should then cease food and drink.</p>
+<p>Region below lies the the throat the</p>
+<p>By concentrating the Mind Koorma—Nadi (223). on this a Yogi attains 'to. quiescence of the</p>
+<p>Chitya middle of the fore-head the</p>
+<p>In* the lies the *Mind eye of Siva</p>
+<p>Concentration</p>
+<p>(225) on this region reveals a light like lightning.</p>
+<p>when moval</p>
+<p>Light sins occturs this all and even</p>
+<p>/caches best perceived sinner the condition (226).</p>
+<p>Light by both day</p>
+<p>Contemplation •of this power to and night ensm^es the disciple the sec the Devas and to talk with them (227),</p>
+<p>Whether during rest,' motion, sleep e., whenever the disciple meditates on the meal, Sunnya (vacuum) like Paramatma by day or night,</p>
+<p>Supreme his uniiifation with the the reflection of Intellect occurs.</p>
+<p>Those Yogis who desire for</p>
+<p>Siddhi, con-</p>
+<p>' Frequent makes practise practice stantly this^. him my equal (228) and witl he becomes its help the Beloved of</p>
+<p>All.</p>
+<p>After subjugation of the physical elements from the attachments of world, and freedom this</p>
+<p>Padmasana, looking seated the disciple, his nose, has himself unified the tejitly at tip known the Atma and reaches the condition with as Khcchara (229).</p>
+<p>The wise then perceives disciple pur-e a White</p>
+<p>Mountain.</p>
+<p>practice pro- Light like</p>
+<p>Its ic-cts him from dangers.</p>
+<p>He should be constantly engaged in deep</p>
+<p>He can conquer Death meditation.</p>
+<p>if he pefceive^ his head his own Pratika (230). at the back of</p>
+<p>^ have ^me&lt;ntioned the benefits derived from directin^^tha sight to the middle of both the</p>
+<p>The juice, from the eye-brows.</p>
+<p>four kinds of food</p>
+<p>The principle has three divisions.</p>
+<p>nutrient portion of these nour^hes the next the Linga-sharira, nourishes the gross physical body with its seven elements,, the last portion is excreted through the</p>
+<p>The and urine, .focces other two excretee.</p>
+<p>first the Human portions are found vessels in the^ body.</p>
+<p>These nourish the body* fron&gt; the vessels lowest end of^ the lower extremities to the highest portion of the head (231).</p>
+<p>The move within</p>
+<p>Yogi can these vessels his own and inside physical body it s when he does thdt the various juices are modified peculiarly.</p>
+<p>The fourteen principal</p>
+<p>Nadi^ of the body the primary are causes of</p>
+<p>Vitality performing its its ^iarious functions.</p>
+<p>The root of these Nadis</p>
+<p>’ the space lies in between the testes and tfte anus, two finger's b/eadth above anal and the orifice finger’s' breadth below the testes.</p>
+<p>The</p>
+<p>Yoni-mandal is placed</p>
+<p>(232)</p>
+<p>in the re*gion lying between the anus and the testes and kunda (233) posterior to it is ’also called and faces west;</p>
+<p>Kundalini lies root Jiaving the at its form of a spiral and three turns and hiflf surrounded by the</p>
+<p>Kundalini has</p>
+<p>Nadis.</p>
+<p>her tail mouth and inserted her lying in the cavity into of the Sushumna.</p>
+<p>She lies latent resembling a</p>
+<p>.coiled serpeift and brilliant by</p>
+<p>\: she goddess herself the speech, Saraswati, arid it is through her that</p>
+<p>Jeeba enjoys the privilege of speech.</p>
+<p>Know. this golden-colorfed Kundalini as the Satya, Raja and Tama-producing force of Vishny*</p>
+<p>The</p>
+<p>Kama-Bija</p>
+<p>Yoniis present in the mandal (234).</p>
+<p>Meditate upon this seed resembling th^ colour of purified gold.</p>
+<p>The Sushumna is attached fladi tq this the Moon</p>
+<p>Autumn seed ^Jhich resembles in the being</p>
+<p>Brightness season, the representative and brilliant as myriads</p>
+<p>However, of suns, with, many</p>
+<p>\: *The goddess coldness of as the rftoons is named</p>
+<p>Kama-Bija, Tripura-Bhoirabi after this and Moon are</p>
+<p>Sun</p>
+<p>Light, since the three, united in her.</p>
+<p>like aongue of flame,</p>
+<p>The Kama-Bija is is located the</p>
+<p>‘Lingar (235^ repreand‘in subtle senting Light and having generated the itself seed moves inside the hum^n Yoni Mandal.</p>
+<p>This ind motion body and connected with its its and moving upwards somejimes lilt.</p>
+<p>\:Uo'.i flifid inside the Linga.</p>
+<p>entering the sorarlioi.</p>
+<p>Adhat-Padma (236), constitutes the</p>
+<p>It has four very the ulai lying at its base.</p>
+<p>and the four bright these are located</p>
+<p>M. Jj. alphabets from Baw e.^ Baw, kha, sha^ and sha.</p>
+<p>AdhaT*Padma</p>
+<p>This golden colour it is attached the Linga known as'Soyamand to bhu (237).</p>
+<p>Siddhathis lotus also reside.the</p>
+<p>Dirunda and Linga, goddess</p>
+<p>Dakini the</p>
+<p>(238).</p>
+<p>Yoni Man dal The and in present in its peteils</p>
+<p>Above this Mandal the force</p>
+<p>Kundaliiii is placed:</p>
+<p>Kama-Bija the</p>
+<p>Light-representing this brilliant</p>
+<p>The wise</p>
+<p>Yogi who moves in can concircle.</p>
+<p>Mooladhar-Padma attains stantly meditate on this named the Darduri quickly to that form of Siddhi, and he can world Siddhi (239)</p>
+<p>then leave this rise and move in thb skies.</p>
+<p>physical contemplation increases</p>
+<p>Its and powers ensures beauty and the digestive* health, energy and omniscience.</p>
+<p>It teaches the knowledge of</p>
+<p>Past, Present</p>
+<p>• everything becomes</p>
+<p>The and cause</p>
+<p>Future.</p>
+<p>explain the also known.</p>
+<p>Such can then</p>
+<p>Yoj^i and sciences whose names esoteric science easily, even are unknown.</p>
+<p>To such</p>
+<p>Saraswati goddess</p>
+<p>Yogi, the</p>
+<p>He succeeds is i^lways present and gives her help. to Mantra Siddhi easily.</p>
+<p>The becomes old age, free disciple</p>
+<p>When prac- Death and heaps of other miseries.</p>
+<p>contemplate</p>
+<p>Pranayama always this tising Radical Lotus, since contemplation surely destroys all sins and ensures Mukti.</p>
+<p>Sayambhu-Linga</p>
+<p>Contemplation the and</p>
+<p>Radical-Lotus destroys all the instantly sorts of sins.</p>
+<p>‘Whoever contemplates on this</p>
+<p>Lotus has</p>
+<p>The practice the all his desires fulfilled.</p>
+<p>leads to</p>
+<p>Paramatma, realization of the that the the fact,</p>
+<p>Revered bestower of Salvation,</p>
+<p>Best and* the the exists ‘both internally and crxtcrnally hence there is no better Yoga to my belief than this.</p>
+<p>Whoever</p>
+<p>Paramaima leavers the residing and worships placed rcprtisentalions llis unfortunate as the person travellexternally, is as abroad throwing ing livelihood for his after away has been placed the food that his hands.</p>
+<p>Whoever methodically and daily worships</p>
+<p>Paramatma him undoubtedly the attains success.</p>
+<p>Yoga for</p>
+<p>The practice of six months,</p>
+<p>(his</p>
+<p>Vayu</p>
+<p>.Siddlii and then the enters leads surely to the cavity of Sushumna (240).</p>
+<p>With the one can</p>
+<p>Yoga, practice of this the Vayu and ovvn mind one's retaining control the Dindu power which generated by the is then this and</p>
+<p>Attainment of success both in him.</p>
+<p>next world then ensured the the also disciple.</p>
+<p>The end of the Mooladhar-Padma.</p>
+<p>The Sadhistan- Chakra.</p>
+<p>The other Lotus at the root of; Penis, known blood is of a the</p>
+<p>Sadhistan-Iotus coldlir having on which red arc seen six petals, six Alphabets Ba, Bha, Ma, Ya, Ra and La.</p>
+<p>These and brilliant are very pleasant to behold.</p>
+<p>In this Lotus reside Ban the</p>
+<p>Siddha-Linga and the force-representing Goddess Rakini (241).</p>
+<p>Constant, meditation on this Lotus without of even</p>
+<p>Devas to doubt causes the females the come and serve the disciple lovingly.</p>
+<p>He can then the unknown easily explain and move general everywhere sciences the being free from diseases and fear.</p>
+<p>He devours</p>
+<p>Death (243), but nothing can</p>
+<p>He controls all the</p>
+<p>Siddhis, and the destroy him. Pran-Vayu moves everywhere throughout his body excess normal which has the nourishing</p>
+<p>He also constantly drinks the nectar issujuices. ing from the thousand- currented Lotus.</p>
+<p>The end of Sadhistan-Cliakra.</p>
+<p>The Manipnra-Chakra</p>
+<p>The third</p>
+<p>Lotus is present</p>
+<p>^at the root of known and the navel above.</p>
+<p>having ten golden colour with pedals these ten alphabets shining on them</p>
+<p>These are</p>
+<p>Dha, Na, Ta, Tha, Da, Diiaw, Naw, Pa and Pha.</p>
+<p>good-giving</p>
+<p>Siddha-Linga are the Rudra and the force-representing virtuous goddess Lakini.</p>
+<p>meditation on</p>
+<p>Constant this leads to the and</p>
+<p>Siddhis producing pleasure attainment known</p>
+<p>Every as the</p>
+<p>Patal-Siddhi.</p>
+<p>desire of the all his troubles and ailments disciple gets satisfied, are removed and he tecomes master of the power other person’s enter into bodies.</p>
+<p>easily lives long having cheated Death and Time.</p>
+<p>He can</p>
+<p>Gold and create</p>
+<p>Silver at will</p>
+<p>Devas and becomes possessed of he can visit the the power to see the localities where the medicines hidden and unknown and stones lie the precioils to other people.</p>
+<p>The end of the Manipura Chakra.</p>
+<p>The Anahata-Chakra.</p>
+<p>The fourth centre is located in the cardiac known</p>
+<p>Anahata-Chakra the and ffgion and is of blood red twoJve petals</p>
+<p>It has Energy.</p>
+<p>petals the twelve each these colour.</p>
+<p>ronaccueach arranged alphabets, are</p>
+<p>Ga, Gha, Na,</p>
+<p>Kha, they are these</p>
+<p>]ha, Ina, Ta and Tha.</p>
+<p>This</p>
+<p>Lotus,</p>
+<p>Eba, ]a.</p>
+<p>be the proclaimed to scat or</p>
+<p>Circle</p>
+<p>The happiness or pleasure spiritualised.</p>
+<p>iM otter of Vayu is found in</p>
+<p>Ban, the</p>
+<p>Tej-representing</p>
+<p>Siddha-Linga</p>
+<p>This name is is also present</p>
+<p>Lotus.</p>
+<p>in this (243)</p>
+<p>if remembered sufficient to give success constantly at the night-time and backed by a steady determination to overcome everything.</p>
+<p>There also reside</p>
+<p>Lotus another in this Siddha-Linga by name Pinakee and a goddess name Kakinee.</p>
+<p>Meditation when concentrated on this Lotus surely brings the houris to the disciple, who will love him passionately.</p>
+<p>The disciple becomes also possessed to know the power everything about events*bedivisions of Time (244) longing to the three knowledge and also becomes master of immense can easily see and hear from at a distance and can move or float in the atmosphere above him.</p>
+<p>He then meets with the</p>
+<p>Devas (245) and</p>
+<p>Yoginees</p>
+<p>(246) and becomes master the the</p>
+<p>He can then conquer those who Khechari-Siddhi. habitually fly about invisible in the superincumbent atmosphere (247).</p>
+<p>Meditation on the second name Ban-linga undoubtedly leads to the attainment</p>
+<p>Khechari-mudra and Bhuchari-Siddhi 1248).</p>
+<p>one</p>
+<p>Parbutty, can adequately this Anahala-Circle describe greatness of the Energy or Lotus.</p>
+<p>The*Devas even keep it secret.</p>
+<p>The end of the Anahata-Chakra.</p>
+<p>The Bishudha-^Chakra.</p>
+<p>The fifth Center in the throat and is lies known the above-named</p>
+<p>Chakra or</p>
+<p>Circle Energy.</p>
+<p>It has a bright yollow colour resembling gold with</p>
+<p>These heated sixtpen that of petals.</p>
+<p>have each one petals the sixteen alphabets commencing from A and ending in Ah on them. There present</p>
+<p>Siddha-Linga also are the named Chagalandh and the Goddess Sakini.</p>
+<p>Daily meditation on entitles one to the pos^fion of a</p>
+<p>Pandit and a Yogiswar (250).</p>
+<p>(249) The can th^i see</p>
+<p>Vedas disciple the four in the Lotus reflecting brilliantly like myriads of gems.</p>
+<p>The disciple, who then becomes a Yogi,</p>
+<p>Worlds can niAke the three</p>
+<p>(251) tremble, becomes angry vhen thus sitting in deep meditation and alone.</p>
+<p>When his mind becomes unified with the contents of this Lotus, the disciple then feels the supreme pleasure of playing in his own Chittya (252</p>
+<p>The body of such a disciple never suffers</p>
+<p>Yoga. from any injury following practice</p>
+<p>Ills body becomes harder than the thunder-bolt and he live' many thousands of years. ib allowerl io</p>
+<p>When</p>
+<p>Yogi such practised leaves off period ‘of many thousands contcinpIe.lKin, the appear to him as a moment only years lu tins the Bishudha- Chakra,</p>
+<p>The Ajna pura-Ckakra,</p>
+<p>The sixtH lotus lies between the two eye-brows and is njamedthe Ajna-pura-Chakra.</p>
+<p>It has two petals which have on each of them two the alphabets Ha and Roha.</p>
+<p>presiding Linga</p>
+<p>Its named Shukla-Mahakal and the force representing Goddess Hakini also occupies</p>
+<p>Within this Lotus the Akshara-Bija or the seen the autumnal Eternal-seed effufgent</p>
+<p>Nothing ever depresses or causes Moon.</p>
+<p>distress</p>
+<p>(254) when to such a Paramhansa engaged in its meditation.</p>
+<p>This</p>
+<p>Tej- representing</p>
+<p>Chakra held secret in ad</p>
+<p>Tantras,</p>
+<p>Its contemplation surely best and greatest psychical developes the the powers.</p>
+<p>Parbutty, as the third Linga situated</p>
+<p>I am the Head, in the thousand-petaled</p>
+<p>Lotus in contemplation the prime cause salvation.</p>
+<p>Its raises the Yogi to my equality (255).</p>
+<p>Know named</p>
+<p>Ira and two</p>
+<p>Nadis the</p>
+<ol>
+<li>Pin gala as Barun and Ashi respectively</li>
+</ol>
+<p>(256).</p>
+<p>between is said by Vishanath (257) that the space is known as Baranassi or Benaras. these two</p>
+<p>Many wise sages have declared the greatness of this Circle of Energy in the various shastras</p>
+<p>There they have the best explained it in and m(*st secret method, the spine</p>
+<p>Along the medullary canal of</p>
+<p>Shushumna to where the</p>
+<p>Brahmaproceeds the</p>
+<p>After some randhra is situated.</p>
+<p>modifica-</p>
+<p>(259)</p>
+<p>it then proceeds through the right side of the tions Ajna-Chakra to the left nostril then called it^is the Ganges.</p>
+<p>The lotus in the Foramen is called Saha-</p>
+<p>103.</p>
+<p>The naoon resides in</p>
+<p>From its centre. srar (260). this space, triangular in shape, the heavenly Nectar</p>
+<p>This</p>
+<p>Nectar issuing from constantly issuing. the moon and representing immortality inces-</p>
+<p>Nadi santly flowthg through the Ira it flows in a having and continuous stream, constant uniform through.</p>
+<p>current called the all Ganges by the Yogis when, devious pasafter its sage all round, it reaches the left nostril*</p>
+<p>From the right of</p>
+<p>Ajna Chakra, the</p>
+<p>104.</p>
+<p>Ira nose and proceed.s to the aloe of the is then left known as North flowing. Another branch is named Barana as it proceeds northwards too.</p>
+<p>Think upon the the two space between</p>
+<p>105.</p>
+<p>and</p>
+<p>Pingala as Baranasi Nvflis or Benares.</p>
+<p>Ira<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">1</a></sup> carried by the Pingala and like the Ira proceeding proceeds the too nostril, to the right left nostril, named</p>
+<p>Pingala</p>
+<p>Ashi since tog, and by the nortwards to the right nostril left of the Ajiia-Chakra.</p>
+<p>Mahadeva has termed the two* fio, this</p>
+<p>Above petalled Lotus of Ajna-Chakra, it arc three sacred places which are mentioned by the thoughtplaced the forehead ful Yogis, lotus</p>
+<p>In this</p>
+<p>;—Bindu, Nadh, and Sakhti. there are the three</p>
+<p>Constant and secret meditation lit.</p>
+<p>this complete destruction two-petalled lotus, leads of the works or karma of past lives,</p>
+<p>When residing in this body a Yogi cons-</p>
+<p>1 12, to know the this, he comes tantly contemplates on images</p>
+<p>Gods worshipping the uselessness and (ioddesses.</p>
+<p>The</p>
+<p>Gundarbhas,</p>
+<p>Yakhas,</p>
+<p>Rakshashes, and serve Kinnaras and Apsaras worship his feet him obediently, for a moment</p>
+<p>Whoever cati even fix his</p>
+<p>1 14. mind even for half a Khan (261) and at the same backwards hollow to the his tongue lime ^direct root, has behind the soft palijte or the space at its all his sins destroyed within a^hort time.</p>
+<p>Ajna-Chakra</p>
+<p>Knowledge gives the</p>
+<p>J15.</p>
+<p>knowas the combined same sadhak the results</p>
+<p>Chakras</p>
+<p>Muladhar, these five ledg'*</p>
+<p>Anahata.</p>
+<p>Manipoor, and 4*</p>
+<p>'dmdhisthan,</p>
+<p>Whoever constantly practises fix his</p>
+<ol>
+<li>mind on this Ajna-Chakra, feels always happy and despises Ihe bonds of Vasana or desires.</li>
+</ol>
+<p>Whoever meditates</p>
+<p>Ajna-lotus this</p>
+<p>1 1 7. at the time of death, gets unified in the Paramatma.</p>
+<p>Whoever meditates constantly</p>
+<p>118.</p>
+<p>this, sleeping or awake has be he moving, standing or all his sins removed, though he be a sinner.</p>
+<p>Its meditation releases the Yogi from all</p>
+<p>1 19.</p>
+<p>hence becomes the bonds, impossible to extol</p>
+<p>Brahma and such a the benefits of process.</p>
+<p>the other Devatas have only partially come to know of the virtues of this through my teachings.</p>
+<p>The end of the Ajna Chakra.</p>
+<p>The Ajnapura-Ckakra.</p>
+<p>At the base of the Palate and above this,</p>
+<ol>
+<li>is present the beautiful and thousand-petalled Lotus.</li>
+</ol>
+<p>the root -of the Sushumna It is here that with its foramen is seen.</p>
+<p>Beginning from base of the the palate</p>
+<p>121.</p>
+<p>Muladhar and extending from to the</p>
+<p>Yoni, the extends the Sushumna, surrounded by all the vessels with their mouths downwards.</p>
+<p>These vessels it were of the real knowaic the esoteric seeds as lede&lt;‘ pertaining to the path leading to Brahm (262).</p>
+<p>thousand-petalled root tlur this its face downwards, a center Lotuv, with of a and size.</p>
+<p>Within is the root of the hollow Sushu-</p>
+<p>123.</p>
+<p>Sushumna is mna, the end hole the this termed the Brahmarandhra foramen of</p>
+<p>Brahm and the Lotus the Radical Lotus called or the Muladhar-Padma.</p>
+<p>In the foramen of Sushumna is constantly</p>
+<p>124.</p>
+<p>! my Love, present the Force Kundali.</p>
+<p>there</p>
+<p>In my</p>
+<p>Sushumna. is a force called</p>
+<p>Chitra in the opinion better to represent foramen the Brahm in this Chitra.</p>
+<p>meditation</p>
+<p>Immediately followed</p>
+<p>125.</p>
+<p>Its all sins and by knowledge of Brahm, removal stoppage of further assumption of human body.</p>
+<p>The thumb inserted into the</p>
+<ol>
+<li>mouth, thus the Oral this brings closing cavity the moving Bayu of the body in equilibrium.</li>
+</ol>
+<p>On account of this Vayu man constantly</p>
+<p>127.</p>
+<p>of this* Sansara moves in the</p>
+<p>\: hence, the</p>
+<p>Circle Yogi do not much care its practice •re-for this moves the eight kinds of bonds of the</p>
+<p>Nadis, they become force of the light passions, e.g, lust,</p>
+<p>On the purification of anger &amp;c.</p>
+<p>these Nadis, all</p>
+<p>Kundali becomes vitalised and can then leave the the Foramen of Brahm order to point out the path of Salvation.</p>
+<p>When the Vayu becomes confined thor-</p>
+<p>128.</p>
+<p>Kundalini the force oughly all these vessels, «hen gets out of the Brahma-randhra.</p>
+<p>blow</p>
+<p>Life-winds only</p>
+<p>It is then that the</p>
+<ol>
+<li>constantly through the Nadi Sushumna, The Nadis Ini and Pingala lie to the right and left of the two angles the</li>
+</ol>
+<p>Yoni-Circle the</p>
+<p>Radical-Lotus. From tie midian of the same angle circle issues the Sushumna-.</p>
+<p>The hole in the Sushumna in this</p>
+<p>130 radical lotus^is known as the Brahm-randhra.</p>
+<p>Knowledge and makes of this entitles one to the term</p>
+<p>Yogi, him wise, releasing him from the bonds of</p>
+<p>Karma.</p>
+<p>The and conjunction</p>
+<p>Pingala</p>
+<p>13 1.</p>
+<p>Ira, Sushumna mouth</p>
+<p>Brahmoccurs the</p>
+<p>This is termed the Prayag.</p>
+<p>Bathing randhra.</p>
+<p>is sure to bring salvation to the bathers. this</p>
+<p>Between</p>
+<p>Ganges and the two rivers the</p>
+<ol>
+<li>the Jumna flows</li>
+</ol>
+<p>Bathing at</p>
+<p>Saraswati.</p>
+<p>the their junction is sure salvation to</p>
+<p>Jeeba the as* sumption of body then becomes only profitable.</p>
+<p>I mentioned represents before that</p>
+<p>Ira</p>
+<ol>
+<li>the Ganges and Pingala, Jumna, between these the</li>
+</ol>
+<p>Sushumna is represented by the their Saraswati is very difficult to be met with. conjunction mind to</p>
+<p>Whoever wi-shes in his bathe</p>
+<p>134* and this conjunction, becomes free of all sins reaches the feet of Para-Brahm.</p>
+<p>Whoever performs ceremonies anent his</p>
+<ol>
+<li>ancestors in this conjunction of the three, procures salvation both for himself and his ancestors.</li>
+</ol>
+<p>Naimittika</p>
+<p>Daily performance of Nittya,</p>
+<p>136.</p>
+<p>Karmas very</p>
+<p>Karaya even the and here;</p>
+<p>(2.63)</p>
+<p>imperishable gives</p>
+<p>|Ki*lorining</p>
+<p>these, th&lt;.)ii'htof</p>
+<p>1 esults.</p>
+<p>Bathing for once even In this place with</p>
+<ol>
+<li>pure mind, consumes heaps and sins offers heavenly bliss.</li>
+</ol>
+<p>Whether pure or impure, bathing n this</p>
+<ol>
+<li>conjunction surely makes one pure.</li>
+</ol>
+<p>even</p>
+<p>Immediate from salvation results</p>
+<ol>
+<li>thinking at death that ‘one’s body immer-</li>
+</ol>
+<p>Is being sed in the sacred waters of this conjunction.</p>
+<p>better secret place pilgrimage</p>
+<p>1*40.</p>
+<p>Hence carethan this exists in the three worlds.</p>
+<p>it and never expose fully conceal it to the profane herd.</p>
+<p>mind</p>
+<p>Steady the the</p>
+<p>441.</p>
+<p>fixation Brahma-randhra, even for half a moment removes and all sins leads the best condition, that salvation.</p>
+<p>Unification of the mind with this Foramen</p>
+<ol>
+<li>of Brahm gives power over during the</li>
+</ol>
+<p>8 siddhis life and at death Laya in me (264),</p>
+<p>Knowledge this foramen causes one</p>
+<ol>
+<li>to become my favourite sins and</li>
+</ol>
+<p>; he conquers all becomes lit to proceed in the path leading to sal-</p>
+<p>Besides this, he becomes capable of giving vation. salvation to many by teaching them the</p>
+<p>Truth and its Knowledge.</p>
+<p>knowledge loved by greatly the</p>
+<p>144.</p>
+<p>Its unknown Yogis the path to it is even reach Brahma e. the knowand the Devas</p>
+<p>\: hence ledge of this Foramen of</p>
+<p>Brahm, explained by me should be kept secret.</p>
+<p>"The above-mentioned</p>
+<p>Yoni-circle t45thousand pctalled Lotus, has below it the circle upon by the Moon, which niedkated is constantly the Yogis (265).</p>
+<p>makes</p>
+<p>Meditation of which instantly the</p>
+<p>146.</p>
+<p>all and prince of Yogirevered equal to the Devas and the Siddhas.</p>
+<p>Meditate upon the Ocean of Milk situa-</p>
+<p>147.</p>
+<p>palate the mouth, ted in the cavity of inside also think upon the ^^oon, which represents Soma lying inside the thousand'petalled l^otus.</p>
+<p>upon spotless and swan-</p>
+<p>Meditate the</p>
+<p>148.</p>
+<p>Ray named, nectar-like spac« besituated in the tween the eye-brows and having sixteen</p>
+<p>Kalas this Ray</p>
+<p>; constant practice brings to one's (266) visual perception within three days wtien this all the sins are consumed immediately. seen</p>
+<p>An expansion of the powers mental</p>
+<ol>
+<li>garding not present well certain objects cleansing of the Chittya occur mediinstant’s tation reduces to ashes the live sins which are very serious (267 become</li>
+</ol>
+<p>All th(i inimical planets favour-</p>
+<p>150.</p>
+<p>serious troubhis both active and passive are abl(‘ neutralised complications are vicrei^v'vcd all</p>
+<p>; the two Siddhis Khechari to^v loo results in fights brought under subjugation, i’’inrl’:iri are all f iculties and dangers that are just mention-<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">2</a></sup> Such a result needs no arguments.</p>
+<p>That success results from constant practice can never bo gaintaking after three the said.</p>
+<p>I say, oaths, that Sadhak becomes my equal in every respect consof this Yoga tant practice leads to success in its science.</p>
+<p>The end of the</p>
+<p>Ajnapura-Circle,</p>
+<p>The Mount Kailash.</p>
+<p>There is the thousand-peta^led celestial</p>
+<p>151.</p>
+<p>above -the root the palate</p>
+<p>Lotus, f.otus this the body which re-offering salvation, lies outside presents the egg of the Brahm (268).</p>
+<p>is named</p>
+<p>This thousand-petalled</p>
+<p>Lotus</p>
+<ol>
+<li>Kailash and on which the Great Iswara (269) constantly resides. The Great Siva named The Mahes-</li>
+</ol>
+<p>Nakool called the constantly war, also and has engaged pleasure d(?struction or accumulation.</p>
+<p>Knowledge instantly re-of this locality</p>
+<p>153.</p>
+<p>of humanity</p>
+<p>\: constant moves reincarnation practice of th’« Yoga</p>
+<p>Sadhak the power gives the create and destroy the Universes.</p>
+<p>The Yogi never dies or suffers from any</p>
+<ol>
+<li>sort^of dangers and if he can fix inconveniences, his mind on this thousand-petalled Lotus, the residence of the</li>
+</ol>
+<p>Param-Hansa whose other name Kailash (270).</p>
+<p>When the Sadhak's avenues of the min'd</p>
+<p>155 - get unified with the Parameswar named Koola,</p>
+<ol>
+<li>attains to equilibrium through the contentment Samadhi.</li>
+</ol>
+<p>Constant meditation leads to the positive and the this world destruction of obliteration power of producing diversity is also gained.</p>
+<p>The Raja-Yoga.</p>
+<p>Yogi, who</p>
+<p>The constantly drinks the</p>
+<ol>
+<li>Nectar issuing from thousand petalled</li>
+</ol>
+<p>Lotus, the</p>
+<p>Death and thus for ever his lives in this kills unified and as the Lotus the force Kundalini gets consequence of this the four kinds of Creation too get unified in the Paramatma.</p>
+<p>Yogis constantly toil without prejudice</p>
+<p>158.</p>
+<p>knowledge and unceasingly gain real of this l^otus, a knowledge which is certain to create equiperspns avenues of the Chittya of librium the in the possession of wealth and enjoyment.</p>
+<p>When real unification avenues of of the</p>
+<ol>
+<li>the Chittya occurs in this Lotus, the attainment of</li>
+</ol>
+<p>Pure condition ot the supreme condition, the everything be- Ittriellection, ensues and success in come*.</p>
+<p>4 :Ttain.</p>
+<p>Think unceasingly upon the Soonya (271)</p>
+<p>ib c meditating upon</p>
+<p>&lt;‘rand and’ sublime after whi&gt; h</p>
+<p>Universe and one’s own .sbach'W as external to this Kxing th.* lind on the- same,</p>
+<p>Constant on this meditation sooner eni6i. sures Siddhi within a year.</p>
+<p>Even a moments* of the</p>
+<p>162.</p>
+<p>half fixation mind</p>
+<p>Soonya makes one revered this the all.</p>
+<p>are then immediately</p>
+<p>163.</p>
+<p>his sins destroyed.</p>
+<p>Practise catrfully according to</p>
+<p>164.</p>
+<p>the path</p>
+<p>Shadhisthan (27 j whose him, even re-sight moves Death fro’r this Sansara.</p>
+<p>deal fully with the sub-</p>
+<p>1O5.</p>
+<p>aiii vn.Lbh.- iiis Soonya belonging limity the meditcili')*!</p>
+<p>Lotus: whoever to the thousarKbpetalh practises this knows cvv the vSadhak then for becomes my equal in resp^xt.</p>
+<p>The from various uiis issuing the</p>
+<p>166.</p>
+<p>nrv: only to be known perception this and realised by the Sad’</p>
+<p>in his meditation</p>
+<p>Siddhis neophyte then the without the dou])t.</p>
+<p>Raja-yoga</p>
+<p>I have thus</p>
+<p>167.</p>
+<p>it is secretin every scienre explain the</p>
+<p>'‘'hall Rajadhiraj-yoga briefly.</p>
+<p>The end of bvija-Yoga.</p>
+<p>tilt</p>
+<p>The</p>
+<p>Ra}adhiraj-Yoga,</p>
+<p>Mandir (272)</p>
+<p>Erect a beautiful</p>
+<p>168.</p>
+<p>in a lone there seated in the</p>
+<p>Sastik-posture carelocality</p>
+<p>Adept Teacher and worship the meditate fully thus</p>
+<p>Think upon</p>
+<p>Jceba as</p>
+<p>169.</p>
+<p>the direct representative of Paramatma according to the teachings of Vedanta philosophy</p>
+<p>; think it as without support and at the time such contemplation, think your mind too as without any support and do not meditate or practise upon anything else (273).</p>
+<p>• The result of this meditation without</p>
+<p>1 70. doubt the attainment of the best of all the Siddhis mind its functions and tn'tke yourself the free the absolute representative of the Atina (274).</p>
+<p>Constant method practising this</p>
+<p>171.</p>
+<p>He has no sure to free the mind of Desires.</p>
+<p>idea knowledge he perceives this since Universe as the representative of Atma.</p>
+<p>can not then between distinguish</p>
+<ol>
+<li>Bandh and Moksha (275):</li>
+</ol>
+<p>to him every object</p>
+<p>Atma. the representative</p>
+<p>Daily practice this Yoga ensures without doubt salvation.</p>
+<p>He becomes revered of all and the best</p>
+<p>173.</p>
+<p>Whoever of the self, the pious.</p>
+<p>perceive&lt;?</p>
+<p>in hi» e,, whoever sees no difference prt*‘‘ence of Atma, two and meditates upon absolutethese</p>
+<p>, ^dthoutever thinking of such things as “you”,</p>
+<p>1' and “mine”</p>
+<p>and in whom 'vou everything</p>
+<p>Apaboda according to Adhyaropa and is unified take protection of the mystic can then (376^ seed-like knowledge which represents Unity,</p>
+<p>Fools only move hither and thither since</p>
+<p>174.</p>
+<p>direct and indirect occupy they themselves with who</p>
+<p>Paramatma, represents subject leaving the Knowledge, Beatitude and Directness.</p>
+<p>Paramatma</p>
+<p>The fool, who follows not</p>
+<ol>
+<li>as He this universe indirectly perceived but which becomes unified in cognisable, directly from get freedom this Universe, e.y he does not repeated reincarnations.</li>
+</ol>
+<p>practise Yoga and</p>
+<p>Learn to alone for</p>
+<ol>
+<li>the sake of attaining to knowledge and destroying Ignorance.</li>
+</ol>
+<p>The</p>
+<p>Sadhak draw wise should his</p>
+<p>177.</p>
+<p>objects and should remain in the senses from all</p>
+<p>Shushupti or Dreamless sleep, keepcondition of ing no connection with anything.</p>
+<p>Thus practising expansion leads</p>
+<p>178.</p>
+<p>words</p>
+<p>Sadhak, the the the intellect become</p>
+<p>Adept</p>
+<p>Teacher then teachings his is One withknowledge needless</p>
+<p>\: the that there out a second comes after desires cessation subjects other than those which obtain in hear Esoteric Psychics.</p>
+<p>is practice which expands the hitherto</p>
+<p>179.</p>
+<p>explains the turn which, latent intellect, its which mind and</p>
+<p>Absolute, from mysteries of the speech recoil in ignorance.</p>
+<p>Raja-Yoga</p>
+<p>Success</p>
+<p>Hathawithout</p>
+<ol>
+<li>Yoga is and impossible hence Yogis vice-versa</li>
+</ol>
+<p>Hatha yoga according teachings practise the of the Adept-Teacher.</p>
+<p>Whoever, while living, does not</p>
+<p>1 8 1.</p>
+<p>practise Yoga, such person certain that lives his senses only and nothing the pleasures for else.</p>
+<p>Practise abstemiousness from the</p>
+<p>182.</p>
+<p>beginning the Yoga-practice till success is assured deviation from produce the this rule fails requisite experience be the Sadhak very wise.</p>
+<p>In company the wise Sadhak only</p>
+<p>183.</p>
+<p>talks good and upon things serious subjects for sustenance only procures food little should always avoid company, mine this rule is absolute and should followed strictly wishes for Salvation.</p>
+<p>Practise this Yoga and away</p>
+<p>184.</p>
+<p>secret</p>
+<p>He should men. from haunts remain the name he should never love society only, moving though keep social life</p>
+<p>Never give up the duties belonging appearances. to his clan, since duties ensure knowledge.</p>
+<p>Tliere if Karma be done expecting without sin good or bad results but as an object per se.</p>
+<p>why</p>
+<p>There needs explain</p>
+<p>185.</p>
+<p>j.roof even a house-holder can success practises Voga in the ’.way exbeliever and linn plained before.</p>
+<p>A house-holucr entitled i86.</p>
+<p>salvation sin and virtue and from free he care</p>
+<p>Such a Yogi never not objects of senses.</p>
+<p>for the mixes with either sin or good deeds and if he work sinful deeds no sin accrues to him since these arc only done for bene^ lling humanity.</p>
+<p>The end of the Rajadhiraj-Yoga.</p>
+<p>Th e Ma n /ra - Y4)i^a</p>
+<p>Mantra-Yoga explain</p>
+<p>1S7,</p>
+<p>I if*tend with whose help y^dhaks can gel happiness eternal in this as well as in lives to come, both</p>
+<p>Knowledge ensures</p>
+<p>188.</p>
+<p>this success Yoga and he can then control all the mystic forces of jNature.</p>
+<p>The</p>
+<p>Lotus fourteen-peialled present</p>
+<ol>
+<li>the Muladhar has in each of its petals the brilliant lightning-like mystic seed of Speech (277),</li>
+</ol>
+<p>The vSeed of Kama or Love, red in color</p>
+<ol>
+<li>and resembling the Randhuk flower present in space between the two</li>
+</ol>
+<p>Heart the eyethe brows</p>
+<p>Seed of Force brilliant as myriads lies the</p>
+<p>Moons;</p>
+<p>the space the</p>
+<p>Ajna-circle or^ the</p>
+<p>These three mys*tic seeds arc center for volition.</p>
+<p>both Bhoga secret and or enjoyment and ensure Mokhya</p>
+<p>Yogi should practis9</p>
+<p>Salvatioh the these three Mantras and try to be successful.</p>
+<p>Learn</p>
+<p>Mantras</p>
+<p>IQIthese three from the Adept</p>
+<p>Teacher and them never repeat either quickly or slowly but with a mind undisturbed try to know the mystic relation existing in each of the alphabets composing these.</p>
+<p>The wise Yogi firmly fixing his attention</p>
+<p>192.</p>
+<p>Mantras, performing these should^ the after and according to the duties peculiar to clan his of the Vedas branch to which he belongs^ Repeat the Mantra three hundred thousand times and perform Homa sacrifices one hundred thousand times.</p>
+<p>end the the</p>
+<p>193.</p>
+<p>repetition the Mantra, the wise</p>
+<p>Sadhak, should dig *a triangular should perform Homa hollow and with the flowers of the Karabi dipped in treacle, milk and clarified butter.</p>
+<p>Such</p>
+<p>Goddess practice pleases the</p>
+<ol>
+<li>named</li>
+</ol>
+<p>Tripura-Bhoirabi who the satisfies all sires of the Sadhak.</p>
+<p>- ‘When</p>
+<p>Adept</p>
+<p>Teacher the this method and when through satisfied grace his this best of the Mantras is learnt, an unfortunate Sadhak even then attains to Siddhi.</p>
+<p>Whoever recites lac of times</p>
+<p>196.</p>
+<p>this for having of him subjufj-aled his senses, sight the minds of youthful women sufficient to dlaurb who him without shame or approai.ii feeling'any</p>
+<p>^ same and ai fear time being goaded by the sensual passion;;.</p>
+<p>for two lacs of times causes</p>
+<p>Repitition</p>
+<ol>
+<li>these women to to the Sadhak suddenly appear serving him obediently by offering him everything</li>
+</ol>
+<p>198.</p>
+<p>just like women who become shamethey possess, less when on a pilgrimage.</p>
+<p>lacs of times bring</p>
+<p>Repitition for three sovereigns under his control without doubt.</p>
+<p>The shadhak can bring under subjuga-</p>
+<ol>
+<li>tion emperors possessed of armies and carriage by repeating this for six lacs of times.</li>
+</ol>
+<p>Repitition for twelve lacs of times brings</p>
+<ol>
+<li>the Yakshas, Rakshashes and the Nags (278) under his orders by day and</li>
+</ol>
+<p>\: they obey his control night.</p>
+<p>Repiti^on for fifteen lacs of times brings</p>
+<p>201.</p>
+<p>and the</p>
+<p>Biddyadhars</p>
+<p>Apsaras (279)</p>
+<p>Siddhas, the becomes and under omniscient control his master of the science of sound.</p>
+<p>eighteen times</p>
+<p>Repitition for lacs</p>
+<p>202.</p>
+<p>Sadhak power the raise himself gives the possessed of the power of e. he becomes bodily, body</p>
+<p>Devas he assuming of Hhe the levitation all the different Lokas and can then travel through nothing can can also* enter then this earth, obstruct his passage.</p>
+<p>Repitition for twenty-eight lacs of ,times</p>
+<p>203.</p>
+<p>development of immense causes in the sadhak the</p>
+<p>Kama-Rupa, when becomes strength, in his</p>
+<p>Lord</p>
+<p>Biddyadhars:</p>
+<p>the</p>
+<p>Repitition the for 30 lacs of times makes him</p>
+<p>Brahma and equal to Vfshnu:</p>
+<p>Repitition for sixty lacs of times makes him equal to Rudra or Mahadeva he gets unified the</p>
+<p>Best by repeating ten millions times</p>
+<p>So long as he assumes a body, (280).</p>
+<p>the restrictions pertaining to disappear and he becomes capable travelling through</p>
+<p>Lokas the three being emancipated even in life.</p>
+<p>The</p>
+<p>204.</p>
+<p>of the killer giant</p>
+<p>Tripura is the only Cause of creation is Eternal,</p>
+<p>Proofless, Sinless, Calm and desired by all</p>
+<p>Yogis.</p>
+<p>There no doubt that a wise Sadhak at the end attains to Him by performing works just now as mentioned by me.</p>
+<p>The sages keep this science secret, since,</p>
+<ol>
+<li>it is at the beginning explained by me and named after me,</li>
+</ol>
+<p>Siva-Vidya* or the</p>
+<p>Science called Siva.</p>
+<p>Yogis desirous of Siddhi must keep this</p>
+<ol>
+<li>Hatha- Yoga secret, as this Yoga is only productive if kept secret, becoming usebeneficial results if exposed. less</li>
+</ol>
+<p>Whoever studies this book, Siva-sanhita,</p>
+<ol>
+<li>daily and from beginning to end, gradually gets</li>
+</ol>
+<p>Yoga success in is no doubt there in this whoever wi rsliips this book daily gains salvation ai the end. 2oS.</p>
+<p>Yogii desirous of salvation should teach</p>
+<p>C»reat Science.</p>
+<p>Siddhis only are till: deceived by who perform works, idle persons neve tl’.er.i.</p>
+<p>Hence even the best</p>
+<p>Yogis ought to per-</p>
+<p>2og,</p>
+<p>The form works</p>
+<p>Sadhak, who, methodically. though a householder, whatever pleased with he gets, never</p>
+<p>Indulging performing in passions, the works of a householder without being addicted to them, such a Sadhak can salvation by attain to the practice of Yoga.</p>
+<p>and</p>
+<p>210.</p>
+<p>house-holder enjoying property if practising Yoga pleasure can</p>
+<p>Siddhi attain to methodically, hence housenecessary for it is holder to carefully practise Yoga.</p>
+<p>in company of being<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">3</a></sup> NOTES ON SIVA-SANHITA. \:— These Remark numhers refer those</p>
+<p><em>Scan pages 72–108 of the <a href="https://archive.org/details/in.ernet.dli.2015.180621">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p91-1">
+<p>iVe the Ira, Pingala too proceeds from the</p>
+<p>left of th«' Ajna Chakra to the</p>
+<p>hence we</p>
+<p>right aloe - nasi,</p>
+<p>it Ashi. cal!</p>
+<p>The</p>
+<p>loO,</p>
+<p>sun</p>
+<p>Yoni</p>
+<p>present</p>
+<p>in the</p>
+<p>w'hich</p>
+<p>fourteen</p>
+<p>pctalcd iie:^ ci</p>
+<p>lotus in</p>
+<p>the</p>
+<p>radical</p>
+<p>tljc</p>
+<p>poison</p>
+<p>which</p>
+<p>virulent</p>
+<p>flows</p>
+<p>as a</p>
+<p>rh.it current ir-nu the sun, also flows in the Pingala.</p>
+<p>po-^on-current is</p>
+<p>being</p>
+<p>constantly&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>ii-</p>
+<p>the Moon Moved</p>
+<p>when</p>
+<p>the</p>
+<p>situated in t/r practically perceived in meditation.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>1.</p>
+<p>.If a</p>
+<p>house-holder</p>
+<p>sons</p>
+<p>and</p>
+<p>and his</p>
+<p>wife</p>
+<p>amidst his</p>
+<p>family,</p>
+<p>living</p>
+<p>the same mentally</p>
+<p>relinquishes their company at time practising Yoga,</p>
+<p>such a person</p>
+<p>is sure to per-</p>
+<p>is happy and</p>
+<p>and ceive all the signs of his success without care.</p>
+<p>The end of the Siva-Sanhita.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-fourth.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. PART FOURTH">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. PART FOURTH
+</div>
+</div>
+</a>
+<a href="notes-on-siva-sanhita.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTES ON SIVA-SANHITA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTES ON SIVA-SANHITA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

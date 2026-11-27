@@ -1,0 +1,1399 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-in-ernet-dli-2015-180621-text/notes-on-siva-sanhita.html">
+<link rel="prev" href="part-fifth.html">
+<link rel="next" href="../lib-in-ernet-dli-2015-188682-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES ON SIVA-SANHITA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-on-siva-sanhita_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES ON SIVA-SANHITA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Yoga Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+YOGA PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga-philosophy-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. YOGA PHILOSOPHY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-second.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART SECOND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-third.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PART THIRD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-fourth.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PART FOURTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-fifth.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. PART FIFTH
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES ON SIVA-SANHITA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-on-siva-sanhita.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES ON SIVA-SANHITA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-on-siva-sanhita_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON SIVA-SANHITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-on-siva-sanhita_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON SIVA-SANHITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-on-siva-sanhita">NOTES ON SIVA-SANHITA<a class="headerlink" href="#notes-on-siva-sanhita" title="Permanent link">&para;</a></h1>
+<h2 id="notes-on-siva-sanhita_1">NOTES ON SIVA-SANHITA<a class="headerlink" href="#notes-on-siva-sanhita_1" title="Permanent link">&para;</a></h2>
+<p>found in the preceding</p>
+<p>Slokas which they explain,</p>
+<p>Real only as expressed in Ens or Existence only in. Time or Space but in Intellection or not in Ananda. Pleasure,</p>
+<p>Abstract knowledge of this objective world.</p>
+<p>One phases the Trinity the three existence in Time, Space and Intellecexistence tion or Pleasure (Ananda).</p>
+<p>Mahadeva is founder and teacher the the Esoteric science of Yoga known is hence</p>
+<p>The real</p>
+<p>Maha-Yogi the Great Yogi.</p>
+<p>the Yogis any are</p>
+<p>His hence followers entitled moment to Salvation.</p>
+<p>See note 4.</p>
+<p>TIp'ough</p>
+<p>His teachings the</p>
+<p>Esoteric Yoga</p>
+<p>'i)hv, Yoga</p>
+<p>Mukti</p>
+<p>Pin!</p>
+<p>leads to direct can command Salvati vi,</p>
+<p>Mukti and nnxl bring</p>
+<p>Government.</p>
+<p>This direct its idea ivicely expressed in teachhis</p>
+<p>Germ ings, the entire science of</p>
+<p>This is Esoteric Ethics or</p>
+<p>Occult Psychics</p>
+<p>Phases beginning from through the</p>
+<p>Truth, passing through Vairagya or Abstract Indifference in Mantra-Yoga (see</p>
+<p>Si. 6 and and ending</p>
+<p>See note</p>
+<p>The duties of a householder.</p>
+<p>See note</p>
+<p>Mukti salvation sans</p>
+<p>Annihilation when</p>
+<p>Egos even can reincarnate will self. they have reached the Buddha-Hood.</p>
+<p>Heaven.</p>
+<p>See note</p>
+<p>TBfe Absolute.</p>
+<p>Spirit-hood.</p>
+<p>The Hell.</p>
+<p>Vacuum or Abstract Negation.</p>
+<p>See note</p>
+<p>The</p>
+<p>The Spirit.</p>
+<p>Expression</p>
+<p>(Existence)</p>
+<p>Ananda the three</p>
+<p>Pleasure, in Intellect Phases of Existence being Sat, Chit and Ananda.</p>
+<p>The sacred Books of Occultism.</p>
+<p>The</p>
+<p>Mahatmas not</p>
+<p>Saints, but</p>
+<p>Living Entities.</p>
+<p>Refers to repeated Re-incarnations.</p>
+<p>Soe note 19.<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">1</a></sup></p>
+<p>hands passage through the several</p>
+<p>Masters&gt; Gyan-Kanda expressed faintly</p>
+<p>Intuition. The Intuitional Theory as opposed to the Developmental.</p>
+<p>Nirguna—The</p>
+<p>Saguna the</p>
+<p>Positive. Negative.</p>
+<p>Daily practices.</p>
+<p>Ceremonial.</p>
+<p>Works instigated by desires.</p>
+<p>The forbidden.</p>
+<p>The Good.</p>
+<p>The works as Karmas cause</p>
+<p>Re-incarnations and hence so.</p>
+<p>This Nether world.</p>
+<p>The Object as opposed to Spirit-world.</p>
+<p>See note 20.</p>
+<p>Through Perfect Indifference.</p>
+<p>As expressed in Creation,</p>
+<p>Subjective and Objective.</p>
+<p>Unity as expressed in</p>
+<p>Duality beautifully brought together,</p>
+<p>Objective existence</p>
+<p>\: the reflection of the Absolute in the various planes of Physicality.</p>
+<p>Dynamic Energy and its .waves through vast regions of Spirit and Matter or Ahidya.</p>
+<p>Naci-'*.</p>
+<p>The f'ff.-ct mistaken for the Cause.</p>
+<p>The .Absolute.^</p>
+<p>Negation or Absence, e,. Ignorance.</p>
+<p>See. not: '40.</p>
+<p>See note</p>
+<p>Akasa, most five manithe subtle of the festations of Matter in the plane of Physicality.</p>
+<p>Material Elements—Bhuts</p>
+<p>The not the Elementals.</p>
+<p>See note 39.</p>
+<p>Maya creates through</p>
+<p>Ignorance just is through Ignorance created a rope snake and mistaken for this.</p>
+<p>Ignorance removed gives origin to know-</p>
+<p>Death of Ignorance ledge.</p>
+<p>is the Origin of knowledge,</p>
+<p>Creation.</p>
+<p>This expressed Maya in</p>
+<p>Occult Literature.</p>
+<p>See note 20.</p>
+<p>Dualized through</p>
+<p>Dynamisation, but unified in equilibrium, riieso two terms explained are well</p>
+<p>Great</p>
+<p>Vedanta the system of</p>
+<p>Adhya-</p>
+<p>Psychics. ropa is Illusion and Apabada</p>
+<p>These is Exclusion. two oppose ingress perception spiritual Abstract Knowledge.</p>
+<p>Avidya is Creative energy in equilibrium.</p>
+<p>Reflection of Absolute matter the knowledge per sc, Plane</p>
+<p>This</p>
+<p>Materiality. it is at once a cognition of self in Unity as well as in Duality or in Relation to Creation.</p>
+<p>rhe</p>
+<p>Elements are these five subtle</p>
+<p>Apa</p>
+<p>The quality</p>
+<p>Vayu, and Khiti. Akasa,</p>
+<p>Tej,</p>
+<p>Akasa of Vayu</p>
+<p>Sabda or sound that sound and Sparsa or touch that of Tej is sound, touch and Rupa</p>
+<p>\: that of Apa or or form water</p>
+<p>Rasa form and</p>
+<p>Humidity and sound, touch, the Earth is sound, form, that of Khiti or touch, and Smell.</p>
+<p>hence be seen humidity that will</p>
+<p>Elements has one each of the quality specially belonging and above whidh over those</p>
+<p>Akasa</p>
+<p>Thus descend to it from its predecessors.</p>
+<p>Vayu one has second has quality special</p>
+<p>Akasa;</p>
+<p>added one belonging the quality</p>
+<p>Akasa belong Tej</p>
+<p>Light has these that</p>
+<p>Vayu and and another in excess:</p>
+<p>with so also</p>
+<p>So much regarding their qualities Apa and Khiti. the reason of such a peculiar arrangement becomes them when causes origftiating are patent the d&lt;tfecribcd and known explained they are thus</p>
+<p>\:—Divide arrangement as Panchikarana or Pentad five Elements into two equal parts. (ach of these Divide again one of these divisions into four equal and each these parts then latter parts for each of similarly obtained of the substitute a part</p>
+<p>This will explain the arrangement</p>
+<p>Akasa, V=Vayu, T = Tej,</p>
+<p>LetAK represent A-- Apa and K = Khiti.</p>
+<p>Then</p>
+<p>8/8 + 8</p>
+<p>K. K.K.K, K Now</p>
+<p>Elements these are the</p>
+<p>Subtle five things we Elements of Nature, not those grosser they are made gross thus perceive ' The Gross Akasa is made up of The Gross Vayu is made up of</p>
+<p>In this method the grosser Elements are five others in a created, each having the properties of fixed ratio,</p>
+<p>The wise, e.j the Initiates.</p>
+<p>See note</p>
+<p>Pralaya apparent destruction the deterioration and decrepitude. everything through remain in Everything is destroyed but the seeds is the origin of the Exoteric the Subtle Akasa:</p>
+<p>this Noah and his wonderful ark.</p>
+<p>The unmanifested condition of everything the Absolute waiting for the vivifying reflection of hence a sort of in Creation.</p>
+<p>burst forili</p>
+<p>Ignorance,</p>
+<p>Absence</p>
+<p>Negation, Latent Maya.</p>
+<p>is represented by the</p>
+<p>Infinite</p>
+<p>This stage Contraction of the Absolute.</p>
+<p>the attributes</p>
+<p>These are the identical</p>
+<p>Abaran is covering or mistaking Creative energy. one thing for another</p>
+<p>\: a sort of</p>
+<p>Self-deception, which the unreal is mistaken for the through real, some presence former apparent the the coincidence</p>
+<p>Bikshep is points the latter.</p>
+<p>the process of Distribution. differentiation words these attributes of the Absolute exist other in the stage of</p>
+<p>Relativity than positiveness, proceeding from</p>
+<p>Contraction through the</p>
+<p>Infinite conditions of Material Spatiality to Infinite Expansion.</p>
+<p>Mahamaya—The</p>
+<p>Maya</p>
+<p>Great the Primitive Creative Energy.</p>
+<p>These are the three stages conditions of existence through which the passes</p>
+<p>Spirit wards</p>
+<p>Satwa passage</p>
+<p>Materiality.</p>
+<p>its Psychical</p>
+<p>Raja</p>
+<p>Metaphysical</p>
+<p>Contraction, and Tama condensation</p>
+<p>Physical Materialization.</p>
+<p>Laksmi</p>
+<p>Goddess and wealth the prosperity and here represents Material Embellishnicnts.</p>
+<p>Visiiii—The cause</p>
+<p>Crea-</p>
+<p>Intellectual tion.</p>
+<p>The</p>
+<p>Goddess</p>
+<p>Learning</p>
+<p>Intellect personified.</p>
+<p>rive Original Cause.</p>
+<p>riv' different grades in the physical Plane which the various stages iti difrV^.'nr'it in' (tccur, per se and l-3 e-ness existence</p>
+<p>101 the condition opposed to this or Absolute Asat</p>
+<p>«. e, space Psychically considered. Negation</p>
+<p>Aryan every throughout runs</p>
+<p>This idea</p>
+<p>When Philosophy.</p>
+<p>happens</p>
+<p>Hence, there are par In-^^saWaiioi., uirlhs and deaths for such a being since ‘‘The the being and gets annihilated simple existence remains.</p>
+<p>These are the two principal processes</p>
+<p>\: the laws of similarity and contrariety. reasoning</p>
+<p>The sheath or body derived from tlu^ food ingested.</p>
+<p>Passive Force or Latent energy.</p>
+<p>The Dynamic energy.</p>
+<p>of Human</p>
+<p>The source</p>
+<p>Intelligence this only the the</p>
+<p>.supposed reflection when comes in Absolute the</p>
+<p>Intelligence latter contact with the Human Buddhi.</p>
+<p>means pertaining lAirbutty</p>
+<p>Literally mountains represents the wife of here the this Mahadeva wlm married the daughter king the of the Himalayas.</p>
+<p>Salvation:</p>
+<p>Esoteric</p>
+<p>This* is Mukti known</p>
+<p>Kaiballia or Science this condition of Yoga or Yoga</p>
+<p>Holiness Alone-ngss, i e., the Supreme meaning Samadhi.</p>
+<p>Mountain</p>
+<p>Sumeru</p>
+<p>Great the the its backit were^ middle of this earth forming bone.</p>
+<p>102</p>
+<p>Kshetrapals—The preserver of fields.</p>
+<p>R.shis and</p>
+<p>Munis are the Great Adepts</p>
+<p>Esoteric</p>
+<p>Science.</p>
+<p>short these two para-</p>
+<p>Body as the MicrocOfiTTiic</p>
+<p>Keprt.: This cxplcLtiAtion</p>
+<p>No. 4*</p>
+<p>Locas mean kingdoms many, and vegetable animal the mineral, the Swarga, the Marta or this</p>
+<p>Earth and the</p>
+<p>Fatal or the World below us, e,, the subterranean world.</p>
+<p>Kalas or Phases of Brightness.</p>
+<p>Amrita is the Celestial Nectar.</p>
+<p>The principal path through which Negative Electricity in the Human Body travels.</p>
+<p>is the name of a the Swargariver Loca.</p>
+<p>This is the Neuro-Electric current.</p>
+<p>Prajapatl—The Lord of Creation.</p>
+<p>The nourishing and vivifying substances present in the Human Body.</p>
+<p>is the path through which the positive electric currents of the human body circulate.</p>
+<p>Nirvana is a form of Salvation.</p>
+<p>Conjunction of the forces the physical divided they kili-dorn are under two the</p>
+<p>The</p>
+<p>Positive,</p>
+<p>Negative.'</p>
+<p>Conjunction<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">2</a></sup></p>
+<p>103 only when disappears but the positive such for disappearance a conjunction of these two is necessary and the continuance such conjunction means existence equilibrium the language of Esoteric science in, Psychic Pleasure.</p>
+<p>The</p>
+<p>Foramen</p>
+<p>Brahma passage the leading up through the spinal canal to the</p>
+<p>Cerebrum.</p>
+<p>Projection of the</p>
+<p>Spirit into the Plane of Matter.</p>
+<p>Books of the</p>
+<p>Tantras are sacred</p>
+<p>Mystics. The Esoteric science is here disclosed in scraps.</p>
+<p>Kundalini the</p>
+<p>Electric</p>
+<p>Force.</p>
+<p>hence its name supposed to have a circular shape, which expresses as it were the circular folds of a serpent.</p>
+<p>Western knows of Force as pro-</p>
+<p>Science only also with iected in a line</p>
+<p>Esoteric science deals horce and</p>
+<p>Curves represented this Kundalini.</p>
+<p>The mysteries of and In this Human Body are only known to few and those who to Only are Initiates.</p>
+<p>The</p>
+<p>Spirit which</p>
+<p>Body when assumes projected</p>
+<p>Material</p>
+<p>Plane into</p>
+<p>Jeeba or</p>
+<p>Lifespirit.</p>
+<p>Duties and</p>
+<p>100.</p>
+<p>pertaining</p>
+<p>Life its surroundings.</p>
+<p>roi.</p>
+<p>This is the</p>
+<p>Karmic Law.</p>
+<p>As you</p>
+<p>Great sow so you reap.</p>
+<p>104</p>
+<p>The deeds of one prepare</p>
+<p>102.</p>
+<p>the conlife and ditions of the next thus</p>
+<p>Evolution prolife ceeds till Nirvana.</p>
+<p>Evil Karma originates miseries.</p>
+<p>103.</p>
+<p>Meaning</p>
+<p>104.</p>
+<p>the projection of Spirit in the Material Plane,</p>
+<p>This and objectoriginates Life ified existence.</p>
+<p>105 &amp;</p>
+<p>Humanity</p>
+<p>106.</p>
+<p>Ign(5rance causes mistake Truth for Falsehood.</p>
+<p>Vasana</p>
+<p>107.</p>
+<p>is desires.</p>
+<p>Moksha is emancipation final.</p>
+<p>108.</p>
+<p>Knowledge of Truth removes</p>
+<p>109.</p>
+<p>delusions the way to Final Emancipation. and paves</p>
+<p>However learned you may be, there may exist in you a speck of delusion which you do not suspect.</p>
+<p>The end</p>
+<p>Esoteric</p>
+<p>Philosophy being</p>
+<p>111.</p>
+<p>prove the one-ncss any deviatin’^ of creation, is sure from paths of Truth and the</p>
+<p>Knowle^ei'-'</p>
+<p>originates to create delusions and this.</p>
+<p>its turn, which is</p>
+<p>Creation</p>
+<p>Duality in fatal to</p>
+<p>Idea of . the hinal Emancipation.</p>
+<p>is impossible in a purely spirit-</p>
+<p>Evolution<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">3</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">4</a></sup></p>
+<p>105</p>
+<p>That the materiaUzatiofi</p>
+<p>II 3* the spirit.</p>
+<p>When the Ego when</p>
+<p>Unity</p>
+<p>1 14.</p>
+<p>reflects Diversity disappears through the advent of Esoteric Knowledge.</p>
+<p>An Initiate only can understand these.</p>
+<p>1 1 5.</p>
+<p>See</p>
+<p>116.</p>
+<p>115.</p>
+<p>The Vital Force.</p>
+<p>1 17.</p>
+<p>The cause of Creation.</p>
+<p>Egoism.</p>
+<p>1 18.</p>
+<p>See</p>
+<p>1 19.</p>
+<p>107.</p>
+<p>These are the 5 Internal Vital Forces.</p>
+<p>120.</p>
+<p>These are the 5 External Forces.</p>
+<p>1 21.</p>
+<p>Sacred fesoteric Books,</p>
+<p>122.</p>
+<p>The Final Emancipation.</p>
+<p>123.</p>
+<p>The</p>
+<p>Forces of Nature number.</p>
+<p>eight in</p>
+<p>124.</p>
+<p>immense over one or Control of these gives all powers for God or for Evil.</p>
+<p>The Adept Teacher.</p>
+<p>125.</p>
+<p>Without help</p>
+<p>Teacher the the the</p>
+<ol>
+<li>desired results can never be attained.</li>
+</ol>
+<p>Devata-Minor God.</p>
+<p>127.</p>
+<p>They should</p>
+<p>These are the</p>
+<p>Postulates</p>
+<ol>
+<li>be followed in the order here specified absolutely.</li>
+</ol>
+<p>Much The science^of Yoga is not a simple thing. must be done and sacrificed before one attains to</p>
+<p>Finer Forces of Nature over the the control Siddhis.</p>
+<p>Mandir—a temple.</p>
+<p>129.</p>
+<p>Padmasana—a posture peculiar</p>
+<ol>
+<li>mentioned under the Heading ‘‘Postures.”</li>
+</ol>
+<p>Jo6</p>
+<p>These are guarding</p>
+<p>131* the various</p>
+<p>Forces the subject from profane scrutiny.</p>
+<p>And laid down</p>
+<p>132.</p>
+<p>according</p>
+<p>Jaws the for it</p>
+<p>The blood becomes purified and hence</p>
+<p>133* nourishment and made other</p>
+<p>Vital actions are better and purer.</p>
+<p>The Worship of Fire, one of tbc Subtle</p>
+<ol>
+<li>Elements of Nature.</li>
+</ol>
+<p>Thought and speech must be Godly.</p>
+<p>135.</p>
+<p>Sleep &amp;r must be regular and regulated</p>
+<ol>
+<li>according to the rules here stated.</li>
+</ol>
+<p>hence</p>
+<p>Fat of every supplies loss kind,</p>
+<ol>
+<li>these two are recommended.</li>
+</ol>
+<p>He then becomes an Adept.</p>
+<p>138.</p>
+<p>This causes reabsorption the</p>
+<p>Vital</p>
+<ol>
+<li>Fluids and substances.</li>
+</ol>
+<p>Laws of Gravitation can not</p>
+<p>Levitation.</p>
+<ol>
+<li>control then.</li>
+</ol>
+<p>Body</p>
+<p>Regulation of the</p>
+<p>Air inside the</p>
+<ol>
+<li>ensures supernatural Powers in one.</li>
+</ol>
+<p>There being less decomposition and waste</p>
+<p>142.</p>
+<p>not much animal tissues the excreta are qiiAnlily.</p>
+<p>literally known as Vayu or Wind,</p>
+<p>143.</p>
+<p>Rheum but nervine force or stands for the Humo form of Electricity as evinced is a this in Vitcu.'v.</p>
+<p>over</p>
+<p>This control</p>
+<p>’Murheri-ISiddhi.</p>
+<p>and other laws with the</p>
+<p>Esoteric</p>
+<p>L/ravity lav^</p>
+<p>107 and which this world unseen traversing without obstruction is possible.</p>
+<p>According as the retained air is contract- 145.</p>
+<p>or expanded, cooled and heated or subjected other processes, different movements</p>
+<p>Esoteric</p>
+<p>Body occur</p>
+<p>\: Those occuring at of the the beginning are mentioned here.</p>
+<p>Sliadhak—A neophyte or disciple.</p>
+<p>146.</p>
+<p>Even at the point of Death.</p>
+<p>147.</p>
+<p>syllable Om</p>
+<p>This is the m3^tic</p>
+<p>Repiti-</p>
+<ol>
+<li>tion of such a syllable regularly and systematically regulates the air inspired.</li>
+</ol>
+<p>The Dissolution or Death of every creat-</p>
+<ol>
+<li>ed object.</li>
+</ol>
+<p>Deeds of every sort should be destroyed</p>
+<ol>
+<li>whether good or bad.</li>
+</ol>
+<p>and</p>
+<p>The atmospheric world, this world</p>
+<ol>
+<li>the subterranean world.</li>
+</ol>
+<p>A ghatika is the measure of Time as</p>
+<ol>
+<li>pressed in 24 minutes.</li>
+</ol>
+<p>This is Levitation.</p>
+<p>153.</p>
+<p>That represented condition as</p>
+<p>154.</p>
+<p>a blown up con- Ghata or Pot</p>
+<p>(internally) dition.</p>
+<p>be imagined as a central</p>
+<p>This can only</p>
+<p>155.</p>
+<p>the macrocosm or the Human point on which both Body-microcosm moves.</p>
+<p>It is a measure of Time,</p>
+<p>156.</p>
+<p>Pratyahar—contraction restraint</p>
+<ol>
+<li>the senses.</li>
+</ol>
+<p>io8</p>
+<p>Further Practice.</p>
+<p>158;</p>
+<p>Three hour^.</p>
+<p>159.</p>
+<p>Danda is a measure of Time.</p>
+<p>160.</p>
+<p>His powers should never be</p>
+<p>16 1.</p>
+<p>real posed must if he the public act mad.</p>
+<p>The condition of Recognition.</p>
+<p>162.</p>
+<p>The and conjunction the</p>
+<p>Positive</p>
+<ol>
+<li>Negative Forces expressed in Electricity.</li>
+</ol>
+<p>The cavity in the S*pinal Column.</p>
+<p>164.</p>
+<p>The of the Mind three conditions the</p>
+<ol>
+<li>pure, the subtle and the gross.</li>
+</ol>
+<p>Fresh are not necessary to incarnations</p>
+<ol>
+<li>burn and purge away the Karmic</li>
+</ol>
+<p>Effect of previ-</p>
+<p>One alone ous Lives.</p>
+<p>suffices.</p>
+<p>The would under elementals then</p>
+<ol>
+<li>control.</li>
+</ol>
+<p>A measure of Time.</p>
+<p>168.</p>
+<p>From the elementals.</p>
+<p>l6g.</p>
+<p>form and</p>
+<p>Force not the spiral</p>
+<ol>
+<li>straight line.</li>
+</ol>
+<p>Adept possessing peculiar</p>
+<p>Esoteric</p>
+<ol>
+<li>Powers.</li>
+</ol>
+<p>Goddess Durga.</p>
+<p>172.</p>
+<p>The beings next to us in</p>
+<p>Spirituality and</p>
+<p>17 3. Righteousness.</p>
+<p>The God of</p>
+<p>Feebly</p>
+<p>Desires.</p>
+<p>represent-</p>
+<ol>
+<li>in Exot jric Cupii.</li>
+</ol>
+<p>Ananda-</p>
+<p>J Measure Subtle and Esoteric.</p>
+<p>175.</p>
+<p>The best person.</p>
+<p>The Absolute.</p>
+<p>109</p>
+<p>The self as constantly under the enjoyment of divine pleasure.</p>
+<p>Representative of PhalluSk</p>
+<p>178.</p>
+<p>. Sigh of Phallus.</p>
+<p>179.</p>
+<p>Mukti—Salvation.</p>
+<p>180.</p>
+<p>Dark and apparently produetive</p>
+<ol>
+<li>good effects.</li>
+</ol>
+<p>To live for a long Time r never yeilding</p>
+<ol>
+<li>to ordinary Waste and Decomposition.</li>
+</ol>
+<p>This condition is such as gives the power</p>
+<ol>
+<li>to go everywhere without being seen and nothing of him who is the passage obstruct means moving one’s own according literally Desires,</li>
+</ol>
+<p>This</p>
+<p>Is the door spirit from separating</p>
+<p>184.</p>
+<p>one</p>
+<p>Pure matter.</p>
+<p>the side</p>
+<p>Spirituality</p>
+<p>Foramen and ending passing through in this force</p>
+<p>Vital or</p>
+<p>Material,</p>
+<p>Intellectuality is changed to Vitality,</p>
+<p>These are Adepts of a very High Order</p>
+<p>185.</p>
+<p>Kapila was</p>
+<p>Pounder Indeed</p>
+<p>Great the the known</p>
+<p>Shankhya System</p>
+<p>Philosophy as the system of Philosophy.</p>
+<p>I The, mouth:</p>
+<p>Nostrils:</p>
+<p>Ears:</p>
+<p>186.</p>
+<p>I Anus</p>
+<p>These are the 2 Eyes i Penile orifice nine doors of the Human Body.</p>
+<p>which we</p>
+<p>The world through are</p>
+<p>187.</p>
+<p>life passing is known as Sansara.</p>
+<p>Kama*Dhenu is the Cow divine</p>
+<p>188.</p>
+<p>in origin, any quantity having the power of yeilding milk in whenever she be milked, in the</p>
+<p>Koylash is region of ice the cold</p>
+<p>189.</p>
+<p>the God Mahadeb</p>
+<p>Mountains where Himalayan and many other</p>
+<p>Gods and dwell minor saints in peace and harmony.</p>
+<p>Those who have control over, the Eight</p>
+<ol>
+<li>Siddhis are known as Siddhas.</li>
+</ol>
+<p>Nectar issues.</p>
+<p>It is the region from which</p>
+<p>19 1.</p>
+<p>from which</p>
+<p>Cerebrum represented by the This is</p>
+<p>Electric and currents</p>
+<p>Vital constantly flow the</p>
+<p>Organs as Nectar to the which serve, it were, and functions of the Human Body.</p>
+<p>when defeated generally</p>
+<p>Elephant</p>
+<p>192.</p>
+<p>This allegory means this by a Lion. attacked kept off for a long period Death is vanquished and by this knowledge.</p>
+<p>is the measure of Time.</p>
+<p>Khan</p>
+<p>193.</p>
+<p>upward the</p>
+<p>The next to us people</p>
+<p>194.</p>
+<p>and feats of bravery for their celebrated Scale than the more righteous</p>
+<p>They are strength. people of this world.</p>
+<p>him then</p>
+<p>This means that</p>
+<p>Eternity to</p>
+<p>194 A.</p>
+<p>no power over him e., Time has simple, consisting appearing period Lu-est oiiiv half a moment.</p>
+<p>Mukti or Salvation.</p>
+<p>explaining van-</p>
+<p>Secret books of mystics</p>
+<p>Ksr tcric processes through which control over ci’e fitals are easily obtained.</p>
+<p>A prahara is equal to 3 hours.</p>
+<p>197*</p>
+<p>Pralaya—General Dissolution.</p>
+<p>198.</p>
+<p>Grihastha—House-holder.</p>
+<p>199.</p>
+<p>Good Fortune.</p>
+<p>200.</p>
+<p>The Act should be during menses.</p>
+<p>201.</p>
+<p>No Ejection should occur.</p>
+<p>202.</p>
+<p>This cannot be explained since the whole</p>
+<p>203.</p>
+<p>by those who are kept subject rigidly secret Adepts in</p>
+<p>The made to blood should flow</p>
+<ol>
+<li>according to the respiratory movements.</li>
+</ol>
+<p>The and</p>
+<p>Negative</p>
+<p>205.</p>
+<p>positive</p>
+<p>Electric Forces should be made to remain in</p>
+<p>Equilibrium inside the Body.</p>
+<p>Aham=Ego:</p>
+<p>Sakti=:Force.</p>
+<p>Bindu and</p>
+<ol>
+<li>Raja are the two conditions under which</li>
+</ol>
+<p>Electri* city Exists in the Human Body.</p>
+<p>Saktis—Forces hidden and</p>
+<p>207.</p>
+<p>latent Nature.</p>
+<p>Moohurtas—moments.</p>
+<p>208.</p>
+<p>Goddess Durga wife of</p>
+<p>Siva.</p>
+<p>209.</p>
+<p>Vina or Bina—stringed</p>
+<p>209A.</p>
+<p>instrument.</p>
+<p>Wooden hollow drum.</p>
+<p>210.</p>
+<p>Brata— Fasts &amp;c. for the cleansing of the</p>
+<p>21 1. Human Mind.</p>
+<p>Mind</p>
+<p>Antakaran taken the collec-</p>
+<ol>
+<li>tively.</li>
+</ol>
+<p>This</p>
+<p>Criterion of Truth.</p>
+<p>is the</p>
+<p>213.</p>
+<p>The when sound the closed</p>
+<p>E)ar</p>
+<ol>
+<li>peculiar; now when during Yoga practice a sound very is heard by the</li>
+</ol>
+<p>Neophyte like success then to be understood near at hand&lt;</p>
+<p>See Note 209A.</p>
+<p>a 1 5.</p>
+<p>Final Emancipation*</p>
+<p>216.</p>
+<p>Mahatmas -Adepts.</p>
+<p>217*</p>
+<p>Praktan-Rody—^The</p>
+<p>Body is gone</p>
+<p>218.</p>
+<p>that away in the proceeding life.</p>
+<p>- Nadis*-The vessels conducting</p>
+<p>219.</p>
+<p>Vital and Electric fluids.</p>
+<p>The vessel fn the middle,</p>
+<p>220.</p>
+<p>the spinal column wjth its nervous appendages.</p>
+<p>The</p>
+<p>Yogi</p>
+<p>221.</p>
+<p>the nature realises</p>
+<p>Self and sees }n the</p>
+<p>Microcosm of his individual</p>
+<p>Self the Macrocosm of (he Absolute</p>
+<p>\: the realisa-</p>
+<p>Self this.satisfies eVery yearning of the Human tion of Heart which becomes pleased with itself.</p>
+<p>The cavity back of the mouth the</p>
+<p>222.</p>
+<p>at the - pharyngeal cavity.</p>
+<p>The Nadi or vessel is so called</p>
+<p>(Koeriha</p>
+<p>223.</p>
+<p>because it can be constricted =3 Tortoise)</p>
+<p>or ex« panded according to wilUpower.</p>
+<p>These Nadis are nature and can only thoroughly Esoteric in understood by the Initiates and by none others.</p>
+<p>Chittya—The mind in its. entirety.</p>
+<p>224.</p>
+<p>The eye of Siva or the Intellectual eye</p>
+<ol>
+<li>alifttforically represented aa placed in the middle of {'w. au* ahead, final Eman-</li>
+</ol>
+<p>' Mukti or condition IS</p>
+<p>13;est communication with direct beings higher placed in the spiritual ladder than Humanity.</p>
+<p>Makes him or gives him the control over</p>
+<p>228.</p>
+<p>as obey me and have made me the such Forces God of Gods that</p>
+<p>I am.</p>
+<p>That neophyte the becomes all powerful.</p>
+<p>Mover in the Air3=Khechara.</p>
+<p>229.</p>
+<p>Pratika-shadow representing Self.</p>
+<p>230.</p>
+<p>Here the effects of mental concentration</p>
+<p>231.</p>
+<p>The are alluded to.</p>
+<p>Linga-Sharira is the Etherial (in the absence of a better term)</p>
+<p>duplicate of this material body.</p>
+<p>It is niade up, of course, of matter, but not that sort of matter which visible physically</p>
+<p>\: as such it should get nauri.shment its and the origin of this forms the second considera-</p>
+<p>\:—Juioe,</p>
+<p>The seven elements tion here.</p>
+<p>are</p>
+<p>6,. The 2. Blood,</p>
+<p>Muscles,</p>
+<p>4. Bones,</p>
+<p>5. Fat,</p>
+<p>7. The Chyme. substance inside the bones and</p>
+<p>The circle of generation ^YonimundaL</p>
+<p>232.</p>
+<p>Kwnda-well.</p>
+<p>233.</p>
+<p>See note 232.</p>
+<p>234.</p>
+<p>.Kama-Bi)a=Sded</p>
+<p>LiBga=?</p>
+<p>Desire.</p>
+<ol>
+<li>Sexual male organ or sign.</li>
+</ol>
+<p>Adhar-Padmas=The supporting</p>
+<p>Lotus.</p>
+<ol>
+<li>These Padmas the</li>
+</ol>
+<p>Esoteric</p>
+<p>Lotuses are presentations of the various centers of Energy,</p>
+<p>SoyambhuasScJf-creating.</p>
+<p>237.</p>
+<p>two governing</p>
+<p>In each lotus are there</p>
+<p>238.</p>
+<p>The principles, one male and female.</p>
+<p>the other is the Goddess.</p>
+<p>is the Linga and the female male</p>
+<p>It is a variety of Siddhi.</p>
+<p>239.</p>
+<p>Cavity of Sushumna—The locality</p>
+<p>240.</p>
+<p>of the Force spirally represented.</p>
+<p>See Note 238.</p>
+<p>241.</p>
+<p>him</p>
+<p>Death comes</p>
+<p>242.</p>
+<p>never not. dies.</p>
+<p>male element</p>
+<p>243.</p>
+<p>the force presenting light.</p>
+<p>Past, Present, and Future.</p>
+<p>244.</p>
+<p>Being higher</p>
+<p>Humanity.</p>
+<p>than</p>
+<p>245.</p>
+<p>scale Devas are lesser Gods.</p>
+<p>Female Adepts in Yoga science.</p>
+<p>246.</p>
+<p>The various tenants of the</p>
+<p>Air</p>
+<p>247.</p>
+<p>they visible or invisible,</p>
+<p>These are two the</p>
+<p>Forces</p>
+<p>248.</p>
+<p>varieties governing Air and Earth respectively.</p>
+<p>Pandit—A learned person.</p>
+<p>249.</p>
+<p>Yogiswar -The best of Yogis or Experts</p>
+<ol>
+<li>in the science and Art of Yoga.</li>
+</ol>
+<p>The earth, that above it and below</p>
+<p>251.</p>
+<p>that</p>
+<p>Being absorbed in his own self.</p>
+<p>252.</p>
+<p>He who is such qualified loses the per-</p>
+<ol>
+<li>ception of Time.</li>
+</ol>
+<p>A great Adept.</p>
+<p>Hansa is the swan, the</p>
+<p>254.</p>
+<p>Parama means the best. emblem of purity.</p>
+<p>He becomes a Siva or</p>
+<p>Mahadcva.</p>
+<p>This</p>
+<ol>
+<li>is the best result of spiritual Evolution.</li>
+</ol>
+<p>The right and left handed currents. The</p>
+<ol>
+<li>positive and negative forms</li>
+</ol>
+<p>Force.</p>
+<p>Baranasf^</p>
+<p>115 Kashi or the modern Benares sacred place, is due to its having the two rivers sacredness its Baruna and Ashi flowing on both of its sides,</p>
+<p>Vishanath—The</p>
+<p>Lord</p>
+<p>Universe.</p>
+<p>257.</p>
+<p>the There is the Mahadev the name</p>
+<p>Benares the metaphor is hence continued.</p>
+<p>Shastras—Religious books.</p>
+<p>258.</p>
+<p>The foramen</p>
+<p>The</p>
+<p>Brahma.</p>
+<p>passage</p>
+<p>259.</p>
+<p>which and through both the</p>
+<p>Intellectual</p>
+<p>Vital Forces move.</p>
+<p>Sahasrar-Thousand-petaled.</p>
+<p>260.</p>
+<p>Khan—Measure of Time, moment.</p>
+<p>261.</p>
+<p>The</p>
+<p>Union</p>
+<p>Annihilation</p>
+<p>262.</p>
+<p>final Nirvana.</p>
+<p>Nittya—Works the non-performance</p>
+<p>263.</p>
+<p>Naimittika-works performed for the which is sin.</p>
+<p>Kamya-works performed with an manes, object in view.</p>
+<p>Laya—Annihilation or Nirvana.</p>
+<p>264.</p>
+<p>The meaning only</p>
+<p>Esoteric this</p>
+<ol>
+<li>explained to the true Disciples.</li>
+</ol>
+<p>Kalas—Phases.</p>
+<p>266.</p>
+<p>1. Killing a Brahman,</p>
+<p>Killing a cow,</p>
+<ol>
+<li>3. Speaking an’untruth,</li>
+</ol>
+<p>4. Murder.</p>
+<p>5. Adultery</p>
+<p>Orphans and and the deprivation rights widows.</p>
+<p>The cosmos is the egg of Brahm.</p>
+<p>268.</p>
+<p>Great Iswara— Mahadeva.</p>
+<p>269.</p>
+<p>Kailash is the mountainous region in the</p>
+<ol>
+<li>Himalayas where Mahadeva dwells.</li>
+</ol>
+<p>( Clift'</p>
+<p>Soonya&lt;i^Vacuum» flijK.</p>
+<p>This cirde of energy is mentioned before</p>
+<p>2j2i</p>
+<p>A temple,</p>
+<p>272A,</p>
+<p>This should only form</p>
+<p>273.</p>
+<p>your subject o meditation.</p>
+<p>Think that there is ho difference betweer</p>
+<ol>
+<li>the MacrocosmiC Atma.</li>
+</ol>
+<p>Bandh—That which t e., Karma</p>
+<p>275.</p>
+<p>binds M'oksha-^That which delivers from the bonds Karma e.t salvation,</p>
+<p>These have been e)tpiained before.</p>
+<p>276.</p>
+<p>The Vach or Logosi</p>
+<p>277%</p>
+<p>' kuver the</p>
+<p>278.</p>
+<p>Yakshaif«*»The followers god wealth.</p>
+<p>Rakshashes the wild and less spiritualised inhabitants of mountainous and othei</p>
+<p>Nags—The serpents, retired districts.</p>
+<p>Siddhas—The</p>
+<p>279.</p>
+<p>fraternity called because they, the members of it, know the laws governing nature and can at will act upon theip* The</p>
+<p>Biddyadhars are the learned fraternity. Apsaras are the females lower Heavens the who dance and play on musical instruments please the lesser Gods.</p>
+<p>That is, he gets Nirvana*</p>
+<p>280.</p>
+<p>find of Note^ 6n Siva-Sanhita»</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0132.jpg" alt="Page 132 of the scan: a picture, a plate or a page with little text." loading="lazy" width="514" height="789">
+<figcaption><strong>Scan page 132.</strong> Page 132 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0133.jpg" alt="Page 133 of the scan: a picture, a plate or a page with little text." loading="lazy" width="514" height="789">
+<figcaption><strong>Scan page 133.</strong> Page 133 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0134.jpg" alt="Page 134 of the scan: a picture, a plate or a page with little text." loading="lazy" width="514" height="789">
+<figcaption><strong>Scan page 134.</strong> Page 134 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0135.jpg" alt="Page 135 of the scan: a picture, a plate or a page with little text." loading="lazy" width="514" height="789">
+<figcaption><strong>Scan page 135.</strong> Page 135 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0136.jpg" alt="Page 136 of the scan: a picture, a plate or a page with little text." loading="lazy" width="514" height="789">
+<figcaption><strong>Scan page 136.</strong> Page 136 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 109–136 of the <a href="https://archive.org/details/in.ernet.dli.2015.180621">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p110-1">
+<p>As expressed in the</p>
+<p>above</p>
+<p>Phases</p>
+<p>three</p>
+<p>Object of existence not in Spirit but in</p>
+<p>Creation..</p>
+<p>See note 20.</p>
+<p>Western</p>
+<p>Karma-Kanda or</p>
+<p>origin</p>
+<p>the</p>
+<p>Utility but modified considerably from Theory&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>two</p>
+<p>leads</p>
+<p>to Nirvana</p>
+<p>the</p>
+<p>condition</p>
+<p>of V</p>
+<p>I'Ajuilibrium,</p>
+<p>e., the</p>
+<p>absorption of the</p>
+<p>poo it,</p>
+<p>The negative</p>
+<p>negative.</p>
+<p>creates&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>12.&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>the When,</p>
+<p>however,</p>
+<p>spirit condition uni Material Plane that is possible prhf-i ted into the con’&lt; ir.ction of Matter and</p>
+<p>Spirit originates</p>
+<p>exist- \: such</p>
+<p>Materialization of Spirit one*' 1'.^ ubiv^-tivity work</p>
+<p>through</p>
+<p>various</p>
+<p>the</p>
+<p>out,</p>
+<p>Emancipation for</p>
+<p>itself or in stage ]‘. elution, ijia, or the Final Rest. other&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="part-fifth.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. PART FIFTH">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. PART FIFTH
+</div>
+</div>
+</a>
+<a href="../lib-in-ernet-dli-2015-188682-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

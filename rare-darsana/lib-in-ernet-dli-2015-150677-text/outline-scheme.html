@@ -1,0 +1,727 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-in-ernet-dli-2015-150677-text/outline-scheme.html">
+<link rel="prev" href="errata.html">
+<link rel="next" href="../lib-in-ernet-dli-2015-168717-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>OUTLINE SCHEME - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#outline-scheme_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+OUTLINE SCHEME
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">History Of Indian Philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="history-of-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+HISTORY OF INDIAN PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mysticism-in-maharashtra.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MYSTICISM IN MAHARASHTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i-the-age-of-jnanadeva.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART I. The Age of Jnanadeva:
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jnanadeva-biographical-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. JNANADEVA: BIOGRAPHICAL INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-the-amritanubhava.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER IV. The Amritanubhava,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-the-abhangas-of-nivritti-jnanadeva-sopana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER V. The Abhangas of Nivritti, Jnanadeva, Sopana,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-biographical-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VII. Biographical Introduction.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-the-abhangas-of-namadeva-and-contemporary.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VIII. The Abhangas of Namadeva and Contemporary Saints.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-bhanudasa-janardana.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER X. Bhanudasa, Janardana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-the-abhangas-of-bhanudasa-janardana-swami.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XI. The Abhangas of Bhanudasa, Janardana Swami
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-general.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIII. General
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Chapter xiv.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-tukaramas-mystical-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVI. Tukarama’s Mystical Teaching.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-general-review.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVII. General Review,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. PART V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviil-ramadasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chapter xviil Ramadasa.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-the-dasabodha.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XIX The Dasabodha.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx-general-review-and-conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XX. General Review and Conclusion.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-sources.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SOURCES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-names-and-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF NAMES AND SUBJECTS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-short-bibliographical-note-on-comparative-mysticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+A SHORT BIBLIOGRAPHICAL NOTE ON COMPARATIVE MYSTICISM.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+OUTLINE SCHEME
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="outline-scheme.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+OUTLINE SCHEME
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#outline-scheme_1" class="md-nav__link">
+<span class="md-ellipsis">
+OUTLINE SCHEME
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#outline-scheme_1" class="md-nav__link">
+<span class="md-ellipsis">
+OUTLINE SCHEME
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="outline-scheme">OUTLINE SCHEME<a class="headerlink" href="#outline-scheme" title="Permanent link">&para;</a></h1>
+<h2 id="outline-scheme_1">OUTLINE SCHEME<a class="headerlink" href="#outline-scheme_1" title="Permanent link">&para;</a></h2>
+<p>tOS THE</p>
+<p>HISTORY OP INDIiN PHILOSOPHY</p>
+<p>FOREWORD</p>
+<p>There has been a continuous stream philosophic religio-philosophio thought flowing among the</p>
+<p>Indian Aryans from the earliest times, before they migrated to India and settled in the country, up;to the present day. As it flowed on, it received tributaries and became a mighty river, and afterwards threw out a number of branches.</p>
+<p>along its course Indian</p>
+<p>All speculation has developed ideas which, in combination with those</p>
+<p>Europe, elicited in the thought are likely to render the world’s philosophic knowledge truer, more accurate and fructify-</p>
+<p>This subject in its vast extent has not yet ing.</p>
+<p>attracted the</p>
+<p>What known in Europe attention of European scholars.</p>
+<p>Indian thought is 'Something gathered from</p>
+<p>Buddhism, about</p>
+<p>But the Upanishads and the BhagavadgitE.</p>
+<p>even this has had effect of giving a liberalising turn to European religious the of Indian ideas is thought.</p>
+<p>If, therefore, the richness plainly brought out and explained, it cannot fail to produce a healthy effect on the world’s philosophic or religio-philosophic thought.</p>
+<p>This is a very laborious task requiring extensive knowledge and keen critical judgment and skill. Professors S. K. Belvalkar</p>
+<p>Ranade have now undertaken and and R.</p>
+<p>I believe</p>
+<p>They only fully competent to are not they execute are the modes and with acquainted</p>
+<p>Sanskrit scholars critical methods of fruitful research, but have studied European philosubject, and sophy and are M. A.B of our University that have acquired the knowledge necessary for a correct estimate following programme,</p>
+<p>The philosophic ideas generally. which I have carefully considered and which</p>
+<p>I approve, fully explains the scope of the work they intend to do, and</p>
+<p>I believe</p>
+<p>The seven untouched.</p>
+<p>no important subject first leaves volumes will contain a complete history of the course of specugives an lation already traversed, and the estimate of eighth what may be reasonably expected in the near future.</p>
+<p>important and</p>
+<p>!rha work undertaken by these scholars is promises to be very interesting at the same time that it advances therefore believe the world’s knowledge of philosophy.</p>
+<p>that all who it deserves the attention and support of are interested in knowing fully what humanity has been thinking regarding the purpose and goal of its existence. Sangamashram, Poona</p>
+<p>R. G. BHAND^RKAI^</p>
+<p>5th Beceviber 191&#36;</p>
+<p>First pnrtted forpnmte drmlaUcn, 1919 viUh slight variations, 19S7 and 1982^</p>
+<p>FOE THE History of Indian Philosophy</p>
+<p>Origins:—(i) An attempt will be made</p>
+<p>Volume</p>
+<p>First: The in this volume to raise a philosophical superstructure on the data supplied by</p>
+<p>Ethnology, and and</p>
+<p>Comparative</p>
+<p>Philology</p>
+<p>Stylometry as applied to the Veda</p>
+<p>Assyriology, including the recent finds in Sind and</p>
+<p>Asia Minor</p>
+<p>Arctic Home the Central Asian, Scandinavian, and and theories;</p>
+<p>studies in Avestic, Egyptian and Semitic religions.</p>
+<p>In regard to the Rigveda an attempt will be made its thought by the inner development trace classifying of the Veda strata, and portions into sufi&amp;ciently distinct adjudge the value of this thought from the point of view Comparative Religion, Mythology, and Anthropology.</p>
+<p>In the treatment of the post-Rigvedic period (iii)</p>
+<p>will offered a new theory about the degeneration</p>
+<p>( as exemplified</p>
+<p>Atharva-veda )</p>
+<p>of the old Vedic religion the contact with Chaldean magic and superstiits and tion;</p>
+<p>a new raison d*^(re for the Saman and Yajus colled* tions, and for the ritualistic practices of the exegeti* cal texts known as the BrShmanas.</p>
+<p>afford many new points of</p>
+<p>The volume is expected to view and new solutions of old problems, and in it an attempt will be made throughout to evaluate the contributions made by the Vedic period to the general problem of thought.</p>
+<p>Period:—(i)</p>
+<p>The</p>
+<p>Volume Second:* The Creative earlier part of this volume will trace the progress of thought from the period by Vedic through the Brihmanic to the TJpanishadic with the showing how, for it proceeds pari passu example, development in the meaning of a word such as Brahman which, a hymn, denoted the sacrificial signifying originally later worship, and finally came to be identified with the Essence of the Universe.</p>
+<p>The major part of the volume will however be devoted to<sup id="fnref:p547-1"><a class="footnote-ref" href="#fn:p547-1">1</a></sup><sup id="fnref:p547-2"><a class="footnote-ref" href="#fn:p547-2">2</a></sup></p>
+<p>III</p>
+<p>Volume Thiid : The Synthetic period :—( i ) An attempt wil. be made in this volume, at first, to set forth the sociological and philosophical significance of the earliest phasesof the domestic, ritualistic, and other forms of the Sutra literature and to indicate the various lines along which, from its first nebulous beginnings, philosophic thought the of the period progressed, giving to the rise earliest and inchoate forms of Saihkhya, Yoga, MlmaSsa,</p>
+<p>Bhakti, and other systems, different ten-all these dencies finding their illustration and synthesis in the philosophic thought of the Mahabharata.</p>
+<p>Then the Mahafollow will exposition critical bharata from all points of view</p>
+<p>\: textual, social, ethical, politiand religious.</p>
+<p>will be</p>
+<p>Particular cal, historical, attention given discontent and that were to the forces disruption and</p>
+<p>Mahagathering which together time, the the moralistic basis, supplies an bharata, on a purely autonomous answer, which, only in the Bhagavadgita and allied episodes, assumes a definitely theonomous aspect.</p>
+<p>Finally, there would be given an adequate and unbiassed</p>
+<p>The treatment of each system will include</p>
+<p>() a preliminary survey of the conditions that brought it into existence, and an estimate of its indebtedness to its predecessors the cosmology,</p>
+<p>() a detailed and critical account physics, ethics, psychology, epistemology, and metaphysics, and, in general, an estimate of its permanent to the whole problem of thought</p>
+<p>; and, contribution finally, its diverging</p>
+<p>(c) a brief review of the later history of all also in sects in the different parts of India itself, outlying countries like Ceylon, Tibet, China, Japan, etc,, bringing out clearly the doctrinal development caused by reaction from and assimilaof the system it had tion with the other sister-systems from which seceded.</p>
+<p>Room will also be found in this volume, for interesting (iii)</p>
+<p>Univermonographs on topics such as (a) the great</p>
+<p>Buddhistic to learning and sities of Ancient India and their contribution</p>
+<p>; (fi) the organised work of preserving literature carrieducation ed on by the great Jain BhSndaras;</p>
+<p>(7) the extraordinary artistic and architectural development of the period as evidenced by images, frescoes, and paintings on the one hand, and temples, stupas, and viharas, on the other ; (S) the evangelic propaganda of Jainism no less than that of Buddhism in times ancient as</p>
+<p>; and—just because Well as those nearer to our own it comes in here chronologically—(e) the Greco-Indian problem of priority or parallelism, which will discussed in the light the</p>
+<p>The volume may specialists in the field. latest researches have to be issued in two parts.</p>
+<p>Volume</p>
+<p>\: The</p>
+<p>Period</p>
+<p>Reconstruction</p>
+<p>(i) In</p>
+<p>Fifth its this volume early pages will set forth in its full significance work,</p>
+<p>Ethics and the great re-organising especially generally, and</p>
+<p>Smritis and Nibandhas Jurisprudence, of the (b) the valuable broadening and syncretic work of the Puranas, with an appraisal of their contribution to thought, as also (c) a similar treatment of the more or less synchsonous Neo-Upanislhsdic moTsmsnt) winch h&amp;s failed hitherto to adeQuately engage the attention of scholars,</p>
+<p>The main part of the volume will however be devoted to historical and</p>
+<p>* orthodox critical exposition of the various Dartanas or Schools of Philosophy,</p>
+<p>The volume will thus deal with</p>
+<p>Nyaya-Vai^eshika systems from their dimmest beginnings through their Buddhistic andanti-Buddhistic ormedimval and phases their relations to theistic schools those o like ^aivism and PMcharatra, on to their latest activities in Mithila and and manual-making phases.</p>
+<p>their eclectic to take another instance, it will treat of the Samkhya-Yoga systems in and their vicissitudes even all aberrations through all the</p>
+<p>; and centuries it will similarly deal with the great system of MlmaRsS, pointing out, on the one hand, its relation to the rituaspeculations the Brahmanas, and on the other, listic its influence in the making of the Science of Logic with its closely defined criteria of truth, set forth and evaluated from</p>
+<p>All these systems will be ( iii ) the point of view of Western Philosophy, and many interesting parallels will be drawn instance, the Indian and between, for Aristotelian Logic, or the Kapadian and</p>
+<p>Leucippian Atomism. With the sole exception of the Vedanta-dartana, which will be reserved in its entirety for the next volume, this volume will thus devote itself to the very cream of systematic Indian thought.</p>
+<p>Volume Sixth: The Crowning Phase:—( i) This volume will of the Vedanta in all devoted to a study exclusively its</p>
+<p>The early chapters forma will contain an exposition of the relation of the VedSnta-Sutras to the TTpanishads and to the Sutra literature in general accretions made in a discussion as to the probable the course of time to the text of the original Sutras the light of the latest pronouncea presentation, in tfingnts on the subject, of the probable original doctrine offfie SQtrakSra; and of the Vedanta doctrine prior to the brief account as compiled from stray advent *o£ iahkaraoharya, notices In different works.</p>
+<p>^ A general survey of tke philosophical position at the time prepare the ground for an exposition of of Saiikaracharya will his philosophy as seen not only in the Bhashyas alone, but also in his other genuine religious and phUosophioal works.</p>
+<p>The history of the school of Sahkaraoharya will next be ( iii ) pursued through the writings of the</p>
+<p>Master’s immediate pupils and later followers such as Padmapada,</p>
+<p>Suresvara, Sarvajiamuni, Ohitsukha, Vaohaspati, Srlharsha, Sahkarananda, Vidyaranya, Madhusudana</p>
+<p>Sarasvatl, Appayya</p>
+<p>Dikshita, Dharmaraiadhvarindra, and others.</p>
+<p>There will then be given a similar treatment in the case of the other allied Vedantic schools such as those of Visishta-</p>
+<p>Dvaita, Dvaitadvaita, and Suddhadvaita, dvaita, setting forth their peculiar doctrines and practices down to their latest developments.</p>
+<p>Throughout the volume an attempt will be made to set forth the philosophical background of each of these schools and to show how it was necessitated by the peculieir circumstances of the time and the particular temperaments to which itaddress-</p>
+<p>On an impartial consideration itself.</p>
+<p>of all these ts^es of thought, an attempt will finally be made to see if they could not all be subsumed under a single larger synthesis.</p>
+<p>This volume may also have to be issued in two parts.</p>
+<p>Volume</p>
+<p>Seventh* ; Mysticism :—( i )</p>
+<p>An attempt will made in this volume to accurately define and and analyse ^ evaluate that peculiar mental to Reality known as attitude ‘Mysticism,’ which is observable in the people of all lands and ages, and which is especially observable in the</p>
+<p>Mediaeval mystics of India scattered through its various Provinces.</p>
+<p>The roots of Mysticism, it will already have been seen, reach even so far back as the days of the Upanishads, and this peculiar attitude was practically never extinct from Indian soil. It received a most systematic form in the NSra^arfd Sandilya Sutras, and we also meet it in the Saiva and PaSoharatra and</p>
+<p>Part First, dealing with MahSrSshira Mystijism, issaad December</p>
+<p>The Second Part will deal with Mysticism outside MahXrXshtra. 1938. other Bhakti schools^ as well as in the Bhagavata and other Puranas.</p>
+<p>Its aberrations are exemplified in one form or another in Tantrism or Occultism, as also in some of the more pronounc-</p>
+<p>An account ed Yogic will be given in this volume practices. of all these manifold phases of</p>
+<p>Mysticism in the order of their occurrence.</p>
+<p>The major part of this volume will however be devoted (iii) to a discussion of the spiritual leaven introduced</p>
+<p>Indian into thought by writers such as Ramananda and Kablra, Gauranga and Tulasidasa, Narasi Meht§. and Mirabel, MukundarSja and JfiSnesvara, NSmadeva and Ekanatha, Ramadasa and Tukarama, Purandaradasa and Mahipati, MSnikkava^agar and</p>
+<p>Sarvaina.</p>
+<p>of many These names are merely representative others that might easily be enumerated, and they practically exhaust all the types of Mysticism that are known to exist.</p>
+<p>These Prakrit Saints attempt a synthesis of Bhakti and Advaita which fundathem from mentolly</p>
+<p>Sanskrit distinguishes the writers the preceding period; and in setting forth their thought in approand in adjudging its great spiritual value, priate local colour reliance will be mainly placed on the original writings of these mystical authors in the several languages in which they addressed the people, account being also taken of the Mahomedan and the alleged Christian influence on Indian Mysticism.</p>
+<p>Volume Eighth</p>
+<p>\: Modern Tendencies:—(i) This volume will attempt the task of making an exhaustive survey of the nio||t,^ recent tendencies of Indian thought in their chronological orde The survey will include almost every modern system of thoug the Arya Samaj, such as the Briihmo Samaj, the Samaj, Theosophy, Ramakrishna Mission, and Indian (y well as every organised attempt on similar li^' nity, as</p>
+<p>The thought of the times in which we are^ by the orthodox adherents of the several existing India. which the poet-philosopher Rabindranath and tire are play4rng~?Hch a large part cannot suggestions to reflecting minds.</p>
+<p>Although oortemporary thought is always very evaluate in true perspective, an endeavour will yet be</p>
+<p>History of Indiait Philosophy every case to make tke presentation as fair and as objective as in regard to Christianity, an attempt will be</p>
+<p>Thus, possible. made, by a succinct the development preparatory study the Christian doctrine in Europe, and by an examination of it in the progress of modern science, to assign to the search-light of it its proper place and value in the general scheme of things. And a similar treatment be given of the modern will</p>
+<p>Parsee, Jain, Buddhistic, and Mahomedan thought.</p>
+<p>Lastly, an endeavour will be made to apply the tests of (iii) modern science to Hinduism itself, and, if possible, to place it</p>
+<p>Boom will also be made in on a firm rationalistic foundation. this last volume, by way of a fitting conclusion entire the of Hindu thought in History, for a picture of the possibilities days to come.<sup id="fnref:p553-1"><a class="footnote-ref" href="#fn:p553-1">3</a></sup></p>
+<p><em>Scan pages 544–553 of the <a href="https://archive.org/details/in.ernet.dli.2015.150677">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p547-1">
+<p>-be made</p>
+<p>In it an attempt will the Upanishads. to set forth the conditions that called into existence the varied and</p>
+<p>extraordinarily fruitful thought-activity of the period, affording, along with it, a general and</p>
+<p>of the Upanishadic</p>
+<p>succinct</p>
+<p>characterisation method of philosophising to reduce, wherever possible, with</p>
+<p>the help of the recognised objective tests</p>
+<p>such as those of stylometry,</p>
+<p>each Upanishad</p>
+<p>contents the</p>
+<p>into sufficiently distinct strata</p>
+<p>a general</p>
+<p>of the various Upani-</p>
+<p>survey to afford</p>
+<p>after another by a dovetailing shads one</p>
+<p>of these strata, wherever</p>
+<p>possible, with a view</p>
+<p>to trace their</p>
+<p>and thought-development</p>
+<p>rear up</p>
+<p>Upanishads upon</p>
+<p>a philosophy of</p>
+<p>the</p>
+<p>bold</p>
+<p>relief the these foundations,</p>
+<p>setting</p>
+<p>forth in keen zest for knowledge and</p>
+<p>the’fervent spirituality of the period. The concluding</p>
+<p>chapters of the volume will be devoted ( iii )</p>
+<p>of the post-Upanishadio thought-ferment as to a brief account from references</p>
+<p>in Jain and Buddhistic gathered</p>
+<p>literatures. This is a phase in the intellectual life of the people about which</p>
+<p>its recognition and nothing has been written ; but practically adequate evaluation would give a new</p>
+<p>to the doc-</p>
+<p>significance trine of Bhakti and to the great</p>
+<p>dissenting systems of Jainism and Buddhism.&#160;<a class="footnote-backref" href="#fnref:p547-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p547-2">
+<p>Issued, December 19S7. { iii ) of the Bhagavadgita account of the theism and the activism and the philosophical synthesis it attempts and carries out, full justice being rendered to the very vast literature on the subject, including some of the most recent pronouncements on it in and outside India. \:—(i) This volume Volume Forth \: The Voice of Dissent will be mainly taken up by Jainism, Buddhism, and the other protes" India, which will be studied and extant systems of Ancient pounded afresh in the light of original sources such as (a) the [Skt.] their interpretations by latter-day commenoanonioal texts, tators, (y) the accounts of foreign pilgrims to India, and (S) the India and from the exlatest finds frojn excavations over all and Central Asia ; as Turkestan well as in the peditions light of (e) the Modern Indian, Ceylonese, European, and other expositions of these systema&#160;<a class="footnote-backref" href="#fnref:p547-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p553-1">
+<p>Worfts, in moments of insight tmlled, Through y&amp;cars of labour are fulfilled.”&#160;<a class="footnote-backref" href="#fnref:p553-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="errata.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ERRATA.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ERRATA.
+</div>
+</div>
+</a>
+<a href="../lib-in-ernet-dli-2015-168717-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
