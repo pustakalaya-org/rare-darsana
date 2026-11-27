@@ -1,0 +1,1658 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-b21782477-text/ii-sankhya.html">
+<link rel="prev" href="ii-philosophy-religious-vedanta.html">
+<link rel="next" href="../lib-b2899579x-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. II. Sankhya. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-ii-sankhya" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. II. Sankhya.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Oriental religions and their relation to universal religion (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oriental-religions-relation-to-universal-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+Oriental Religions Relation To Universal Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents-of-vol-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents Of Vol. I.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introductory.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introductory.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. India.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-hindu-mind.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II. The Hindu Mind.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-the-rig-veda.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. III. The Rig Veda.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-tradition.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IV. Tradition.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-the-laws.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. V. The Laws.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-woman.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI. Woman.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-social-forms-and-forces.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VII. Social Forms And Forces.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-philosophy-religious-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. II. Philosophy. Religious Vedanta.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. II. Sankhya.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ii-sankhya.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. II. Sankhya.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-ii-sankhya" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 II. Sankhya.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-ii-sankhya" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 II. Sankhya.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-ii-sankhya">Chapter 9: II. Sankhya.<a class="headerlink" href="#chapter-9-ii-sankhya" title="Permanent link">&para;</a></h1>
+<h2 id="91-ii-sankhya">9.1 II. Sankhya.<a class="headerlink" href="#91-ii-sankhya" title="Permanent link">&para;</a></h2>
+<p>sketch</p>
+<p>Religious</p>
+<p>Philosophy thus far, while illustrative general features Hindu thought, has represented the main what</p>
+<p>Vedanta called</p>
+<p>Orthodox school belief. This is founded on the Vedas, as well as most congenial with the national mind.</p>
+<p>Yet we have already it was capable of emancipating seen that itself from of scripture, and idolatry affirming the intimacy of man with God through his own essential nature. have now to examine a different path to the affirmation and being spiritual sovereignty one which these elements of freedom still more prominent, are the Sankhya system of Kapila. Little is known of Kapila</p>
+<p>; whose name, a synonym of Fire, hovers, like the names of other found- v</p>
+<p>Kapila and r TT ers of Hindu schools, between mythology and the sankhya.</p>
+<p>He is held by some to have been an history. incarnation of Agni</p>
+<p>; by others, of Vishnu.</p>
+<p>The origin of his system cannot be definitely assigned to any</p>
+<p>More important than any such historispecial date.</p>
+<p>determination cal is the fact that persistence and its productivity show it to be a natural and spontaneous growth of the Aryan mind. Like all other systems of Oriental philosophy, it is 376 comprised in a series of aphorisms, or Sutras, adapted for retention in the memory, and texts for instruc-</p>
+<p>And these aphorisms, though already carefully tion. studied and expounded by scholars like Colebrooke, Wilson, Weber, Muller, and Ballantyne, are still much exceedingly compact and obscured by elliptical style, and by the difficulty of translating and even of comprehending modes of thought and speech peculiar to the Oriental mind. 1 The with which earnestness</p>
+<p>Oriental studies are now pursued, both in Europe and the East, justify the that we possess ample data hope shall soon for appreciating the vast store of philosophical germs and great Hindu sysdevelopments contained in the six the Sankhya is the most tems, or darsanas, of which some scientific, and and, consequent, practical, oldest. 2 for these reasons, as well as think, the its apparent attitude the opposite pole to the from have</p>
+<p>Vedanta, philosophy that religious it from among schools these different for selected special presentment, according to my apprehension of its meaning.</p>
+<p>Hindu Nothing we know whole body philosophy is more impressive than the unity</p>
+<p>Covering the whole field of specuof its aim. in Hindu</p>
+<p>- ve thought, seeking to unfold the mystery philosophy.</p>
+<p>lat of the universe from every point of view, these schools<sup id="fnref:p388-1"><a class="footnote-ref" href="#fn:p388-1">1</a></sup></p>
+<p>377 yet penetrated by one and the same motive, — to are from bonds.</p>
+<p>moksha, deliverance reach mukti, to demands of the They are of the intellect tributes</p>
+<p>They are at once, on the moral and spiritual being. one hand, an involuntary confession of the heavy conditions imposed on human existence by the absence practical and science, and liberty, political of social as by manifold forms of moral weakness and as well desire, growing of constitutional enslavement out disadvantages and, other, and climatic upon bonds, asserting these reaction full decisive a sphere of freedom, reality, capacity to ascend into and true vision.</p>
+<p>possessed by sense All these schools are every moral sequence, of fruitage inevitable its own kind, embodied in their concepaction after karma.</p>
+<p>belief, also proceeds tion this common to them all, in transmigration, or the "bonds</p>
+<p>; " and in the spiritual body, which attends the of birth its past life, and determines soul, as the ultimation of</p>
+<p>And to escape the new form it is to assume at death.</p>
+<p>to renewed births, by transcending the that bondage necessitate them, was a grand power actions common purpose of all Hindu systems.</p>
+<p>" The end of man aphorism, Kapila's first complete cessation of the threefold pain," has</p>
+<p>Negation aspect, impressed on it by intense and affirms, a negative of human tlon ' consciousness of the force limitations, which does little justice to the serenity and joy of his unfolding process of emancipation, and to the assurance of good that beckons him onward positive sun heavens of</p>
+<p>Beyond thought. like endeavors beyond rejection, and ceaseless</p>
+<p>" nay, nay,"</p>
+<p>which it met radical with all definite 378 forms of life or action that claimed satisfy ideal its of freedom, there was a clearly positive faith, a definite</p>
+<p>And and unswerving aim.</p>
+<p>Kapila's negation does not essentially differ from the mystical promise of the Vedanta, which emphasizes the "enjoyment of Brahma " as the end of man.</p>
+<p>Emancipation of the spiritual essence is the all-embracing</p>
+<p>Hindu Word, whether the inspiration of the emphasis be placed on the process or the fulfilment.</p>
+<p>its forms of speculation, this moral all aspiration, this ascent from pain to peace, from darkness to light, from bonds the one imperative and the liberty, as one practicable thing, is the vital substance.</p>
+<p>This</p>
+<p>"life more than meat"</p>
+<p>Hindu</p>
+<p>This faith. common purpose form under which fact, the grand instinct of unity, which we have found race, made characteristic of the itself master their philosophical capacities. The Nydya of Gotama was a method of Logic it aimed at no less than to discover whaty et The other soever could be known, and how to systems.</p>
+<p>attain the</p>
+<p>Roer characterizes assurance of reality.</p>
+<p>its idea of God as coming</p>
+<p>" nearest conception</p>
+<p>Christian</p>
+<p>Infinite and</p>
+<p>However of an</p>
+<p>Personal</p>
+<p>Spirit."</p>
+<p>this may be,</p>
+<p>; and with it pursues all objects of thought such fulness and definiteness in its forms of cognition as to " allow a place for the treatment of every modern</p>
+<p>; " and this purely in order to the</p>
+<p>" deliverance science of man from</p>
+<p>The</p>
+<p>Vais'eshika of Kanada is a evil." 1 similar search for universal certitude, through an exhaustive analysis of categories in many respects more<sup id="fnref:p390-1"><a class="footnote-ref" href="#fn:p390-1">2</a></sup></p>
+<p>379</p>
+<p>; and searching and complete than those of Aristotle not without many striking divinations of physical laws and phenomena, — such as an atomic system, the perception of four primary elements, and of a finer ether</p>
+<p>But this also was a baptism of as vehicle of sound. 1 the whole field of human faculty and resource</p>
+<p>Kanada same purpose emancipation.</p>
+<p>spiritual</p>
+<p>" Let us unfold the the words opens his Sutras with way of duty " (dharma)</p>
+<p>" Duty is that which leads</p>
+<p>To the same end to wisdom and the highest good." 2 the Vedanta, or speculative portion of the Mimdnsd, the meaning of revelation and the unity of expounds the human soul with the divine.</p>
+<p>The Toga of Patanjali describes the disciplines by which, that union is to</p>
+<p>Finally, the Karma Toga of the Bhabe achieved. gavadgita resumes substance systems all philosophical synthesis, and crowns them with a poetic vision and a moral enthusiasm, that seem the triumphal song of deliverance by Thought.</p>
+<p>Such earnestness of this old persistent study of the laws and processes of mind. 3<sup id="fnref:p391-1"><a class="footnote-ref" href="#fn:p391-1">3</a></sup><sup id="fnref:p391-2"><a class="footnote-ref" href="#fn:p391-2">4</a></sup><sup id="fnref:p391-3"><a class="footnote-ref" href="#fn:p391-3">5</a></sup><sup id="fnref:p391-4"><a class="footnote-ref" href="#fn:p391-4">6</a></sup><sup id="fnref:p391-5"><a class="footnote-ref" href="#fn:p391-5">7</a></sup> 38o</p>
+<p>"This philosophy," says Gaudapada, in his com-</p>
+<p>" was the Sankhya mentary on</p>
+<p>Karika, Rationalism to Kapila of the Sauk- parted boat crossing for of ignorance in which the world was ocean</p>
+<p>" Revelation,"</p>
+<p>Karika immersed."</p>
+<p>says itself, in some defective ineffectual for respects know how and excessive others.</p>
+<p>disthe One from criminate perceptible principles that cannot be perceived, and from the thinking soul, better." The Sankhya, therefore,</p>
+<p>It is careis rationalistic.</p>
+<p>principles of a true for the ful to define the dialectic</p>
+<p>And its grounds of proof are discovery of truth.</p>
+<p>and perception, inference, right affirmation, three a form which of Sruti, further designates com- "revelation." 2</p>
+<p>This declared last to mean the Vedas</p>
+<p>; but both Kapila and mentators the Karika importance.</p>
+<p>mention order last " The Sankhya," says Roer, 3 " was frequently in opposition to the doctrine of the Vedas, and sometimes</p>
+<p>Although to them, it referred openly declared so.</p>
+<p>its own only when they accorded with docdid</p>
+<p>; and their authority in case of disit rejected trines crepancy."</p>
+<p>after a Hindu -way, was a Kapila, positivist.</p>
+<p>his mind with seeking a did not trouble first Xhe root</p>
+<p>That were but</p>
+<p>Cause</p>
+<p>Source principle.</p>
+<p>all.</p>
+<p>did not demand how<sup id="fnref:p392-1"><a class="footnote-ref" href="#fn:p392-1">8</a></sup><sup id="fnref:p392-2"><a class="footnote-ref" href="#fn:p392-2">9</a></sup><sup id="fnref:p392-3"><a class="footnote-ref" href="#fn:p392-3">10</a></sup><sup id="fnref:p392-4"><a class="footnote-ref" href="#fn:p392-4">11</a></sup></p>
+<p>38l things came to be but what they here, are, and what end they are here.</p>
+<p>He took the realities he felt and saw, referred them certain root principles primary and substantial, and made these his starting-point for the discriminations which should teach</p>
+<p>And truth being. 1 these primary substances "roots " 2 he found to be two in number, and essentially the one representing the material of which distinct complex experience actual consciousness shaped</p>
+<p>; and the other, its constant and inviolable beholder, representing the ideal essence for which all exists, and by virtue of whose higher presence it becomes of value.</p>
+<p>This latter substance he did not very clearly define, except by contrast with the other: how was possible define freedom and ineffable bliss of that of which all experience but serves life to teach the transcendence ?</p>
+<p>But the point of moment and the path of life was in knowing that such an ideal personality really is and abides that the world exists and experience developed, sake; and that for its one can delivered out all perturbations and and errors subserviences which he blind finds his experience, pure into freedom, light, and its peace. This, as</p>
+<p>I understand the substance of Kapbetween ila's distinction</p>
+<p>"nature," and</p>
+<p>Prakriti, Purusha, or "soul."</p>
+<p>It was at once speculative and moral, it affirmed that each individual's action, passion, perception, had its value in and through its relation to an ideal personality above and beyond it, for whose purposes it was working, and whose purity and freedom were constant and secure. It has been usual to translate</p>
+<p>Prakriti by the terms<sup id="fnref:p393-1"><a class="footnote-ref" href="#fn:p393-1">12</a></sup> 382 " nature " and " matter."</p>
+<p>But it certainly does not signify either nature or matter, in the senses now</p>
+<p>1 means</p>
+<p>Prakriti Sndeven given by us to those terms.</p>
+<p>primary origself-subsistent inPrakriti.</p>
+<p>principle,</p>
+<p>" Mula root)</p>
+<p>and sense this essence; inal sub-is taken by Kapila represent Prakriti"</p>
+<p>or Soul, experience, except Purusha, stratum all root-principle for other, and ideal, which is the visible, or crude, not</p>
+<p>Prakriti which exists.</p>
+<p>that " first principle which was matter," but divisible taught in Greece also by Pythagoras, Plato, and Aristotle," and which in fact " has no property of body." 2 all-pervading, immutable, one, without cause without being evolves 2 enfolds and senses, end.</p>
+<p>It contains and evolves sense as distinct from spirit.</p>
+<p>materialistic sense, as mind also</p>
+<p>; and this not in its creative power, — because mere outside product of there the great positive principle of Kapila is that, as is no production of something out of nothing, the effect like comes from cause, and in the already pre-exists sculptor can only of the act like only, just as that was image manifestation produce</p>
+<p>Mind, therefore, stone." 3</p>
+<p>[ideally] already essence of Prakriti, which consep-e-exists from cannot be mere "matter"</p>
+<p>distinct quently and mind, both senses evolves</p>
+<p>But Prakriti mind.</p>
+<p>of "Soul"</p>
+<p>and purpose presence only through not be confounded with mind, which again must a secondary, instrumental, and sensethus evolved in entangled form.</p>
+<p>productive pre-existent,<sup id="fnref:p394-1"><a class="footnote-ref" href="#fn:p394-1">13</a></sup><sup id="fnref:p394-2"><a class="footnote-ref" href="#fn:p394-2">14</a></sup></p>
+<p>333 Prakriti is also the equipoise, or essential substratum, of the three gunas [or qualities] of " goodness,</p>
+<p>The three and darkappetence], i ualiliesfoulness rather, ness,"— elements which mixed, consorted, and confused manner, are, as bonds</p>
+<p>(guna), involved</p>
+<p>; but which must all experience, moral and intellectual pass away, with blind gravitations, their all serene light and liberty of " Soul."</p>
+<p>These gunas certainly cannot have been regarded as merely physical, however related to the organs of sense, and the bodily</p>
+<p>They correspond, probably, as investment of mind. nearly as we can express them, to physical and moral</p>
+<p>Thus goodness as "entemperaments.</p>
+<p>is described</p>
+<p>" urgent, or passionate," and lightening," foulness</p>
+<p>The guna of darkness as "heavy and enveloping." 2 "goodness"</p>
+<p>it would seem, a temperamental, un-</p>
+<p>The discerning instinct for what right and good. guna</p>
+<p>(or appetence)</p>
+<p>of "foulness"</p>
+<p>that perturbablind headiness tion of the passions, that desire, that vehement grasp and cling upon things if they could not be spared, which blurs the sight, and stains</p>
+<p>The guna and motive, enslaves will. " darkness " is the gloom of downward gravitation to a</p>
+<p>These products of Prakriri sensual and brutish state.</p>
+<p>each are consort with said other, resulting, different degrees and different aspects and directions,</p>
+<p>And the same and from one action. 3 these are equipoise and perpetual possibility, in Prakriti, as three streams are united in the Ganges. 4 From this first principle or "primary root," this un-<sup id="fnref:p395-1"><a class="footnote-ref" href="#fn:p395-1">15</a></sup><sup id="fnref:p395-2"><a class="footnote-ref" href="#fn:p395-2">16</a></sup><sup id="fnref:p395-3"><a class="footnote-ref" href="#fn:p395-3">17</a></sup> 3S4 changing essence of all things " mutable, discrete, mergent in their causes again," 1 come what Kap- The seven iia cans the seven "produced and productive principles.</p>
+<p>called vikriti (from w, differ-</p>
+<p>They are principles."</p>
+<p>kri, to make), indicating that they are not ently, and external products made of nothing, but modifications rather of the root itself.</p>
+<p>(1) "Mahat," the Great one, called also These are doubtless Mind understanding, meaning buddhi, and consequent limitations;</p>
+<p>relations active its egowhence, (2) "Ahankara," self-consciousness, five "subtile rudiments," which are ism; whence, (3)</p>
+<p>grounds of our cognition of sound, touch, smell, form, and taste. And these seven powers potentiate for us— or, as Kapila says, " produce "—the five organs of sensation, the five organs of action, and the five gross is added elements, or lowest form of matter, to which " manas," or mind as the percipient and sensitive ele-</p>
+<p>These ment, that refers them to a single consciousness. 2 last are "products, but unproductive." And the outward the gates or doors, while organs of sense are called the higher internal forces that make these their means of communication — namely, understanding, self-consciousness, and sensibility— are called the warders?</p>
+<p>" He who knows these principles," says twenty-five The twenty- Kapila, "is liberated, whatever order of [social]</p>
+<p>life he may have entered." 4 five - that flow principles</p>
+<p>Now, of the seven productive further defined by its</p>
+<p>Prakriti, Mahat from faculties of " virtue, knowledge, and power definitions,</p>
+<p>3), that « there must be a certain^P«°»«t<sup id="fnref:p396-1"><a class="footnote-ref" href="#fn:p396-1">18</a></sup><sup id="fnref:p396-2"><a class="footnote-ref" href="#fn:p396-2">19</a></sup><sup id="fnref:p396-3"><a class="footnote-ref" href="#fn:p396-3">20</a></sup></p>
+<p>duties fulfilment of the virtue (or dharma) being the</p>
+<p>" subjugation of humanity, and power being consciousness,</p>
+<p>Ahankara egoism, nature."</p>
+<p>(abhimana)</p>
+<p>that, pride involving considered feeling of conscience, always for Hindu vitiates</p>
+<p>; and the " self-sufficiency that says there individuality</p>
+<p>Both " understanding" is no other supreme but me." 2 the one</p>
+<p>" egoism "</p>
+<p>imperfect course are and affected by mental incompetency, error, and manifold of self-comother illusion circumstance</p>
+<p>And their use is in subserving the spiritual placency.</p>
+<p>to somewhat beyond, and conideal, by pointing</p>
+<p>What Kapila meant by with themselves. "subtile rudiments" is not so easy to determine, — pertrast haps some finer elementary substance, from which the but, more to emanate grosser organs were supposed intelligent ground involved probably, subjective, the perceptivity required for the act of in sensation and taken outward impressions this receiving generator of the special senses themselves, — one subtile form for each sense.</p>
+<p>this, we must observe</p>
+<p>Concerning that, all with Hindu here, thinking, intelliusual</p>
+<p>Precedence</p>
+<p>.of intelligence generates gross matter, not the leveise;</p>
+<p>genceto root of these seven and if Prakriti, the intellimatter, is meant is called "unconscious," gent principles, this sense, and in none that invalidates the in no absolute however unconprecedence since, intelligence</p>
+<p>; and active, moreover, in servstill active scious, it is</p>
+<p>" fulfilling the purposes ing a higher intelligence still of soul, spontaneously and by an innate property its functions by mutual ininstruments performing their<sup id="fnref:p397-1"><a class="footnote-ref" href="#fn:p397-1">21</a></sup><sup id="fnref:p397-2"><a class="footnote-ref" href="#fn:p397-2">22</a></sup> 386 vitation, the soul's purpose being the motive."</p>
+<p>'"For this alone does Prakriti act, to fulfil the soul's desire." 2 Among of soul which about the nature errors constitute bondage, that of confounding it with matter, 3 is pronounced any products</p>
+<p>Prakriti,</p>
+<p>Sankhyan to be the most authorities radical.</p>
+<p>all says Kapila, "is something other than body "Soul," since what is combined, and so discerptible, is for the</p>
+<p>" Soul is of some other sake that is indiscerptible."</p>
+<p>; and because not material, because it is the experiencer its superintendence over nature." 4 Further principle intelligent perceptive power</p>
+<p>(mahat)</p>
+<p>capable of discriminating and m Soul distinct</p>
+<p>Purusha and between</p>
+<p>Prakriti; 5 and soverboth eign doing recognizes soul superior "nature" and itself, in consequence of its being intel-</p>
+<p>For than higher sense soul, ligence itself.</p>
+<p>must confounded</p>
+<p>Kapila, with according not having a higher form of knowledge mind as such</p>
+<p>" Soul independent, undisturbed vision. pure, spectator, bystander." 7 Have we not here a seer, the from opinion; hint of distinction intuition, its contrast with the the higher reason limits understanding ?</p>
+<p>that Kapila, after a Hindu way, was a I have said certainly was a mate-</p>
+<p>But he not positivist. Positivism in many</p>
+<p>The Sankhya has plainly „, the sank- riahst.</p>
+<p>a transcendental method and hya"</p>
+<p>faith.</p>
+<p>respects</p>
+<p>" spontaneity and the meaning of that But what indeproperty" of unconscious that</p>
+<p>Prakriti, innate<sup id="fnref:p398-1"><a class="footnote-ref" href="#fn:p398-1">23</a></sup><sup id="fnref:p398-2"><a class="footnote-ref" href="#fn:p398-2">24</a></sup><sup id="fnref:p398-3"><a class="footnote-ref" href="#fn:p398-3">25</a></sup><sup id="fnref:p398-4"><a class="footnote-ref" href="#fn:p398-4">26</a></sup><sup id="fnref:p398-5"><a class="footnote-ref" href="#fn:p398-5">27</a></sup><sup id="fnref:p398-6"><a class="footnote-ref" href="#fn:p398-6">28</a></sup><sup id="fnref:p398-7"><a class="footnote-ref" href="#fn:p398-7">29</a></sup></p>
+<p>SANKIIVA.</p>
+<p>387</p>
+<p>Have we not here a germ of positive science soul "</p>
+<p>it any thing else than an instinctive presentiment of natural law, and of the development of the world thereby ? And is not the remanding of soul to the position of a " witness and seer," not interfering with those innate of spontaneous development, an imperfect properties invariability of natural law, and recognition of the its independence arbitrary inexternal volition all better explanation than cannot tervention find if fascinated by meaning, when, his this self-adequacy of nature, he refers the orderly processes of experience to modifications of an active but uncon-</p>
+<p>Yet the unconsciousness of Prakriti scious principle. is, as we have just seen, only relative to itself as process, as mode, or as law.</p>
+<p>It stands in the closest relation to conscious intelligence, or soul, which, if not its the motive from which allowed it acts cause,</p>
+<p>" superintends "</p>
+<p>These force which and are really means the Sankhya, spirit hints that soul, "uidincr the course of nature, though Kapila does not followed them seem have out.</p>
+<p>strictest natural law that modern positivist must recognize unity, beauty, order, mystery, which are in fact repreholds most worth)* sentative of whatever intelligence of itself. What</p>
+<p>Kapila mean here by "soul"</p>
+<p>and does its</p>
+<p>How does Prakriti point to that for whose "desire"?</p>
+<p>In other words, how does the actual service it exists</p>
+<p>Here compact enforce ideal faith answer last questions to the<sup id="fnref:p399-1"><a class="footnote-ref" href="#fn:p399-1">30</a></sup><sup id="fnref:p399-2"><a class="footnote-ref" href="#fn:p399-2">31</a></sup> 388 be one to enjoy; and since there is a drawing to abstraction, — that release, — therefore [know we every one desires since that] Soul What then is Soul?</p>
+<p>It is affirmed to be free from all qualities which produce the imperfections of experience,— free, therefore, from what soul?</p>
+<p>their activity or pursuit of special objects, which in experience produces dependence, bondage, loss, and grief.</p>
+<p>imperturbable, perfectly steadfast, self-subsistent, must be to the world of imperfect conditions related and a bystander only, not a witness participant in these defects.</p>
+<p>other words, — as we and should say, Hindu, in his fashion, says here, I think, quite clearly, — an ideal capability stands fast in us, as the real substance of ourselves, untouched by the errors and stains of life, unabated by its discouragements, with serenity beholding them, as it were, in their real outwardness to its own essence. Yet</p>
+<p>Hellenic-Hebrew essence, ideal like this</p>
+<p>"Wisdom," though " remaining in itself, makes soulnot really bound. a things new."</p>
+<p>constantly united with and individual consciousness, Prakriti bound pears share infirmities, its</p>
+<p>But appearance experience.</p>
+<p>fetters all</p>
+<p>The really bound.</p>
+<p>not soul all illusory.</p>
+<p>this unsatisfactory doing, confused activity, this<sup id="fnref:p400-1"><a class="footnote-ref" href="#fn:p400-1">32</a></sup><sup id="fnref:p400-2"><a class="footnote-ref" href="#fn:p400-2">33</a></sup><sup id="fnref:p400-3"><a class="footnote-ref" href="#fn:p400-3">34</a></sup><sup id="fnref:p400-4"><a class="footnote-ref" href="#fn:p400-4">35</a></sup></p>
+<p>389 is bound, any soul</p>
+<p>"Verily not cannot be bound.</p>
+<p>(Praknti)</p>
+<p>transmigrates; but nature released, beings.</p>
+<p>the variety relation alone other words, the bondage men feel is not essential to know this by faith</p>
+<p>; 2 and thoroughly bondage the soid as absolute, imperishable, and free,* is libera-</p>
+<p>Plotinus, also, asserts the soul to be an essence tion.</p>
+<p>that these which miseries and changes cannot touch it, not the substance that reach only to the shadow of its bliss is in pure seeing, free of the blindness of ma-</p>
+<p>How the soul comes to be terial desires and pursuits.</p>
+<p>experience, defects of or the</p>
+<p>"nature,"</p>
+<p>with united</p>
+<p>Whence</p>
+<p>He accepts the fact. Kapila does not ask.</p>
+<p>first, nor the main is not the comes our ideal vision, question, nor soluble for the scientific understanding at is the is always with us,</p>
+<p>For what end any time.</p>
+<p>And Kapila's answer is that, pracpoint of moment.</p>
+<p>Till</p>
+<p>" union sake of liberation."</p>
+<p>for tically, and validity attained, discrimination till true independence of this higher personality is appreciated, is bondage and pain. there remains the illusion which the blind are journeying, and agree to The lame and the lame on his carries the blind each other: help the journey is accomplished, since the shoulders, and</p>
+<p>So " soul " one can walk and the other show the way.</p>
+<p>it cannot move, can see</p>
+<p>" nature," if conjoined with advance under can cannot see, and</p>
+<p>"nature,"</p>
+<p>effected, and the jour-</p>
+<p>Thus liberation guidance.</p>
+<p>The Sankhya loves to describe the essenney ends. 4 tial good-will that resides in the process, arduous as real harmony of ideal and actual, the friendillusion and this necessary ly purpose that animates<sup id="fnref:p401-1"><a class="footnote-ref" href="#fn:p401-1">36</a></sup><sup id="fnref:p401-2"><a class="footnote-ref" href="#fn:p401-2">37</a></sup><sup id="fnref:p401-3"><a class="footnote-ref" href="#fn:p401-3">38</a></sup><sup id="fnref:p401-4"><a class="footnote-ref" href="#fn:p401-4">39</a></sup></p>
+<p>it were, defect;</p>
+<p>Prakriti herself effort, deliver man</p>
+<p>That man shall know from pain.</p>
+<p>his truth, — not and her him discern she hold that in ignorance, — is her purport. bound</p>
+<p>Unconscious and nature people loves, his lives desire. engage in acts to relieve nature to liberate desires, so seeking no accomgenerous, nature soul;</p>
+<p>benefit,</p>
+<p>Her evolution plishes the wish of ungrateful Soul."</p>
+<p>" done</p>
+<p>" for deliverance of each soul goes on</p>
+<p>Here sake self." a unity of another's for for spirit plucked even from the abysses of speculative</p>
+<p>" Nothing,"</p>
+<p>says analysis, essential distinction in my Gaudapada, opinion, more than gentle</p>
+<p>\: once aware of having been seen, she does Prakriti</p>
+<p>How not expose herself again to the gaze of soul." 3 delicate and which genial this sense illusion, makes error vanish from as one eyes of truth, who knows she should not be seen found</p>
+<p>Gnostic Similar ideas are systems. And the fundamental both philosophies principle</p>
+<p>"Bondage from misconception." 4 same. It consists in errors about the nature of soul.</p>
+<p>If this seems to ignore the moral element, we have seen that the intellectual and the moral are closely associated in</p>
+<p>" knowlthe old philosophies of the Aryan race that of what edge "</p>
+<p>nature involves entering into known, becoming one with ideal, through abandonment of all selfish and sensual interests. All Oriental wisdom assumes greater or less degree the truth of the Platonic maxim, that to Moral relations of this know virtue is to love it, and that whoso really idea</p>
+<p>That moral sees vices must shun them.</p>
+<p>evil<sup id="fnref:p402-1"><a class="footnote-ref" href="#fn:p402-1">40</a></sup><sup id="fnref:p402-2"><a class="footnote-ref" href="#fn:p402-2">41</a></sup></p>
+<p>39 1 is from misconception, and is to be cured by the pure tending principle least truth, vision the pursuit of conscience, and urge purify the real, to surrender of the shadow and the surface</p>
+<p>In the absence of the substance of virtue. to win the conscience, light which science lends that moral effect of this absolute faith in right knowing must that of distinctively have been relatively greater than intellectual motives at the present day.</p>
+<p>; and The Sankhya is philosophy rather than ethics into the not enter definitely its aphorisms do disciplines by which pure "soul" was vaW the special</p>
+<p>Yet the very substance of its to be reached.</p>
+<p>to lower of higher "discrimination" is the preference ideal transient;</p>
+<p>eternal of the principles;</p>
+<p>of spirit individuality self-centred personality sum</p>
+<p>And those duty desire. sense; "defects of the understanding" which cause "delay of liberation " is distinctly defined to be " acquiescence it to stop short of that the self-complacency that causes is fully known. perfect sacrifice by which truth</p>
+<p>" acquiescence," four are</p>
+<p>Of the forms of such nature, and consists</p>
+<p>The relates ternal.</p>
+<p>first nature, without principles merely recognizing going further; the second, to means, a mere dependtime, a mere waitance on observance third, to if liberation would come in good season ing, as turn up by chance.</p>
+<p>expecting luck, fourth, are acquiescence, kinds The external, other, merely because of forms of abstinence from objects, the trouble and anxiety they bring. 2 practical philosophy of the Sankhya, as far as</p>
+<p>The<sup id="fnref:p403-1"><a class="footnote-ref" href="#fn:p403-1">42</a></sup> 39 2 it can be seen in the Aphorisms, in fact, reminds us of the manly precepts of the later Stoic and the breadth of the Eclectic schools.</p>
+<p>" Not in a perturbed mind does wisdom spring."</p>
+<p>" The lotus is according to the soil it grows in."</p>
+<p>" Success is slow</p>
+<p>; and not even, though instruction be heard, the end gained without reflection." " Not by enjoyment is desire appeased." " Go not, of thine own will, near to one driven by strong desire." " He who is without hopes is happy." " Though one devote himself to many teachers, he must take the essence, as the bee from flowers."</p>
+<p>How far the sacrifice must be carried may be learned from the following decisive aphorism Limits of sdf-abnega- K^.Jj^ tion. " Liberation obtained through knowledge of the twenty-five princithe one only knowledge, — that neither ples teaches</p>
+<p>I am, nor is aught mine, nor do</p>
+<p>I exist." 2 Such is Wilson's translation, which doubtless a little periphrasis would make more the Teu-'</p>
+<p>intelligible tonic mind. How are we to understand such a statement as this?</p>
+<p>it were the language of sentiment, instead of being, positive aphorism it might of philosophy, its equivalents in the mystical piety of every age. find That it should here mean either nihilism, or the " desire</p>
+<p>We have seen of annihilation," is plainly impossible. that even the Vedanta, in resolving all existence into illusion, except the life of the soul in the absolute and taught such purpose eternal, self-destruction. Can we then imagine this to be, in any sense, compati-</p>
+<p>Kapila, who with ble realism of intense firmly insists not only that nature principle and is a positive<sup id="fnref:p404-1"><a class="footnote-ref" href="#fn:p404-1">43</a></sup><sup id="fnref:p404-2"><a class="footnote-ref" href="#fn:p404-2">44</a></sup></p>
+<p>393 entity, 1 but that soul not one, but many; and that monad, and real each these souls unit, the Sankhya</p>
+<p>The whole aim of imperishable? 2 liberation "for the sake of this" which is the proper lost, nor merged, nor ^personality, and nowise to be</p>
+<p>Kapila indeed takes special pains to declare marred.</p>
+<p>And annihilation." 3 soul's aim is not that "the commentators on the verse above quoted explain mean true wisdom from that the one is "difference egotism," and "exemption from being seat errors and bonds of the underpain;" i.e., from</p>
+<p>"By these its consciousness of agency. 4 expressions, — 'neither standing</p>
+<p>I am, nor is aught mine, nor exist,'— we understand negation are not</p>
+<p>This would be of soul.</p>
+<p>contradiction direct Sankhya categories.</p>
+<p>is intended merely as negasoul's having amr active of the participation, intion in human pains and property, dividual interest,</p>
+<p>The verse does human not amount, therefeelings. fore, as Cousin has supposed, to "le nihilisme absolu, dernier fruit du skepticisme." 5 that the term "human" in Wilson's It should seem explanation, as indicating what is to be dismissed from life in liberation, covers too large a ground since as Kapila conceives is properly the very soul, essence of our humanity, and all human experience for its sake. 6 in Hindu thought knowledge of</p>
+<p>Yet, inasmuch as soul can be attained only by becoming soul,</p>
+<p>Dispamgethe would the body, follow that the interests ouTwa°d. &gt; Aph.,</p>
+<p>I. 79; VI. S3-</p>
+<p>"As the elements are real so<sup id="fnref:p405-1"><a class="footnote-ref" href="#fn:p405-1">45</a></sup><sup id="fnref:p405-2"><a class="footnote-ref" href="#fn:p405-2">46</a></sup><sup id="fnref:p405-3"><a class="footnote-ref" href="#fn:p405-3">47</a></sup><sup id="fnref:p405-4"><a class="footnote-ref" href="#fn:p405-4">48</a></sup><sup id="fnref:p405-5"><a class="footnote-ref" href="#fn:p405-5">49</a></sup> 394 itself, must pass away before and properly the body and can pure perfect sense, liberation, and man's</p>
+<p>Disparagement physical achieved.</p>
+<p>is of course the weak point in this practical relations</p>
+<p>Kapila's philosophy.</p>
+<p>insistence</p>
+<p>Oriental all from soul, and distinction</p>
+<p>"isolation"</p>
+<p>its ''nature," involves a constant endeavor to separate the which even former, his two interest realistic view of "nature," and his perception of her the "aim cannot sympathy with soul," essential</p>
+<p>Thus while he that liberation affirms counteract.</p>
+<p>and without dissolution possible this life, that, when to explain the body, he this is careful soul remains invested with body only as the attained, potter has after the potter's wheel continues to whirl,</p>
+<p>The aspiraleft it, by the impetus previously given. 1 in the present life after purely spiritual existence tion has produced similar disparagement of outward relathe New Testament also, from</p>
+<p>Christianity tions down to the renaissance-epoch in modern Europe, and till the recent growth physical science.</p>
+<p>Its even counterbalanced by social could only asceticism</p>
+<p>; and these have but interests and practical aims folinsisted</p>
+<p>"necessary discriminations" lowed on by the Kapilas and other rationalists of old, with a higher synthesis of soul and sense.</p>
+<p>But, liberation not being accomplished this life,</p>
+<p>Sankhya, not according body was,</p>
+<p>It accompanied soul escaped at death. Stuai</p>
+<p>Unga</p>
+<p>Sarira? body - form, subtile still, its prinor " spiritual body," which consisted of all those ciples and rudimental elements which flow from Prak-<sup id="fnref:p406-1"><a class="footnote-ref" href="#fn:p406-1">50</a></sup><sup id="fnref:p406-2"><a class="footnote-ref" href="#fn:p406-2">51</a></sup></p>
+<p>395 riti, with the exception of the enveloping gross organs these, and only these, perishing and bodily frame its component parts, — un-</p>
+<p>The linga, with death.</p>
+<p>all derstanding, egoism, and the subtile organs that serve them, — is subject to transmigration, requires the support of a special vehicle or body, and ceases only with of liberation, and realization the process full soul. 1 us what he Here Kapila does not stops.</p>
+<p>tell holds this life of realized soul to be, save in</p>
+<p>KaPiia's its difference from all present experiences through limit - the understanding, from all our self-conscious feeling</p>
+<p>Not his to describe the end, but and state action.</p>
+<p>hint the way it, and the distinctions that condition</p>
+<p>But the implication seems be, that with the ideal comes the fulfilment of man's highest ineffable which we understand nor concan neither reality, that we see, and know, and</p>
+<p>; but to which ceive all feel, and dream ourselves the doers and possessors transient means imperfect and deaf, is but dumb, and blind servant of a secret which its finiteness helps, by very contrast, to reveal. The</p>
+<p>There is a abidsubstance reality, this. ing eternally, to know which life, and be- His affirma.</p>
+<p>all other intelligence, as Paul says tionfore which</p>
+<p>" tongues prophecies and knowledge,"</p>
+<p>and shall</p>
+<p>And as the "vanish away."</p>
+<p>apostle's reason for the</p>
+<p>" we know in part, and evanescence of these that part, and when that which prophesy in perfect come that which is in part must be done away," Kapask why the specially ila would probably</p>
+<p>Christian hofie, and which Paul thought sure faith, love,<sup id="fnref:p407-1"><a class="footnote-ref" href="#fn:p407-1">52</a></sup> 396 abide when knowledge shall have been proved a vain thing, must not also, as being like wise imperfect partial, pass away when that which and perfect</p>
+<p>And shall we not hear Kapila and Socrates as come.</p>
+<p>Are ideals of pure knowledge well as Jesus and Paul? essentially less adequate than ideals of faith and love, disparage knowledge?</p>
+<p>Will not the if these future insist on the necessity of independent seeing, in order helping, — on right believing and unity true of science and love? For fuller understanding of this interesting system, TheAphor.let us review leading characteristics, with its special illustration from the aphorisms ascribed isms. to Kapila himself.</p>
+<p>capacity of Hindu genius The Sankhya proves the of thought from for a very different form that Differences ta which we have been tracing through the mysof v^</p>
+<p>There is no pastical unities of the Vedanta. hya.</p>
+<p>receptivity of mind, no dissolving of distinctions sive in the infinite as the only real.</p>
+<p>Precisely the opposite.</p>
+<p>to numbers The word Sankhya refers us definite it means distinguish, to weigh, to judge. entities "Learn to discriminate, and be free," was the precept it was needed</p>
+<p>; and that in Indian of this philosophy thought has already become sufficiently plain.</p>
+<p>Both Vedanta and Sankhya aim at spiritual emanciand assumes</p>
+<p>But one absolute unity, pation. seeks freedom by solving distinctions therein all essential distinction, as between " soul other assumes and blind " natural " forces, and seeks freedom by disconfounding the bondage which consists solving them.</p>
+<p>absolutely one</p>
+<p>The Vedanta affirms all spirit to be</p>
+<p>397 diversity of persons the Sankhya recognizes escapes bondage the Vedantist that while real.</p>
+<p>with Brahma, one when he himself to be sees free when he knows himself as Sankhyan really all blind and confused conceptions, separate from all order of excrude, intractable material in the natural not bound when</p>
+<p>"To know that one was perience.</p>
+<p>so, — this," says Kapila, " is liberaone seemed to be</p>
+<p>So the Vedantist could say, but hardly in tion."</p>
+<p>For him being.</p>
+<p>real soul of individual interest substance was was not indithat free, its</p>
+<p>For the other vidual self, but in God.</p>
+<p>it -was free, in individual, which bonit was itself substance, that</p>
+<p>The</p>
+<p>Nyaya, also, dage could really touch.</p>
+<p>not eternal, and even individual souls to be real, affirms infinite. For the Vedantist, bondage was unreal, because the that was bound and the phenomenal world which ego bound it were alike void of essential life. For the Sankhyan, bondage was because unreal, it was granted that seemed bind the world while ego, also real, for ever stood beyond its true real, the</p>
+<p>Definite forms of existence were maya. power.</p>
+<p>(illualone, was</p>
+<p>\: bondage itself, bondage sion) for the one maya. for the other. The Sankhya is analytic, as the Vedanta is syntheand, so</p>
+<p>It reacts against the very idea of unity tic.</p>
+<p>being, in fact, not sysfar as is possible, avoids a system tem of theology at all, but of analytic phiinterest of individual (speculative and losophy in the</p>
+<p>Without denying an ulterior synthemoral) freedom.</p>
+<p>it affirms its two primary principles, Purusha sis, soul) and Prakriti ("nature"), which again are divis-<sup id="fnref:p409-1"><a class="footnote-ref" href="#fn:p409-1">53</a></sup></p>
+<p>is multiplicity, and of Praksince of souls there ible</p>
+<p>" pheand primal developed, also there riti nomenal," form. Prakriti, "rootless (or primary) root," is not, let us in any abso- Meaning of once more nature note, material</p>
+<p>; since, as developed through contact ju te sense Prakriti.</p>
+<p>" soul,"</p>
+<p>of evolutions, of it appears series with which the first member is apprehension, and secegoistic eleond self-will, self-consciousness,</p>
+<p>; out of which, as Hindu thought is wont to make ment mind precedent and body derivative, are generated the subtile organs and gross body of sensation and action. 1 conception, we real meaning of the explain original have the further fact that Prakriti also potentiality of three psychological equipoise or latent qualities, evolved in man through its union with mind, 2 — the ascending quality {sattva, or goodness), allied the impulsive, ungoverned to essence and light;</p>
+<p>; and last, the downtating quality {rajas, or passion) ward-tending quality of weight and darkness (tamas,</p>
+<p>Of this triplicity of qualities, which irrationality). runs through the whole of Hindu thought, and which psychological basis has formed substantially conceptions in other races also, Prakriti was the mere indifference, generating them potential ground, or with union soul, itself only through definite forms, not spontaneously,</p>
+<p>"energizing unconscious;</p>
+<p>these</p>
+<p>Prakriti, existing yet really thought,"</p>
+<p>the phenomena of mind. qualities,</p>
+<p>From all which, we can perhaps divine the meaning</p>
+<p>Prakof analytics. of the word in this subtle system it independent mind.</p>
+<p>; nor is riti cannot be dead matter It indicates simply, in my judgment, an effort<sup id="fnref:p410-1"><a class="footnote-ref" href="#fn:p410-1">54</a></sup></p>
+<p>399 press that mysterious interweaving of unconscious and of mind powers, which obscures relation active all human with body, not to Hindu vision only, but 10 insight hitherto attained.</p>
+<p>essential man</p>
+<p>Kapila Over posits against this, lift the conception as far as possible seeking to</p>
+<p>Meaning of error, confusion, and</p>
+<p>Purusha - above these sources consequent bondage, with which man is phenomenally connected, and inalienable soveraffirm his ideal is;" 1 and</p>
+<p>"Soul</p>
+<p>(purusha)</p>
+<p>substantial eignty.</p>
+<p>competent and every individual not soul valid this blind Prakriti and itself from merely liberate and its bondage illusions, but itself vitally and for ever free, the ultimate force " for whose service</p>
+<p>Hence and seen only energizes." this exists when felt as throned serene behind the warfare of life,</p>
+<p>" neither agent a witness and seer in itself, inviolate tinge of qualities by nor patient," though taking one and to appear merely, so both reflection color of the object the other, just as glass reflects near it; and moving the organs "by proximity only," through some authority lying behind contact, subtle and of quality than as the loadstone a higher that his army through moves a king orders iron,</p>
+<p>A grand concepand not by engaging in the fight. a tion, or divination by pure intellect, of the authority of mind over circumstance, and of the impossibility offinal moral and spiritual failure.</p>
+<p>This is to la}'</p>
+<p>and psychology theology noble basis for</p>
+<p>; and for that inward union dignities of personal being which above with imperishable principles lifts and transiency of ideal affirmation loss.</p>
+<p>a very high form. -personality,</p>
+<p>2 Aph.,</p>
+<p>1 Aph.y VI.</p>
+<p>I. 106;</p>
+<p>I. 96. 400 Here then the two principles absolute not duality, is said to generate for the sake since Prakriti Not pure</p>
+<p>0y uie soul, and alone is declared thus soul dualism.</p>
+<p>the Sankhya makes</p>
+<p>Yet really and absolutely to be. no systematic effort to reduce the two to one, nor even</p>
+<p>It is too much the unity of either with itself. to urge proper endeavor distinguish absorbed overmastering temporary from illusions, personality solicitudes, and too thoroughly passions, and special possessed by soul divine glad vision its repose, as free beholding, as pure transcendence.</p>
+<p>watchfreedom insight substance its its word, "the separateness (or detachment) of soul."</p>
+<p>Hindu mind prepossessed So profoundly was tendency, analytic that synthetic Rationalism reaction, sundering ofthe sank- process was but natural hyathe elements, and drawing their respecforth</p>
+<p>Thus the Sankhya takes special pains tive validities. to prove, against Vedantic absorption of the many ina real multiplicity of souls? to the One, that there it explains the Vedic texts which affirm one- And the comprehensimply referring ness of soul, siveness of " genus." 3 the Vedanta</p>
+<p>The</p>
+<p>Sankhya rationalistic, believing.</p>
+<p>other sceptical, pietistic.</p>
+<p>unquestioning other active criticism, to common sense and realistic perappeals faith. ception against the unbalanced mysticism that merely</p>
+<p>It is an effort to escape all things into one. absorbed being, by sense spiritual from into the true this concentration on perception, inference, testimony, and all causes of false notions. 4 the exclusion of<sup id="fnref:p412-1"><a class="footnote-ref" href="#fn:p412-1">55</a></sup></p>
+<p>recognizes that best form The Vedanta its highest truth cannot be reached by the study</p>
+<p>Liberties.</p>
+<p>" throw that the wise may of the Vedas, and one who chaff."</p>
+<p>grains</p>
+<p>Its seeks them left paths open out of the bibliolatry that beset piety its schools.</p>
+<p>made more protest;</p>
+<p>the Sankhya radical But of reason, not of Treatment from postulates starts for author- ofthe Veda -</p>
+<p>The worship of the letter, the faith.</p>
+<p>Kapila plainly, declares ity of a book, must cease.</p>
+<p>not supernatural nor The Veda not eternal its meaning does not transcend the comsuperhuman</p>
+<p>He who understands the secular meanmon intuition. ings of words can understand their sense in the Veda.</p>
+<p>there is no authority sense There is no bible special their self-evidence and from apart scriptures</p>
+<p>They do not proceed from fruit of their teaching.</p>
+<p>one liberated</p>
+<p>(Iswara)</p>
+<p>since supreme</p>
+<p>Person for to make them, and one unliberated could not desire could not have power, no such supreme Man or Lord</p>
+<p>They are there;</p>
+<p>a breath can have been their author.</p>
+<p>other words, traceable to</p>
+<p>; a fact of self-existence</p>
+<p>Kapall that can be said. 1</p>
+<p>That is no special mind.</p>
+<p>true, on the other hand, did not dispute ila,</p>
+<p>" self-evident conveyers called them</p>
+<p>But he Vedas. of right knowledge, through patentness their</p>
+<p>In other words, he rested power to instruct rightly." 2 his respect for them on their appeal to his own reason,</p>
+<p>What he found and judged them by their tendencies. contrary to his intuition and his judgment, he ascribed a motive, and it aside. 3 to such and such quietly set instance, he disposes Their central idea of unity, for<sup id="fnref:p413-1"><a class="footnote-ref" href="#fn:p413-1">56</a></sup> 402 of thus: "Such is soul alone,' are there texts as, 'all ' for</p>
+<p>' to help the sake undiscriminating,' weak</p>
+<p>In view it can meditation.'"</p>
+<p>this, all</p>
+<p>Kapila allowed supposed hardly that absolute the Vedas.</p>
+<p>Decidedly, criticism of the authority " holy text " has here begun.</p>
+<p>later development</p>
+<p>Its forms a striking feature of the Buddhist and Puranic systems, which, in the main, follow the Sankh} r a. a rites and forms are but works they are not the</p>
+<p>"Scriptural chief end of man." a Ofritualism.</p>
+<p>" Pain to victims must bring pain to the sacnncer of them. How indeed, with his intense conviction of the freedom of the soul, could Kapila believe that any outward</p>
+<p>To know itself conformities would satisfy its desire</p>
+<p>Here is what he says its wisdom and rest.</p>
+<p>its</p>
+<p>" Soul than body material, because overseeing not other is the thing exnature, and because, while this Of spiritual physical perienced, the soul it is that experiences." 5 liberties,</p>
+<p>" Atoms are not the cause of it, for atoms have neither pleasure nor pain."</p>
+<p>unintelligent, and</p>
+<p>" Light does not the soul pertain essential light." 7 product of undiscerning activity (Prak-</p>
+<p>"Mind, as riti) and as made of parts, is perishable, but not soul"* It is an error to mistake even mind, as such, for soul. 9</p>
+<p>" Only soul can be liberated</p>
+<p>; because only that can be isolated, in which blind, changeful qualities are but<sup id="fnref:p414-1"><a class="footnote-ref" href="#fn:p414-1">57</a></sup><sup id="fnref:p414-2"><a class="footnote-ref" href="#fn:p414-2">58</a></sup><sup id="fnref:p414-3"><a class="footnote-ref" href="#fn:p414-3">59</a></sup></p>
+<p>pure inseen, a form of expressing that as we have spiritual claims system for which dependence this substance, or rather for spiritual integrity.</p>
+<p>it is constant freedom, a " The soul is solitary, uncompanioned witness, a seer."</p>
+<p>is not through works, which are tran- " Liberation</p>
+<p>All, the worship nor through what libersient atio" which must be mingled with fancies about the</p>
+<p>" nor through the desire of heaven, for that world;" 2 not the excision shunned." 3 desire possessions, nor magic not of any qualities special</p>
+<p>; not going away to any world, since soul is impowers not conjunction with movable, and does not go away not absorption the rank of gods, which is perishable not destruction of not of the part into the whole all the void,— nor yet joy:" 4 but more and better than to know the difference which separates these, all qualities, or tendencies undiscerning movement of senses and and darkness passion, goodness, free spiritual being, and so "to thirst the mind, from</p>
+<p>; " 5 "a work of a moment, but that no more not complete concentration and devotion, which has many obstacles." 6 this negation</p>
+<p>How affirmative through all finely to prove that to pure reason Kapila's appeal</p>
+<p>&gt; Appea i to</p>
+<p>" that for reason - to the soul bondage not essential ever, within man, whether he knows it or not, and lifted above the possibility of subjection to evil, witness and indefeasible and its hour, seer, watching and waiting purity and freedom<sup id="fnref:p415-1"><a class="footnote-ref" href="#fn:p415-1">60</a></sup><sup id="fnref:p415-2"><a class="footnote-ref" href="#fn:p415-2">61</a></sup><sup id="fnref:p415-3"><a class="footnote-ref" href="#fn:p415-3">62</a></sup></p>
+<p>1— is when one seemed to be</p>
+<p>Kapila's idea "liberation;" and he knew it was be reached not without paying the price in all that surrender of lower desires on which he insists. To take authority of pure Reason this on the all it seemed most rational and beit because to believe it, — is coming, and life upon so to stake the issues of all ages and surely an achievement religions for respect. For this great work of liberation, Prakriti is but an</p>
+<p>" binds bound,</p>
+<p>She, instrument.</p>
+<p>really All is for but becomes herself seven ways, liberated in man's ideal one form only," which is " knowledge " of the life</p>
+<p>All is thus for the ideal life of man. truth of things.2 "The soul is the seer, the organs are its instruments." 3 soul's sake, from Brahma down "Creation for the</p>
+<p>"Nature thereof." 4 till there be liberation to a post; serves soul like a born slave ;" " creates for its sake, as</p>
+<p>And " sense"</p>
+<p>its master." 5 the cart carries saffron for itself becomes " supersensuous " through this necessity its phenomena. for mind as the explanation of identical with that a mistake to suppose that sense in which it is seated." 6 ascribed sovereignty</p>
+<p>That inherent this all every individual soul, and the "multiplicity of nya^the-^" souls " insisted on, has been thought to involve unity of essence above multithis istic?</p>
+<p>unbelief in hence into and division individuals; plicity</p>
+<p>; Kapila being "Theistic" and "Atheistic" Sankhya latter, and</p>
+<p>Patanjali regarded as representative of the of the former.</p>
+<p>freedom jealousy for</p>
+<p>Kapila's true that<sup id="fnref:p416-1"><a class="footnote-ref" href="#fn:p416-1">63</a></sup><sup id="fnref:p416-2"><a class="footnote-ref" href="#fn:p416-2">64</a></sup></p>
+<p>him to the furcarried self-subsistence of spirit and each and essence, isolation its possible thest</p>
+<p>But conditions.</p>
+<p>from finite individual being, every the Sankhya cannot, even in his logic, be called athe-</p>
+<p>On the contrary, as Bunsen has noticed, " God, istic. regarded as the undivided Unity, therefore the eternal is an assumption, or essence of minds when perfected, the whole system, like running through postulate, that of the existence of light in a treatise on colors</p>
+<p>" Divine Order of the Uniand fairly inferrible, as verse," from the "recognition of reason, knowledge, righteousness, as common individattributes of these</p>
+<p>And the latest translator of the Bhagaual minds." vadgita, in an elaborate review of Hindu philosophy, asserts, from a point of view quite different from Bunnot deny the</p>
+<p>" not only does sen's, that the Sankhya existence of a Supreme Being, but even hints referring the emanation of individual souls to a spirit-</p>
+<p>The idea volition." 2 with essence gifted ual multiplicity of souls, real, endless, and eternally disis not inconsistent with theism since tinct from body, the Nyaya, which follows the Sankhya belief, this</p>
+<p>Soul (Paramatma) to be the Supreme declares also all things." 3 wise, and the source "one, eternally to note how similar, in many respects, is curious theistic Yoga 4 syshis description, is Patanjali's that which Kapila tem, of an "Iszoara," or Lord, to of "Soul,"— "untouched troubles, works, gives not both seeking, each</p>
+<p>Were deserts." fruits, or his own way, the spiritual ideal in its independence of not have admitted</p>
+<p>Kapila could change? limit i God in History,</p>
+<p>I. 336 -</p>
+<p>I have</p>
+<p>Such definite reference to emanation<sup id="fnref:p417-1"><a class="footnote-ref" href="#fn:p417-1">65</a></sup><sup id="fnref:p417-2"><a class="footnote-ref" href="#fn:p417-2">66</a></sup> 406 an Iswara, like that of the Yoga, who is in one sense distinct from all actual souls</p>
+<p>; yet his conception of soul itself afforded ample basis for the idea of infinite Mind.</p>
+<p>scholiasts on</p>
+<p>Kapila's aphorisms Theistic affirm that denial of an Iswara is but hypothetical, not absohis</p>
+<p>It would have been more say that correct lute. did not deny central and immanent deity.</p>
+<p>it was Kapila's function In truth to apply a disintegrating analysis to the monarchical sii-fiernaturalistic, as well as to the blindly -pantheistic, conceptions of his time.</p>
+<p>simply shows is no evidence that there of an Iswara, or Lord, — that is, of a " governor of nature," in such a sense as the of soul from separation nature and namely, witness forbade one, isolation its whose action would involve imperfection</p>
+<p>; the sway of certain needy " working some " passion " or desire;</p>
+<p>his own a worldly lord;"</p>
+<p>benefit glory, like for one whose necessary interference should of conduct, — an inadmissible condition, retributions since works produced their consequences in his view by having their law for ever in themselves.</p>
+<p>Christian</p>
+<p>The theology also has</p>
+<p>Is'wara.</p>
+<p>interfering, self-its</p>
+<p>" deus ex machina." of the interested Providence, the religions, whether is found supernaturalist, all early or late stages, wherever there is an unreasoning</p>
+<p>It was of a mechanical</p>
+<p>Deity idea that faith.</p>
+<p>this Kapila seems have positively rejected name of an constant course of inherent virtue the adequacy of those laws of being which he things;</p>
+<p>And the like protest of rationalism sought to unfold.</p>
+<p>at the culmination of a Semitic returns to-day, faith</p>
+<p>The sanctions and with similar justifications. also,</p>
+<p>4, 6.</p>
+<p>407 create man his of a God who could for selfishness the laws capriciously with own glory," and interfere a duty such lswara he has made, renders denial of still.</p>
+<p>theism.</p>
+<p>heartfelt piety, not positive not All this not deny deity to does atheism. But neither interference ab extra, creation and denies spirit.</p>
+<p>it above all that is</p>
+<p>; and this, in order to exalt by spirit it may affirm its that conditional, and to isolate and self-subsistence.</p>
+<p>freedom own ideal highest its emphasis on the multiplicity of souls, as such, — not And, with all souls, but constantly describes soul sou l, _ as essence, after it were indeed but one confessions, by which of those unconscious</p>
+<p>\: one all all reasoning assumes the necessity of primal unity</p>
+<p>Love indeed does not move other words, of God.</p>
+<p>has also</p>
+<p>But its intellect these depths of logic. work to do, and we have here a legitimate form of this work.</p>
+<p>If Kapila is not distinctly ethical and theistic, is not teaching a religion, but a we repeat, because he the Sankhya</p>
+<p>; because system of analytic philosophy faith.</p>
+<p>confession criticism, not elements and its own it does not fuse complete yet protest its own poles of thought, reconcile against the one-sided mysticism and supernaturalism, which do not sufficiently guard the dignity and serenspirit, in the form under which they conceive its ity of relation to the world.</p>
+<p>out of the develop easy</p>
+<p>It was fact found universal Fruitsofthe elements Sankhya very those it failed of positively affirming. s*nkl,*a - religion which condition and germ criticism was intellectual Its the most and practical purest theism at once of the</p>
+<p>RKLIGIOUS rillLOSOPHV. 408 love and humanity in Oriental of lessons history to despise worship which Christendom cannot afford nor to ignore. Its clear separation of soul from sense was unfolded the Karma" Yoga theistic Sankhya and into old Vedantic panthethe Bhagavadgita, in which the is inspired with the thought of deity as both indeism as at once purely spiritual, pendent and providential; and the All in all.</p>
+<p>bibliolatry and tradition, free dealing with its Its adereason, and in the trust appeal practical its not only in the faculty, issued quacy of the dialectic</p>
+<p>; but, far better than independence of the best Puranas the pure democracy and boundless brotherthis, in hood of Buddhism, — a gospel of " mercy for all."</p>
+<p>Had those contemplative philosophies been paras they would heart and will first alyzing afforded groundwork for not have seem, they could great impulse, Oriental its even a reaction to this through world to emancipate and ardor, scale love.</p>
+<p>already justifies us</p>
+<p>Our review of Hinduism of Unity the profound intuition firming that instfcctof traversed the whole field of. desire and belief, unity. and that in this one branch of the Aryan race it found moulds typical great those revealing scope for to grow.</p>
+<p>aspirations are elsewhere found which its ENGLISH AND FOREIGN PHILOSOPHICAL LIBRARY. Philosophical Inquiry is essentially the chief intellectual study of " The of our age.</p>
+<p>It is proposed to produce, under the title English and Foreign Philosophical Library,"</p>
+<p>series works of the highest class connected with that study. The English contributions consist series original works, and occasional new editions of such productions as have already attained a permanent rank among the philosophical writings of the day. Beyond the productions are many of English writers, there recent publications in German and French which are not readily . accessible to English readers, unless they are competent German and French scholars.</p>
+<p>Of these foreign writings, the translations have been entrusted to gentlemen whose names will be a guarantee for their critical fidelity.<sup id="fnref:p421-1"><a class="footnote-ref" href="#fn:p421-1">67</a></sup><sup id="fnref:p421-2"><a class="footnote-ref" href="#fn:p421-2">68</a></sup></p>
+<p>THE ENGLISH AND FOREIGN PHILOSOPHICAL LIBRARY. opinion, but with especial reference to materialism.</p>
+<p>far as he lias proceeded, Mr.</p>
+<p>We have tested the trans- Thomas has done his work with great spirit and intelligence. lation at different points, and have always found that it reflects the original freely and accurately. "—Pail Mall Gazette.</p>
+<p>" Every section of Dr. Lango's work is followed by a copious body of notes, abounding in references to authorities, and bearing ample testimony to the extensive reading of the</p>
+<p>Saturday Review. author."</p>
+<p>"We seo no reason for not endorsing the translator's judgment that is 'raised far above the level of ordinary controversial writing by its thoroughness, comprehensiveness, and impartiality."</p>
+<p>Contemporary Review.</p>
+<p>" The</p>
+<p>' English and Foreign Philosophical</p>
+<p>Library ' could not be more worthily inaugurated than by a translation of Lange's great work."</p>
+<p>Mind.</p>
+<p>pp. xii.—362, Vol. IV.]</p>
+<p>Post</p>
+<p>8vo, cloth, price</p>
+<p>10s. 6d.</p>
+<p>NATURAL LAW: An Essay in Ethics.</p>
+<p>By EDITH SIMOOI.</p>
+<p>Second Edition.<sup id="fnref:p422-1"><a class="footnote-ref" href="#fn:p422-1">69</a></sup><sup id="fnref:p422-2"><a class="footnote-ref" href="#fn:p422-2">70</a></sup><sup id="fnref:p422-3"><a class="footnote-ref" href="#fn:p422-3">71</a></sup><sup id="fnref:p422-4"><a class="footnote-ref" href="#fn:p422-4">72</a></sup><sup id="fnref:p422-5"><a class="footnote-ref" href="#fn:p422-5">73</a></sup><sup id="fnref:p422-6"><a class="footnote-ref" href="#fn:p422-6">74</a></sup><sup id="fnref:p422-7"><a class="footnote-ref" href="#fn:p422-7">75</a></sup><sup id="fnref:p422-8"><a class="footnote-ref" href="#fn:p422-8">76</a></sup></p>
+<p>THE ENGLISH AND FOREIGN PHILOSOPHICAL LIBRARY.</p>
+<p>7s. 6d. Vol. VIII.]</p>
+<p>Post 8vo, pp. 276, cloth,</p>
+<p>IN CHINA: Containing a Brief Account of the Three Keligions of the Chinese, with</p>
+<p>Observations on the Prospects of Christian Conversion amongst that People.</p>
+<p>By JOSEPH ED KINS,</p>
+<p>Peking. "We confidently recommend a careful perusal of the present work to all interested<sup id="fnref:p423-1"><a class="footnote-ref" href="#fn:p423-1">77</a></sup><sup id="fnref:p423-2"><a class="footnote-ref" href="#fn:p423-2">78</a></sup><sup id="fnref:p423-3"><a class="footnote-ref" href="#fn:p423-3">79</a></sup><sup id="fnref:p423-4"><a class="footnote-ref" href="#fn:p423-4">80</a></sup><sup id="fnref:p423-5"><a class="footnote-ref" href="#fn:p423-5">81</a></sup><sup id="fnref:p423-6"><a class="footnote-ref" href="#fn:p423-6">82</a></sup><sup id="fnref:p423-7"><a class="footnote-ref" href="#fn:p423-7">83</a></sup><sup id="fnref:p423-8"><a class="footnote-ref" href="#fn:p423-8">84</a></sup></p>
+<p>THE EXGLISH AND FOREIGN PHILOSOPHICAL LIBRARY.</p>
+<p>EXTRA SERIES. Vols. I.-II.]</p>
+<p>Two Volumes, post 8vo, pp. 348 and 374, with Portrait, cloth, 21s.</p>
+<p>LESSING</p>
+<p>His Life and Writings.</p>
+<p>By JAMES SIME, M.A.</p>
+<p>"It is to</p>
+<p>1 Leasing that an Englishman would turn with readiest affection.</p>
+<p>We cannot but wonder that more of this man is not known amongst us'."—Thomas Cabltle J' Bu</p>
+<p>* J?,Mr- James simo nas Deen reserved the honour of presenting to'the'Enirlish public a fall- ength portrait of Lessing, in which no portion of the canvas is uncovered<sup id="fnref:p424-1"><a class="footnote-ref" href="#fn:p424-1">85</a></sup><sup id="fnref:p424-2"><a class="footnote-ref" href="#fn:p424-2">86</a></sup><sup id="fnref:p424-3"><a class="footnote-ref" href="#fn:p424-3">87</a></sup><sup id="fnref:p424-4"><a class="footnote-ref" href="#fn:p424-4">88</a></sup><sup id="fnref:p424-5"><a class="footnote-ref" href="#fn:p424-5">89</a></sup><sup id="fnref:p424-6"><a class="footnote-ref" href="#fn:p424-6">90</a></sup><sup id="fnref:p424-7"><a class="footnote-ref" href="#fn:p424-7">91</a></sup><sup id="fnref:p424-8"><a class="footnote-ref" href="#fn:p424-8">92</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0385.jpg" alt="Page 385 of the scan: a picture, a plate or a page with little text." loading="lazy" width="609" height="1021">
+<figcaption><strong>Scan page 385.</strong> Page 385 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0386.jpg" alt="Page 386 of the scan: a picture, a plate or a page with little text." loading="lazy" width="609" height="1021">
+<figcaption><strong>Scan page 386.</strong> Page 386 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0425.jpg" alt="Page 425 of the scan: a picture, a plate or a page with little text." loading="lazy" width="609" height="1021">
+<figcaption><strong>Scan page 425.</strong> Page 425 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0426.jpg" alt="Page 426 of the scan: a picture, a plate or a page with little text." loading="lazy" width="609" height="1021">
+<figcaption><strong>Scan page 426.</strong> Page 426 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0427.jpg" alt="Page 427 of the scan: a picture, a plate or a page with little text." loading="lazy" width="609" height="1021">
+<figcaption><strong>Scan page 427.</strong> Page 427 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0428.jpg" alt="Page 428 of the scan: a picture, a plate or a page with little text." loading="lazy" width="697" height="1093">
+<figcaption><strong>Scan page 428.</strong> Page 428 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 385–428 of the <a href="https://archive.org/details/b21782477">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p388-1">
+<p>The purpose of the present work</p>
+<p>satisfied by presenting such general idea of the substance of the Sankhya as can be derived from the results of these labors; and especially from the translation and commentary of Dr. Ballantyne in the Bibliotheca hidica, printed</p>
+<p>for the comprehension of these Sutras is the</p>
+<p>Of great value also at Calcutta in 1862-65.</p>
+<p>system), which</p>
+<p>has</p>
+<p>(seventy Memorial</p>
+<p>the SanRhya Karika,</p>
+<p>definitive</p>
+<p>Senttuices,</p>
+<p>Sutra</p>
+<p>by Professor Wilson.</p>
+<p>commentaries, native and been translated with</p>
+<p>other,</p>
+<p>the</p>
+<p>siv, to sew, and refers to the string with which the leaves containing probably from aphorisms are bound together.</p>
+<p>The darsanas are s Weber,</p>
+<p>; Thomson's BItag. Gila, Inlrod., ch.</p>
+<p>Varies,</p>
+<p>p. 212</p>
+<p>iii. the two Sankhyas, the two MimSnsas, the NySya, and the Vais'eshika.&#160;<a class="footnote-backref" href="#fnref:p388-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p390-1">
+<p>See the</p>
+<p>d. D.M. G., VI.</p>
+<p>careful analysis of Hindu Systems by Miiller, in Zeitschr pp. 1-34 and 219-242, and VII. pp. 287-313; Madhusadana's Review 0/ Hindu Litera-</p>
+<p>d. Altertlmms, in Weber's Indische Studien,</p>
+<p>Duncker's GeschklUe ture</p>
+<p>i-ia 163-173.&#160;<a class="footnote-backref" href="#fnref:p390-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-1">
+<p>Roer's Transl. of the Vais'eshika Philos. in Zeitschr. d. D. M. G., XXI. XXII.</p>
+<p>(Ballantyne). — Banerjea&#160;<a class="footnote-backref" href="#fnref:p391-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-2">
+<p>Or,</p>
+<p>"which</p>
+<p>through</p>
+<p>exaltation</p>
+<p>emancipation"</p>
+<p>leads (Dialogues on Hindu Philosophy) pronounces dharma to be only "class (or caste) duty." But can any word, used as the generic expression of obligation, the synonym of ought, and this in all systems and relations, mean nothing else than the performance of a given set of</p>
+<p>The same word is used by Buddhists, who reject caste, to denote their moral observances?</p>
+<p>It is used wherever we should use the word ought. law.</p>
+<p>But Mr. Banerjea thinks also</p>
+<p>280) that</p>
+<p>all the schools are</p>
+<p>atheistic, because they are more</p>
+<p>or less pantheistic {sic), and because they do not teach "a Creator, separate from the world " (.Pre/., ix.).</p>
+<p>And his true sage, the Christian Satyakama,</p>
+<p>is as credulous about Bible miracles and mysteries as the philosophers he is refuting are towards the Vedic ones.&#160;<a class="footnote-backref" href="#fnref:p391-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-3">
+<p>Duty," in Mr. Banerjea's philosophy, " can only receive sanction from the will of a personal God."</p>
+<p>If this only meanthat the principle of right doing implies intelligence as</p>
+<p>the root of being, and fountain of</p>
+<p>is of course admitted. law,</p>
+<p>But when, in</p>
+<p>illustration of the</p>
+<p>real meaning, we are told that&#160;<a class="footnote-backref" href="#fnref:p391-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-4">
+<p>all idea of duty is repudiated in the Vedanta, because the human soul and deity are there .dentical" (p. 83), we begin to comprehend how very much this author's notions of a 'personal God" have unfitted him</p>
+<p>to apprehend</p>
+<p>mystical</p>
+<p>piety and the</p>
+<p>unity of beine with its manifestations.&#160;<a class="footnote-backref" href="#fnref:p391-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-5">
+<p>The subtleties of Hindu</p>
+<p>dialectics turn upon formulas and words, and are probably&#160;<a class="footnote-backref" href="#fnref:p391-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-1">
+<p>regressus</p>
+<p>infinitum."</p>
+<p>Yet there</p>
+<p>is a</p>
+<p>Spartan,</p>
+<p>elsewhere.</p>
+<p>of refinement</p>
+<p>never</p>
+<p>equalled</p>
+<p>degree carried or rather Stoic, simplicity about the plain rude huts {tales), where hosts of pupils, generation after generation, have plied these mental gymnastics under countless masters of the great</p>
+<p>Not systems of philosophy, which profoundly impresses the European philosopher.</p>
+<p>less striking is the rule of these dialectics that every one shall present the view of his opponent,</p>
+<p>said in its behalf, before refuting it and maintaining his own and exhaust</p>
+<p>that can be</p>
+<p>all E. B. Cowell in Proceedings of Bengal Society, June, 1867.&#160;<a class="footnote-backref" href="#fnref:p392-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-2">
+<p>Karika, V.&#160;<a class="footnote-backref" href="#fnref:p392-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-3">
+<p>Introd. to Svet&amp;svaiar*.&#160;<a class="footnote-backref" href="#fnref:p392-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-4">
+<p>Sctnkhya Karika, II.&#160;<a class="footnote-backref" href="#fnref:p392-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-1">
+<p>Aphorisms 0/ Kapila.,</p>
+<p>I. 68.</p>
+<p>j bid&#160;<a class="footnote-backref" href="#fnref:p393-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-1">
+<p>From</p>
+<p>indicating</p>
+<p>pra, he/ore, and</p>
+<p>viahe</p>
+<p>(procreo),</p>
+<p>kri, force. &gt; Wilson's Karika, p. 82.</p>
+<p>Aphorisms,</p>
+<p>I. 78, 120.&#160;<a class="footnote-backref" href="#fnref:p394-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p394-2">
+<p>Vijnana Bikhshu's commentary on the SSnkhya-&#160;<a class="footnote-backref" href="#fnref:p394-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-1">
+<p>The Gnostics, in</p>
+<p>like manner, recognized</p>
+<p>kinds of men, the fneimatical,</p>
+<p>three ; the psychical, attracted both to sense and spirit</p>
+<p>; and the hylical, or material. spiritual&#160;<a class="footnote-backref" href="#fnref:p395-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-2">
+<p>Karikh, XII r.</p>
+<p>Ibid., XII.&#160;<a class="footnote-backref" href="#fnref:p395-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-3">
+<p>Comment, of Gaudaf/ada on KarikA, XVI.&#160;<a class="footnote-backref" href="#fnref:p395-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-1">
+<p>Aristotle says (AM**.,</p>
+<p>.n a state of primary matter, from which other entities are produced, and winch remains</p>
+<p>[Skt.]</p>
+<p>IX. W A conservation."</p>
+<p>XXXV&gt;&#160;<a class="footnote-backref" href="#fnref:p396-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-2">
+<p>KtriM.</p>
+<p>Also, Aphorisms,&#160;<a class="footnote-backref" href="#fnref:p396-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-3">
+<p>Gaudapada on K&amp;r.,&#160;<a class="footnote-backref" href="#fnref:p396-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-1">
+<p>Gaudapada on KHr-, XXIII.</p>
+<p>, XXIV.&#160;<a class="footnote-backref" href="#fnref:p397-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-2">
+<p>VSchespati's Comment</p>
+<p>; Apk., II. 16.</p>
+<p>on Ktir&#160;<a class="footnote-backref" href="#fnref:p397-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-1">
+<p>service of</p>
+<p>acts, even</p>
+<p>force by which pendent</p>
+<p>; Aph., II. 36, 37-</p>
+<p>Ibid., [Skt.]&#160;<a class="footnote-backref" href="#fnref:p398-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-2">
+<p>KHrikH, XXXI.&#160;<a class="footnote-backref" href="#fnref:p398-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-3">
+<p>Aphorisms.&#160;<a class="footnote-backref" href="#fnref:p398-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-4">
+<p>Wilson's Comment, on /Cur., XLV.</p>
+<p>142. M3-</p>
+<p>139.&#160;<a class="footnote-backref" href="#fnref:p398-4" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-5">
+<p>A ph.,&#160;<a class="footnote-backref" href="#fnref:p398-5" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-6">
+<p>Kririka, XXXVII.</p>
+<p>129,</p>
+<p>; Karikci, XIX.&#160;<a class="footnote-backref" href="#fnref:p398-6" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p398-7">
+<p>Aplt</p>
+<p>, II. 29&#160;<a class="footnote-backref" href="#fnref:p398-7" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-1">
+<p>Since sensible</p>
+<p>are</p>
+<p>use</p>
+<p>another</p>
+<p>them-</p>
+<p>objects</p>
+<p>for</p>
+<p>[than</p>
+<p>opposite of that which has since</p>
+<p>the</p>
+<p>the three qualities selves] must exist ; since there must be superintendence</p>
+<p>; since there must&#160;<a class="footnote-backref" href="#fnref:p399-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p399-2">
+<p>Karika, XVII.</p>
+<p>; Aphorisms^</p>
+<p>I. 142.&#160;<a class="footnote-backref" href="#fnref:p399-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-1">
+<p>stranger "&#160;<a class="footnote-backref" href="#fnref:p400-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-2">
+<p>the</p>
+<p>qualities "</p>
+<p>that are active, while the</p>
+<p>like our</p>
+<p>but appears</p>
+<p>con-</p>
+<p>agent. 2</p>
+<p>the [soul]</p>
+<p>or sun and</p>
+<p>and</p>
+<p>a heated bar, founding</p>
+<p>iron in</p>
+<p>fire</p>
+<p>reflections from</p>
+<p>a stream</p>
+<p>like the color of water in&#160;<a class="footnote-backref" href="#fnref:p400-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-3">
+<p>verbal glass when a rose is near</p>
+<p>illusion</p>
+<p>The soul resides in the mind, not in the soul itself." 3</p>
+<p>Ibid., XX.&#160;<a class="footnote-backref" href="#fnref:p400-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p400-4">
+<p>Aph.,</p>
+<p>&gt; K&amp;rikA, XVII.</p>
+<p>I. 58-&#160;<a class="footnote-backref" href="#fnref:p400-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-1">
+<p>Aph-,</p>
+<p>; A flu,&#160;<a class="footnote-backref" href="#fnref:p401-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-2">
+<p>Karik&amp;, LXII.</p>
+<p>I. 160, 162.&#160;<a class="footnote-backref" href="#fnref:p401-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-3">
+<p>K&amp;rik*&gt; XX1,&#160;<a class="footnote-backref" href="#fnref:p401-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p401-4">
+<p>Aph-,</p>
+<p>12, is, 19-&#160;<a class="footnote-backref" href="#fnref:p401-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-1">
+<p>KHriid, LVIII. LX.</p>
+<p>Ibid., LVI.&#160;<a class="footnote-backref" href="#fnref:p402-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p402-2">
+<p>Aph., III. 24.</p>
+<p>Ibid., LXI.&#160;<a class="footnote-backref" href="#fnref:p402-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p403-1">
+<p>Gaudapada on K,ir., L.&#160;<a class="footnote-backref" href="#fnref:p403-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-1">
+<p>Aph., IV.&#160;<a class="footnote-backref" href="#fnref:p404-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p404-2">
+<p>Karika, LXIV.&#160;<a class="footnote-backref" href="#fnref:p404-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-1">
+<p>ApA., 149-151.</p>
+<p>is the soul real." I. 144,</p>
+<p>YSjttav., III. 149.&#160;<a class="footnote-backref" href="#fnref:p405-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-2">
+<p>Aph.,&#160;<a class="footnote-backref" href="#fnref:p405-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-3">
+<p>Chandrihi, quoted by Wilson, p. 1S0. I. 47.&#160;<a class="footnote-backref" href="#fnref:p405-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-4">
+<p>Wilson,&#160;<a class="footnote-backref" href="#fnref:p405-4" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p405-5">
+<p>Aph., II. 46. 181.&#160;<a class="footnote-backref" href="#fnref:p405-5" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-1">
+<p>Karika, LXVII&#160;<a class="footnote-backref" href="#fnref:p406-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p406-2">
+<p>Linga signifies a characteristic, or mark.</p>
+<p>Sarira is the body.&#160;<a class="footnote-backref" href="#fnref:p406-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p407-1">
+<p>The Bluigav. Giid says that, " when spirit abandons a body, it migrates, taking with its senses, as the wind wafts along with itself the perfume of the flowers."&#160;<a class="footnote-backref" href="#fnref:p407-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p409-1">
+<p>Colebrooke's Analysis, Essays,</p>
+<p>I. 268.&#160;<a class="footnote-backref" href="#fnref:p409-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p410-1">
+<p>Aph., I. 7;, 73;&#160;<a class="footnote-backref" href="#fnref:p410-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p412-1">
+<p>Afh</p>
+<p>Ibid., I. I49- 1 S«-</p>
+<p>, V. 65: VI.</p>
+<p>1, 70.</p>
+<p>100.</p>
+<p>I. 87, 89</p>
+<p>Ibid.,</p>
+<p>Ibid.,</p>
+<p>I. ist.&#160;<a class="footnote-backref" href="#fnref:p412-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p413-1">
+<p>Afih., V. 40-51. to ^vet/isvatara Upan-, p. Riier, littrod Simply, reflected, and do not constitute its essence.''&#160;<a class="footnote-backref" href="#fnref:p413-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p414-1">
+<p>Aph., V. 63, 64.&#160;<a class="footnote-backref" href="#fnref:p414-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p414-2">
+<p>Wilson's Essnys.&#160;<a class="footnote-backref" href="#fnref:p414-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p414-3">
+<p>Apft.,</p>
+<p>Ibid.,</p>
+<p>I. 84.</p>
+<p>I. 82.</p>
+<p>'bid.,</p>
+<p>I. 113.</p>
+<p>Ibid., I. 139-142.</p>
+<p>I. 136; V. 70-73.</p>
+<p>'bid</p>
+<p>Ibid.,</p>
+<p>145.</p>
+<p>Ibid.,</p>
+<p>144-</p>
+<p>Ibid.,</p>
+<p>I. 129. principle the inviolate,&#160;<a class="footnote-backref" href="#fnref:p414-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p415-1">
+<p>To know the difference, and that one was not bound</p>
+<p>I. 162;</p>
+<p>A/&gt;k.,V. 65:</p>
+<p>II. 29.</p>
+<p>- 74"83-</p>
+<p>Ibid</p>
+<p>Ibid.,</p>
+<p>III.</p>
+<p>ftitrod.; so iwMwitom, III.</p>
+<p>IV. 7-17.</p>
+<p>II., Vijnaua Bhikshu's</p>
+<p>Ibid.,&#160;<a class="footnote-backref" href="#fnref:p415-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p415-2">
+<p>AM-&gt;&#160;<a class="footnote-backref" href="#fnref:p415-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p415-3">
+<p>Afih</p>
+<p>Ibid., 11. 3.&#160;<a class="footnote-backref" href="#fnref:p415-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p416-1">
+<p>A ph.. III. 73-&#160;<a class="footnote-backref" href="#fnref:p416-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p416-2">
+<p>Afk., II. 29-</p>
+<p>I. i5S-</p>
+<p>Afih.,</p>
+<p>ibid</p>
+<p>Ibid., 111.</p>
+<p>Ibid., III. 47-&#160;<a class="footnote-backref" href="#fnref:p416-2" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p417-1">
+<p>Thomson's Bhag. GU&amp;, Introd., p. lviii. not been able to find in Kapila.&#160;<a class="footnote-backref" href="#fnref:p417-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p417-2">
+<p>" Yoga " means conjunction (with de.ty). s Colebrooke's Essays,</p>
+<p>I. 26S.&#160;<a class="footnote-backref" href="#fnref:p417-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-1">
+<p>The English and Foreign Philosophical Library" claims to be free from all bias, and thus fairly to represent all developments of Philosophy, from Spinoza to Hartmann, from Leibnitz</p>
+<p>Each original work to Lotze.</p>
+<p>is produced under the inspection author, from his manuscript, without intermediate suggesits tions or</p>
+<p>corollaries, works showing the</p>
+<p>alterations.</p>
+<p>results of Positive</p>
+<p>Science, occasionally, though seldom, find a place the series. The</p>
+<p>is elegantly printed in series</p>
+<p>octavo, and the price regulated by the extent of each volume.</p>
+<p>The volumes will follow in succession, at no</p>
+<p>fixed periods, but as early as is consistent with the. necessary care in their production. THE FOLLOWING HAVE ALREADY [Skt.] :— Vols. I.-III.]</p>
+<p>Second Edition.</p>
+<p>Vol. L, post Svo, pp. 350, cloth, price 10s. 6d. A HISTORY OF MATERIALISM.</p>
+<p>By Professor F. A. [Skt.] Authorised Translation from</p>
+<p>the German by Ernest</p>
+<p>C. Thomas.</p>
+<p>(Vols. II. and III. in the press.) "This is a work which has long and impatiently been expected by a large circle of r^Ert f^^J</p>
+<p>prai9ed by two eminenc "cientista, and thei</p>
+<p>Zrds hje</p>
+<p>rCgf</p>
+<p>- aPPcaran&lt;=o to our English</p>
+<p>ltS ZSStoM? Thf</p>
+<p>tongue,</p>
+<p>a sort</p>
+<p>of ante-natal</p>
+<p>The reputation reputation</p>
+<p>is in many respects well deservld.</p>
+<p>The book is marked throughout by singular</p>
+<p>ability, abounds in striking and suggestive renections</p>
+<p>-Dd ^P''10 descriptions of mental and Si move</p>
+<p>tlo&#160;<a class="footnote-backref" href="#fnref:p421-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p421-2">
+<p>feUf*T</p>
+<p>310 ^n^tothtfn?^</p>
+<p>118</p>
+<p>themselves and in their mutual relations. "Scotsman. 'a uv,</p>
+<p>- aJew years</p>
+<p>sillC0 Lango's book was originally published reaTi? K^ 25S already ranks as a classm in the philosophical literature of Germany5 Ho wL not only a</p>
+<p>*tT°DB '^ graceful.</p>
+<p>1nD</p>
+<p>had a ^ry rare power both of analysis and generalisation vast .le,in</p>
+<p>and</p>
+<p>Nominally only a histnrv" materu l£m it is in reality very much more. if ha</p>
+<p>It takes in the whole development of philosophical&#160;<a class="footnote-backref" href="#fnref:p421-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-1">
+<p>Miss Simcox deserves cordial recognition for the excellent work she has done in vindication of naturalism, and especially for the high nobility of her ethical purpose." Athenaeum.&#160;<a class="footnote-backref" href="#fnref:p422-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-2">
+<p>A book which for the rest is a mine of suggestion."—A cademy.&#160;<a class="footnote-backref" href="#fnref:p422-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-3">
+<p>The writer's highest skill is seen in bringing together aspects of ideas which limit one another, and even seem to conflict, in elucidating the paradoxical side of accepted propositions, and embodying acute perceptions in elaborate epigrammatic periods." Examiner.&#160;<a class="footnote-backref" href="#fnref:p422-3" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-4">
+<p>This thoughtful and able work is in many respects the most important contribution yet made to the ethics of the evolution theory."</p>
+<p>Mind.</p>
+<p>In Two Volumes, post 8vo, pp. 268 and 288, cloth, price 15s. Vols. V. VI.]</p>
+<p>THE [Skt.] OF CHRISTENDOM:</p>
+<p>ITS [Skt.] WITH</p>
+<p>ITS SUPERSTRUCTURE,</p>
+<p>By W.</p>
+<p>R. GREG.</p>
+<p>a New</p>
+<p>Edition, with</p>
+<p>Sixth</p>
+<p>Introduction.</p>
+<p>"Professional reproaches against a book so manly and modest, so evidently truthloving, so high-minded and devout, as this of Mr. Greg's, are but a melancholy imbecility.&#160;<a class="footnote-backref" href="#fnref:p422-4" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-5">
+<p>Creed of Christendom .... No candid reader of the&#160;<a class="footnote-backref" href="#fnref:p422-5" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-6">
+<p>can close the book without the secret acknowledgment that</p>
+<p>is a model of honest investigation and clear exposition, conceived in the true spirit of serious and faithful research."</p>
+<p>Westminster Review.</p>
+<p>"This work remains a monument of his industry, his high literary power, his clear</p>
+<p>its present shape, with intellect, and his resolute desire to arrive at the truth.</p>
+<p>its new introduction, it will be still more widely read, and more warmly welcomed by those who believe that in a contest between Truth and Error, Truth never can be worsted." Scotsman.</p>
+<p>In post 8vo, pp. xix.—249, cloth, price 7s. 6d. Vol. VII.]</p>
+<p>[Skt.] OF THE HISTORY OF RELIGION</p>
+<p>TO THE SPREAD OF THE UNIVERSAL [Skt.]</p>
+<p>By C. P. [Skt.]</p>
+<p>Dr. Theol., Professor of the History of Religions in the University of Leiden.</p>
+<p>Translated from the Dutch by J. Estlin Carpenter,</p>
+<p>II.A.&#160;<a class="footnote-backref" href="#fnref:p422-6" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-7">
+<p>' Few books of its size contain the result of so much wide thinking, able and laborious study, or enable the reader to gain a better bird's-eye view of the latest results of inves-</p>
+<p>As Professor Tiele modestly says,&#160;<a class="footnote-backref" href="#fnref:p422-7" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p422-8">
+<p>In this tigations into the religious history of nations.</p>
+<p>I might say—nothing more.'</p>
+<p>But there</p>
+<p>are little book are outlines—pencil sketches, some men whose sketches from a thumb-nail are of far more worth than an enormous canvas covered with the crude painting of others, and it is easy to see that these pages, full of information, these sentences, cut and perhaps also dry, short and clear, condense the fruits of long and thorough research."—Scotsman.</p>
+<p>»'vis</p>
+<p>"To us the value of the book seems to consist in the condensed statement of what is certainly known of all the chief religions of the world up to the rise of Buddhism, Chris-</p>
+<p>; and the opportunity which it tianity, Islam, which are qualified as universal religions thus affords to the student of making original and more minute investigations from a starting-point of unquestioned taut."— Theological Review. London and China Express. in this great subject."&#160;<a class="footnote-backref" href="#fnref:p422-8" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-1">
+<p>Dr. Edkins lias been most careful in noting- the varied and often complex phases of</p>
+<p>Scotsman. opinion, so as to give an account of considerable value of the subject." Vol.</p>
+<p>Post Svo, pp. 216, cloth,</p>
+<p>7s. 6d.</p>
+<p>A CANDID EXAMINATION OF THEISM.</p>
+<p>By [Skt.]&#160;<a class="footnote-backref" href="#fnref:p423-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-2">
+<p>An essay of marked ability that does not belie its title."</p>
+<p>Mind.&#160;<a class="footnote-backref" href="#fnref:p423-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-3">
+<p>On the whole a caudid, acute, and honest attempt to work out a problem which of vast and perpetual interest."</p>
+<p>Scotsman.&#160;<a class="footnote-backref" href="#fnref:p423-3" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-4">
+<p>It is impossible to go through this work without forming a very high opinion of his speculative and argumentative power, and a sincere respect for his temperance of statement and his diligent endeavour to make out the best case he can for the views he rejects." —Academy.&#160;<a class="footnote-backref" href="#fnref:p423-4" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-5">
+<p>This is a telling contribution to the question of questions.</p>
+<p>The author has pushed a step further than any one before him the bearing of modern science on the doctrine of Theism."</p>
+<p>Examiner.</p>
+<p>Post 8vo, pp. xii.—282, cloth, Vol.</p>
+<p>10s. 6d.</p>
+<p>THE COLOUR SENSE</p>
+<p>Its Origin and Development.</p>
+<p>AN ESSAY IN COMPARATIVE PSYCHOLOGY.</p>
+<p>By GRANT ALLEN, B.A., Author of "Physiological ^Esthetics."&#160;<a class="footnote-backref" href="#fnref:p423-5" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-6">
+<p>The book is attractive throughout, for its object is pursued with an earnestness and singleness of purpose which never fail to maintain the interest of the reader."</p>
+<p>Saturday Review. "A work of genuine research and bold originality."</p>
+<p>Westminster Review.&#160;<a class="footnote-backref" href="#fnref:p423-6" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-7">
+<p>All these subjects are treated in a very thorough manner, with a wealth of illustration, a clearness of style, and a cogency of reasoning, which make up a most attractive volume."</p>
+<p>Nature. Vol. XL]</p>
+<p>Post 8vo, pp. 336, cloth,</p>
+<p>10s. 6d.</p>
+<p>THE PHILOSOPHY OF MUSIC.</p>
+<p>BEING THE SUBSTANCE OF</p>
+<p>A COURSE OF [Skt.]</p>
+<p>Delivebed at the Royal Institution op Gbeat Beitain,</p>
+<p>in February and March 1877.</p>
+<p>By WILLIAM POLE, Mus. Doc. Oxon. Fellow of the Royal Societies of London and Edinburgh</p>
+<p>; one of the Examiners in Music</p>
+<p>to the University of London.</p>
+<p>The great and justly celebrated work recently published by Professor Helmholtz, of Berlin, " The Doctrine of the Perception of Musical Sounds, considered as a Physiological Basis for the Theory of Music," consists of two parts, which may be called the Physical and the Musical Parts respectively.</p>
+<p>The former, containing the author's novel investigations and discoveries in the domains of Acoustics, has been already made familiar in this country by popular illustrative works</p>
+<p>is the more</p>
+<p>; but the latter portion, which interesting to the musical public, as containing the philosophical application of these investigations and discoveries to the Science</p>
+<p>of Music, has received, as yet, but</p>
+<p>little attention, and can only be studied in the elaborate form in which it exists in the author's treatise.</p>
+<p>The object of the present publication is to explain tho Philosophical Theory of Music, as based on Heimholtz's investigations, in a way which,</p>
+<p>will be</p>
+<p>is hoped,</p>
+<p>intelligible to practical musicians, and to such of the general pubbe as take an interest in the art And it is thought&#160;<a class="footnote-backref" href="#fnref:p423-7" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p423-8">
+<p>hat such an introduction to the subject may be particularly useful at the present time, when the Universities are beginning to insist on theoretical knowledge as an indispensable qualification for the musical honours granted by them. and m which there He has studied his subject with that is hardly a touch but tells. patient care which only reverence and sympathy can support; he has attained the true proportion which can alone be gamed by penetration and clear insight into motive and We can say that a clearer or more compact piece of biographic criticism has purposes. not been produced in England for many a day."— Westminster Review.&#160;<a class="footnote-backref" href="#fnref:p423-8" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-1">
+<p>An account of Lessing's life and work on the scale which he deserves is now for the first time offered to English readers.</p>
+<p>Mr. Sime has performed his task with industry knowledge, and sympathy</p>
+<p>qualities which must concur to make a successful</p>
+<p>bio£rrapher."—Pall Mall Gazette.&#160;<a class="footnote-backref" href="#fnref:p424-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-2">
+<p>This is an admirable book.</p>
+<p>It lacks no quality that a biography ought to have</p>
+<p>Its method is excellent, its theme is profoundly interesting</p>
+<p>its tone is the happiest mixture of sympathy and discrimination</p>
+<p>\: its style</p>
+<p>is clear, masculine, free from effort or affectation, yet eloquent by its very sincerity.</p>
+<p>It is not a page too long ; and though the reader closes it with regret, the critic must own that it is not a page too short "Standard</p>
+<p>"He has given a</p>
+<p>life of Lessing clear,</p>
+<p>interesting, and full, while he has given a study of his writings which bears distinct marks of an intimate acquaintance with</p>
+<p>his subject, and of a solid and appreciative judgment."</p>
+<p>Scotsman.</p>
+<p>"Vor allem</p>
+<p>ein Mann vom</p>
+<p>erweist</p>
+<p>sich der Verfasser</p>
+<p>freiem, unbefangenem</p>
+<p>als Geiste, von vielseitiger ernster Bildung."</p>
+<p>Im neuen Reich.&#160;<a class="footnote-backref" href="#fnref:p424-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-3">
+<p>Sicher wird dieses Buch, das mit solcher Liebe und eingehenden Griindlichkeit sich an die Schilderung des Lebens eines so bedeutsamen Geistes uusrer Ver°-angenheit maclit, und diese hohe schone Aufgabe in einer so vortrefflichen Weise lbst,°sich nicht bloss in des Verfassers Heimathslande, sondera auch in der Heimath des Dichters liebe und viele Freunde erwerben."</p>
+<p>Weser Zeitung.&#160;<a class="footnote-backref" href="#fnref:p424-3" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-4">
+<p>Diessmal</p>
+<p>ist es ein Englander, welcher den Unsterblichen</p>
+<p>in' der verbreitetsten Sprache der civilisirten Welt emfiihrt, und siehe da, der englische Lessing hat fiir uns kaum ein fremdes Haar, kaum eine fremde Nuance oder Zuthat.</p>
+<p>Sein lebensgrosses</p>
+<p>strahlt aus dem von der Liebe polirten und hingehaltenen Spiegel rein und voll Bild&#160;<a class="footnote-backref" href="#fnref:p424-4" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-5">
+<p>Kramernation zuriiek.</p>
+<p>Die leidige&#160;<a class="footnote-backref" href="#fnref:p424-5" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-6">
+<p>hat wieder einmal gezeigt, dass sie vollkommen auf&#160;<a class="footnote-backref" href="#fnref:p424-6" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-7">
+<p>ureigenen Geistes der Hohe des&#160;<a class="footnote-backref" href="#fnref:p424-7" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p424-8">
+<p>zu stehen vermag, dass sie im Stande ist in die feinsten Falten des kritisch-philosophischen Gewebes hineinzuschauen und das Rathsel dialectischer Analyse virtues zu lojen."—Augsburger Allgemeine Zeitung. Vol.</p>
+<p>III.]</p>
+<p>Vol.</p>
+<p>I., post 8vo, pp. 264, cloth, price 7s. 6d.</p>
+<p>AN ACCOUNT OF THE POLYNESIAN RACE</p>
+<p>ITS ORIGIN AND [Skt.] AND THE ANCIENT HISTORY OP THE HAWAIIAN PEOPLE TO THE [Skt.] OP</p>
+<p>KAMEHAMEHA</p>
+<p>By ABRAHAM [Skt.] Circuit Judge of the Island of Maui, H.I.</p>
+<p>"Mr. Pomander has evidently enjoyed excellent opportunities for promoting the study which has produced this work.</p>
+<p>Unlike most foreign residents in Polynesia, he has acquired a good knowledge of the language spoken by the people among whom he dwelt. This has enabled him, during his thirty-four years' residence in the Hawaiian Islands, to collect material which could be obtained only by a person possessing such an advantage. It is so seldom that a private settler in the Polynesian Islands takes an intelligent interest in local ethnology and archseology, and makes use of the advantage he possesses, that we feel especially thankful to Mr. Fornander for hid labours in this comparatively little known field of research."</p>
+<p>Academy.</p>
+<p>[Vol. II. in preparation.</p>
+<p>viii. 402—cloth. Vols. IV., V.] In Two Volumes, post Svo, pp. viii.—408</p>
+<p>ORIENTAL [Skt.]</p>
+<p>AND</p>
+<p>THEIR</p>
+<p>RELATION</p>
+<p>UNIVERSAL</p>
+<p>RELIGION.</p>
+<p>By SAMUEL JOHNSON.</p>
+<p>I.—IND I A.</p>
+<p>LONDON</p>
+<p>\: [Skt.] &amp; CO., [Skt.] HILL.&#160;<a class="footnote-backref" href="#fnref:p424-8" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ii-philosophy-religious-vedanta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. II. Philosophy. Religious Vedanta.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. II. Philosophy. Religious Vedanta.
+</div>
+</div>
+</a>
+<a href="../lib-b2899579x-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,809 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-anenglishtransla00vaacuoft-text/introduction.html">
+<link rel="prev" href="errata.html">
+<link rel="next" href="the-tattwa-kaumudi-sankhya.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">An English translation, with the Sanskrit text of the Tattva-kaumudi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-translation-with-the-sanskrit-text-tattva-kaumudi.html" class="md-nav__link">
+<span class="md-ellipsis">
+ENGLISH TRANSLATION, WITH THE SANSKRIT TEXT, TATTVA-KAUMUDI (SANKHYA)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+ERRATA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-tattwa-kaumudi-sankhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE TATTWA-KAUMUDI. [SANKHYA]
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="alphabetical-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+ALPHABETICAL INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>But under the cover of this title, I propose to give brief synopsis of the the Sankhya the hope cardinal doctrines</p>
+<p>Philosophy, that a reading of this resume would prepare the mind the abstruse truths, in which student for the reception of the the Tattvakaumudi abounds.</p>
+<p>Any corrections or suggestions for alteration &amp;c., will be most gratefully received.</p>
+<p>lays down a To begin with, the Sankhya fourfold division their respective causal and productive of categories based on</p>
+<p>(2) Produc</p>
+<p>This division is into</p>
+<p>(I) Productive efficiency. five and</p>
+<p>(3) Produced</p>
+<p>Produced</p>
+<p>(4) Neither Productive nor</p>
+<p>Produced.</p>
+<p>This classification includes all the twenty-five</p>
+<p>Nature called</p>
+<p>Prakriti the</p>
+<p>Tattwas, being Principles the Sclnkhyas allow other since purely productive,</p>
+<p>The Productive and</p>
+<p>Produced are the productive agency.</p>
+<p>Buddhi &amp;c.</p>
+<p>These partake other Principles the nature is productive in as much as thus Buddhi of both out of</p>
+<p>Ahankara and it is produced in as much as evolves itself</p>
+<p>The purely non-productive evolves out</p>
+<p>Princi</p>
+<p>Prakriti.</p>
+<p>and are the eleven the elements.</p>
+<p>five ples sense-organs These are purely none these can because non-productive from them. give birth substance different essentially The Purusjha (Spirit) is neither productive nor produced. fact it is without attributes.</p>
+<p>All accessories are the effects of the three Gunas, and the Spirit isby its very nature free from these ^ind as such without any accessories. Having thus classified the various principles, we now turn to tile consideration of the various principles separately. First of all then we must examine the nature the all -powerful creative agent of the Sankhyas or, more properly, the how is this</p>
+<p>Then first of creative force of the Universe.</p>
+<p>all naturally made force constituted?</p>
+<p>the three</p>
+<p>Sattwa, Rajas, and Tamas</p>
+<p>; and when the Pradh&amp;na is Gnnas in its natural state, lying dormant, these three attributes are in an equilibrium. When occasion presents jtself i. e. when the the soul acts upon the Pradhana, the equilibrium Adrishta of is disturbed, and the is this disturbance that gives rise</p>
+<p>The diversity of various kinds of created creations.</p>
+<p>objects is thus rendered quite explicable.</p>
+<p>all already mentioned, due one other accessories the are predominance of the three Gnnas the predominance of Sattwa giving rise which that attribute predominates, to the kind of creation</p>
+<p>Without proceeding any further, we must stop to and so forth.</p>
+<p>the Modus consider the nature and properties and operandi of these Gunas. The three attributes and Tamas have</p>
+<p>Sattwa,</p>
+<p>Rajas spectively the character of Happiness, Unhappiness and Delu sion; and have their operations characterised respectively by en lightenment, activity and restraint</p>
+<p>; and are so constituted that the one always operates in suppression of the other, and at the same time depending upon this con this latter.</p>
+<p>explain</p>
+<p>The universe would be in an unceasing trariety of properties round of activity, if the only operating force were the Rajas in order to provide against this, Nature provides herself with a the Tamoguna which by in the shape restraining agency dull and passive.</p>
+<p>The natures its nature the different objects of the universe are thus ascertained in accordance with the excess of one or the other these attributes.</p>
+<p>Again, there were the shape of Sattwa, enlightening agency Nature would be mass nothing better than a of blind force</p>
+<p>Thus we have established the acting in a haphazard manner. necessity of the three Attributes.</p>
+<p>How</p>
+<p>Here objector comes forward and says can the attributes, endowed they are with mutually counteracting properties, cooperate and bring about such a grand and stupen</p>
+<p>The reply is that dous structure as our Universe ?</p>
+<p>it is a very common fact that two or more substances though mutually con tradictory, do cooperate towards a single end g. the wick and the oil both taken separately are as ranch the against action of one another as towards fire, but when they are together same the the manner, they help brighten fire. though the Gauas are mutually counteractive, yet when com towards a single end, supplying each other s bined, they act deficiencies.</p>
+<p>The necessity of postulating three different forces is further supported by another reason. We see that in nature there are of pleasure, pain and</p>
+<p>All three distinct properties dulness.</p>
+<p>Again we other properties are reducible to these three heads. find that these are properties so much opposed to one another that all could never be the effect of a single agency.</p>
+<p>Thus then we must postulate three different forces or constituent elements severally we to which could the trace three</p>
+<p>Nature,</p>
+<p>To these three constituents of Nature we distinct properties.</p>
+<p>We find give the names</p>
+<p>Sattwa, Rajas and Tamas.</p>
+<p>the universe the above three properties, and as the properties all of the effect must be a direct resultant of a like property in its cause, so we at once arrive at the conclusion that the cause of must the</p>
+<p>Pradhana be endowed with</p>
+<p>Universe the the three Attributes.</p>
+<p>We must now</p>
+<p>So much for the action of the</p>
+<p>Gunas.</p>
+<p>turn the Key our attention towards the</p>
+<p>Prakriti all-important stone of the Sankhya Philosophy.</p>
+<p>Does it stand for the Theistjc</p>
+<p>What, then, is this Prakriti ?</p>
+<p>&quot; Sensations God ?</p>
+<p>Or for the Bauddha</p>
+<p>Or does it corres</p>
+<p>To all this we pond to theVedantic</p>
+<p>&quot;Maya&quot; ?</p>
+<p>reply all these, and It is neither of these.</p>
+<p>It resembles the Vedantic Maya in asmuch as it is the one root of the Universe, which of Maya also though, as of an illussory world.</p>
+<p>But asserted the fact of its being the root of the Universe is akin to that of the Sankhya-Prakriti.</p>
+<p>is not the</p>
+<p>God.</p>
+<p>Since said mere to be without dead</p>
+<p>Matter equipped intelligence, with due</p>
+<p>Gunas.</p>
+<p>certain the short, potentialities is the one rootless Root of the Universe (objective as Prakriti endowed with the three Guiias and well as subjective)</p>
+<p>evolving through these, every kind of existence save of course, the Pnrusha</p>
+<p>Spirit.</p>
+<p>How The next point that we have the consider is Sankhyas prove the existence, the rootlessness, and eternality of this Prakrit! ?</p>
+<p>Is it necessary to postulate such a rootless root itself nnmanifested and yet manifesting all objective and</p>
+<p>Proofs of this are given subjective existence ?</p>
+<p>length all works on the Sankhya Philosophy, and it will not fee briefly sum them</p>
+<p>But together out place here before we take up this, it is necessary to explain the Sankhya doctrine of causality, the point on which rests the whole fabric</p>
+<p>What then is the cause and how is of Prakriti.</p>
+<p>related to a substance in which the the</p>
+<p>Cause defined effect ?</p>
+<p>Thus then the effect must latent form. effect subsists be said to be eternally existent con latent primarily the cause, and latterly manifesting itself and then dition, in</p>
+<p>How prove that the commonly recognized as the effect. effect has been lying latent cause and has not been the newly produced by the cause ?</p>
+<p>What is nonentity can never be made an</p>
+<p>Firstly.</p>
+<p>entity</p>
+<p>That that which has never existed can never be to say</p>
+<p>What remains to done the brought into existence. operation of the cause is the manifestation of the effect that is to say, manifestation as the effect of the particular cause.</p>
+<p>its And this kind of manifestation we find in the production of oil from the wherein has been hitherto different oil-seeds lying latent.</p>
+<p>We always find that the effect is always in one</p>
+<p>Secondly. way the other related to the cause.</p>
+<p>Now, this relation would not be were the for effect nonentity possible certainly a nonentity can have no relations.</p>
+<p>If the relation of the with the were necessary then cause not effect every effect would be from</p>
+<p>Since that cause.</p>
+<p>every possible would be no restrictive qualification which would case there the confine causes operation particular particular</p>
+<p>Thus then this would lead to an absurdity. effects.</p>
+<p>Now we cannot what causal deny .Thirdly.</p>
+<p>efficiency.</p>
+<p>It cannot be anything other does this efficiency consist than the the cause of the latent existence effect oil, from</p>
+<p>For the difference of seeds, as cause condition.</p>
+<p>and sand, lies merely in the fact that it is only the seeds not in the sand, that the oil subsists.</p>
+<p>the effect is non-different from and the cause Fourthly.</p>
+<p>must the latter being a entity, the latter also. take an example, the cloth is non-different from threads the heavier than the latter,</p>
+<p>Because it neither composing it. nor is any than of inherence other relation that possible</p>
+<p>; and it is only between two different between the two things that any other relation as that of conjunction &amp;c., is possible. Nor can the</p>
+<p>The from the threads.</p>
+<p>exist apart cloth ever and cannot actions establish difference any properties</p>
+<p>For though a single thread cannot do the action difference.</p>
+<p>more than of cloth, yet is nothing collection this latter single man</p>
+<p>; and we see what cannot of threads that can be done very well by a number of them together single man which work can be cannot carry palanquin, of men together.</p>
+<p>a number</p>
+<p>Thus well performed by very then we see that the effect is nothing more than the developed</p>
+<p>; and the latter again cause merely an undeveloped effect.</p>
+<p>and effect is declared by Sir William This cause identity</p>
+<p>&quot; when we are aware of something Hamilton also, who says which begins to be, we are by the necessity of our intelligence,</p>
+<p>But what has a cause.</p>
+<p>believe that does constrained* to</p>
+<p>If we the expression, that it has a cause, signify ?</p>
+<p>analyse our thought, we shall find that it simply means, that as cannot^conceive any new existence commence, therefore, all that now a new appearance had under seen arise previously an existence under a prior form.</p>
+<p>are utterly unable to realise in thought the possibility of the complemeut of existence either increased diminished.</p>
+<p>are unable on the one hand, to conceive nothing becoming something or on the other something becoming nothing There is thus conceived an between absolute tautology the</p>
+<p>We think the causes to contain all that effect and its causes. is contained in the effect</p>
+<p>; the effect to contain nothing</p>
+<p>^which was not contained in the causes.&quot;</p>
+<p>XXXIX.</p>
+<p>Lectures on Metaphysics thus the</p>
+<p>Having existence the the proved effect the the the</p>
+<p>Sankhyas fact cause, employ proving existence of their Pradhana.</p>
+<p>The effect being only a develop ed cause, in which has been existence all lying latent, must have unmanifested</p>
+<p>That condition cause.</p>
+<p>its its</p>
+<p>Self-Consciousness, which the elements lie in lies say,</p>
+<p>Now if we go on increasing the series we would</p>
+<p>Buddhi. be landed in a regressus ad infinitum.</p>
+<p>In order to avoid this we must postulate the existence which must of a principle must uncaused and which the substrate final</p>
+<p>Thus the undeveloped then other substances.</p>
+<p>state all we have a causeless cause which must its very nature and to this the Sankhyas unmanifested, the final cause of all; give the names</p>
+<p>&quot;Prakrit!&quot; or</p>
+<p>Pradhana,&quot;</p>
+<p>Avyakta.&quot;</p>
+<p>from Buddhi down Secondly we find that all the substances and some wards the are limited are development and this is Pradhana. further ultimate Principle of Pradhana we must Having thus proved the Existence and well those</p>
+<p>Effects define its its properties see wherein lies the difference. In order to do this we must the consider first properties</p>
+<p>Pradhana.</p>
+<p>Manifested the the effects</p>
+<p>Principles These are caused and as this consequence necessary the transitory, limited, mobile, many, dependent (on activity of the Pradhana), made up of parts-, these are the characteris tics where the Pradhana differs from the Manifested Principles, Buddhi and the the rest.</p>
+<p>For, already explained, Pradhana is the uncaused root of the Universe, and such,</p>
+<p>And as must be eternal.</p>
+<p>Universe the</p>
+<p>Its result all evolution, It must conse all-pervading necessary this it is immoveable i. e. Cannot move, in the quence of sense</p>
+<p>And further, of goirfg from one place to another.</p>
+<p>since all-pervading it must be one.</p>
+<p>depending independent only on the activity of its own constituent Gunas.</p>
+<p>These</p>
+<p>Those of agreement are, are the difference.</p>
+<p>points that the Pradhana as well as the manifested principles are the resultants of the various actions of the three Gnnas.</p>
+<p>Second ly, since without intelligence, both must be without discrimi discrimination the since result nation, intelligence. Thirdly both these for the of the enjoyment present objects</p>
+<p>Fourthly since they are without intelligence, they can Spirit. never be the observers, they must always remain the observed, and technical and requires some such common.</p>
+<p>This explanation. Every object that is observed is so, not differently are common by different individuals, but of observa objects tion for all, and are common that sense.</p>
+<p>Fifthly they are endowed with in without intelligence the only</p>
+<p>Principle the are telligence being</p>
+<p>Sixthly they</p>
+<p>Spirit.</p>
+<p>prolific</p>
+<p>The Spirits are without this. endowed with evolving energy.</p>
+<p>These in brief, are the points of agreement and difference be tween the Pradhana on one hand and its effects on the other. Now we must consider the nature of the Spirits and see what the Sankhyas have to say as number and their existence,</p>
+<p>But before we proceed with must first properties.</p>
+<p>this, see if it is necessary to have a distinct principle in the shape</p>
+<p>And on this score, the first reason that of innumerable Spirits. presents itself is the fact that we have not yet got any princi ple that will supply</p>
+<p>For the</p>
+<p>Intelli intelligence.</p>
+<p>certainly gence cannot belong to the Buddhi for material, being which the effect</p>
+<p>Prakriti essentially non-intelligent, and what is absent in the cause cannot manifest the itself in</p>
+<p>So we must have a distinct Principle effect.</p>
+<p>of Intelligence.</p>
+<p>we see our that that all every day life Secondly.</p>
+<p>is for the use of another, as a bed, a chair &amp;A</p>
+<p>And corporeal we have seen from</p>
+<p>. before that the</p>
+<p>Prakriti all principles downwards are bodied.</p>
+<p>Though this sounds a little absurd as yet we regards Prakriti, Buddhi and must not</p>
+<p>Ahanakra, forget that the body of the apparently immaterial principles is made up of the three Gunas-which are as material as any</p>
+<p>And such being case, we must the the thing.</p>
+<p>postulate</p>
+<p>And this is of an unbodied or incorporeal principle. existence and as we have not yet had an Intelligent Purusha, the Spirit, principle, we attribute intelligence to this incorporeal</p>
+<p>Spirit. And must be unbodied because it is devoid of the the</p>
+<p>Spirit by the Gunas for whatever three affected</p>
+<p>Attributes, found to be bodied.</p>
+<p>have come across with the life</p>
+<p>Thirdly.</p>
+<p>daily general proposition that whatever is naturally connected with supervised over by some either pleasure, pain or delusion, thing, and we have also seen that all the principles from the Prakriti downwards are made up of the three Gunas, and such necessarily, affected by and or delusion pleasure, pain</p>
+<p>And so these must have a supervisor.</p>
+<p>order escape a regressus ad infinitum this supervisor must be himself un touched by pleasure &amp;c.; and as such must be something over</p>
+<p>And this is Purusha, and above Prakriti.</p>
+<p>the</p>
+<p>Spirit.</p>
+<p>Prakriti and the rest are objects of enjoyment Fourthly. and as such of an enjoyer, necessitate the existence they who</p>
+<p>And the enjoyer again must not be an object himself. must be</p>
+<p>For the intelligent principle.</p>
+<p>non-intelligent principle being devoid of consciousness can never be the enjoyer. And this again must be something not made up of pleasure &amp;c. Which can never be the case with Buddhi and the rest.</p>
+<p>These latter being made up they are of pleasure, pain and delu sion, cannot be the these that involve for will enjoyer one made up of the absurdity actions self-contradictory pleasure, pain and delusion, cannot be only pleased or pained for each of these is contradictory the one other phase</p>
+<p>And so we must have an the</p>
+<p>Buddhi.</p>
+<p>constitution and</p>
+<p>And this is and the rest.</p>
+<p>over above</p>
+<p>Prakriti enjoyer Spirit. Fifthly and lastly.</p>
+<p>All systems of philosophy, and all the great men find striving after final Release.</p>
+<p>the past Now this is not possible</p>
+<p>For</p>
+<p>Prakriti</p>
+<p>Buddhi.</p>
+<p>these latter are constituency made up of pain and as such can never</p>
+<p>So the object of final Release must be be released from this. one who has neither pleasure nor pain nor delusion for its con stituent element; and such a principle is the Spirit alone.</p>
+<p>We &quot;have thus shown the necessity of postulating a distinct principle in the shape of Purusha, over and above the Prakriti.</p>
+<p>What The next have consider this thing,</p>
+<p>How is it constituted ?</p>
+<p>What are Purnsha ?</p>
+<p>its properties ? ^ What its aim ?</p>
+<p>finally, how and when does attain arid</p>
+<p>We must take final Release ?</p>
+<p>each these questions one by one.</p>
+<p>What is Purusha ? It is not the thinking principle, since</p>
+<p>Nor the determining the mind. thinking belongs</p>
+<p>The character that</p>
+<p>Buddhi.</p>
+<p>since alloted principle none of the of these, one.</p>
+<p>very unique</p>
+<p>Spirit</p>
+<p>It then is the factor all these. still necessary the mental of all well agent principal functions,</p>
+<p>It is the agent who feels, thinks and wills. Without organic. it no would functions consciousness.</p>
+<p>possible, specially source of intelligence, and as such, the In short Spirit the mind factor function the necessary every feeling, intellecting and willing.</p>
+<p>As a matter of fact the</p>
+<p>Ho^v is this Spirit constituted ?</p>
+<p>pure and simple, and constituted Spirit intelligence is free from every other qualification and encumbrance.</p>
+<p>What are its</p>
+<p>These are thus enunciated properties ? it is free from the three attributes, possessed of discriminative and non-produc faculties, non-objective, singular, intelligent</p>
+<p>If the Spirit were not naturally free from the action five. the Attributes, no liberation from metempsychosis would</p>
+<p>Since pain constitutes the very nature of the Attri possible. butes and as such can separated from not possibly And thus no would liberation there being possible, which for the various necessity systems enquiries</p>
+<p>And again</p>
+<p>Spirit were not are devoted.</p>
+<p>the philosophy equipped with discriminative faculties, it could never attain to wisdom the discriminative the arrived philosophical systems, which would thus become useless.</p>
+<p>laid down Next as to the aims of the</p>
+<p>It has been</p>
+<p>Spirit, that the mistakes the of the Attributes fluctuations</p>
+<p>Spirit</p>
+<p>His own;</p>
+<p>and comes to be thus constituting Nature, to which in reality do not affect affected pleasure, pain &amp;c., under the influence of the different kinds of delusions him,</p>
+<p>Now the one all-absorbing aim the modifications of Buddhi. of every Spirit is the attainment of wisdom that would help him between Himself and the fluctuations of discriminate and thus see the pleasure and pain caused by the Attributes, these in their true light and be no longer affected by them.</p>
+<p>how</p>
+<p>The next question that presents does itself to Purusha attain to this wisdom and thence to final emancipation? This wisdom the Sankhya arises from a constant study philosophy, when the Attribute of Goodness is paramount in one s constitution and the others have almost ceased to exist. The Purnsha then sees Nature and its constituents in their true light and finds out His mistake, and so shakes off all mistaken preconceptions about self, and thus becomes free from the self, from metemimposed bonds of Bnddhi, and finally retries psycosis and attains final Beatitude.</p>
+<p>Having thus said all that we had to say about Prakriti and Purusha, we must look a little into the details of the process of creation.</p>
+<p>We have already said that Prakriti is the rootless Root</p>
+<p>From the emanates</p>
+<p>Universe.</p>
+<p>Prakriti this</p>
+<p>Buddhi, which the technical name of Mahat or the Great Principle is</p>
+<p>From this Buddhi proceeds Akankara the princi given.</p>
+<p>From again emanate the eleven senses this ple egoism. and the colour subtle elements sound, smell, five taste,</p>
+<p>And from these latter five, proceed the five gross and touch.</p>
+<p>Earth, Water, Fire, Air and Akasa. elements Let us now examine the nature of these</p>
+<p>First principles. in the scale comes</p>
+<p>Buddhi.</p>
+<p>This is defined the principle</p>
+<p>&quot; ascertainment</p>
+<p>This term literally means of adhyavasdya. and in explaining this term, the writers exemplify as the</p>
+<p>&quot; this is to be done by determination that</p>
+<p>It would thus me.&quot;</p>
+<p>principle are the same appear that the functions this</p>
+<p>Western psychologists</p>
+<p>But those attributed will. the Sankhya Baddhi not mere is Will and In will. tellect combined.</p>
+<p>For the the opinion majority Western psychologists specially of those the belonging</p>
+<p>&quot; Intellect Kantian School contemplates the circumstances and provides the rule of conduct</p>
+<p>\: Will action for calling with the dictator of in controls the disposition harmony</p>
+<p>The Sankhyas attribute both these functions to telligence.&quot;</p>
+<p>Buddhi</p>
+<p>Buddhi.</p>
+<p>That resembles their further will, made clearer by the properties assigned to it, by the Saukhyas.</p>
+<p>are Virtue, Wisdom, Dispassion and Power. These properties As we have said already will decides the course of action and must such the virtuousness otherwise actions</p>
+<p>Again we find that wisdom is belong to this principle alone. described as both restrictive and directive and so attribute the property of wisdom</p>
+<p>Buddhi the dual give character of Intellect and Will.</p>
+<p>Dispassion and Power again must belong to the principle that decides on a certain course too we</p>
+<p>Buddhi of action an&#36; in cognate with In find this tellect and Will combined.</p>
+<p>The principle that we have to consider next is that of Egoism</p>
+<p>&quot; are due.</p>
+<p>&quot; I principle to which all notions of the It is th corresponds with Kant s &quot;apperception&quot; and Hamilton s</p>
+<p>&quot;self-</p>
+<p>&quot; that is to say the notion of self in every form consciousness</p>
+<p>The idea that of consciousness:</p>
+<p>&quot;/have the consciousness,&quot;</p>
+<p>As immediate effects this feel principle</p>
+<p>&amp;c.&quot;</p>
+<p>and have the the eleven five Egoism, sense-organs</p>
+<p>The sense- organs the subtle elements.</p>
+<p>eleven consist</p>
+<p>(subjective) senses the the the intellectual five eyes, ear, and the five of the tongue, the action (objective)</p>
+<p>skin, nose, the the the hands, organ yjZt speech, excretory feet,</p>
+<p>The eleventh and sense that</p>
+<p>Manas, generation.</p>
+<p>The five subtle elements those touch are smell, (mind).</p>
+<p>From these latter again proceed the taste, colour and sound.</p>
+<p>Earth, Air, Water, Fire and Akasa</p>
+<p>; and gross elements five have the subtle elements</p>
+<p>Before for their these properties.</p>
+<p>further we must nature consider the of the any proceeding the mind the eleventh reflective sense-organ, principle. Here first of all we must consider why we call mind should</p>
+<p>The</p>
+<p>The answer is not sense seek.</p>
+<p>all ?</p>
+<p>far sense as the immediate effect of the princi define Sankhyay ple of Egoism under the influence of the attribute of Goodness differentia we find in Manas as well as in the ten and this</p>
+<p>Next let accepted as consider senses. organs generally</p>
+<p>Manas what functions eleventh sense ?</p>
+<p>are the this partakes of the nature of both then is the only faculty that and kinds the senses the objective subjective.</p>
+<p>is only when were not so, none of the senses would act, for mind the influenced of the that these are operation</p>
+<p>It would towards various not act their they objects.</p>
+<p>Act senses do quite accurate to say that the not act.</p>
+<p>they of by but not taken these are cognizance operations and such the actions their having agent, purposeless, and with they may for all be said intents purposes,</p>
+<p>The out action.</p>
+<p>function this principle technically</p>
+<p>This called</p>
+<p>Sankkya</p>
+<p>&quot;reflection&quot;</p>
+<p>&quot;thinking.&quot;</p>
+<p>when look upon an further the first explained object first impressions connection therewith are all indefinite</p>
+<p>This indefinite and vague and without qualifications (Rff^FT).</p>
+<p>; and this definiteness impression is very soon rendered definite and it by the are* imparted the different qualifications reflection (or thinking) of the Mind.</p>
+<p>This process follows scarcely mark the process ard one can instantaneously that thinks that the first impression he has had was all along finite, just as he latterly comes to perceive it. It need not be repeated that the mnltifariousness of creations is due to the diverse actions of the Attributes. The next question that is started is whence the proceeds action of the senses ?</p>
+<p>action were eternal then the</p>
+<p>If their creation would never cease.</p>
+<p>what</p>
+<p>If not eternal, that</p>
+<p>The reply given is that all these causes the operations to begin? organs have a certain sort of anxiety for the fulfilment of each</p>
+<p>; and this anxiety leads action of each other s actions to the of them.</p>
+<p>There is no external impetus save that of the pur discriminative wisdom and hence emancipation of the pose Purusha.</p>
+<p>If there were no action of the different emanations from Prakriti, the Spirit would be discriminate loss</p>
+<p>So we between itself and the inanimate that</p>
+<p>Prakriti.</p>
+<p>see the only impetus from without is supplied to the senses by the purpose of the Spirit, and thenceforward they are led their active path by their own anxiety. Altogether then we see that there are thirteen organs three internal, Buddhi, Ahankara and Manas, and the ten</p>
+<p>Of these the external the ten sense-organs.</p>
+<p>latter operate only in the present time, whereas the former act with regard to the past, present and future.</p>
+<p>Of the external organs, the five subjective senses operate towards subtle well as gross substances, whereas the objective ones only towards gross ones. Of the the palm of supremacy is given thirteen organs, to all kinds of to the internal ones, since these are applicable</p>
+<p>; and another cause of supremacy we have substances already noted viZn the one with regard to time.</p>
+<p>these internal organs again, the Buddhi is supreme, since the principles Egoism and Reflection operate towards their objects and then present these experiences to the Buddhi, which finally presents them with its own additions and alterations to the discriminat</p>
+<p>Thus we find that Buddhi ing eye of the Spirit.</p>
+<p>the chief agent of the Spirit and brings about all his worldly enjoyment, ^ finally leading to His discrimination of self from the emana tions of Prakriti, and thence to final liberation.</p>
+<p>Thus of all the organs, Buddhi is supreme.</p>
+<p>organs, we</p>
+<p>Having thus described the turn onr attention towards the gross</p>
+<p>These substances.</p>
+<p>are of three kinds Subtle, Parent-born and the</p>
+<p>Of these the</p>
+<p>Great</p>
+<p>Elements. first is eternal, and the second and third fading and transient.</p>
+<p>body&quot; of the Sankhyas</p>
+<p>This resembles</p>
+<p>&quot;subtle great</p>
+<p>&quot; of Theosophical litera</p>
+<p>&quot;Astral Body believe, the extent, visible body and</p>
+<p>It is born before the ture.</p>
+<p>the lasts till</p>
+<p>; and till then it presents the of the astral Pralaya body Ego reincarnations that all its this during</p>
+<p>Kalpa. were not so, the actions of one incarnation could not act upon the Spirit in the next, for the Spirit itself cannot be affected by either good or evil, and as such could not affected the actions of one incarnation</p>
+<p>For another.</p>
+<p>the actions were done by the body and the organs of the former incarna</p>
+<p>; and these dying with would tion the wherein the</p>
+<p>Body,</p>
+<p>So we must traces of the former actions be left ?</p>
+<p>postulate the existence of a substrate in the form of the</p>
+<p>&quot;Linga-Sarira,&quot;</p>
+<p>sensory and equipped with all the subtile counterparts</p>
+<p>And thus then we shall have the Linga-Sarira motor organs.</p>
+<p>And imprinted with all the effects of the actions of one birth.</p>
+<p>this body follows the its subsequent in since all</p>
+<p>Spirit but natural that the fruits of past actions carnations, should affect the Spirit though the Spirit cannot be affected, ret so long as he has not attained to discriminative wisdom, he thinks all the affections of Buddhi to be his own.</p>
+<p>The Lingamust have traces of virtue and vice on itself so thus Sa^rira as to bring out in a future their incarnation.</p>
+<p>This effects is the substrate of the Linga-Sarira again different organs which are subtile in their nature, and as such could not subsist without a substratum. Let us now see how the Sankhyas treat of the idea of means and consequences of actions.</p>
+<p>By means virtue the Spirit</p>
+<p>&quot; here is of</p>
+<p>&quot; higher ascends to higher regions.</p>
+<p>regions meant more course</p>
+<p>Vice leads highly life.</p>
+<p>spiritual other from the results discriminative way.</p>
+<p>Emancipation wisdom.</p>
+<p>wisdom</p>
+<p>This of deep consists the into insight</p>
+<p>Spirit and Nature, and consequent intelligent character of the two which difference between from the the perception results the Spirit s perception of His own true nature, which is above the operation the three Attributes, though long He has been labouring under the self-imposed imaginary thral dom of the Attributes.</p>
+<p>No sooner has been this perception gained than the Spirit casts off His self-imposed chains and be comes free of the Attributes, and thereby attains to His proper of pure uninterupted and unmixed state, which is one intelli</p>
+<p>By mere dispassion is gained a state of absorption into gence. the subtler elements of Nature.</p>
+<p>Spirit thus transformed state of unintelligent rest, and is bora time for enjoys again under the same restrictions and with the same bondage</p>
+<p>If on the other hand, the Spirit as before the absorption. under the influence of attachments proceeding from the attri bute of Passion, then it is that it falls into the stingy darkness of metempsychosis from which it can be freed only by the divine</p>
+<p>We are all labouring under this category. ray of wisdom. The have into a very elaborate further entered</p>
+<p>Sankhyas enunciation of the various manifestations of Buddhi dividing are made them into no less than</p>
+<p>These fifty forms.</p>
+<p>up of five kinds of obstruction, twenty-eight of incapacity ( result ing from the disability of the organs), nine of contentment and</p>
+<p>Of these, again are 62 forms there eight of perfection. obstruction alone.</p>
+<p>The elemental for intellectual creation.</p>
+<p>muc]?L material creation comprises the eight kinds of divine celestial the human animals, and one, beings, the five of the lower</p>
+<p>^ The kind.</p>
+<p>various of creation are attributed to the grades</p>
+<p>Thus the attribute excess or otherwise of one of the attributes. of Goodness predominates among the that</p>
+<p>Passion gods, among men, and that of Darkness in all lower creation. All this elaborate is began by Nature creation process solely for the sake of the Spirit s emancipation from the miseries miseries inevitable to Him when born in a of metempsychosis human body.</p>
+<p>Nature is described as a great benefactress, not caring for any return of services from the Spirit, and working of her own sweet</p>
+<p>His for ont emancipation till will, when She conies to perceive her character true retries from the scene like an actress who has played and her part, never again returns to the same</p>
+<p>Thus</p>
+<p>Spirit, the spectator. then all bonds and pains are only supposed by the reality</p>
+<p>By His very nature He is free from all Spirit to be His own. internal fluctuations, in as much as He is above the Attributes, whose effect these fluctuations are.</p>
+<p>After the attainment of discriminative wisdom, the Spirit steers clear of all notions of egoism, and attains to His own natural condition.</p>
+<p>spiritual But the body continues for a time on account of the impulse</p>
+<p>And of wisdom previously imparted to the attainment the such agents as having put stop all operation virtue operation of which the necessary cause of falls, and rebirth the the</p>
+<p>His body true</p>
+<p>Spirit regains and and attains absolute character, eternal beatitude, never to return to the cycles of metempsychosis.</p>
+<p><em>Scan pages 21–36 of the <a href="https://archive.org/details/anenglishtransla00vaacuoft">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="errata.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ERRATA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ERRATA
+</div>
+</div>
+</a>
+<a href="the-tattwa-kaumudi-sankhya.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE TATTWA-KAUMUDI. [SANKHYA]">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE TATTWA-KAUMUDI. [SANKHYA]
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
