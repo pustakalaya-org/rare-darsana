@@ -1,0 +1,962 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-karmamimamsa00keitrich-text/the-problem-of-knowledge.html">
+<link rel="prev" href="the-development-and-literary-history-of-the-karma-mimamsa.html">
+<link rel="next" href="the-world-of-reality.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. THE PROBLEM OF KNOWLEDGE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-the-problem-of-knowledge" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. THE PROBLEM OF KNOWLEDGE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Karma-Mimamsa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-karma-mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE KARMA-MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-development-and-literary-history-of-the-karma-mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE DEVELOPMENT AND LITERARY HISTORY OF THE KARMA-MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. THE PROBLEM OF KNOWLEDGE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-problem-of-knowledge.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. THE PROBLEM OF KNOWLEDGE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-problem-of-knowledge" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE PROBLEM OF KNOWLEDGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-world-of-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE WORLD OF REALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-the-soul-and-matter.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. GOD, THE SOUL, AND MATTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rules-of-ritual-interpretation.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE RULES OF RITUAL INTERPRETATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mimamsa-and-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE MIMAMSA AND HINDU LAW
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-problem-of-knowledge" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE PROBLEM OF KNOWLEDGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-the-problem-of-knowledge">Chapter 2: THE PROBLEM OF KNOWLEDGE<a class="headerlink" href="#chapter-2-the-problem-of-knowledge" title="Permanent link">&para;</a></h1>
+<h2 id="21-the-problem-of-knowledge">2.1 THE PROBLEM OF KNOWLEDGE<a class="headerlink" href="#21-the-problem-of-knowledge" title="Permanent link">&para;</a></h2>
+<p>cases, and the ground on which validity asserted also</p>
+<p>Mimarhsa</p>
+<p>(anubhuH)</p>
+<p>apprehension diverse.</p>
+<p>the remembrance valid, while intrinsically</p>
+<p>(smrti)</p>
+<p>intrinit rests on sically invalid, since a previous impression;</p>
+<p>the Nyaya remembrance, but equally disregards does not accept the intrinsic validity self-evidence</p>
+<p>{svatahprdapprehensions may mdnya)</p>
+<p>apprehension;</p>
+<p>valid (pramd)</p>
+<p>(apramd), invalid proof being the given</p>
+<p>Remembrance both schools distinguish from recogniextra.</p>
+<p>(pratyabhijnd), which regarded depending tion not previous mental impression, and solely therefore exempt from the fatal defect of remembrance.</p>
+<p>The apprehension intrinsic validity cardinal doctrine of the Mimarhsa and Kumarila^ defends it at length against the obvious objections to which is exposed. impossible, argued, apprehension for to possess the opposing characteristics of validity and non-validity as part of its nature; nor can the validity or non-validity of apprehension depend on the ascertainment the perfection would the cause of the apprehension, since defect this ascertainment, apprehension was imply to such that, prior</p>
+<p>To assume that some devoid of character of its own.</p>
+<p>cases of apprehension are intrinsically valid, and other intrinsiopen invalid, the objection that the cally criterion<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">1</a></sup> between the two sets of instances can only supplied reference to an external factor, which the fatal belief</p>
+<p>Therefore, the Nyaya or the in intrinsic validity reverse.</p>
+<p>it is best to accept the doctrine that apprehension argues, unauthoritative, and cognition authoritais intrinsically its tiveness in any special case is derived from the perfection of</p>
+<p>This doctrine, the cause of the apprehension.</p>
+<p>is pointed out, explains the case of dream consciousness;</p>
+<p>invalid the waking because there is no perfection in its cause, while consciousness may be valid if it is due perfect source; if, however, the source is vitiated, when the sense organs are defective, the apprehension is doubtful erroneous, while the case of non-apprehension is no there defect the cause, but absence of cause.</p>
+<p>The reply of Kumarila is that, if apprehension were not it could not be made so by any external power. in itself valid, Apprehension indeed, an needs, originating cause, but not depend on any external cause power does for its</p>
+<p>The nature conclusive ascertaining the true things.</p>
+<p>is deemed argument cognition if the validity is that, dependent on the perfection of its source, then there must another cognition to guarantee the correctness of the source, and so ad infinitum, and such a process illegitimate, at least in the eyes of Kumarila, who does not appreciate the possibility of regarding truth as a complete system, in which all parts are dependent on one another, and there is no simple primary apprehension, therefore, are</p>
+<p>All cases truth. prima erroneous and, cognitions are facie valid, is, due to their causes, while non-doubtful, that defects in apprehension is due to the absence of any cause, as on the Nyaya theory, with which Kumarila agrees in this regard.</p>
+<p>The recognition of the non-validity of an apprehension itself most simply when a subsequent cognition establishes sublates an earlier cognition, for instance, when the erroneous</p>
+<p>"This is supplanted by judgment, silver,"</p>
+<p>the correct judgment, " This is mother-of-pearl."</p>
+<p>More indirectly the judgment former can sublated another judgment, based on the recognition of defect of the cause;</p>
+<p>the proposition, " The is yellow," may be sub-thus the shell further judgment, "The eye jaundiced."</p>
+<p>the lated Normally, however, a judgment is valid, and is accepted valid without for any question;</p>
+<p>only reason, such distance, doubt is possible, are further cognitions sought;</p>
+<p>is found, and on further investigathen a sublating cognition not sublated either directly or indirectly, then tion the it is falsity of the first cognition appears;</p>
+<p>if, on the other hand, the sublating cognition is itself sublated, the validity of the</p>
+<p>Thus, first cognition fully established.</p>
+<p>lieu the the Nyaya regressus in infinitum of theory, no more than three or four cognitions are necessary to establish the validity of any cognition, or, to put it more negate precisely, the may which adduced normal objections impair its validity.</p>
+<p>Prabhakara^ similarly maintains the validity of all cognitions as such, and illustrates, in an interesting manner, the</p>
+<p>When diverse modes in which apparent non-validity arises. mother-of-pearl is mistaken is due for the error silver, the fact that the percipient observes the object presented to him the qualities common to the shell and silver, and the two; memory omits to notice those which differentiates the to him the cognition brings back thus and silver, this real, leading than cognition the actual itself less normal perception the seeking silver action to take up</p>
+<p>Memory here plays the object.</p>
+<p>the percipient does not connected false, for present the with silver something formerly perceived, thus differentiating from eyes, and the object actually before the this failure due weakness mind.</p>
+<p>certain the</p>
+<p>Similarly, memory when blame mistake one direction the wrong for another;</p>
+<p>seen, and the real direction not remembered.</p>
+<p>the dream-state the cognitions as much which are erroneous, arise the things seen seem to be apprehended, whereas directly they are only</p>
+<p>The remembered.</p>
+<p>apprehension factor previous occasion sight thus lost obliterating the essential between what apprehended and what distinction</p>
+<p>The presentation of impressions remembered.</p>
+<p>sleep</p>
+<p>^ Prakaranapancikd,</p>
+<p>Bhandarkar</p>
+<p>Commemoration</p>
+<p>32-38 Volume, pp. 167-70. due of the unseea the the operation principle, that acts, which thus destiny begotten of man's previous secures to man pleasure or pain in due course.</p>
+<p>In other cases the explanation rests, not on the interven-</p>
+<p>Thus tion of memory, but on fusion of impressions.</p>
+<p>the shell appears of jaundice, white as yellow as result the cognition being a blend of the shell perceived without colour, and the yellowness of the bile in the eye, perceived without its</p>
+<p>So the bilious man bitter, because feels sugar substratum.</p>
+<p>The vision the sugar and a blend of his taste is bile. two moons is due to a lack of co-ordination of the rays light which issue from the eyes and bring back the images.</p>
+<p>In the case of merely doubtful cognitions the explanation is that some object is seen as possessed of of their character remembrances;</p>
+<p>which two produces discrepant quality thus, seen at a distance a tall object may be either pillar, or an ascetic buried in meditation and motionless.</p>
+<p>As the Mimaiiisa differs from the Nyaya its view of attitude the the validity of cognitions, so it differs its mode is apprehended.</p>
+<p>In the in which cognition itself Nyaya view this is an act of mental perception {mdnasapratyaksa), and the Vijiianavada school of Buddhism holds the is known though, one cognition another, opinion that going further than the Nyaya, it draws the conclusion that, if to be apprehended by the second, cognition the first to any must have form, and form therefore does belong not the Nyaya</p>
+<p>The</p>
+<p>Mimarnsa external holds.</p>
+<p>reality, in apprehension early as the Vrttikara^ maintains that the object that is perceived, not the cognition (arthavisayd hi expounded pratyaksabiiddhih, na huddhivisayd). Prabhakara, consciousness {samvit), which is self-illumined, is cognised, but not as an object of but as cognicognition, tion (samvittayaiva hi samvit samvedyd, na samvedyatayd)</p>
+<p>is unknown To say that cognition absurd, since the the cognition of things is possible only if the cognition is known.</p>
+<p>known The mode in which cognition inference; inference we grasp the existence of a thing not only, its<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">2</a></sup> concrete form; we learn the presence of fire on the mountain from its smoke, but we do not actual form see the of the</p>
+<p>Cognition, therefore, we infer from that we the fire.</p>
+<p>fact know things;</p>
+<p>it, therefore, may be as an classed object of proof (prarneya), since it is arrived at by the use inference, which is a means of proof (pramdna)</p>
+<p>is not an</p>
+<p>, but</p>
+<p>In Rumania's doctrine^ also object of direct apprehension. this view appears, though the doctrine of self-illumination is the perception of any rejected;</p>
+<p>object does not result further cognition but the perception, the direct object, and apprehension every the perception act</p>
+<p>(samhandha)</p>
+<p>between self and involves a relation the the object; this relation implies action on the part of the self agent, and cognition, which action this constitutes the from and inferred between the relationship the the self object.</p>
+<p>From this point of view to understand it is possible the definition of the valid apprehension given by Parthasarathi Misra as that which, being free from discrepancies, apprehends things not previously apprehended.^</p>
+<p>This definition derogate from does not principle really the the self-from evidence of cognitions;</p>
+<p>freedom the qualification discrepancies merely stress on lays the the fact that absence of a cognition which sublating assures us case of question of the validity of cognition, while the condishould have been tion that the thing question not previously apprehended a new but merely not factor, formal expression essential nature of apprehension.</p>
+<p>of the The exact explained process cognition the SiddhdntamuktdvalP production consists the the being object the quality cognised</p>
+<p>(jndtatd), and, however often we cognise the same nevertheless object, each instance question generated the quality anew.</p>
+<p>The precise character of the doctrine was, clear, largely determined by the to avoid desire the difficulty</p>
+<p>Cf. Sdstradlpikd, p. 37; Mdnameyodaya, p. 103</p>
+<p>; Tdrkikaraksd, pp. 39</p>
+<p>^ ^dstradipikd, p. 28.<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">3</a></sup></p>
+<p>regress, which seemed involved the infinite the* a cognition could only be known through the theory that instrumentality of another cognition, and perhaps still more by the aim of avoiding conclusion, which was derived the school of Buddhism, that from this doctrine by the Idealist there existed no self, but merely a series of cognitions, held</p>
+<p>To the Mimarhsa such together by no substantial unity. a doctrine was naturally anathema, since the essence of the self who there was sacrificial ritual lay the that fact could profit by the performance of sacrifices, not merely</p>
+<p>It might have been hard this world but after death. convince men sacrifices were worth performing, if the that only reward held out had been success in this life, for facts would too often have controverted the claim that sacrifices when was were reward predicted the availing;</p>
+<p>the for next world, the issue was removed from empirical verifica-</p>
+<p>But the denial of the possibility of introspection thus tion. necessitated was obviously a real difficulty, and rendered the Mimamsa view less plausible than that of the Nyaya, which accepted cognition (vyavasdya) and as supervening upon</p>
+<p>The</p>
+<p>(anuvyavasdya). consciousness cognition disadvantage of the Nyaya view was that it tended to ignore the fact, which was strongly emphasised in the Mimarhsa, of the</p>
+<p>The necessary implication of the subject all cognition.</p>
+<p>subject, which between cognition and the distinction the possesses it, is illustrated clearly in the case of sleep; the school holds, there is no cognition normally, and apparently no cogniser or object of cognition, yet the existence of both, remembrance proved despite sleep, the fact</p>
+<p>The knowing dreams.</p>
+<p>like the subject, therefore, not, self-illumined, though character cognition, its exact Prabhakara and Kumarila are far from agreed.</p>
+<p>Prabhakara forms apprehension cognition perception, inference, analogy, scripture or recognises five: verbal testimony, and presumption while Kumarila accepts also non-perception or negation, in accordance with the view of the Vrttikara, who thus supplements the bare mention of perception in the Sutra</p>
+<p>1, 4), where it is defined the object, which must be contact of the sense organs with the</p>
+<p>The given analysis perception actually present. Prabhakara shows on every hand trace of derivation clear of the Nyaya and from</p>
+<p>Vaisesika, which again the views are ultimately based on popular psychology, such as appears</p>
+<p>Upanisads and</p>
+<p>The</p>
+<p>Buddhist the fitfully</p>
+<p>.texts. essential feature is contact between the object and the organ of sense, which is essentially something but the unity real; of consciousness makes it clear that there must be a further the organ and contact between the self, whether directly</p>
+<p>The fact that, despite the presence of objects mediately. contact with the senses, there may be no cognition of them, must proves cannot that the contact but direct, mediated mind.</p>
+<p>instrumentality called this which prevents all facts being always and at once present to the self, and is this which perceives pleasure and pain and brings them home to the self.</p>
+<p>the mind</p>
+<p>It is through also that the self experiences desire, aversion, and volition.</p>
+<p>But mind has no qualities, such taste, and colour, smell therefore for the cognition of colour it needs of an the aid organ which possesses that quality, namely, the eye, which to possess colour as its distinctive quality must be possessed of similarly there must be the nose, composed light;</p>
+<p>earth, the tongue, composed of water, for for the cognition of smell the skin, the organ of the cognition of savours;</p>
+<p>for the air,</p>
+<p>; and the ear, consisting of the cognition of touch ether, for the cognition of sound;</p>
+<p>the organs themselves being imperceptible.</p>
+<p>This course, rests on metaphysical grounds doctrine, of and assumes in its treatment of the organs the doctrine that like must be known by</p>
+<p>The deduction the exislike. tence and atomic size of mind by Prabhakara rests on the which basis of a doctrine causation^ from, different the Nyaya, and which but applied allied to, that and explain evanescent the partial characteristics our</p>
+<p>Causes either material experience.</p>
+<p>are or immaterial, the latter head covering all the circumstances which, in conjunc-</p>
+<p>The with material tion cause, result effect. immaterial or non-inherent cause may subsist either the<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">4</a></sup></p>
+<p>the material cause of that material or inherent cause, or in thus, when by contact with the fire smell is generated cause; in a substance, the immaterial cause is the contact with the fire, and the contact the substance subsists itself, while, in the case of the colour of a mat, of the yarns the colours mat which cause the colour of the subsist the yarns, which are the material cause of the mat.</p>
+<p>In the case of perception the soul is the material cause, and, as the soul cause must uncaused, immaterial the subsist soul, only can and substance, the quality like subsist, must immaterial cause perception therefore the quality of the soul, and this can only be some contact with an independent substance, just as the colour of the earth atom produced by contact with</p>
+<p>This independent sub-fire. stance cannot all-pervading like space or time, contact with which is from their nature as all-pervading out of the it must therefore be atomic, and the only substance question; which fulfils the necessary condition is mind, residing in the body self, and ensouled power the possessing the swift motion, by which it can form a rapid series of contacts, giving the appearance simultaneity in our mental life. The deduction is ingenious, but unconvincing;</p>
+<p>it is significant of the consciousness of the gap between the self and the body, which it seeks to bridge by the mediation of the atomic and therefore corporeal, but</p>
+<p>)'et eternal substance, mind.</p>
+<p>Of greater philosophical significance the attitude of the school to the vexed question of the nature of perception indeterminate (savikalpaka determinate nirvikal-</p>
+<p>The Ny aya Sutra paka).</p>
+<p>the problem poses as knowledge produced its f^imous definition of perception by the contact sense organ and the the consistobject, ing of a determination which does not definition by require name (avyapadesya)</p>
+<p>and is not discrepant</p>
+<p>(avyabhicdri). The precise far from declaration this certain, as the commentors, Vatsyayana, Uddyotakara, ambiguities of the and</p>
+<p>Vacaspati</p>
+<p>Misra, show,</p>
+<p>Dignaga and clearly but Dharmakirti developed perfectly theory definite distinction was drawn which a clear between element the in perception and of sense function the of imagination.</p>
+<p>narrowest perception without imagination the sense and is unerring {k alpan dpodham abhrantam), hut this merely a momentary with something but gives contact real, the momentary unit experience. utterly inexpressible, All our knowledge is based on this contact, but its content is supplied by the imagination (i^i^a^^a), acting by rules which it itself imposes, a conception which has obvious analogues with the Kantian doctrine of perception.^</p>
+<p>Dignaga's view did not prevail, but the problem had been brought by his efforts into clear light, and the later Nyaya in various ways seeks and the mutual indeterminate to explain relations the forms</p>
+<p>Kumarila- happily determinate perception. presses the primitive form of perception as bare observation simple, and object pure and {dlocana)</p>
+<p>pertaining the a newborn resembling the child has of cognitions that its environment. Prabhakara's doctrine^ is that the indeterminate apprehends and perception both the character the class specific individuality of the object, but, inasmuch as neither class character, nor individuality can be fully realised save by is made without comparison, the first apprehension, since such comparison, indeterminate</p>
+<p>Detercharacter.</p>
+<p>when minate determines the perception arises the self perception by recalling both these things v/hich it resembles and those from which recognising both thus differs, its</p>
+<p>The part thus class character and its specific individuality.</p>
+<p>by memory played determinate perception the suggests that it must be deemed as invalid, since the theory of error by Prabhakara mistake adopted source confinds the memory.</p>
+<p>But</p>
+<p>Prabhakara stantly the intervention does not accept this objection as applicable to his own view it may be and argued that the action perception, memory in this case does not apply to the perception, but which from, the things agree with, differ the object</p>
+<p>There appear be any very does not real perceived.</p>
+<p>the view</p>
+<p>Prabhakara and between difference that</p>
+<p>^ T. von</p>
+<p>Stcherhztskoi, Museon, pp. 129</p>
+<p>Keith, Logic</p>
+<p>1904,</p>
+<p>; SaddarSanasamuccaya, pp. 33-41. and Atomisniy</p>
+<p>II, ch.</p>
+<p>Mdnameyodaya,<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">5</a></sup></p>
+<p>; Kumarila Kumarila, though their verbal expression differs holds that in cognition in the form of indeterminate perception neither the genus nor the differentia is presented to consciousness, and that all that is present is the individual in which both</p>
+<p>Like</p>
+<p>Prabhakara, these holds characteristics subsist. that determinate perception is no less valid than indeterminate it merely makes explicit what is implicit in perception, since the indeterminate form.</p>
+<p>The when views the school are understood best brought with metaphysical into contact the doctrine</p>
+<p>The which they correspond.</p>
+<p>essence that doctrine existence which accepts generality as a perceptible real as much as individual things, and the simplest form perception, therefore, the two aspects are equally reality present.</p>
+<p>The of perception include, besides objects generalities, substances, qualities, and, in the view of Kumarila, but not</p>
+<p>The Nyaya of Prabhakara, motion.</p>
+<p>holds that there are six forms of contact perception;</p>
+<p>substance is perceived qualities by in what by conjunction;</p>
+<p>their inherence and conjunction, substance also the generality that which generality quality inherence inheres which sound conjunction quality that portion of which forms organ hearing, ether, a the perceived by inherence, and generality by inherence its which and while that inheres, negation inherence itself and are perceived peculiar variety artificial qualification and contact, styled the relation qualified. Prabhakara, though accepts the doctrine inherence, denies genus to quality, motion, and sound, and so contents and himself with recognising second, fourth the first, and forms contact with pointing valid, out that perceive qualities, there requisite the contact the substance and the organs and the organs, of the qualities, of the organs and mind, and of mind and</p>
+<p>Sub-the self. stance and qualities, he holds, may be perceived apart.</p>
+<p>however, which Kumarila's school, denies inherence, the and reduced to simple contacts are conjunction, identity with what is in conjunction (samyuktatdddtmya)</p>
+<p>, the second substance, quality and covering perception of generality of motion, while the generalities of these two can be perceived that which by a identity with relationship identical with that which is in conjunction.</p>
+<p>A further technicality, also found the Nyaya, the discussion of the exact nature of the means of proof and its as " means the term Pramana is understood result. proof," then perception denotes one or other of the contacts between object and organ, organ and mind, mind and soul, each of which is essential to the result (phala)</p>
+<p>, in this case however, Pramana mental denotes the percept.</p>
+<p>the mental cognition then perception signifies the itself, percept, and is the attitude of acceptance, rejection, its result to him or indifference of the subject to the object presented in the cognition.</p>
+<p>Inference in the view of the Vrttikara^ the apprehensubject, by reason a thing not before the the sion perception of some other thing, between which and the first object we know an</p>
+<p>The connection invariable exist. relation, according to Prabhakara, must be both general and class and constant; examples are the relation between the substance and quality;</p>
+<p>the qualities of the the individuals;</p>
+<p>Smoke stands or cause and in an same substance;</p>
+<p>effect.</p>
+<p>for on invariable but not vice versa, the relation fire,</p>
+<p>Even glowing smoke. Indian view iron emits events may thus</p>
+<p>Kumarila's view; dividual related</p>
+<p>Krttika thus the the constellation suggests the sight</p>
+<p>How, proximity</p>
+<p>Rohini.</p>
+<p>then, relation this</p>
+<p>The Nyaya view, when recognised?</p>
+<p>it realised the question result of the introduction by Dignaga and, following as a him, Prasastapada of the conception of a universal relationof mere reasoning by analogy, found ship (vydpti)</p>
+<p>in lieu development transcendental perception refuge the</p>
+<p>, by which in perceiving, for example, (alaukika pratyaksa^) fire and smoke, merely percipient recognised not the the<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">6</a></sup></p>
+<p>fire and smoke individual connection of the perceived fire and smoke in him, but their general that aspect. Prabhakara, however, does not recognise view, the this of which elaboration characteristic epoch.</p>
+<p>later sense perception can knowledge denies that give the universal connection, since only with deals and times view particular places;</p>
+<p>also the rejects can presumpthe connection inference that rest there would obviously thus regressus tion, since the view is due nor will he accept infinitum;</p>
+<p>that mental activity only, as suggested by the doctrine of Dignaga, this power, why is man since if the mind had not omnis-</p>
+<p>His own view is that fire and smoke are perceived by cient?</p>
+<p>to each sense relation other, as qualified certain conditions of place and time.</p>
+<p>repeated experience the is gained of smoke impression that, while the presence accompanied always presence the the reverse fire, relation does not hold, but qualified always, unlike the former, by place and</p>
+<p>Hence special conditions time. emerges the recognition of the permanent of smoke relation and sight of smoke immediately produces fire, so that the admits the conception not that fire. inference arrive at any knowledge which we had not before, but he does not admit that this is any defect the inferen-</p>
+<p>The tial process, which does not involve novelty of result. school of Kumarila, however, in accordance with definiits as involving knowledge of something tion of apprehension not previously apprehended, points out, with perfect truth, that the actual inference gives us much more than the mere of smoke and knowledge of fire, which the connection already known;</p>
+<p>enables infer the presence, at particular time and place beyond our vision, of the existence</p>
+<p>Cidananda^ result of the perception of smoke.</p>
+<p>fire recognises also the part played by the reductio ad ahsurdum in arriving at the knowledge of the universal connection.</p>
+<p>The relationship, however, which affords the basis inference, need not refer merely to things which fall within matters which of perception</p>
+<p>(drstasvalaksana) the limits</p>
+<p>* Manameyodaya, p. 15, supersensuous (adrstasvalaksana) may equally are thus Prabhakara deduces from the general principle ferred relation of cause and the existence the of the effect capacity, e.g. of fire to burn.</p>
+<p>In the Vrttikara the distinction appears as pratyaksato drstasamhandha and sdmdnyato drstasamhandha, terminology reminiscent once the Nydya Sutra and of Prasastapada;</p>
+<p>the latter illustrated by the inference to the sun's movement from the observation of a man's change of place as following on movement.</p>
+<p>Following Dignaga and Prasastapada, but disagreethe Nydya ment with the orthodox commentators on</p>
+<p>Sutray the Mimariisa distinguishes between the inference for oneself, is the true logical process, and that for another, which which is in reality enunciation for another person of the process of reasoning, which leads to his drawing the conclusion already arrived at by first person.</p>
+<p>inference one's the for self the process is that something is perceived, and recognised as else, which with something invariably connected thus the mind;</p>
+<p>another formal inference for recalled order of statement is usually adopted.</p>
+<p>First the proposition</p>
+<p>" The mountain enunciated, established fiery," the enunciation serving to bring before the mind any</p>
+<p>Then judgment which might contrary sublate the in the form ground for the conclusion thus set out is given of a general rule, supported by a corroborative instance, e.g. " Where smoke, there there fire, as kitchen." Finally, the necessary link between the conclusion and the supplied statement the general principle the that</p>
+<p>" The mountain middle term in the subject, exists</p>
+<p>The order of the propositions is not regarded smoking." as of importance by Prabhakara or the other members of the school, who agree in rejecting the more complicated scheme of the Nyaya in which, with a certain redundancy due to its is expounded dialectic, the argument the origin five</p>
+<p>" The mountain</p>
+<p>Because propositions, fiery;</p>
+<p>Where smoke smoking;</p>
+<p>there there fire,</p>
+<p>And of smoke this (mountain)</p>
+<p>(possessed kitchen; with which fire is invariably concomitant)</p>
+<p>Therefore</p>
+<p>The omission of the last two members is no thus (fiery)."</p>
+<p>Buddhist the scheme, while logicians material injury reduce the scheme to two members</p>
+<p>The only.</p>
+<p>retention the example is due to the origin of inference as a process even when reasoning by simple analogy;</p>
+<p>the necessity of universal connection was asserted by Dignaga and adopted and</p>
+<p>Prasastapada example was followers, the his religiously attained, and it is not until the latest days of the Nyaya that we find Laugaksi Bhaskara declaring that the a mere</p>
+<p>But Prabhakara and example superfluity.</p>
+<p>the school of Kumarila insisting on are agreed use the instances process argument positive only, rejecting the from such a general proposition as, " Where there is no fire, lake," though Kumarila is no smoke, there there himself recognises its utility, though not its necessity, or, in the Buddhist view, sole validity. In the the problem, case of inference also there arises already seen in regard to perception, of the exact force of</p>
+<p>Anumana and term corresponding the the result. Anumana is used as equivalent to " Inferential Cognition," which is more precisely designated Anumiti, then the fruit or result is the attitude of acceptance, rejection indifference assumed by the knowing subject to the inferred result. If, however, Anumana the means by which referred is a divergence of view the cognition is attained, there the name to which process should the exact applied. The most immediate cause of inference is the perception the middle term or minor proposition, e.g. ''The mountain a more scientific Nyaya view is smoking," but accepts the true Anumana the whole mental process, including the relation between the middle and consciousness of the the major terms, through which the major term comes to be pre-</p>
+<p>The dicated of the minor the mountain.</p>
+<p>term, e.g.</p>
+<p>fire result in either case is the inferential cognition itself.</p>
+<p>The doctrine of fallacies is deduced both by Prabhakara and by Kumarila from the definition given by the Vrttikara</p>
+<p>Thus Prabhakara holds that the of the nature of inference.</p>
+<p>the two terms whence relation between condition, that the the inference is deduced, must be previously known, precludes all those cases styled in logic cases of the too restricted middle {asddhdrana)</p>
+<p>, where the middle term, which is proposed to use as connected with basis proof, the subject inference thus permitting the alone, further</p>
+<p>Earth, for example, has odour, nothing conclusion.</p>
+<p>but from can derived unique further this relationship. Again must the relation universally valid, rule which middle excludes the general</p>
+<p>{sddhdrana).</p>
+<p>too sound impossible prove because that eternal since many be known, be known can can and things</p>
+<p>The some yet are not eternal.</p>
+<p>necessity relation known middle term existing excludes the variety</p>
+<p>; to prove sound annulled (bddhita)</p>
+<p>eternal because product is impossible, since the character of being a product inconsistent with</p>
+<p>Finally, the is flatly eternity.</p>
+<p>necessity, that the middle term should be perceived as the basis of the attribution of the major the minor, excludes the variety of middle term known unreal</p>
+<p>(asiddha);</p>
+<p>thus the perception by the Buddha of righteousness and unrighteousness on the ground his omniscience is an arguillegitimate of the Buddha has never been ment, since the omniscience form middle perceived.</p>
+<p>other fallacy the accepted by Prabhakara</p>
+<p>; he rejects the Nyaya view of the middle fallacy the counter-balanced</p>
+<p>(satpratipaksa); which balances against argument, e.g. of the impercepthe tibility of air because of colour, the argument its lack of perceptibility because of</p>
+<p>Prabhakara's tangibility. its its argument is that is not for contradictory possible prediand such colour cates, lack are thus tangibility, assumed to be, to exist in respect of one hence one subject; of the two alleged inferences is wholly invalid, and there</p>
+<p>He holds no true counterbalancing.</p>
+<p>that really contradicof some inferences only whose tory are possible subject is unknown, in which nature case, however, in the absence of the essential known relation, no true inference attainable.</p>
+<p>The views of Kumarila do from not differ materially of Prabhakara those and the classifies too restricted general under head the too doubtful fallacies the (awaf/jawif^a), and adds as a third class conthe case flicting inferences, which he accepts, contrary to the views of Prabhakara.</p>
+<p>unreal</p>
+<p>{asiddha)</p>
+<p>and the the contradictory types of fallacy he gives various sub-divisions. this and examination his elaborate the generality (sdmdnya), which lies at inference, he shows the basis the Nyaya and polemic plainly his close relation his</p>
+<p>In accord with the older view against the Buddhist views.</p>
+<p>Buddhist logic, Prabhakara accepted recognises not merely fallacies of the ground (hetu), but also of the minor (paksa), the example (drstdnta), and even of the proposi-</p>
+<p>, which, m the Nyaya view all reduced tion {pratijnd)</p>
+<p>are to special cases of fallacies of the ground.</p>
+<p>Analogy or comparison accepted by both schools Mimamsa with the Vrttikara,^ but their view exact the the Nyaya nature of this form of proof differs from that generally, which accepts analogy as a distinct form of proof.</p>
+<p>the Nyaya view cognition the process results the when unknown, brought within that hitherto object, recognised, by reason the range perception, its known, to something already the similarity object a name communicated by some designated person a man who</p>
+<p>Thus has never experience.</p>
+<p>seen buffalo is informed by a forester that the buffalo is like in his life the cow on entering the waste sees an animal similar the cow, and appearance formulates judgment, the " This thing is a buffalo."</p>
+<p>The precise the judgforce ment is disputed in the school, but best opinion that the it applies not merely to the single animal seen, but that the correct apprehension precipient acquires the specific</p>
+<p>Thus, as Udayana^ says, nature of the whole class buffalo.</p>
+<p>this means of proof give clear underthe effect of standing of the meaning word, though the rejects the Nyaya view, held by Bhasarvajiia^ and his followers in school, that analogy can be reduced to a particular instance verbal testimony</p>
+<p>{sahda)</p>
+<p>the well that</p>
+<p>The Vaisesika, which reduces analogy inference. Mimarhsa view of the analogical cognition is that it consists</p>
+<p>; Prakaranapancikdy pp. 110-12</p>
+<p>Slokavdrttika, pp. 433-</p>
+<p>P. 10 ; Manavieyodaya, pp. 47-51</p>
+<p>; Saddarsanasamuccaya, pp. 292, 293.</p>
+<p>^ KusumdfJjaJi,</p>
+<p>; Nyayamanjari,</p>
+<p>141-49</p>
+<p>Tdrki-</p>
+<p>8-12</p>
+<p>III, karaksd, pp, 84-93.</p>
+<p>^ Nydyasdra, pp. 30, 31. The Jain view {Saddarsanasamuccaya, it to recognition, a form of Parok^a. pp. 205, 206) reduces in the recognition in an object not presented to the senses of similarity to an object which is actually perceived. Thus, in is, " The the instance taken above, the judgment arrived cow which</p>
+<p>I saw in the city is similar to the animaP</p>
+<p>I now</p>
+<p>Both schools agree in view, though see in the forest."</p>
+<p>this Prabhakara regards similarity constituting distinct metaphysical category, a denied by position the school Kumarila, who arising from the fact quality treat that more than one object possesses the same set of qualities. The separate character of analogy a means of proof it from the other means which deduced by distinguishing the cow resembles.</p>
+<p>Thu':</p>
+<p>not perception, since is not perceived at the time the judgment formulated not verbal testimony, for it involves only the perception of simithe mental is not larity;</p>
+<p>inference, as process quite mere memory, for nor is different;</p>
+<p>the similarity is not</p>
+<p>The Nyaya view remembered.</p>
+<p>is declared erroneous;</p>
+<p>the assertion that the buffalo is like the cow cannot be assumed human mere basis for the conclusion, since, it may untrustworthy; utterance, the cognition the buffalo and its similarity to the cow is pure perception;</p>
+<p>the conclusion that the animal is what seen is denoted the</p>
+<p>** buffalo"</p>
+<p>the Nyaya word is merely inference, so that, view is adopted, there is no real independent form of proof</p>
+<p>{upamdna), analogy judgment called analogical true the Nyaya</p>
+<p>While (upamiti).</p>
+<p>the polemic against not unsuccessful, the discussion makes is no it clear that there real separate sphere for analogy as a means of proof.</p>
+<p>Unlike the Nyaya, both schools of Mimarnsa accept, with the Vrttikara, presumption (arthapatti) as a separate means</p>
+<p>But</p>
+<p>Prabhakara's form proof.- analysis this demonstration differs radically from that of Kumarila.</p>
+<p>Presumption in his view arises when is necessary to assume some fact in order to avoid inconsistency in respect of some thing which is actually perceived.</p>
+<p>Thus, if we know that a<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">7</a></sup> man who is alive is not in his house, we must assume that to make our thinking he has gone out, in order consistent with our give to presumption perception.</p>
+<p>there rise must, Prabhakara holds, be doubt, which the presumption removes, and this element serves to distinguish presumption from inference, since inference can only begin when a certain known smoke, with the existence of perfect fact,</p>
+<p>On the other hand. Rumania's view is that pre-certainty. sumption is impossible, if fact were the original in doubt; it is only because the absence of the man from his house for certain known that it can come into operation;</p>
+<p>the origin of presumption lies rather in the apparent inconsistency of two equally case, the man's absence certain facts, in this alive, which and his being leads the enunciation of presumption and reconcile the apparent discrepancy, which apparent this reconciliation discrepancies</p>
+<p>The Nyaya on marks out presumption from inference.</p>
+<p>the presumption under contrary finds place purely for the negative {kevalavyatirekin) form of inference, in which is impossible adduce a positive instance of the general rule, but the Mimamsa could not accept this view since declined to regard the use of the negative form in inference as satisfactory.</p>
+<p>the Nyaya</p>
+<p>Unlike the Vrttikara^ accepts non-existence {ahhdva)</p>
+<p>termed, non-apprehension also</p>
+<p>The</p>
+<p>, as a separate means (anupalabdhi)</p>
+<p>proof.</p>
+<p>argument by Kumarila favour of this view adopted that the absence of any thing, e.g. of a jar on a particular spot perception, which of ground, cannot be the object direct the Mlmdmsd according admittedly, the definition Sutra, requires a present contact with the organs sense, nor can it be arrived at by inference, analogy, presumption can only or verbal testimony.</p>
+<p>object arise into knowledge through the fact that none of the normal methods of cognition can come operation, and into peculiarity this from any means.</p>
+<p>Prabhakara, distinguishes these</p>
+<p>P. 10; Prakaranapancikd, pp. 118-25</p>
+<p>^lokavdrttika, pp. 473- 92; Mdnameyodaya, pp. 58-62, 114-18; d.Nydyamanjari, pp. 49-54;</p>
+<p>it h Saddar^anasatnuccaya, pp. 295-98 refuted from the</p>
+<p>Jain standpoint, ibid. pp. 306-7.</p>
+<p>the Nyaya and with</p>
+<p>Vaisesika, non-declines accept</p>
+<p>When we say, as a distinct means of apprehension proof. " The jar is not on that we mean the ground,'' all that, the ground, we would if the jar were on perceive there, fact we see</p>
+<p>The the ground but that as a matter of alone.</p>
+<p>is mere perception, and the ground seeing of the further is merely a qualification of what statement is perceived terms of something which, formerly seen along with not now separate mental present.</p>
+<p>this there</p>
+<p>The</p>
+<p>Nyaya process leading proof.</p>
+<p>also escapes the difficulty by adopting a peculiar doctrine of its own, under wh'ch non-existence, regarded positive entity, peculiar mode known perceived contact the relation of qualifier and qualified.</p>
+<p>four, with Prabhakara, or, with</p>
+<p>Whether, however, the Vrttikara and five means</p>
+<p>Kumarila, of proof other than these means scripture are reckoned, all verbal testimony or that they do not of proof are subject the defect avail determine the nature of Dharma, man's duty and righteous-</p>
+<p>This</p>
+<p>Sutra established the</p>
+<p>1, 4)</p>
+<p>for the ness.</p>
+<p>that means of proof perception;</p>
+<p>deals only with case existing things which can be brought into contact with the a thing which organs duty sense, but not already fruition, and existing, but needs man's action to bring to come duty is not tangible so to be able into contact and with analogy, presumption, the organs.</p>
+<p>Inference, perception, and non-apprehension, all have relation for latter, as we are vitiated by that reason the defects of the gather from the Vrttikara, who thus supplements</p>
+<p>Jaimini. On the other hand, Jaimini declares that the relation of the word to its meaning is natural and eternal, and Vedic injunctions are, therefore, the source of knowledge of duty, Vvdiich is something not open ordinary means of apprehension. Such injunctions are authoritative, according to Badarayana as cited in the Mimdmsd Sutra, because their independ-</p>
+<p>In the definition of the Vrttikara^ scriptural cognition ence.</p>
+<p>is the cognition of'some thing, which {sdstra)</p>
+<p>is not percept-</p>
+<p>Prakaranapahcikd, pp. 87-110,</p>
+<p>P. 10;</p>
+<p>131-40,</p>
+<p>161-70;</p>
+<p>S^cka-</p>
+<p>; Mdnameyodaya, z'drttika, pp. 405-33, 498</p>
+<p>728</p>
+<p>40-47; Nydyamanjart, pp, 150 ible, through the instrumentality of intelligible sounds, that</p>
+<p>The is words, whose meaning is known.</p>
+<p>further analysis of Prabhakara shows that each word is composed letters which are severally apprehended, impressions of the earlier letters blending with that produced by the cognition of the last letter to bring about the idea of the whole word, which alone has the power to bring about the comprehension of a</p>
+<p>The letters, then, are the means of single definite meaning.</p>
+<p>they which verbal combination cognition, since compose the word and bring about the comprehension its</p>
+<p>With Kumarila Prabhakara agrees in disregardmeaning. ing the grammatical doctrine of Sphota, an school's entity which is invented to meet the difficulty felt by the grammarians as to the possibility of any combination of impressions from individual unity, which enables letters producing the us to comprehend the meaning of a word, and this vievv^ the Vedanta, Nyaya, Vaisesika and Sarhkhya are at one with the Mimamsa, leaving the Yoga only to support the doctrine of the grammarians.^</p>
+<p>The meaning of words declared</p>
+<p>Jaimini</p>
+<p>, and Prabhakara insists on the fact that natural (autpattika) words cannot be supposed to owe their meanings to convention, whether human or divine.</p>
+<p>The view of school the this regard can hardly be regarded as anything else than an attempt to bring the doctrine of verbal testimony into harmony with their traditional beliefs in the nature in the Veda, which preceded doubtless long speculations their the</p>
+<p>The Nyaya nature of the relation of word and meaning. view, that meanings were given to words by a convention due to the action of God, offended the Mimamsa belief that the Veda had no creator, and that no God, as understood by the</p>
+<p>The alternative of human convention Nyaya, existed.</p>
+<p>contradicted flatly the Mimamsa belief that the essential function of the Veda was to lay down injunctions for the performance of actions, whence arose an invisible potency (apurva) leading desirable end, and potency was to a that thing this</p>
+<p>Cf. Max Miiller, Six Systems, pp. 527-44 a full refutation of the doctrine of Bhartrhari that Sabda is the source of the world and the the absolute, Brahman, given in Nydyamanjarl, lower form of cf. SarvadarSanasamgraha, ch. 531-36;</p>
+<p>xiii.</p>
+<p>have any no person, save through</p>
+<p>Veda, could which the</p>
+<p>The Nyaya argument in favour of convention, knowledge.</p>
+<p>proper names, met from the derived the case names such admission convention that the case is active, but that common names stand on a different footing.</p>
+<p>case, we know the persons former that things the time, and that some person called have a beginning names them; must have applied the the case common names we have no warrant finding beginfor words.</p>
+<p>There ning time for either the things the world men, and has been beginning the they must have from the first talked the things of the it is from observing the converworld, just as in actual life a youth elders, or instruction, that sation his their</p>
+<p>What is still more conclusive learns the meanings of words. evidence is that, unless we recognised, as we do, that words possess of their own nature meanings, we could never form of conventional meanings, which the conception later development.</p>
+<p>The eternity of the word formally and established length by Jaimini in a systematic refutation</p>
+<p>, 6-23 ) of the objections directed against the doctrine by the Nyaya school</p>
+<p>The Nyaya^ holds that the eternity the particular. word is precluded by that perceptible only the fact in common parlance it is evanescent;</p>
+<p>that that after effort; men talk of producing a sound, just as they speak of producthe same word ing any ordinary article;</p>
+<p>is pronounced that by many people in many and words have places;</p>
+<p>that as dadhy and changes in form, such for dadhi;</p>
+<p>atra that, when many volume sound people, uttered the</p>
+<p>The reply of Jaimini the apparent increased.</p>
+<p>insists that production of sound, regarded by the Nyaya creation, is only a manifestation pre-existing entity, a fact harmony with the disappearance of words on the cessation of manifestation, while products proper remain the being. The sun argument from analogy the the refutes simultaneity of perception by many persons the change</p>
+<p>^ The Sutra a way</p>
+<p>(II, 2, 23-59) deals with the topic, but in such aa to show in all likelihood posteriority to the Mhndthsd Siitra. dadhy is not a modification the but the atra letter increase of magnitude substitution of a quite different form;</p>
+<p>the word arguto the tone, not</p>
+<p>Positive refers itself. ments for the eternity of the word are not lacking.</p>
+<p>If it were would purpose, the conveying not fail its meaning to another.</p>
+<p>Again, we do find in point of fact that men the same when recognise words being uttered</p>
+<p>Language supports the diverse occasions by diverse people.</p>
+<p>case; when a word repeated, we Mimariisa talk ten word, not</p>
+<p>Moreover, no the words. repetitions ten cause for the destruction of words is adduced, and non-eternal things causes of destruction are always to be found.</p>
+<p>is Vedic and Finally, there authority doctrine for the valid counter authority.</p>
+<p>The word then ever, but only from time to time exists it made manifest by effort on the part of some being</p>
+<p>But effort is not enough;</p>
+<p>the deaf do not hear, and the effort must be supported by a suitable organ which aids</p>
+<p>Through the effort on the part of the cognition of the word. the speaker, the air from his lungs rises upwards and comes chords, by which into contact with the vocal is modified</p>
+<p>Passing, then, out from the mouth, in character.</p>
+<p>reaches those near enough the ears to be affected, produces audition, and passes their ears a change favourable out,</p>
+<p>The ear cavity bringing to a close the audition.</p>
+<p>contains air, upon which issuing from layer the air current the speaker's mouth impinges, producing the condition on which</p>
+<p>Thus the Mimarhsa rejects the primiaudition supervenes. five conception under which, as light from the eye travels its object and back the sound brings vision, so travels some form to the source of the sound, as held by the</p>
+<p>Jains, and the Samkhya view the sense hearing, as that all-pervading, reaches the place of the sound.</p>
+<p>also rejects the Buddhist view unnecessary that actual contact for hearing, and the Nyaya-Vaisesika doctrine of propagation of sound on the analogy waves, or the filaments the Kadamba flower, in the ether until reaches the ether cavity, which, on that enclosed in the ear view, constitutes the organ this opinion Kumarila of hearing.</p>
+<p>objects and being one one the ether indivisible, ear that, affected, all ears should equally be affected, and every sound one man heard by every one;</p>
+<p>again, deaf,</p>
+<p>The Mimarasa evades everyone should no deaf.</p>
+<p>less this objection by the doctrine that the ear cavity contains it differs in size and shape from man to man. air, and that A further objection to the wave theory also based on the wind heard sounds with that travelling the are fact further distances than sounds the wind, travelling against which waves inexplicable the propagation takes the ether, which, of unaffected by wind. place in course,</p>
+<p>The essential character of the word the view of Jaimini, not mere denotation, but injunction, a view which clearly stands doctrine the close relation the that meaning of words is largely learned by the young from the observation of intercourse among the old;</p>
+<p>one addresses the says, gam dnaya, other, and the other acts one result; the other brings the cow.</p>
+<p>Hence, as against the Vedanta, the making is denied that the essence of Vedic texts lies sole existent Brahman, and manifest of the asserted that, even when this seems to be real import of the the case, the</p>
+<p>From the Brahman.</p>
+<p>is an to meditate on injunction text view Prabhakara develop proceeds conclusion, this which is in harmony with the view of Sabarasvamin, that words themselves have no meaning, and obtain it only sentences, properly injunctive gdtn clauses;</p>
+<p>itself attains meaning when conjoined with dnaya, nothing, but the whole then signifying generically the genus cow as connected with bringing.</p>
+<p>This view in the school obtains the name of the theory of signification in syntactical combination the view of Kumarila, (anvitdbhidhdna)</p>
+<p>, in opposition who admits that words possess a meaning independently of and whose combination injunctive sentences, theory combination terms accepts, therefore, the significant</p>
+<p>The two schools, however, are at one (abhihitdnvaya)</p>
+<p>words holding that the signification class signifiof words</p>
+<p>(I, 3, 30-35), as the theory of the eternity cation</p>
+<p>The modern Nyaya, on demands.</p>
+<p>other hand, the insists that the import of words is always the concrete individual, older Nyaya</p>
+<p>(II, 2,61-71) adopts while doctrine the the that the word expresses the class (jdti), individual (vyakti), characteristic mark and of the class</p>
+<p>(dkrti), all once. The Buddhist view, again, insists on negative determination ground only, the that impossible determine positively the specific nature of anything, and that that all can attained view which series negations, Kumarila refutes at great length,^ insisting that the doctrine would mean the impossibility of distinguishing between any two things, the cow and since, for instance, both the horse elephant, and are negatives of could never deal with the</p>
+<p>The individuals, each negation being necessarily general. defender of Apoha thus accepts existence of negative the classes, which must since he cannot identical, all rely, ex hypothesi, on any positive means of discrimination between them.</p>
+<p>The case for the claim that words denote individuals, as put in the Sutra (I, 3, 33) in the view of Prabhakara, is that, it were not injunctions, Vedic would or profane, all become meaningless; number and gender would be out place with regard to nouns;</p>
+<p>there could be no words express qualities, and agreement between noun and adjective would be impossible.</p>
+<p>Prabhakara replies by insisting that,</p>
+<p>Bhdsya, words had indicated the individual meanings, such a sentence as, " One should pile the fire altar in the form of a kite," would meaningless, it cannot be supposed that such an injunction was intended refer to an individual kite, while its plain meaning is reference to the class " kite."</p>
+<p>Without this element of generality all injunctions are absurd, and the necessary individual reference obtained through with certain cases the generality,</p>
+<p>Kumarila adds that this which is inseparably connected.</p>
+<p>" cow," view the word supported the fact that experience shows, does not suggest to us an individual cow, if individuals were denoted by words, a generic but the class; idea like "cow" would be impossible, and even possible would merely consist of the impression of all the peculiarities of all cows known to the</p>
+<p>Again, the word cannot thinker.</p>
+<p>this would mean denote all the individuals, since that the<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">8</a></sup> word possessed as many potencies of denotation as there were individuals could never and, the individuals, all</p>
+<p>Nor known, the word would never fully be comprehended.</p>
+<p>word aggregate individuals denote could the be known, and cannot therefore individuals since all be known, while, even could aggregate could not parts would known, as be ever perishing or its constituent replaced, the signification of the word would be constant</p>
+<p>Finally, if the word meant a single individual only, flux.</p>
+<p>word between and connection could eternal there of any means of discovering meaning, and, in the absence action would which individual was meant, impossible. The difficulty regarding sacrificial operations in regard class instead of an individual, is disposed of by pointing out substances, and actions must be performed such that individual substance not the the injunctions specify, that any but the sub-used special case, class of which each are applied stance, individual portions sacrifices</p>
+<p>As regards the to words attaching there authority sharp distinction between the older school, followed by Pra-</p>
+<p>Prabhakara bhalcara and Kumarila.</p>
+<p>holds the only that things beyond reach authoritative testimony the the other means senses and of proof scripture</p>
+<p>(sdstra).</p>
+<p>the Other words deal only with matters cognised perception, inference, etc., and have inherent cogency;</p>
+<p>if they give because we merely believe the information, true</p>
+<p>Thus, the</p>
+<p>Vaisesika speaker trustworthy.</p>
+<p>like this kind school,^ Prabhakara holds to be cognition of all being, " This man the argument based on says inference,</p>
+<p>; he must know what he talking about</p>
+<p>; what something</p>
+<p>From another point of says, therefore, must be true." view, human words higher value than are membrance, which is admittedly no source of valid universal</p>
+<p>Thus possibility of the validity judgments.</p>
+<p>the sole verbal testimony lies in the Veda, which has no author, and therefore is not vitiated by the doubts to trustworthiness and ability of correct expression, which precludes us from</p>
+<p>Cf. Nydyamanjart, pp. 152 ff.</p>
+<p>assertions made according implicit belief the any merely human authority.</p>
+<p>reasoning, when</p>
+<p>There is an obvious difficulty in this is remembered that Prabhakara, like the Vrttikara, insists on the self-evidence of cognitions, from which it would seem of any man are prima follow the that assertions facie</p>
+<p>Kumarila, who valid, until sublated by better evidence. always anxious to accommodate the views of the school is at the same time more in harmony with popular beliefs, doctrine, which does the tenets of the school adopting not involve the general denial of the validity of human testimony.</p>
+<p>plan adopts, therefore, the distinguishing testimony as human and super-human (apauruseya)</p>
+<p>, while admitting both though valid, for different reasons.</p>
+<p>the Veda and the case of there author, therefore the possibility absolutely precluded.</p>
+<p>defects In the case of human testimony its validity may be impaired by defects in the speaker, but the presence of excellencies him precludes if we the presence are defects, so that assured of the latter we can be assured defects do that the</p>
+<p>But it must not be understood that the excellencies not exist.</p>
+<p>utterances, which positively contribute to the validity of his they possess of themselves;</p>
+<p>the excellencies are of service merely assuring absence the those defects, which might cause his testimony to be suspect.</p>
+<p>The Veda, however, has special claims on our regard, and the Mlmdmsd Sutra</p>
+<p>1, 24-28) meets detailed criticisms</p>
+<p>Thus claim argued against eternity.</p>
+<p>its its it bear names of men, or refer to human validity that parts of beings, to which Jaimini that passages bear names replies of persons who studied them detail, and that apparent human names</p>
+<p>Veda mere the are really cases homonymns;</p>
+<p>thus, as Sabarasvamin points out, Pravahana epithet, " The excellent is not the name a man, but an</p>
+<p>Similarly, apparently absurd carrier."</p>
+<p>statements, such ''The cows performed a sacrificial session," are to be understood merely as emphasising the value of some action ritual by way of hyperbole, not as showing that the authors of the Veda were foolish mortals.</p>
+<p>The eternity of words, and the potency, which fact that it alone serves to reveal the unseen results from obeying injunctions, are conclusive proofs its eternity of the Veda, and alternative view of a of the the creator is needless and unsatisfactory both in regard the Veda and to the world.</p>
+<p>Other forms of proof, both Prabhakara and</p>
+<p>Kumarila</p>
+<p>Sambhava, which expressly reject/ is variously interpreted fifty, or much is included probability, that ten more probably as inclusion pure and simple, regarded</p>
+<p>Rumour, which like Sarhbhava is merely a form of inference. claimed as a means of proof by the Pauranikas, is patently useless for purposes of proof;</p>
+<p>its source being uncertain, any measure quite impossible afford contents its</p>
+<p>, which is given as a means of proof</p>
+<p>Gesture (cesta) credit. by the Tantra school, the Mimarhsa ignores.</p>
+<p>The means between the various proof relation any means developed by Kumarila;</p>
+<p>the use proof direct mode such as inference is debarred if there is a more perception, the contrary cognition, sense what is sought to be established is established in advance by the use of some simpler means of proof.</p>
+<p>* Prakaranapancikd<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">9</a></sup></p>
+<p>Ill</p>
+<p>There show nothing question that the</p>
+<p><em>Scan pages 33–59 of the <a href="https://archive.org/details/karmamimamsa00keitrich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p33-1">
+<p>^lokavdrttika,</p>
+<p>^dstradtpikd, Mdnameyodaya, pp. 1-4, 74-78; ci. Nydyamanjari, pp. 160-89; Tdrkika-^ raksd pp. 19&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Mhndmsd Sutra, p. 9,</p>
+<p>cf. Prakaranapancikd, pp. 56-63</p>
+<p>1. 16 SaddarSanasamuccaya, pp. 289, 290.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>P. 118</p>
+<p>cf. Kusumdnjali, IV&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>Prakaranapancika,</p>
+<p>52-54</p>
+<p>^lokavdrttika, 157&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Slokaz'drttika,</p>
+<p>vv. Ill</p>
+<p>8-10. The determinate form adds</p>
+<p>specification</p>
+<p>substance,</p>
+<p>quality,</p>
+<p>class, motion, or name</p>
+<p>cf . Nydyamanjarl, pp. 93-96.</p>
+<p>^ Prakaranapancikd, pp. 54-56,&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Mimdmsd</p>
+<p>Sutra,</p>
+<p>Prakaranapancikd</p>
+<p>, pp. 64-87</p>
+<p>Sloka-</p>
+<p>p. 10 varttika, pp. 345-405; Mdnameyodaya, pp. 11-46; Nydyamanjari, pp.</p>
+<p>; Logic and Atomism, 109-41</p>
+<p>pt. II, ch.</p>
+<p>iii.</p>
+<p>^ The Mimarhsa</p>
+<p>Yogins, which</p>
+<p>wholly the</p>
+<p>perception</p>
+<p>rejects</p>
+<p>early Nyaya</p>
+<p>Nydyamanjari^ is the</p>
+<p>precursor</p>
+<p>this</p>
+<p>idea in</p>
+<p>the pp. 93 ff.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>For " the buffalo "</p>
+<p>the Mimarnsa view does</p>
+<p>not recognise</p>
+<p>the previous information as to the likeness of the cow and buffalo.</p>
+<p>^ Mimdmsd</p>
+<p>Sutra,</p>
+<p>Prakaranapancika,</p>
+<p>113 18;</p>
+<p>; Mdnameyodaya, pp. 51-57; cf. Nydyaman- 'Slokavdrttika, pp. 450-72 jarl, pp. 36-48; SaddarSanasamuccaya, pp. 293-95.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>ilokavarttika, pp. 566-614; Nydyamanjart,</p>
+<p>303-8;</p>
+<p>contrast KatnsikiTtVs A pohasiddhi (Six Buddhist Nyaya Tracts, pp. 1-19).&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>Mdnameyodaya,</p>
+<p>, pp. 125, 126</p>
+<p>pp. 64, 65</p>
+<p>492</p>
+<p>Tdrkikaraksd,</p>
+<p>117; ^lokavdrttika,' p.</p>
+<p>116, Saddarianasamuccaya,</p>
+<p>p. 207.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-development-and-literary-history-of-the-karma-mimamsa.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THE DEVELOPMENT AND LITERARY HISTORY OF THE KARMA-MIMAMSA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THE DEVELOPMENT AND LITERARY HISTORY OF THE KARMA-MIMAMSA
+</div>
+</div>
+</a>
+<a href="the-world-of-reality.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. THE WORLD OF REALITY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. THE WORLD OF REALITY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

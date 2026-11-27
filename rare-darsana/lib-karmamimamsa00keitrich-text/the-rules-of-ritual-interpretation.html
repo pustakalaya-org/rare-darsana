@@ -1,0 +1,784 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-karmamimamsa00keitrich-text/the-rules-of-ritual-interpretation.html">
+<link rel="prev" href="god-the-soul-and-matter.html">
+<link rel="next" href="the-mimamsa-and-hindu-law.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. THE RULES OF RITUAL INTERPRETATION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-the-rules-of-ritual-interpretation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. THE RULES OF RITUAL INTERPRETATION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Karma-Mimamsa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-karma-mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE KARMA-MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-development-and-literary-history-of-the-karma-mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE DEVELOPMENT AND LITERARY HISTORY OF THE KARMA-MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE PROBLEM OF KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-world-of-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE WORLD OF REALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="god-the-soul-and-matter.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. GOD, THE SOUL, AND MATTER
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. THE RULES OF RITUAL INTERPRETATION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-rules-of-ritual-interpretation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. THE RULES OF RITUAL INTERPRETATION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-rules-of-ritual-interpretation" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 THE RULES OF RITUAL INTERPRETATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-mimamsa-and-hindu-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE MIMAMSA AND HINDU LAW
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-rules-of-ritual-interpretation" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 THE RULES OF RITUAL INTERPRETATION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-the-rules-of-ritual-interpretation">Chapter 5: THE RULES OF RITUAL INTERPRETATION<a class="headerlink" href="#chapter-5-the-rules-of-ritual-interpretation" title="Permanent link">&para;</a></h1>
+<h2 id="51-the-rules-of-ritual-interpretation">5.1 THE RULES OF RITUAL INTERPRETATION<a class="headerlink" href="#51-the-rules-of-ritual-interpretation" title="Permanent link">&para;</a></h2>
+<p>We have seen that Prabhakara and Kumarila establish and elaborate epistemological metaphysical their same more were simply quiries precisely the results accepted by Jaimini, the fact that duty or righteousness inculcated by the Veda in the form of injunctions, which are to be carried out on the strength of the authority of that text</p>
+<p>The task of Jaimini, in as uncreated and eternal.</p>
+<p>all save to lay down the the first Pada of Adhyaya is, therefore, will enable men which to perform principles the rightly actions which the Veda enjoins, but which the vast extent of</p>
+<p>The the Vedic literature renders to determine.</p>
+<p>difficult task falls essentially under two great heads;</p>
+<p>is necessary to what texts and in what determine precisely degree authority attaches, and requisite classify systematically the various forms of injunction with reference to the which</p>
+<p>Both actions they performed, enjoin.</p>
+<p>duties are though occasionally in somewhat haphazard manner, the the more important one, the investigation of injunc- Sutra;</p>
+<p>of many tion, forms the main topic later works, while the compendia usually cover more or adequately the whole less</p>
+<p>The details of the discussions have necessarily field.</p>
+<p>little sacrifices, which general value;</p>
+<p>they deal with incidents only days flourished the early the history the Mimamsa, and in many the labour devoted cases their</p>
+<p>On the other investigation cannot but seem to us mis-spent. hand, the principles developed interpretation are often both valuable and interesting as examples of logical analysis.</p>
+<p>Of the Vedic texts the Brahmanas the immediate afford material for the extraction of the injunctions which are the essential part of the Veda, but they contain also passages which cannot be treated with positive or dealing either negative injunctions, and as explanatory classed either are matter, Arthavada, or name, Namadheya.</p>
+<p>The Arthavada (I, 2, 1-30) at first sight seems not to be entitled to authority, but Kumarila and Prabhakara alike defend its validity, the latter against the charge that such sentences are inexpressive, construed with injunctive verbal forms. since they are not The value of the Arthavada, both hold, either lies thus desirable, censuring forbidden, extolling acts; comes into immediate connection with or prohiinjunction</p>
+<p>Hence cases where it might it follows that, bition.</p>
+<p>Arthavada an possible to extract from an injunction, needless to do so, the passage being adequately explained some remains action already enjoined.</p>
+<p>eulogistic may Arthavadas but the simplest variously divided, is where in contradicdivision is into three classes the first tion of some other means of proof a quality is asserted to exist,</p>
+<p>'* The which sun,"</p>
+<p>the post the serves extol it may merely reiterate truth brilliance the post. known otherwise, as in " Agni is a protection from the cold."</p>
+<p>it merely may refer to something which has happened, neither contradicted by other means of proof nor already known.</p>
+<p>The case of name is far more obscure;</p>
+<p>(I, 4, 1-16)</p>
+<p>disturn on cussions regarding it usually one other the who pasukdmah, udbhidd desires sentences yajeta the udbhid "</p>
+<p>yajeta should with citrayd sacrifice cattle pasukdmah, "with the citrd "; agnihotram juhoti, "he offers who and</p>
+<p>Agnihotra "</p>
+<p>syenendbhicaran the yajeta, should the syena practices witchcraft sacrifice."</p>
+<p>offer suppose subdivision seems plausible that the least necessity of dealing with a owes its creation to the practical limited number of obscure terms, but was later sacrificial extended into a wider area.</p>
+<p>In the developed theory,^ the justification of the classification of name is given as follows. Each word in the injunction must be brought effective into</p>
+<p>; MtmdmsanydyaprakaJa,</p>
+<p>Thibaut, Arthasamgraha, pp. xii, xiii pp. 85 relation to the energy in the agent excited by the injunction. The energy requires a result achieved, an instrument wherewith to achieve it, and an indication of procedure the</p>
+<p>The last requisite to be followed.</p>
+<p>is furnished by various the instrument and subsidiary injunctions, the object are given by the verb yajeta and qualification pasukdmah, the which may bhdvayet, " he ydgena reduced pasiim should cattle by the effect or realise use of the sacrifice." It remains to dispose of udbhidd, and, various other suggestions as to how it should be taken (e.g. as denoting a spade) being rejected, the conclusion arrived merely that serves to limit the idea expressed by ydgena, is only a name, and thus deserves a separate place the classification texts.</p>
+<p>Distinct from the Brahmana is the Mantra</p>
+<p>2, 31-53) of which no effective definition attempted the texts. The Mantras are</p>
+<p>Re, Saman and divided</p>
+<p>Yajus, into the according as they are recited, sung, or muttered, usually in a low tone, though some of the Yajus</p>
+<p>Mantras, the Nigadas, the Yajus is usually held to be unmetare said out aloud;</p>
+<p>Mantras do not lay down rical, though with small accuracy. injunctions, but in the main they serve to denote something of value in connection with injunctions, especially the deity to whom offering is to be made.</p>
+<p>The tendency to find this is much overdone the Mimarhsa, though characteristic recognise now even compelled and then that Mantra must be regarded as merely of a eulogistic character, to have some supernatural or even that it is destined fruit. The Mimamsa position is, of course, an inevitable result of eliminating the goodwill of the deity as a real in the factor the hymns with which their authors intended sacrifice confer pleasure on the gods become a somewhat cumbrous, and not altogether useful, part of the sacrificial apparatus.</p>
+<p>Apropos of the Mantras of the Yajus type, however, the Mimamsa some develops sensible rules construction</p>
+<p>1, 46-49), rendered necessary by the fact that, while the metre in the case of the Re and the song in the case of the Saman determined</p>
+<p>Mantra,</p>
+<p>Yajus the extent the the</p>
+<p>^ Mhnafhsdbdlaprakdsa , pp. 58-70</p>
+<p>; Mimdmsdparibhdsd, p. 40. Mantras were recorded in long paragraphs, with no obvious</p>
+<p>These principles mechanical dividing marks.</p>
+<p>are that of syntactical unity (ekavdkyatd)</p>
+<p>those words must be taken together which, when united, form a single or, as idea, Prabhakara puts it, to suit his theory of injunction, express a single purpose, and which, taken apart, are not expressive admitted of any idea purpose.</p>
+<p>Secondly, there the</p>
+<p>{vdkyabheda), which permits principle of syntactical split us to break up what else might be taken as a single sentence into parts, each of which must contain</p>
+<p>But single idea.</p>
+<p>only when expedient is permissible there clear this Vedic injunction to make the or when no other consplit, is comfor otherwise the error struction is really possible,</p>
+<p>Apurvas multiplying from</p>
+<p>Mantras.</p>
+<p>resulting mitted None the less it is a necessary procedure in cases where it is in any way made clear to be that there are distinct acts make accompanied</p>
+<p>Mantras;</p>
+<p>''Pleasant this seat sit upon</p>
+<p>7, 5, 2) would prima facie it " (T.B. Ill, for thee be one Mantra, is intended serve the double but, purpose of accompanying the act of making the seat for the cake, and setting it down, it must be taken as two.</p>
+<p>Thirdly,</p>
+<p>(anusanga), which principle extension the there of Mantras it is often necessary in the case denotes that supply with several sets of words a clause which follows the last of these sets only, and which might thus be deemed belong to it alone.</p>
+<p>Authority, however, is not confined to the Vedic Sariihitas</p>
+<p>It is extended to the Smrtis, in which and the Brahmanas. term Kumarila^ includes primarily</p>
+<p>Puranas, the</p>
+<p>Itihasas, of Manu, being works which and the Smrti claim these</p>
+<p>The Itihasas and Puranas he deems universal application.</p>
+<p>authority and much to contain injunctions based on Vedic Arthavada, but he admits are injunctions that there also arising from mere worldly considerations, passages useful and other extraneous matter only give pleasure, the hymns serve secure transcendental deities result. They serve as wholes the useful purpose of instructing men</p>
+<p>The Sutra (I, 3, 1-7,</p>
+<p>Tantravdrttika, trans, pp. 25, 112 the word the commentators never mentions</p>
+<p>Smrti and 11-14)</p>
+<p>differ widely in their versions. of very various capacity and knowledge.</p>
+<p>In the case of the Smrtis proper only five alternatives are available: either they are completely erroneous, which is impossible, as these works are obviously useful and men are not so foolish as to believe due observation, which nonsense to personal or they are cannot rest on tradition, which would be accepted;</p>
+<p>or they give assurance validity;</p>
+<p>they are deliberately to deceive, which is incredible intended lack of motive for and probability of success;</p>
+<p>they represent finally, lost Vedic</p>
+<p>For this decision there can be adduced a tradition. certain corroboration in the fact that certain statements for in Smrtis we can find confirmation in Vedic texts, whence we can assume that other statements were also derived from texts, now unhappily lost to us.</p>
+<p>Thus part of the Smrtis is derived from the Veda, part from ordinary motives life, and the is Arthavada, as in the Itihasas and Puranas. story material The view of Prabhakara^ not essentially different; also accepts the inference of Vedic authority, but expressly which negates case</p>
+<p>Smrtis the not prescribe any or prohibit course example, action, for statements that plants have souls, which contradicts his own denial</p>
+<p>Both schools again agree vegetable bodies.</p>
+<p>(I, 3, 15, 16)</p>
+<p>accepting valid the</p>
+<p>Smrtis such authors Gautama, Vasistha, Baudhayana, Apastamba,</p>
+<p>Saiikha and in them of passages laying despite the occurrence Harita, down certain customs practised by persons the east, and so on, a fact which apparently contradicts the universa-</p>
+<p>The decision of the schools lity of the Vedic injunction. that their injunctions are truly universal, and even the Veda lays down to be performed by certain practices certain instance, the Rajasuya classes only, for sacrifice for kings only.</p>
+<p>The Vedangas, or subsidiary treatises bearing on Vedic pronounciation, ritual, grammar, etymology and astronomy, are also admitted to rest in part on Vedic tradition, and the Mimamsa and philosophic treatises generally are permitted to share in Vedic authority; thus Kumarila^ assures us that<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">1</a></sup><sup id="fnref:p99-2"><a class="footnote-ref" href="#fn:p99-2">2</a></sup> the Buddhist denial of the external world was not really meant to be taken as serious contradiction its reality, but to divert men's minds from undue it, and attention so with other apparently erroneous tenets.</p>
+<p>In the case of the is made by some that they must be ritual Sutras the claim treated as true Veda themselves, but this is denied, for they have human authors, and are merely, like Smrtis, based on</p>
+<p>In the case of grammar, however, a really Vedic authority. interesting discussion is raised on the Sutra</p>
+<p>3, 4-30)</p>
+<p>it can be made out those who deny re^t on Vedic that authority, and who go so far as to challenge the validity of the claims of the grammarians to be authoritative.</p>
+<p>The argument of these unorthodox persons runs</p>
+<p>\: words gauh, for cow of the grammarians' like gdvi, lieu are</p>
+<p>; they are fully expressive, they are perceptperfectly correct as any word is, and no ible by the ear, they are eternal</p>
+<p>The beginning in time for them can traced.</p>
+<p>science of it differs in no way grammar, too, has no Vedic connection from the process of explaining vernacular words for everyday it does not deal with actions which are the sole business use; of the Veda; it serves no useful purposes in relation to duty, as we do not need grammar to tell us the meanings of words; nor is grammar the source of usage, since, on the contrary,</p>
+<p>The reply of the Mimamsa it rests upon and follows usage.</p>
+<p>that synonyms maintains convincing;</p>
+<p>are not not</p>
+<p>Vedic gauh unless enjoined permissible, use;</p>
+<p>'* cow," any variant of expresses exactly the meaning wrong and undesirable, and has such power of denotation as it may actually possess, merely because similarity its gauh and not in its own right.</p>
+<p>The science of grammar also the vast masses is essential to set out in orderly derivation of words in the Vedas moreover, not usage alone, but usage and grammar determine whether a word has the correct form to convey the meaning, and grammar in the issue last authoritative than mere</p>
+<p>That more words usage.</p>
+<p>correct produce, when used, a transcendental result is proved by the fact that the Veda enjoins their use, and forbids the use supreme moreover, barbarous expressions;</p>
+<p>truth leads bliss, and words use correct truth speech.</p>
+<p>the Fortunately this disquisition does not prevent either Prabhathat, when the kara or Kumarila from agreeing</p>
+<p>(I, 3, 10) Veda uses a barbarous v;ord, to be in the interpreted sense barbarian usage accords to it, in lieu of attempting foist upon it an etymological sense.^</p>
+<p>The to the Veda, relation of Smrti authority cases where appears subject there the conflict, divergence of opinion between Prabhakara and Kumarila. In the view which apparently the former, that the Mlmdmsd Sutra (1,3, 3-4 )</p>
+<p>, if a Smrti contradicts a Vedic passage, the former authority, while, even in the loses all it may be case of Smrti passages which do not thus offend, their injunctions any impossible to accord spiritual value, they seem be due the avarice of the priests, when the giving of the cloth from the sacrificial post to a</p>
+<p>Kumarila, however, priest is enjoined by Smrti authority. with regard his greater reduces, far for tradition, where mere possible, cases of contradiction instances alternatives are permissible, and only holds the Sutra that recommends in the case of such alternatives the adoption of that which has direct, and not merely inferred,Vedic authority.</p>
+<p>Below the in value comes the practice of good</p>
+<p>Smrtis men or custom</p>
+<p>15-23)</p>
+<p>the simple ground that, while both must go back to Vedic authority be valid, the former goes more directly to the fountainhead. In addition, however, to Smrti and practise must be reckoned as sources of knowledge of duty the implications contained in Vedic texts, which may be deduced by us from them, even if not already set out in Smrtis or by tradition.</p>
+<p>The essential function of all these sources to give us knowledge of injunctions (vidhi), and injunctions are encite-</p>
+<p>Actions may be classified in various ways; ments to actions. there is a clear distinction between Vedic and worldly actions, with the former alone is the Mimarhsa concerned.</p>
+<p>Actions of this type may be classed as positive, as negative {pratisedha), or as partaking of both characters {paryuddsa)<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">3</a></sup> the case of a vow not to look at the sun taken by student.</p>
+<p>the most actions^ the are important, sacrificial falling under the three main classes of Yaga, the offering to a deity of a substance; Homa, the offering of a substance in fire or water; and Dana, the waiver of one's ownership of an object in favour of a third party.</p>
+<p>Sacrifices, again, can be divided according as they like the Agniserve archetypes only, hotra, or as derivatives the Masagnihotra,</p>
+<p>(vikrti)</p>
+<p>, like as both, like the victim for Agni and Soma, based on the new and full moon sacrifice and itself a model for the offering at the Soma pressing; or as neither, like the Darvihoma, for</p>
+<p>More important special reasons given in the Sutra.</p>
+<p>the division by purpose; the Nitya sacrifices must constantly performed at the due seasons; the Naimittika must be performed on certain special occasions, the</p>
+<p>Jyotis oft'ering the Kamya on the approach spring, while offerings are a man who being undertaken by some optional, desires</p>
+<p>Karirlsti performed special end, the case of the obtain rain.</p>
+<p>The direction to perform an offering is laid down in an originating injunction</p>
+<p>(utpattividhi)</p>
+<p>injunction application (viniyogavidhi), according as the matter concerned is a principal or a subordinate offering.</p>
+<p>either case, precisely how many frequently necessary ascertain prescribed, and this purpose actions are six rules for are laid down by the Mimaiiisa</p>
+<p>(II, 2 and</p>
+<p>Difference words is one clear indication, especially in the case of the verb, which is the most important part of a sentence junction; the repetition of the verb indicates distinct offerings; the mention of a definite number of oblations clear evidence;</p>
+<p>names, other sources are the difference materials to be used, and of context.</p>
+<p>In the case of the last item it is agreed that the occurrence of the same offering two different of one recensions in the case of the text, Kanva and Madhyarhdina texts of the Satapatha Brdhmana, does not constitute a diversity of context.</p>
+<p>The originating injunctions are few in number, relating as they do to the principal Vedic offerings only, such the</p>
+<p>* Mimamsdhdlapraka^a, pp. 81</p>
+<p>; Mtmdmsdparibhdsd, pp. 17 full moon</p>
+<p>Soma new and Agnihotra, the the sacrifices, sacrifice, and</p>
+<p>It might have been expected that forth. there would have been made some effort to systematise these trace of any attempt this end offerings, but no effect seen in the Mimaihsa, which accepts the sacrifices from the</p>
+<p>It is true that there is a certain degree sacrificial tradition. of order of progress from the simpler to the more complex, but this order is not absolute, being broken by the necessity of performing the Naimittika offerings on the occurrence of</p>
+<p>Nor the special occasions which evoke them.</p>
+<p>there any principle the rewards discernible attainable these include such wealth, offerings they material things usually in cattle, children, long life, rule, and, most frequently is known heaven, which held, on what the all, Visvaj it principle (IV, 3, 10-16), to be the reward promised in any case in which no specific boon is laid down.</p>
+<p>The originating injunctions, however, do no more than excite in the mind to perform the of the hearer the desire which form they action enjoin, generally the it remains sacrifice for other injunctions, those of appliexact manner of procedure denote the cation,</p>
+<p>{itikarnumerous tavyatd), specifying subsidiary the actions requisite, and materials and the other necessaries for the</p>
+<p>The discrimination between what is principal performance. and what is subsidiary occupies the greater part of</p>
+<p>{sesa)</p>
+<p>and</p>
+<p>Mimaiiisa, the attention the stands close the motive for the performance relation the various</p>
+<p>Actions may be undertaken according to the Sutra actions.</p>
+<p>Iff), followed by Sabarasvamin, Prabhakara, and Kumarila, either for the sake of the agent {purusdrtha)</p>
+<p>sake while Parthafor the the offering</p>
+<p>(kratvartha) sarathi adds which a third of those class are neither for the one purpose giving the other, instance the Agnyadhana, or piling of the sacred</p>
+<p>This innovation fire. seems to be without warrant</p>
+<p>; the original distinction corresponds roughly that between principal and subordinate the new and full moon actions offerings serve benefit man by producing due reward, while the fore-offerings, which form part them, merely subsidiary are the materials normally are subsidiary to the sacrifice, sacrifice any good results mentioned being as merely Arthatreated vada, though on occasions a thing like curds, which serves as offerings, may be used an element in to make efficient the sacrificer, and organs sense the thus serve for his</p>
+<p>The instance shows correspondence benefit.</p>
+<p>last that the benefit of the agent and principal between actions for the actions is by no means complete.</p>
+<p>The question of what things can be subsidiary the subject of an elaborate investigation;</p>
+<p>according</p>
+<p>Badari's the Mtmdmsd</p>
+<p>Sutra (III, 1,3), the only opinion, cited subsidiaries are substances, accessories, namely, the Mantras and the deities, and purificatory actions, such as the thresh-</p>
+<p>To this list Jaimini adds actions ing of corn.</p>
+<p>sacrifices</p>
+<p>The distinction between generally, results, and agents.</p>
+<p>the</p>
+<p>Vrttikara, whom two sets, according</p>
+<p>Sabarasvamin the the three are essentially that classes their cites, first nature subsidiary, while in one the latter three are sense</p>
+<p>Thus another principal, subsidiary.</p>
+<p>the are sacrifices principal with reference the materials, but subsidiary principal with reference the result;</p>
+<p>the result the sacrifice, but subsidiary towards the agent;</p>
+<p>the agent, again, is principal with regard to the result, but subsidiary to such acts as the measuring of the sacrificial post, which to be</p>
+<p>From another point of view the agent related to his height. may be said to be subsidiary to the sacrifices, since perform them that he acts.</p>
+<p>Prabhakara^ divides the subsidiaries four into classes, heads according the class</p>
+<p>(jdti), quality, substance,</p>
+<p>The last and actions, denoted by verbs (bhdvdrthdtmaka)</p>
+<p>actions which head he divides into those are condirectly sacrifice (samnipatyopakdfulfilment ducive to the the raka), and those which are more distantly conducive this</p>
+<p>The former he result (drddupakdraka)</p>
+<p>in four classifies some bringing into existence</p>
+<p>(utpatti) divisions;</p>
+<p>the of dough by kneading the production object, as the corn; the obtaining (prdpti) of a substance already existence, such as milk;</p>
+<p>the modification (vikrti) of a substance, as of<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">4</a></sup> ghee by boiling; and the purification (samskrti) of substance,</p>
+<p>These such as the sprinkling of water over corn.</p>
+<p>actions are all subservient to the sacrifice, and to the Apurva, which is produced by the sacrifice;</p>
+<p>they have no distinct Apurvas</p>
+<p>On the other hand, the indirect auxiliaries have of their own. Apurvas of their own, though some, as for instance the drinking of milk by the sacrificer at the Jyotistoma, have also a seen as, "He case, however, of such sentence the result. offers to Tanunapat," no effect on the substance offered the human agent is obvious, and we are bound to assume an Apurva by itself, which appertaining the action is subsidiary and auxiliary to the Apurva of the sacrifice as a whole. But Kumarila, who contents himself with a simpler division of all subsidiaries into the two classes of direct and indirect,^ goes much further in seeking to recognise</p>
+<p>Apursubsidiary</p>
+<p>He postulates an Apurva for every injunction, instead vas.</p>
+<p>actions and of merely principal such for injunctions other means, and as cannot be disposed of by any others thus, while he does not the assert that there directly auxiliary acts themselves an Apurva, he holds that there a choice has been made of the an Apurva in the that fact particular mode the mode action, selecting thumping as the proper manner of cleansing the grain.</p>
+<p>In dealing with injunctions of application there are six means by which the relations of subordination actions, etc., may</p>
+<p>The and determined and</p>
+<p>(III, first most important is express indication declaration;</p>
+<p>thus, if in honour of the Garhapatya the injunction is given to use a Mantra</p>
+<p>Indra, this declaration prevails</p>
+<p>(sruti) fire the normal</p>
+<p>Indra must over conclusion verse that come in a ceremony in</p>
+<p>Second his honour.</p>
+<p>in importance</p>
+<p>(linga);</p>
+<p>thus indirect implication rule the Soma sacrifice that the juice used is to be consumed;</p>
+<p>when, therefore, a Mantra (T.S. Ill, is found which seems</p>
+<p>2, 5, it must be assumed merely to refer to the drinking, that drinking covers reference the operations all its the taking up connected with action, such that of the potion, examining it, and digesting it, drinking</p>
+<p>Thirdly,<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">5</a></sup> syntactical connection value;</p>
+<p>one passage thus, in (S.B. IV, 4, 6, 16-18) we are able that Re and decide Yajus mean the Rgveda and</p>
+<p>Yajurveda, and the not, as might else be thought, metrical and prose Mantras, because of the syntactical connection with the immediately preceding words.</p>
+<p>Fourthly,</p>
+<p>{prakarana)</p>
+<p>context great importance; we have the general injunction that one should perform the new and full moon sacrifices, and the injunction offer to Tanunapat;</p>
+<p>this principle enables us to find purpose for the latter offering in connection with the former sacrifices; mere syntactical connection would not here help, stand apart and the sentences in themselves are quite</p>
+<p>Fifthly, order (krama) complete.</p>
+<p>(sthdna)</p>
+<p>position thus in one passage (T.S. of service;</p>
+<p>2, 4) occur three Mantras can, however, by without indication use; finding elsewhere enjoined that three offerings are connection with these Mantras, assume that the order of the sacrifices and the Mantras is to correspond, one being used with each</p>
+<p>Finally, names (samdkhyd)</p>
+<p>offering order. may supply information else wanting;</p>
+<p>thus Mantras, not are known identified, by being styled Hautra otherwise the Hotr</p>
+<p>Each of fall within the sphere of these priest. means is deemed be of more value for adequate reasons preceding, and than in working the out principle the the Mimaihsa shows and acumen, even both detail skill when we in many admit reasonings were that cases its guided by the fact that a certain usage had become regular, and therefore the sound conclusion was already given that by customary practice.</p>
+<p>While application determine these injunctions the exact mode in which the ceremonies prescribed in the originating injunctions performed, the order the are actions is prescribed by injunctions of performance {viniyoga-</p>
+<p>On this point, however, there is a difference of view vidhi).</p>
+<p>Kumarila between</p>
+<p>Prabhakara and the latter admits of injunctions determining the readily the existence order of performance such the process extracting from</p>
+<p>Prabhakara, directions injunctions application. however, insists that an injunction of application cannot be deemed to deal with order, which is a matter of indifference, performed, but even he admits so long as an act that few cases occur in which the order of offerings specially</p>
+<p>As a rule, however, the order to be deterdefined.</p>
+<p>left</p>
+<p>Thus may mined minor directly indications.</p>
+<p>offerings may the mention of enjoined, or the order of the actions may order natural the the decisive, thus the gruel must be cooked the Agnibefore resorted to;</p>
+<p>text mentions hotra is offered, although the the latter first. Again, the order of commencement is of importance;</p>
+<p>the to be immolated; Vajapeya there are seventeen victims the offerer may begin with any one, but the acts must different initial order adopted. be done to each following the</p>
+<p>Posithus in the Agnistoma there are tion, again, is of importance; three animal victims, one to Agni and Soma offered on the the Savaniya on day of day before the the the sacrifice, a barren cow on pressing of the Soma, and the day.</p>
+<p>final</p>
+<p>Agnistoma,</p>
+<p>Sadyaskra, modification the the the three victims are to be offered on one day, that of the pressthe day properly</p>
+<p>Savaniya hence, the ing;</p>
+<p>this it is to be offered first, followed by that for Agni and victim, and Soma, barren cow.</p>
+<p>Lastly, the order the the principal actions prevails over that of subordinate actions;</p>
+<p>the new moon thus the preliminaries for the sacrifice offering to Indra are performed before those of the offering to Agni, but the oft'ering to Agni comes before that to Indra:</p>
+<p>performance subsequent accordingly, in the rites, those connected with Agni that take precedence over those</p>
+<p>In cases where none of these means connected with Indra. give a clear result, any order may be resorted to, and so with offerings performed independently to obtain worldly goods. Nor is there any fixed order between the Soma sacrifices and the simpler rites known as Istis.</p>
+<p>There remains question perform the the right sacrifices, which forms the subject injunctions set</p>
+<p>(adhikdravidhi).</p>
+<p>Jaimini, relating qualification seems, took a generous view of the position of woman, conher a performer of templating</p>
+<p>1, 6-8)</p>
+<p>sacrifices, she and her though, in the case of her being married, both husband must co-operate in offering, and the Vedic Mantras him</p>
+<p>Sabarasvamin would recited only.</p>
+<p>already of women emphasises from the disability arising their ignorance of the Veda, which not asserted</p>
+<p>Jaimini, who doubtless reflects the older usage.</p>
+<p>Sudras are excluded (VI, 1, 26, 33) from sacrificing for this very reason of ignorof the Veda, and ance the admission of the later texts women even qualified share the thus sacrifice</p>
+<p>Some small amount of means anomalous.</p>
+<p>also requisite in a sacrificer, and he must not be incapacitated by disease.</p>
+<p>Sutras, which Further details are given in the Srauta recogclasses who can take nise, like Jaimini, the case of certain some part in sacrifice though not of the three higher classes, such</p>
+<p>Rathakara.</p>
+<p>only the the case</p>
+<p>Sattras Brahmans of the Visvamitra family studying the same Kalpa sacrificers, and each Sutra are qualified act;</p>
+<p>act all individually obtains the whole benefit of the sacrifice, instead of it being shared</p>
+<p>Moreover, while the death collectively. of an ordinary sacrificer destroys the the case of a rite, of any one incapacitated can be taken by Sattra the place another priest, who, however, obtains no share of the result. Only Brahmans again can eat the remnants sacrifice, that, if a Ksatriya has a Soma sacrifice performed for him, for Soma remnants. he must be given to drink a substitute the other hand, the threefold duty the sacrifice gods, of Vedic study as payment of debts to the Rsis, and of is incumthe begetting of children as a debt the Fathers, bent on all these classes, not merely on those who may wish</p>
+<p>Again he to attain the benefits of these actions (VI,</p>
+<p>2, 31), only may perform the Visvajit (VI, 7) who can afford a fee of 1,200 gold pieces, but, when he is bidden to give up all in it, that applies only to his riches, not to, e.g. his parents, and lands, horses, and of his riches there are excluded slaves</p>
+<p>1 ,000 years of performance is personal attendance, while the interpreted as so many days.</p>
+<p>according addition these divisions content injunctions can be classified on basis of the knowledge the already possessed by the agent of the mode of performance</p>
+<p>Thus an original injunction {apurva-<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">6</a></sup><sup id="fnref:p108-2"><a class="footnote-ref" href="#fn:p108-2">7</a></sup></p>
+<p>is one which enjoins something otherwise unknown, vidhi) as when a direction is given that be washed.</p>
+<p>grains are A restrictive injunction (niya^navidhi) serves to fix as alone possible means one carrying out valid out several which such an action, such the husking grain, performed pounding. injunction requires</p>
+<p>(parisamkhydvidhi) injunction or exclusion limitation precludes one of several alternatives which otherwise might among injunction, "Five animals resorted thus the animals with five nails may be eaten," precludes the eating of any animals not having that adornment.</p>
+<p>In this case the it may be explicit. preclusion is implied, in other cases</p>
+<p>While an injunction directs a positive act, a prohibition a man away from performing (nisedha) serves to turn the</p>
+<p>The prohibition action expressed in the verb and its object.</p>
+<p>to any does such heaven;</p>
+<p>not lead desirable result the man, who obeys serves none the useful purpose;</p>
+<p>less the direction not to eat the mysterious Kalafija, by observing this taboo escapes the hell which else had been his fate. the technical phraseology of the Mimaiiisa the negative applies as an not to the sense of the verb, but to the optative affix; optative urges negatived optative turns action, so away from cases, however, this normal concertain dition of affairs is precluded, and the negative is immediately with most connected the verbal these the sense. important negative passages the case headed, " His vows</p>
+<p>The Brahmacarin are follows." under an obligation not the sun a vow;</p>
+<p>to look the that he force of is not avoid this the evil result looking, for such context there result, but, as the indicates, he the destruction the effect evil similar mode resolution of not-looking the sun. interpreting an apparent prohibition seen in the case of the rule, " He should</p>
+<p>' Ho, we beginsay, the sacrifice,'</p>
+<p>Anuyaja ning verses, but not the all sacrificial</p>
+<p>' The reason this procedure offerings."</p>
+<p>the for that, if it would rule were regarded a prohibition proper, then necessarily follow that there was an antecedent rule enjoining the action, since a prohibition implies a previous rule the opposite effect, and, being so, the the this result prohibition would not be what was desired, since, owing equal all Vedic the validity sentences, the only result would be to make the</p>
+<p>Thus, instead action optional.</p>
+<p>of a prohibition, we have what is technically styled a Paryudasa,</p>
+<p>'' Ho, we and sense the the rule that the words, sacrifice," which are uttered with the verses, are sacrificial uttered with those verses only which do not occur in to be Anuyajas.</p>
+<p>These are the main topics, which, with numerous excurfill Padas II-IV of Adhyaya sions into subsidiary detail,</p>
+<p>Mlmdmsd</p>
+<p>Adhyayas</p>
+<p>The and</p>
+<p>II-VI the</p>
+<p>Sutra. next two Adhyayas deal with details from the transfer of whose archetype form from the derived sacrifices discussion rendered necessary the fact that</p>
+<p>Brahmanas many which the there are cases presumed of one offering will be supplied that the details from another, the often-quoted case the</p>
+<p>Isu</p>
+<p>The offering which is based</p>
+<p>Syena.</p>
+<p>transference the to the mode of performance, applies not merely (atidesa)</p>
+<p>and but to materials other regulated details.^</p>
+<p>(prakarana) context position;</p>
+<p>thus</p>
+<p>Isu the offering follows the Syena model, because they are enjoined the</p>
+<p>The rule of position again lays it down that same context.</p>
+<p>to take the same place the deity of the original offering offering, and the transferred material the offering</p>
+<p>Transfer also transferred.</p>
+<p>takes place express by implied injunction, as in the case of the Isu offering;</p>
+<p>to Surya, which injunction, as in the case of the offering based on the new and full moon by mention of offerings; the name of the Masagniin the case sacrifice, hotra, which is made in accordance with the Agnihotra;</p>
+<p>of the name of a by mention</p>
+<p>(samskdra), purification when, the Avabhrtha being mentioned at the Varunapraghasa, is performed like the Avabhrtha, or concluding bath, of the Agnistoma where the rite is purificatory.</p>
+<p>The process transfer, however, frequently involves in the Mantras used to accompany modifications</p>
+<p>(iiha)</p>
+<p>the rites, in order to adapt them to the change of circumstance.</p>
+<p>^ Prakaranapaiicikd, p. 227 (v. 13).</p>
+<p>Adhyaya IX given accordingly Elaborate rules are</p>
+<p>Nor only Mantras of the Sutra on this head.</p>
+<p>are altered, but also Samans; thus at the Vaisyastoma the Kanvarathan-</p>
+<p>Brhat and</p>
+<p>Rathantara</p>
+<p>Samans.</p>
+<p>the orginal tara replaces In some cases purifications are modified; thus the wild rice</p>
+<p>Vajapeya place the used offering, (ntvdra)</p>
+<p>the the processes purification ordinary rice, is subjected cases Mantras other are not applicable the latter. altered, but the number of times of their use is modified.</p>
+<p>In other cases the transference must be accompanied by are now which annulment inappropriate.</p>
+<p>details the in Adhyaya X, The cases in which this occurs, enumerated are numerous and complicated; thus an act may by change the Prajapatya rite, based be rendered the useless;</p>
+<p>full moon new and gold sacrifices, grains replace rice washing husking and and are the operations grains,</p>
+<p>Again, if Yajus Mantras are given therefore annulled.</p>
+<p>invitations and be recited as Nigadas, which are therefore of muttering of Yajus must be said aloud, the normal rule loud Mantras annulled favour the necessary</p>
+<p>Annulment, again, may be partial or complete, utterance.</p>
+<p>in developing and the later text books take special pleasure it may</p>
+<p>Opposed in which forms appear. the diverse in which the new annulment is combination</p>
+<p>{samiiccaya) details of the derivative form are only added to the details of the original offering.</p>
+<p>In Adhyaya XI the question raised of the relation of subsidiary to principal offerings as regards repetition performance performance.</p>
+<p>certain cases single to more than one principal subsidiaries gives effective aid</p>
+<p>Agnyadhana, which need the case the action, only once be performed, the same consecrated fire serving</p>
+<p>Tantra.</p>
+<p>subsequent aid styled sacrifices;</p>
+<p>this for all On the other hand, some subsidiaries must be repeated with thus subsidiaries of the each principal offering the rites performed at new and full moon respectively in those offerings are nearly the same, but the lapse of time between the two rites renders th_e repetition of the subsidiaries essential this case is styled Avapa.</p>
+<p>But in some cases where a subsidiary is merely performed the purpose of aiding one for it may principal operation, nonetheless aid another also principal operation; thus the fore-offerings for the victim to Agni and Soma the Soma cake sacrifice serve for the altar has been made ready if an also, and, offering for a Soma sacrifice, the sacrificer may perform an</p>
+<p>Isti with it, if he will.</p>
+<p>This form is termed Prasanga.</p>
+<p>Finally, in Adhyaya XII the topic of options</p>
+<p>(vikalpa)</p>
+<p>are of many kinds,^ is disposed of options indicated or by or depending on reasoning, direct declaration, the wish of the agent nineteen subdivisions of each type are made, of which eight depend on the option furthering the rite, and eleven on performance of the bringing about its</p>
+<p>By another principle of some benefit for the agent.</p>
+<p>division options are classed as limited or fixed</p>
+<p>(vyavasthita) and unlimited (avyavasthita), each class again being sub-rests on reasoning divided according declaration.</p>
+<p>to many are open But options as a rule objections, though this defect does not apply either to fixed options, or to those</p>
+<p>The which depend on will of the the agent.</p>
+<p>subjects which options may apply are most varied, the use or non-use of certain Mantras, preference for one colour another, the choice of kinds of grain, mode of action, and so forth.</p>
+<p>^ Mlmdmsdhdlaprakdiay</p>
+<p>; Mtmdmsdparibhdsd p. 152</p>
+<p>, pp. 41-4^ The fact that the Mimamsa</p>
+<p><em>Scan pages 95–112 of the <a href="https://archive.org/details/karmamimamsa00keitrich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p99-1">
+<p>Prakaranapancikd, pp. 100, 101, 150.&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-2">
+<p>Slokavarttika,</p>
+<p>p. 267</p>
+<p>(v. 201)&#160;<a class="footnote-backref" href="#fnref:p99-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>Kumarila enlivens the discussion by giving a long</p>
+<p>list of errors in grammar committed</p>
+<p>even</p>
+<p>by grammarians,</p>
+<p>and</p>
+<p>similarly</p>
+<p>diversifies</p>
+<p>the good by an account of</p>
+<p>3, 7)</p>
+<p>his</p>
+<p>exposition</p>
+<p>the</p>
+<p>practice</p>
+<p>On grammar, crimes attributed to gods and sages.</p>
+<p>cf. Nydyamanjarl, pp. 412-26.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>Prakaranapaiicikd,</p>
+<p>MtmdmsdnydyaprakdSa, pp.</p>
+<p>202</p>
+<p>is twofold, siddha and kriyd. 62-67, where the division&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>^dstradlpika, pp. 202, 203 ; Mimamsdparibhasd, pp. 16&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>or actions possible.^&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-2">
+<p>Kumarila on Mimdmsd Sutra,</p>
+<p>I, 2, 42</p>
+<p>; Arthasamgraha, pp. 17,</p>
+<p>; Mimdmsdparibhdsd, pp. 10-12, 41.&#160;<a class="footnote-backref" href="#fnref:p108-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="god-the-soul-and-matter.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. GOD, THE SOUL, AND MATTER">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. GOD, THE SOUL, AND MATTER
+</div>
+</div>
+</a>
+<a href="the-mimamsa-and-hindu-law.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. THE MIMAMSA AND HINDU LAW">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. THE MIMAMSA AND HINDU LAW
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
