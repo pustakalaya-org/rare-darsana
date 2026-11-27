@@ -1,0 +1,1137 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-elementsofmetaph00deus-text/the-theory-of-understanding.html">
+<link rel="prev" href="the-empirical-standpoint.html">
+<link rel="next" href="appendix-to-the-first-part-of-metaphysics.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. The Theory of Understanding - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-the-theory-of-understanding" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. The Theory of Understanding
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The elements of metaphysics (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-metaphysics.html" class="md-nav__link">
+<span class="md-ellipsis">
+Elements of Metaphysics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-first-edition-1877.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface to the First Edition (1877)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary-remarks.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preliminary Remarks
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-empirical-standpoint.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Empirical Standpoint
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. The Theory of Understanding
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-theory-of-understanding.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. The Theory of Understanding
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-theory-of-understanding" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 The Theory of Understanding
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix-to-the-first-part-of-metaphysics.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix to the First Part of Metaphysics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-metaphysics-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Metaphysics of Nature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Part
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-metaphysics-of-the-beautiful.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Metaphysics of the Beautiful
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-metaphysics-of-morality.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Metaphysics of Morality
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Conclusion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophy-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Philosophy of the Vedanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-theory-of-understanding" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 The Theory of Understanding
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-the-theory-of-understanding">Chapter 2: The Theory of Understanding<a class="headerlink" href="#chapter-2-the-theory-of-understanding" title="Permanent link">&para;</a></h1>
+<h2 id="21-the-theory-of-understanding">2.1 The Theory of Understanding<a class="headerlink" href="#21-the-theory-of-understanding" title="Permanent link">&para;</a></h2>
+<p>senses, (i) produces perceptual representations, and (2) establishes the connection between them.</p>
+<p>§ 33. The faculty of abstract representations B. THE TRANSCENDENTAL</p>
+<p>Reason (X0709, ratio,</p>
+<p>The science</p>
+<p>Vernunft, raison).</p>
+<p>STANDPOINT which teaches how reason manufactures the materials it by perception into concepts, and then supplied to</p>
+<p>SYSTEM OF METAPHYSICS combines these judgments and conclusions,</p>
+<p>The operating with logic.</p>
+<p>concepts called</p>
+<p>The thinking.</p>
+<p>external vibrations</p>
+<p>The System of Metaphysics air which we communicate our thoughts each</p>
+<p>PART the words of language, are other, heard also by comprehended but brute, man only THE THEORY OP UNDERSTANDING</p>
+<p>(hence the German word Vernunft, from vernehmen, to comprehend).</p>
+<p>I. Preliminary Survey properly understanding</p>
+<p>The</p>
+<p>§ 34. The faculty of Understanding theory is common with deals such psychology, and</p>
+<p>No animal to us with the brutes. part is without Underour connection all and standing, although essence, those</p>
+<p>(lowest origin, scale)</p>
+<p>classes, as being into two</p>
+<p>These which the nervous matter fall is not yet centralised into presentations.</p>
+<p>The are first partly primary, partly derivative.</p>
+<p>a brain, have only a very faint trace of</p>
+<p>Starting that called (by denominatio a potiori) " anschauliche, from these,</p>
+<p>Understanding increases gradually is, perceptual, the latter abstract representations.</p>
+<p>with the development of the brain, it reaches till its perfection man.</p>
+<p>this highest its point,</p>
+<p>The faculty of perceptual representations is S 3 2 functions</p>
+<p>Understanding attain degree entendementy,</p>
+<p>Verstand^</p>
+<p>{yov,. mens, Understanding penetration which not only suffices, as in the case of called noetics.</p>
+<p>might of which the science the brutes, to produce the perception of the outside innate has to show how the mind, by means its is at the same time capable of pursuing gress, whether in physics or metaphysics, that, before world, but all, we go back from connection of the temporal, and causal abstract representations to the spatial, perceptual world underlying them.</p>
+<p>And latter to its farthest ramifications.</p>
+<p>so metadistinguishes man from The only faculty which physics might indeed relegate the study of reason</p>
+<p>Simple as are its functions, they and the brute, is Reason.</p>
+<p>abstract contents to logic, and abstain from its grandeur and inquiry explain sphere, had all this are yet all sufficient not insufficient distinguishes human life from knowledge that of this very faculty and beauty which its bearing been the source, both in times ancient and modern, of the the lower animals.</p>
+<p>most grievous errors in the province of metaphysics.</p>
+<p>To guard against these, we shall, by way of appendix, § 35. The same organ which, viewed from within</p>
+<p>Understanding, appears take into consideration reason and psychologically, its abstract reprewithout itself, when from</p>
+<p>At present, however, let us set aside this considered sentations. manifests lowest physiologically, as brain (represented secondary faculty knowledge and turn</p>
+<p>This stretches world of perceptual representations, which animals by knots or rings of nerves).</p>
+<p>alone are the organs original and embrace all that is real.</p>
+<p>it were, its feelers, terminating out, as</p>
+<p>In this sphere difficult problem lies of sense, towards external objects.</p>
+<p>the solution of which will it seems, is not a remain the starting-point and the Reason, on the other hand, as basis of scienall tific metaphysics.</p>
+<p>regard it rather organ.</p>
+<p>physiological separate (for reasons to be given later) merely as a particular man, of that uniform faculty aPEl^cationj^e^^ n. The Problem of Perceptual Knowledge of reaction which we call Understanding or brain.</p>
+<p>§ 37. How is it possible to perceive by the senses objects of the external world ?</p>
+<p>Reason, as will be shown later, receives its S 36.</p>
+<p>The empirical perception, and explanation, activity from its according to which content entire objects, either supplied directly indirectly, by materials means giving restricted rays of light, waves of sound, make form perceptual knowledge such shall etc., affect the nerves and through them so more brain, would of survey and convenient perhaps them easier suffice, if the be explained were my having, whilst fact teaches reason therefore, handle.</p>
+<p>reality, perceiving, certain all true proa condition specific nothing new, and sensations within to abstract indubitably representations.</p>
+<p>certain is generin normal perception this</p>
+<p>But organism.</p>
+<p>For, that the world, whatever it be is given itself, impressions subjective not ally not the case.</p>
+<p>me as a series of perceptual representations, is a into my perceive consciousness, for which enter primary fact of which</p>
+<p>I can never get rid, and which a medium, the directly and without being aware of</p>
+<p>I cannot seriously doubt.</p>
+<p>therefore also objects and incidents lying outside of me themselves. In seeing, for instance, I do not perceive the inverted</p>
+<p>§ 39. To fact alone however this is restricted all</p>
+<p>I see the retina, but object on of the likeness indubitable certitude, and our ripeness for the philonot yet outside of itself and thing sophical view of things depends upon our being able reflections which enter light, not subjective rays and arrive self- reflection real sincere objects themselves? into my but consciousness, understanding whole great truth this directly, which yet are distant from me.</p>
+<p>This material world, extended in time and space, it involves a contradiction. the fact, and such, known to me only through my intel-</p>
+<p>Now my No empirical explanation can remove according lect.</p>
+<p>intellect, its furnish me nature, can never with anything but representations.</p>
+<p>m. The World is my Representation</p>
+<p>Consequently this whole it my own body, in so far as world and with ask from perplexity, escape this it through my intellect, that regard is, as correality absoall my knowledge what part poreal in time and space, is nothing more than best lutely and incontestably certain, my representation.</p>
+<p>Descartes, by doubting everything. begin, as did theory and not only doubt tradition, If now all</p>
+<p>§ 40. Though irrefutable, we this truth yet which world this question, even but raise strong repugnance</p>
+<p>This repugnance feel me, really exists, palpably surrounds visibly and increase when we consider that even the most will of my imagination, is not perhaps a mere dream senses,— there own painful our bodies our injuries are, for of my one illusive phantom intellect, nothing more than representations, just as</p>
+<p>\: The world is my</p>
+<p>I cannot doubt truth which it is much as are the pains and injuries with which we see representation.</p>
+<p>others tormented.</p>
+<p>If our relation towards external far when he by his famous Descartes went<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">1</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">2</a></sup></p>
+<p>The</p>
+<p>The materialism, maintained former above truth would not offend least.</p>
+<p>preached mysterious certain would before whole world pass series latter</p>
+<p>Indian sages of the teach that phantoms, resembling voices past. empty, meaningless which we which dream out springs varied world, spectators are root, paritions this whole ignorance</p>
+<p>{avidyd nay, they conceive</p>
+<p>But case here different.)^ not only, actors.</p>
+<p>Greek phantom is twofold, on the one world</p>
+<p>{mäyä).</p>
+<p>to the world For our illusive relation as we philosophers (Parmenides, world accuse</p>
+<p>Plato, hand mediate, perceive etc.)</p>
+<p>far us, whilst Christianity teaches through^ the medium intellect, on other senses of deceiving of our of mankind as we moral comes immediate, from depravity hand are ourselves, that far a darkening part our corporeal existence, intellect</p>
+<p>{ia-Korio-fievoi</p>
+<p>Sea-, virtue rfj What we and</p>
+<p>Eph.</p>
+<p>one should read world things are vola</p>
+<p>6vT€^, this latter sense, will be taken into consideration later on.</p>
+<p>Cor.</p>
+<p>these fanciful sayings, particular all things in them^ this question does not concern us, as we is expressed conviction that At present selves are other than they appear to us. have now to analyse the world as space material</p>
+<p>An analysis of our intellectual faculties cari is known to us this form the world and time for in alone give us the means of deciding this question.</p>
+<p>intellect and is consequently only only through our our representation.</p>
+<p>V. Elements of Representation a priori IV. Whether Things in themselves are the and a posteriori same as I represent them ?</p>
+<p>is my representation.</p>
+<p>8 42. Every representation as such two</p>
+<p>As such contains § 41. The world representing subject supplementary which halves, form only place, first make</p>
+<p>Now and represented</p>
+<p>These two object.</p>
+<p>appear question things the same not sneering with representation three themselves are whether things epigram has but one.</p>
+<p>reprerepresent them, namely, space</p>
+<p>Schiller material none without sentation without form merely subject, and time, or if they exist for[ this</p>
+<p>Now nothing exists for me but representaperhaps, by object.</p>
+<p>not which nature, its intellect, also no without subject tions therefore real and essence of things l^ true able to reveal subject— a as warp without and object objective threads intersect subjective object,</p>
+<p>1 60 AB) has already independent and woof, then that objective, truth which Plato</p>
+<p>(Theaetet. p.</p>
+<p>all given limited those of myself, posteriori, expressed in his way.</p>
+<p>may be compared nerves and of the affections objects of my subject</p>
+<p>The warp, are such isolated threads of the shuttle.</p>
+<p>either the thin,</p>
+<p>All immediate immediately mediately.</p>
+<p>which contrary, previously, that little by have anything but priori^ stretched out to receive these can never else affeclittle objects of my interweaving threads and work them into a within sensations fabric, ego, that tions innate forms (represented physiologically as certain natural, subject, specific irritawhich tions of the sensory nerves extended the organs of which forms just that totality call whole external</p>
+<p>Understanding or brain.</p>
+<p>All other objects, sense). world and even my own regard body, far to me only as mediate it from without, are known the medium is only through of those</p>
+<p>Clues to the Discrimination of the a priori objects</p>
+<p>I come in contact with them. nerve-irritations that</p>
+<p>Elements in Representations</p>
+<p>§ 46. The task of metaphysics consists in finding</p>
+<p>Thus which data attain all out what in themselves, things are that indeknowledge of the external world, are restricted</p>
+<p>We must, therefore, pendent of our which are given intellect (§ nerves these affections deduct from which</p>
+<p>They are the only thing which things that our first all, immediate objects.</p>
+<p>to my them, namely contributes those forms indefrom without, that intellect comes intellect is a priori, and which inhere that</p>
+<p>Consequently that originally, else, pendent all all itself.</p>
+<p>which ranges from wide - spreading with materials furnished nature all its distinguishes weave them without into experience.</p>
+<p>scanty affections from those measurable riches criteria may</p>
+<p>The following is, must nerves, must come six serve distinguish from that within, originate in my intellect these elements knowledge priori innate itself.</p>
+<p>functions</p>
+<p>Understanding from which those come through</p>
+<p>If we compare the perceptual world which posteriori perception.</p>
+<p>They us what the chemist which are reagents are to a fabric representation, textile is our doctrines of which have apodictic certainty, may They regarded also six magnets, cannot have obtained it from by means perception, and of which extract of our iron that consequently knowledge that part of the from mixed perceptual priori world ore which they must refer belong perience.</p>
+<p>elements in my originally inherent intellect {argumentum 1. Whatever necessary to transform percepmatkematicis), tion, given as affection, into perceptual representation, furnish me</p>
+<p>Perception can and precedes only consequently experience with sensaall</p>
+<p>These are, as such, isolated and fragmentary, tions.</p>
+<p>possibility, cannot condition in exoriginate its for, difficult as is to grasp at perience but only within ourselves {argumentum ex first, the materials of sensation given from without contain only the sensaantecessione), themselves, not any 2. Whatever comes tions but from connection between intellect withthem, such for connection out, has merely character of contingency, it might be link between sensations and might even different otherwise, not that therefore not all</p>
+<p>Now, itself sensation.</p>
+<p>Consequently can imagine non-existent.</p>
+<p>that faculty which makes my representations certain elements which variety perception and there are unity between my cannot be thought away creates coherence everything else, from like representations, to me a must belong which they do that not belong</p>
+<p>Therefore whatever follows that priori.</p>
+<p>serves to establish the continuity of nature, which must independently but exists myself, belongs to the innate functions of my intellect {argumentum itself (argumentum adhere ex adintellect e contimntate). haesione).</p>
+<p>Perception 3. For same can reason data from never embrace given all infinity.</p>
+<p>in my representations of things elements now, state what</p>
+<p>I find without merely suffice there, but</p>
+<p>I am conscious as being infinite, of which not that something is necessarily so and not it follows with</p>
+<p>Perception has no tongue for the word certainty, that have otherwise.</p>
+<p>not them taken from perception, but must possess them of my necessity, consequently all determinations of things, as forms intellect, wherefore, however with which is associated c^rLg^cjousness of necesproceed far presenting,</p>
+<p>I can never get beyond sity, must not perception, but originate, within them, in which precisely myself {argumentum e necessitate).</p>
+<p>consists</p>
+<p>{argumentum their infinity</p>
+<p>From infinitate).</p>
+<p>sciences follows that this</p>
+<p>-ad Brahma-s/itrdm,</p>
+<p>Now where there / Vn. The a priori Elements are</p>
+<p>\: Time,</p>
+<p>IS no change, there is also no causality.</p>
+<p>The exemption from causality of things-in-</p>
+<p>Space, and Causality themselves is also the fundamental dogma of Plato's</p>
+<p>Three elements surconstituent philosophy.</p>
+<p>Again and again he recurs to the dismore nor perceptual world, neither rounding less, tmction between ehenomenal world, ruled to be forms touchstones six proved these are</p>
+<p>^^ausahty, which he calls « the Becoming and Perishin which we our belonging originally intellect, ing, but never really Being "</p>
+<p>transform d'^oXperception, range material</p>
+<p>Xvp^evov, Sptco, 8k oiBiirore 6V, Tim. 2S A), and Beingmust</p>
+<p>These, therefore, representations. into in-itself, to which he denies, in the strongest terms from nature order retain withdrawn change</p>
+<p>^aO' aM, all</p>
+<p>(f^ovoecSk aire</p>
+<p>They are mainder things in themselves.</p>
+<p>Kara rairä ^^ec Koi oiSiTrore oi^Sa^fj ovBaf.a&gt;, dXXol.</p>
+<p>toavv eV^erat, oiBefiiav</p>
+<p>Space,</p>
+<p>Phaedon, 78</p>
+<p>Like causality, he also restricts to the phenomenal world</p>
+<p>2. Time, and expressly excludes</p>
+<p>Causality.</p>
+<p>from</p>
+<p>Being-in-itself, SpacJ</p>
+<p>(7r/)09 h 8^ Ka opecpo7roXovf.epßXi'rropTe,^ald&gt;auep is these three which distinguish the sur- That rounding phenomenal world from of being-inthat</p>
+<p>Karexov x&lt;^pav rcvd, Tim. 52 B) and Time (raOra 8k fundamental truth (an -sich -Seiend), itself</p>
+<p>Xa.Odvo^ev £ ^, again and appears of all metaphysics, therefore yeyovora</p>
+<p>^ipovre, and pronounced least indirectly again, albLov ovaiav o{,k 6p0co^, Tim. 37 metaphysical various stages</p>
+<p>Biblical metaphysics ference, all conceives Being-in-itself development, as the following instances will show.</p>
+<p>as a personality, but retracts the limitation implied in In the Vedänta, the most profound metaphysical</p>
+<p>Idea, when this it maintains as attributes of God fn appears system thing-in-itself</p>
+<p>India,</p>
+<p>"' timelessness (me'öläm 'ad-'6lL is not split by Brahman, of which is said, that attah el, Psalm xc. 2);</p>
+<p>(2) omnipresence, that time and space {de^a-kdla-anavacchinna) and that pacelessness</p>
+<p>(et-haschschämajim v^et-häärez all change {sarva-vikriyd-rahita), free from (Cankara ad Brihad-Aranyaka-upanishad, tab,hty,that i. 3,j p. 79,1</p>
+<p>IS, exemption from causality (h^m-/ because every experience presupposes ta'&gt;mod, perience,</p>
+<p>Vattäh jöbedü and earth] mäh [heaven is my referring for what makes experience certain Psalm cii. 27).</p>
+<p>of me something and sensations outside these waking, their opposed dreaming to the arguments diversity different places outside each other.</p>
+<p>past are opposed of the witnesses</p>
+<p>This presupposes, in every experience, the for the a-priority of Time, Space, and Causality, which represen-</p>
+<p>Consequently it must of space.</p>
+<p>tation spring not</p>
+<p>Schopenhauer has freed established, and Kant first from experience, but from my intellect</p>
+<p>For both itself.</p>
+<p>additions and completed. from false of many future veneration reward, the reserved, as</p>
+<p>Second Proof:</p>
+<p>ex adhaesione establish following ^^^If, however, we try</p>
+<p>In my representation part more completely and systemof the outer world proofs, in these can think away everything except part more comprehensibly than has been</p>
+<p>I cannot space. atically, in imagine is no teachers, we commit no act that there space, whilst</p>
+<p>I can easily done by these immortal imagine that there are no objects everywhere we have space.</p>
+<p>I can, here of impiety for instance, think away everything universe right to look at things with our own eyes.</p>
+<p>for space which think away but not it, for fills</p>
+<p>Hence follows that space absolutely impossible. Vra. Space is an a priori form of Perception space belongs not to the represented objects, but to my faculty, for from this and representing alone this constituent element S 48</p>
+<p>Space that can make no abstraction when</p>
+<p>I am representing.</p>
+<p>all objects are of which perceptual world by means position towards each other. determined of myself, but</p>
+<p>Third Proof: such, not something independent e necessitate an a priori form of perceiving.</p>
+<p>All particular determinations of space are necessary and them whatever contradicts ex antecessiom</p>
+<p>First Proof:</p>
+<p>necessary, in order to reach a thing, possible.</p>
+<p>all parts of space which separate me from</p>
+<p>This to traverse of space.</p>
+<p>representation S 49</p>
+<p>I have the impossible to be nowhere or in two places must come either from experience or representation the same</p>
+<p>Every one be drawn from time, that the</p>
+<p>Now feels etc.</p>
+<p>cannot myself. from determinations and similar this certainty</p>
+<p>Fifth Proof:</p>
+<p>that which comes to us e continuitate quite a different kind from</p>
+<p>For experience through often-repeated experience.</p>
+<p>53. Every external perception</p>
+<p>(whether can only tell me that until now something has never body or of its image on the retina of the eye) con-</p>
+<p>; but not that someso and so sists of an infinite multitude of parts which, as mere otherwise than been</p>
+<p>Hence of my ego, have no so and not otherwise.</p>
+<p>affections necessarily relation whatever thing arc throughout of which other but only a relation to me.</p>
+<p>determinations each</p>
+<p>That, therespace experience, but must fore, which links these necessary, cannot originate a connected into perception, must</p>
+<p>Now the not without, but within come from myself.</p>
+<p>lie tie which connects multitude infinite external affections (whether given by one sense or by several)</p>
+<p>« mathematicis</p>
+<p>Fourth Proof:</p>
+<p>into the unity of external perception, is space.</p>
+<p>Conits propositions S 52. Geometry pronounces sequently space must lie within, not without me.</p>
+<p>all consciousness with that aptxlictically, why science this reason</p>
+<p>This</p>
+<p>Sixth Proof: ex hifinitate necessity. knows properly neither controversies nor hypotheses, sciences teem</p>
+<p>Space all</p>
+<p>(as shown, § 7)</p>
+<p>I know empirical infinite. with which certainty, that with utmost follows with beyond</p>
+<p>Hence certainty, that solar all partments.</p>
+<p>of geometry cannot be gathered from persystems, regions where no telescope can penedo-mas ception, that consequently the subject of this science trate, experience reach, space continues.</p>
+<p>still</p>
+<p>From experience of geometry is</p>
+<p>Now cannot know subject this.</p>
+<p>follows, is not empirical.</p>
+<p>is only in order to investigate the laws</p>
+<p>I know therefore, that it a priori, space, and lines points, imagines that geometry its of space nature</p>
+<p>For these</p>
+<p>IX. Time is an a priori form of Perception surfaces, and bodies.</p>
+<p>the same way, as the nature manifested space</p>
+<p>§ 55. Time that constituent element the dramatist wishes to depict, of the of characters which perceptual world by means of which for the actions which he invents conditions all is revealed and changes, whether belonging is an a priori representaouter inner</p>
+<p>Space therefore purpose.</p>
+<p>experience, are determined in their sequence to each tion.</p>
+<p>with my not exist independently of from intellect which itself;</p>
+<p>follows with it does such, Other.</p>
+<p>certainty, that time does not belong is a representation a priori.</p>
+<p>things me but existing independently of me, but to my own intellectual faculties, to which adheres their indisex antecessione</p>
+<p>First Proof:</p>
+<p>pensable form.</p>
+<p>cannot time</p>
+<p>The representation experience, because every experience,</p>
+<p>Third Proof:</p>
+<p>from obtained e necessitate</p>
+<p>For presupposes time.</p>
+<p>made, order</p>
+<p>All necessary to have certain particular determinations time are make an experience, necessary, and whatever contradicts them sensations either simultaneously or successively.</p>
+<p>possible. Now this simultaneity, this succession, does not necessary, for instance, in order to reach any period of the consequently live through exsuch future, to sensations belong actly the amount is just that which constitutes the of time which separates from belongs to me and the present, neither more nor less.</p>
+<p>impossible nature of time.</p>
+<p>recall any single moment of the past certainty of this and similar determinations can never</p>
+<p>Second Proof:</p>
+<p>ex adhaesione attained through experience, however universal may stand and the world were may invariable</p>
+<p>One us suppose 57. Let doubt, for example, whether Plato's birth took place still, all motion being checked, all change suspended.</p>
+<p>according to Apollodorus in B.c. 427, or according to Athenaeus There would indeed, in consequence of the stoppage m B.C. 429 of all clocks, as well as that of the great world clock if any one were but maintain that (the earth revolving round the sun), be no means of both authors were right, and</p>
+<p>Plato was born that twice successively, we should not be likely to observe itself would continue its</p>
+<p>But time measuring time.</p>
+<p>undisturbed, and one moment that such a case had never occurred and was therefollow ceasecourse this way fore extremely but we improbable, should simply another before. lessly on declare such a person deranged, an expression sigperception inner and outer extinguish were all is nothing but a kind of change), there would nifying that something in the mechanism of his head (which must have become to me the representation of (absolutely displaced, which would, remain still be extinguished only present case, be the cerebral function of time.</p>
+<p>this would time, and empty)</p>
+<p>filled by an which are infinite multitude of corree mathematicis</p>
+<p>Fourth Proof:</p>
+<p>sponding affections in the subject (whether the object affecting me rest motion).</p>
+<p>All these § 59. Theaxiomsof arithmetic (the generalised of my ego affections have, such, relation form of which is algebra) have, like those of geometry, each other, but only a</p>
+<p>The thread, to me.</p>
+<p>relation</p>
+<p>The subject of this science canapodictic certainty.</p>
+<p>therefore, on which they are strung</p>
+<p>Now as geotogether to the not therefore spring from experience.</p>
+<p>unity of perception, is not affections themarithmetic of space, so science metry that outside of me, selves, but only within clear from the following.</p>
+<p>of time, as will science thread, on which</p>
+<p>This affections coming</p>
+<p>I string all most complicated formulae with its All arithmetic, to me from without from within, time.</p>
+<p>as a methodically operations, may be regarded and must consequently be given a priori as a condition abridged counting (hence the name apt^/i7;It/c»/, that of the synthesis of perceptions.</p>
+<p>from abstract counting, of counting). is, art</p>
+<p>For counting consists everything except from time.</p>
+<p>for which the repeated marking of unity,</p>
+<p>Sixth Proof ex infinitate employ each time a different conventional term (one,</p>
+<p>§ 61. Time is (according to § 9) infinite in both etc.), merely to know how have often two, three,</p>
+<p>I know with certainty that directions.</p>
+<p>in the most</p>
+<p>Now depends repetition marked all unity.</p>
+<p>hoary past, to which no knowledge reaches, alone consists and succession succession, most which distant future, prophet's eye can</p>
+<p>So all counting, and consequently of time. nature pierce, time was and</p>
+<p>From experience will and from time science arithmetic cannot know follows therefore, without conpropositions follows apodicticity of arithmetical know tradiction, that independently a-priority of time.</p>
+<p>is, a priori.</p>
+<p>perience, that</p>
+<p>Fifth Proof:</p>
+<p>e continuitate</p>
+<p>Causality is an a priori form of Perception is only possible through S 60. Every perception</p>
+<p>§ 62. As space my being affected either outwardly or inwardly for a is the order of things according to their position, time the order of things accordperiod, however short</p>
+<p>This period of time. certain ing to their sequence, so causality infinite number of parts it may be, consists of an is the order of</p>
+<p>Now as every things according to their action.</p>
+<p>time period and every single place single</p>
+<p>First Proof:</p>
+<p>ex antecessione other hand, determined, while, empirically</p>
+<p>§ 63. The space and time themselves, as the general possibility relation perceptual world occupation of time and space, are every preceding cause, which we effect empirical of the its call is each single effect representations, so also causality</p>
+<p>(that being- caused), a priori cannot causality, as the general learned from experience but must belong a priori to empirically determined, but action, precedes them a priori.</p>
+<p>our understanding as an innate faculty, compelling possibility of the way laid down us to regard each net which binds together, in manifestation of force as an effect all effects, that and all it immediately and by the law of causality (§ to refer unreflectingly to its them,</p>
+<p>24), and connects</p>
+<p>This surprising and cause. manifestations important truth of the force of preceding and causes a priority of causality follows with various ways, as effects perfect certainty that every experience, from succeeding force manifestations.</p>
+<p>fact order no way be made, presupposes abstract causality application such, and constituent causality.</p>
+<p>namely, that can come to me from space time,</p>
+<p>All concept, but, like</p>
+<p>; though is (as has been shown in § 44) affections of element of the totality of empirical without, reality my sensory purpose nerves, and should never get beyond not able isolate</p>
+<p>(for are it separately) so completely from effects, never these, attain perception of the considering outside as we may isolate space from bodies and time from if I did not bear within me a priori the means world, is an integral part conceiving</p>
+<p>That causality, however, these and affections events.</p>
+<p>effects if we passing them perceptual world, becomes reprefrom clear something namely of the else, space and time, their which persisting for causes, project bodies space sent filling which remains</p>
+<p>(likewise given after</p>
+<p>This appears that all priori). then impossibility from been separated explaining, without have aid of causality, manifestations force the geneforce, called of the sis perception of the things, and which, contrast external world, shows clearly and</p>
+<p>This, however, can only be matter or substance.</p>
+<p>incontestably that causality can itself</p>
+<p>Here we not have gathered from impressions later on</p>
+<p>(Chap.</p>
+<p>XVI.). explained that causality, like time and external space, world, but must belong merely to prove a priori is an a priori faculty of our understanding.</p>
+<p>intellect. Corollary.— It forces borne by it, an existence of my same, independent will exactly intellect, but inheres in the no sensation</p>
+<p>I say latter as an original form hereafter, whether become clear of perception.</p>
+<p>body without help can conceived except can affect causality force</p>
+<p>Third Proof: through the medium of matter.</p>
+<p>e necessitate</p>
+<p>All determinations of causality (enumerated</p>
+<p>Second Proof ex adhaesione</p>
+<p>§§ 14-20) have the character of necessity</p>
+<p>; whatever contradicts these determinations impossible.</p>
+<p>representable not</p>
+<p>We may</p>
+<p>Causality itself instance, doubt often, for to what cause union with so, when, it becomes after its particular effect to be referred, but, that it must</p>
+<p>Now, since is called matter. space and time, have some cause, we are firmly convinced.</p>
+<p>all is based on the inextinguishable proof ex adhaesione little, therefore, as a judge would believe an accused, nature of certain elements of knowledge (§ 46,2), who, called upon to prove an alibi, should maintain perceived causality, only objectively applicable moment that, question, had been</p>
+<p>It can only, therefore, like everyis, to matter. that nowhere, just little would he, when a crime has presupposes present chapter which thing in the been committed, allow possibility of this effect identity of causality and matter, be fully understood being without a cause.</p>
+<p>If the law of causality were matter (Chap. XVI.).</p>
+<p>theory studying an a posteriori law of nature (§21), our after experience, Matter has the peculiarity of being at the same time however general, could not guarantee it might that think can certainly and necessary. contingent not occasionally admit of an exception.</p>
+<p>is imposspace and time away matter (which with</p>
+<p>That experience carries with no. necessity was matter imagine existing cannot but a truth of which David Hume was as much convinced sible), uncreatability depends its non-existent.</p>
+<p>this as Kant,</p>
+<p>But compare conclusions which already remarked indestructibility which (as and two drew from the same premisses.</p>
+<p>experience.</p>
+<p>truth a priori, previous to all is a</p>
+<p>Hume argued either the of imagining namely, The impossibility,</p>
+<p>Experience has no necessity.</p>
+<p>matter proves that annihilation creation</p>
+<p>The law of causality springs from experience. cannot sever my intellectual faculties from its exist-</p>
+<p>Therefore it has no necessity.</p>
+<p>it has not, like ence, from which follows, that coherence time and space, are they Kant argued less still capable of communicating the connection Experience has no necessity.</p>
+<p>often remote between cause and The law of causality has necessity.</p>
+<p>effect.</p>
+<p>If therefore this connection cannot drawn from it does not spring from experience.</p>
+<p>perception, Therefore furnished by my mind, which, follows, that the same way projects bodies space and</p>
+<p>Fourth Proof:</p>
+<p>e mathematicis events in time, arranges all perceived force manifesta-</p>
+<p>Besides geometry and there arithmetic, S 66.</p>
+<p>causes and tions its a priori form effects propositions of which have science still a third causality.</p>
+<p>This, of course, does not exclude the fact that element of the forms in making certainty. apodictic that, this arrangement, guided natural sciences which remains, when we eliminate all all particulars by former experience.</p>
+<p>merely the being these a posteriori laws of nature, invariable operating of the forces expression for the his «Meta-</p>
+<p>Kant,</p>
+<p>21), and which</p>
+<p>Sixth Proof: of nature exinfinitate</p>
+<p>Naturwissen-</p>
+<p>Anfangsgründe der physische</p>
+<p>If we</p>
+<p>§ 68. The separate inquiry.</p>
+<p>subjected net of causality schaft,"</p>
+<p>shown, take away from our knowledge whatever has been without beginning end, that infinite remains empirically by there</p>
+<p>Whether induction, it is also infinite in space, we do not time. gained real action, but only the general possibility of action know, because we are ignorant to whether filling space and is, causality), which, viewed as store of matter, to which all effects and consequently (that matter will constitutes time, applications of causality persisting all are confined</p>
+<p>The matter rest science of</p>
+<p>So much, however, we know limited unlimited. proved further concertainty;</p>
+<p>apodictic motion has and positively, that most distant star, not empirically, given to us subject is earliest past as sequently in the future, there can its latest never be an effect without a cause.</p>
+<p>No experience reaches but a priori.</p>
+<p>these times and regions;</p>
+<p>follows, therefore, that we know</p>
+<p>Fifth Proof:</p>
+<p>e continuitate it independently of experience, that a priori.</p>
+<p>all perception</p>
+<p>Corollary.—From this proof also (as from</p>
+<p>If the affections, to which giving me any</p>
+<p>S 64)</p>
+<p>not even capable are restricted, namely, matter, which time, space, and causal may be deduced axiom, that nexus, are, as we have shown by three times causality objectively perceived, can never be created six proofs, the innate forms the totality and never annihilated.</p>
+<p>which constftutes the essence of the intellect.</p>
+<p>They are, physiologically speaking, cerebral XL The Empirical and the Transcendental and functions, consequently not something</p>
+<p>Standpoint.</p>
+<p>existing independently of my mind (appear- Recapitulation.— The our result ing as brain).</p>
+<p>No one inquiries so far may be summed up as follows can think evading conclusions is a purely material structure, which we presently draw from 1. The world shall these facts, so which, interwoven by causality, exists in inlong has not succeeded refuting finite space, through infinite time (§§ 7-30)- whole series ot proofs brought forward by us.</p>
+<p>That and through world same this should ever happen, that any one should succeed material This of^ my merely ajre^presentation in undermining singly each of the six proofs adduced through only and the a its.jnateriality for priority of time, space, and intellect, causality, and to me appear form in which things thereby overthrow the whole structure resting them, our estimation, for ever impossible.</p>
+<p>That there will be, however, hereafter as before, those independently that itself, intellect, there exists nothing but that which who fancy they have refuted what they have never we have called sensations or affections of really understood, not only possible but highly</p>
+<p>These regards probable. the ego are,</p>
+<p>42-45). their real nature, absolutely unknown to us physiology, in which the intellect</p>
+<p>Regarding for though facts established three standpoints are possible affections as brain, recognises the empirical, which appears as its them irritations of the sensory nerves, in so doing, ignores transcendent, which defies them; and the transcendental, which utilises them.</p>
+<p>they appear these already regards us, but not as they are in themselves.</p>
+<p>§71. The empirical standpoint is that on which external elements Three constituent all men stand by nature, and on which most world, forming the very framework of nature, stand</p>
+<p>(2) On val.d alone other that which hand, intellect ever-life long. all their and for all present pre -requisite metaphysics, existence;</p>
+<p>save sciences all for moral, purely</p>
+<p>Indians call witness"</p>
+<p>the exception</p>
+<p>{säkshin life, with which practical very that accompanies which whole for drama changeful deeds, self-denying that life supernatural from to death later, bear a birth reason, as will be shown indispensable its condition, natural^ ^ and actions there follows from opposed all and are character is taken ^ little world without</p>
+<p>From this standpoint no notice intellect intellect without to man.</p>
+<p>Let world.</p>
+<p>that many intellect, not analysis objected of the facts resulting from revoluas they exist of our planet must have tions things only with taken deal place, it has before for and they may themselves.</p>
+<p>living intelligent beings could come us, and not into for Whether the wonderful consistency we meet everyexistence, for these preceding all world periods which nature, and on which we confidently build geology neither more are tells, nor where less than the most immediate order of things present, merely our plans, rests on an objective the form of no conwhich things appear our space -and -timeof the intellect, laws subjective</p>
+<p>; m reality there bound mind empirical is no and time, and so no practical life sequence space, and past, present, or future. / it. /For, though time, serving sciences intellect, forms only innate are causality</p>
+<p>72. The transcendent standpoint inexorable earthly with that transcends, they yet govern all its name implies, the if they were eternal determinations of limits of knowledge attainnecessity, as able by experience.</p>
+<p>is every-'</p>
+<p>For, whatever we have learned things themselves, because (i) the intellect through where identical, and (2) is inseparable from existence..</p>
+<p>accumulated experience ages, and whatever may yet be added intellectual namely, (I) On hand, one like small island on the immeasurable energy, only ocean.</p>
+<p>living beings differ</p>
+<p>Unsatisfied all faculties longings and nature, its conscious of a real regards their higher but, as origin, degree, that is, in all minds human mind has times sought that same, all to pasJ the everywhere are they boundaries knowledge, essentially same which affections have been must produce from fixed'?</p>
+<p>once for all by the nature of our intellectual faculties, the same representations, just as the digestive organs and, all men draw from the same food essentially the for the sake of purity of moral action, have been body.</p>
+<p>fixed</p>
+<p>But wisely.</p>
+<p>already a building thoroughgoing same for materials which unexampled</p>
+<p>Kant's acumen outlines due view nature, discovery empirical the "System</p>
+<p>Physics,"</p>
+<p>of these forms</p>
+<p>; Schopenhauer's immeasurably wide sketched have been all such attempts to fly beyond</p>
+<p>.^"^ profound genius was to make off the way to called cuts this dis-</p>
+<p>For, however far on covery fruitful by spreading its the atmosphere of experience.</p>
+<p>light from the centre infinity, we remain for sides we would penetrate of the inner self to the periphery of the world, thus all</p>
+<p>Kant, scientifically what ever in the desolate cage of empirical reality.</p>
+<p>gaining ages for past pro-</p>
+<p>Reason," undertook on phetic voices of the wisest among men were able to " Critique of Pure his express only by images.</p>
+<p>relegation and confinement such scale large</p>
+<p>To both these men posterity will raise one monuexperience.</p>
+<p>limits reason transcending</p>
+<p>Saul, ment, representing the appears like first, as he so doing he Yet sits, self-absorbed out by and sunk father in profound thought, the other, leaning on his who, being sent son</p>
+<p>Kish, found royal him, with upraised open glance, as if to embrace the {David Hume)</p>
+<p>seek asses, analysing intellectual world.</p>
+<p>Kant,</p>
+<p>For crown.</p>
+<p>We and many after us tread the path which these came through bearing, discover their faculties, reason!</p>
+<p>mighty heroes have cleared for all after ages, but_we transcending against directed inquiry, this must tread^ jDurselves greatest disand</p>
+<p>Not transcendental, independently. and therefore department words, not made any science, individual opinions immortal covery ever masters must guide us, but _naturejtsdi;jidi^^ the discovery of the a priori forms of the intellect, being they have disclosed to is and will be for ever the basis of all scientific</p>
+<p>Our standpoint which neither empirical nor transcendent, but metaphysics.</p>
+<p>transcendental, we touch and we boundaries not 73. The transcendental standpoint, the name transcend them. of which we owe to the memory of Kant, does not transcendent, to pass beyond presume, as does</p>
+<p>XII.</p>
+<p>Transcendental Analysis of Empirical with but contents itself experience, limits</p>
+<p>Reality given the world thoroughly understanding</p>
+<p>§ 74. The it, in taking</p>
+<p>For this purpose it investigates fruit of the transcendental standfirst to us.</p>
+<p>is imposed point things everywhere that which solution of the problem of perceptual away from knowledge (raised of our intellect only by forms</p>
+<p>37), which, being from on them external as an effect, which affection empirical standpoint impossible, pointed, for that very refers (not intentionally nor reflectingly, but through reason, beyond its own nature) to mediate impulse of as we its conditionof Understanding, on which, The organ</p>
+<p>This cause, in ing cause.</p>
+<p>tJie third place, physiology it projects appears depends, world know, space (likewise inherent it by nature), where sense organs to the</p>
+<p>This, in sending as the brain.</p>
+<p>appears as the material object.</p>
+<p>stretches itself, formed offshoots, differently five of aggregation states were, towards five</p>
+<p>§ ^6. The product, arising from continually cToix^la, things (which in the main are the hhütäni, exerted reaction of the forms upon intellectual gaseous, fluid, solid, ancients), dementa thronging affections, is actually {Kar ivepyeiav)</p>
+<p>and imponderable, and permanently each moment a limited and narrow elastic, of ideas circle thought them say, adapts potentially itself, but</p>
+<p>(/tara</p>
+<p>Uvafiiv)</p>
+<p>constitutes the while philosophy,</p>
+<p>Indian permeates which all whole aggregate of empirical reality, this itself being uncertain traces the Greeks we only find amongst nothing more than the consciousness (accompanying what sensu all my representations) of that which can be repre- (compare</p>
+<p>Aristotle sensamanufactures its brain however, way, sented, beside that which actually is represented.</p>
+<p>unable physiology representations, into tions</p>
+<p>Remark.—To exist this and convolutions or to be accordingly, means real, furrows read nothing else to be able to be represented by the psychology than</p>
+<p>Here organ.</p>
+<p>constructed curiously senses;</p>
+<p>while, on the contrary, possible is that the brain reality inner view, its comes aid.</p>
+<p>its of which representability by the</p>
+<p>(that its senses)</p>
+<p>can appears as the Understanding, which it conceives represented. as a structure, framed of time, space, and causality—</p>
+<p>Cleariy and the incoming incontestably appears, of reacting upon is, as a power that result of our inquiries so direction, whereby the pergreat far, doctrine threefold affection this very root</p>
+<p>Idealism, religion and all philoception of the external world arises as follows.</p>
+<p>sophy: The whole Of nature, immeasurably extended in space and time, which only under</p>
+<p>Understanding exists presupfirst position the forms sense our and of time affecintellect has, its innate thread all ranges on apart from them, that is in a</p>
+<p>Secondly, metaphysical coherent sense, series.</p>
+<p>receives, into tions causality, each reality;</p>
+<p>is nothing more than the for inherent takes, by means its</p>
+<p>KObi vov^ cLKoveiy raWa Koa^a koX TV^d—</p>
+<p>Noi/9 opy sensuous product generated ceasingly afifections and the mental foms.—The repugnance</p>
+<p>What in us hears, what in us sees, is mind,</p>
+<p>And all its organs are but dumb and blind.</p>
+<p>of our cast physical arising from to this truth, lessened, when we that consider will intellect,</p>
+<p>§ 79. Nobody should deny himself the pleasure only truth,—so simple space and time the material world of examining by the light of this things -in -themselves in which nature form and and important which yet</p>
+<p>Physics it will disappear, when (in the second appears to us</p>
+<p>Metaphysics sensuous join hands), perception part) we penetrate, by the only possible way, to the and convincing himself how, for instance, detail, knowledge of Being-in-itself; and then pursue in detail the phenomena the medium of vision</p>
+<p>(physically inexplicable, through how distorted</p>
+<p>Being, this if only we</p>
+<p>37) become keep see clear, causality, appears as that which wej time, space, and</p>
+<p>Understanding image that for fact, call nature.</p>
+<p>a mere datum from which retina serves passes external which, effect cause, its accomplish would senses</p>
+<p>Never of touch and previous experience, aid the action work perception, wonderful position, and construes distance, accurately size, the thin nerve threads, objects on erted by external whole most space.</p>
+<p>series difficult not met from organs, were sense expanded in our phenomena hereby are explained optical easily matter nervous reaction of the within such upright appearance are inverted brain constructed ingeniously massive and image the eye single vision with two eyes</p>
+<p>Indians have already justly underand that, as the vision when</p>
+<p>" cakshur - Mnäm double angle not optical manah - samyogam vind stood as body the appearance flat image closed etc., without vyäpära-akshamatväd, because the eye, eye and perception nearness perform unable its mind, with union and smallness distance largeness</p>
+<p>1 00 function " (Wilson, Sänkhya-K., equal angle and object visual increasing which hear, feel, see, therefore, not senses, diminishing spectrum physiological colour the Understanding</p>
+<p>(reprebut smell, and taste, according one looks near distant as even Epicharmos</p>
+<p>(B.C. 500)</p>
+<p>brain) sented plane illusion of the microscope and the tele-</p>
+<p>(Plut.</p>
+<p>verse admirably expressed and saw scope, etc. mor. p. 96 1 a)</p>
+<p>depends intellectual more superiority far than</p>
+<p>Reason, which</p>
+<p>(apart from of judgment)</p>
+<p>faculty closely allied Xni Of the Immediate and Mediate Applito memory and scarcely more than a repositoiy.</p>
+<p>cation of the Understanding</p>
+<p>In the immediate application of the Understanding within me</p>
+<p>The remains intellect passing from that state which effect has been the immediate called receptivity, external cause applicamediate its into spontaneity.</p>
+<p>passes</p>
+<p>Understanding.</p>
+<p>But tion objects great importance understand that both depend world of the external stand</p>
+<p>(empirically speaking)</p>
+<p>that same reaction sensuous to each not only to me, but other various affections which also we recognised</p>
+<p>Now nature of the Understanding, time, and of space, relations causality.</p>
+<p>and that both differ from each other only in degree. same between organ which bridge builds perceiving, the reacting Understanding immediate</p>
+<p>§ 43, as nerve is, so objects (appearing, irritasay, on defensive.</p>
+<p>contents and mediate itself with serves further tions)</p>
+<p>objects, pelling attacks affections by of the spatial, temporal, and causal trace out the projecting relations them space, and time, of the mediate objects to each is, from causality.</p>
+<p>that other, result increase and brain</p>
+<p>(The power the metaphysical standpoint, to create them.</p>
+<p>its reaction higher animals and man, strangeness of this expression will disappear later.)</p>
+<p>Understanding passes, as of the Underit were, from the defensive is the mediate application This offensive.</p>
+<p>not only standing.</p>
+<p>repels</p>
+<p>Its higher degrees are called in practical attacks but acumen;</p>
+<p>affections, pursues quick -wittedness, aggressor science its life farthest retreats, that apprehends want is stupidity, things at times associated with not merely in relation itself, but in the most great scholarship.</p>
+<p>distant relations their spatial, temporal, and causal Remark.—Every great discovery depends on connection with each the passing other.</p>
+<p>similar reaction from a well-known its hidden cause</p>
+<p>(discovery effect</p>
+<p>Understanding, raised offensive, America,</p>
+<p>Neptune)</p>
+<p>each oxygen, invention as we pends, shall see later, that function of the which effect some cause produces establishing man latter, peculiar alone, which tended of printing, of the result</p>
+<p>(invention of the alphabet, called</p>
+<p>Reason.</p>
+<p>For steam of a manageable</p>
+<p>Accordingly engine, balloon, main, etc.).</p>
+<p>will appear, one and the Understanding is the instrument on the energy of which the same faculty as Understandwhich, cause and</p>
+<p>They the connection between intellect.</p>
+<p>are ing, establishes innate brain that between the perceptual walking in effect, and as Reason, leg or grasping the hand.</p>
+<p>The child brings them ready made with world and the predicates abstracted from it into the world, though it has not from the beginning the representa- Remark.—An act of the Understanding of course, can, tion of space, etc.</p>
+<p>For is only upon the stimulus</p>
+<p>(of which of a logical conclusion later).</p>
+<p>the form appear of external affection that the understanding awakes is by no means but only such, itself, however, and its functions become passing from one relation</p>
+<p>Through constant tuitive and, instinctive active.</p>
+<p>say,</p>
+<p>Thereof the perceptual world to another connected with use these are hereafter exerted spontaneously, also, which brutes to the it belongs, in a certain degree, that we are not fore conscious of them, so much all by means of their innate functions of time, space, and causality, that mankind had seek some thousands practise quite correctly the immediate, and part even years became before aware mediate application of the Understanding.</p>
+<p>that which lay and nearest which very for that reason was difficult discover.</p>
+<p>But if children could XIV. Whether there are Innate Ideas ?</p>
+<p>tell what goes their minds during first controversy old</p>
+<p>Here cleared months of their existence, they would lisp Kantian was of which about innate existence ideas, philosophy.</p>
+<p>while</p>
+<p>Descartes and his school, maintained</p>
+<p>XV. The Theory of Dreaming</p>
+<p>In the words ''no innate ideas'' Locke disputed saw philosophy.</p>
+<p>pith his real lies</p>
+<p>§ 84. The nature of sleep might be defined as</p>
+<p>Hume's hands</p>
+<p>65) how tenet this already periodical separation will and intellect, which untenability conclusion culminated causes temporary suspension conconclusion which</p>
+<p>It was which was this obvious.</p>
+<p>scious</p>
+<p>(of which will more second from "dogmatic slumber" and drove part). roused Kant</p>
+<p>The system of this conscious will in our organism him to his great discoveries.</p>
+<p>eleven indriydni^</p>
+<p>Indian psychology) emas we shall representations, braces three parts</p>
+<p>All abstract concrete perception.</p>
+<p>from show spring farther</p>
+<p>^ The ifidriy&amp;ni</p>
+<p>(originally<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">3</a></sup></p>
+<p>But when 1. The sensory nerves of the organs of sense external and affection thoughts and ibuddhi-indriyäni), which transmit the fancies dependent on affecdreams— these are silenced, come whence dramas tions to the brain.</p>
+<p>with such such 2. The moulds these affections plastic scenery, which brain, lifelike characters, of which we are the spectators and creators in sleep ? into percepts and stamps them to resolutions</p>
+<p>Nothing this double function corresponding to the happens without cause.</p>
+<p>There perception without affection: Indian manas), also dreaming.</p>
+<p>The 3. The motor nerves, which, starting from during sleep cannot come from withaffection action organs out, for that case isolation would be broken terminate brain, and a half-waking state be the result. {karma-indriyAni, tongue, hand, foot, etc.)</p>
+<p>It follows conorder to regulate through these the execution sequently, that affections by which dreams are caused, arise from the interior of our organism. of the resolutions.</p>
+<p>can with great probability assume the following.</p>
+<p>are held a waking three parts state these</p>
+<p>In sleep the nature uses rather causes) the stoppage close unity by the conscious will.</p>
+<p>of the organs machine, it may happen and are order repair becomes latent, its conscious will therefore Homer that, through her busy working gives to and each other from fro, certain isolated sleep the unequalled epithet of " the limb-loosening "</p>
+<p>gentle shocks penetrate those parts of the brain which, when the brain from a waking affected state, would pro-</p>
+<p>This isolation (Xuo-A/tieXT??).</p>
+<p>our cause duce nerves perception</p>
+<p>Now and sensory motor external world.</p>
+<p>voluntary movement when these (like the strings of a piano when dusted)</p>
+<p>nor neither having sleep external are during</p>
+<p>With ceasing sleep from affected within and perception.</p>
+<p>fro irregularly and without connection, the Understandof the reaction extinguished also affection occuing at once representations performs its accustomed functions (the still Understanding, after without, come from strings sound)</p>
+<p>and it, being no longer fed creates out pying these sporadic affections, always consists.</p>
+<p>which asleep of course aided by the memory of falling standstill, is an conscious previous experience, the perceptions of the dream, so will Because cessation this disordered and yet so distinct, so strangely confused impossible condition sleep, indispensable much and yet so consistently connected.</p>
+<p>force else, like obtain sleep, will.</p>
+<p>remains after the removal of all force from bodies, is opposed to force as matter or substance devoid XVI Transcendental Analysis of Matter of all quality.</p>
+<p>Now, since with the removal of force reality, that of the material world, and all that all exists S 86. The perception independently of material world itself (§§ 38-40), arises, as we falls away, intellect, the remaining matter can only be a subjective phenomenon, springing from the have seen, through the Understanding projecting its forms of our</p>
+<p>This phenomenon of causality, in space and time intellect. affections, by means arises as follows.</p>
+<p>and through through bodies are reprethat force, more than affection, nothing perceiving,</p>
+<p>Understanding</p>
+<p>Material objects are, accordsented as filling space.</p>
+<p>ceasingly occupied projecting force-filled most expression, diverse</p>
+<p>Kant's excellent ing given effects, affections, space and time spaces.</p>
+<p>Now, if I try to efface from my consciousness</p>
+<p>I take away force, if I deduct from bodies If now</p>
+<p>(what, strictly speaking is, of course, impossible) every remains there which they affect that all single real effect, there remains to me</p>
+<p>Some minds will be pernothing but nothing but empty space.</p>
+<p>the general form of effecting, that is causality.</p>
+<p>Now fectly satisfied with this decomposition of matter into</p>
+<p>It will be those in whom abstract just</p>
+<p>Understanding continually projects force and space.</p>
+<p>all concrete effects (all effecting ivepyela 6v) as causes in a decided preponderance over perceptual knowhas space, so it continues, even when</p>
+<p>I set these aside, to ledge.</p>
+<p>perceive the general possibility of effecting (the effect hvvdfieL 6v that again, with whom is, causality itself the contrary 87. Others</p>
+<p>62), as filling space and thinking away persisting time, where force, it then appears will, even all after case, as that dark phantom of matter or substance.</p>
+<p>something besides they retain imagine that</p>
+<p>Matter still therefore has space, namely the representation of a dark, confused proper reality, even</p>
+<p>Aristotle recognised, when he defined absence as merely hwdfiec 6v, mass, which, indeed, owing total</p>
+<p>It is only the possibility of corporeity conceived neither force and consequently affection, all as corporeal, that nor in any way perceptible, and causality, perceived visible nor tangible in space and time.</p>
+<p>Consequently something is the combined totality before their incertain yet persists of causality, space, and this something which, as time properly perceived objectively, tellect.</p>
+<p>the same totality perceived subjectively (as</p>
+<p>§ 90. Admitting the irrefutability of the Kantian whereas</p>
+<p>Matter we saw § 74) constitutes the Understanding.</p>
+<p>arguments, without however adopting their inevitable is therefore the objective reflex of the Understanding conclusions, series thinkers</p>
+<p>Kant since have is to the space-function, sought refuge in a certain Ideal-Realism, as they call itself and is to it what space therefore</p>
+<p>According them, space, time, and time -function.</p>
+<p>causality time' to main the same, only viewed on the one side from the one hand are subjective functions transcendental intellect, in which we conceive and manufacture into from other empirical, representations coming affections from standpoint things, and on the other hand they are objective forms in the abstraction from Remark—Thus matter originates of existence of things themselves, that between abstracoriginates aU concrete effect, just as each concept being of things and our representing of them</p>
+<p>Curirepresentations underlying tion from the individual there would be a complete parallelism.</p>
+<p>abstract concept bu is not an ously enough, however, matter believe, must</p>
+<p>This, world.</p>
+<p>perceptual of the element have been in Plato's mind when he defined matter as</p>
+<p>/xcra-</p>
+<p>§ 91. The absurdity of this assertion is obvious, as aTrro. Aoyccr/xy</p>
+<p>Try roO vo.rov and since nothing d^op&lt;!&gt;rard but the assumption Xaf^ßdvov that everyis an of the act</p>
+<p>Abstracting r.v7v6e^ {Tm, thing which is, exists doubly, so that we should have reason, which, however, in this case leads exceptionally not before not one, but two worlds, resembling each to a perceptual representation, for which cause a concept but</p>
+<p>(Compare on this obscure other breadth, without hair's however having Plato pronounced it spurious, .0Ö09.</p>
+<p>to explain unsatisfactory attempts least contact passage and the various with, relation each other. myCommenlatio de Piatonis Sophista, Bonn, 1869, PP. 32-34.)</p>
+<p>The first of these two worlds is this real, perceptual</p>
+<p>I see with my eyes and touch with my world which hands.</p>
+<p>is, as we have seen, the product</p>
+<p>This world XVn. The Double World of the Half-Phüosophers priori consciousness and a posteriori sensamain three</p>
+<p>89. Kant proved that had</p>
+<p>Behind tions.</p>
+<p>world, according this the above are space, and causality, assumption, of nature,— time, another, which lies can never pillars our intellect:</p>
+<p>subjective forms obtain knowledge, and nothing but slightest which nowhere,— unless thereworld, material inevitably, that fore probably whence exists follows perhaps presented in them, is merely the form in which things the imagination of those thinkers, whose names we appear to me, but not what they are in themselves.</p>
+<p>omit invites to a renewed examination of them they own way, their ignoring</p>
+<p>Kant's XVni. Kant and the Phüosophy after him discovery, they will allow us to do the same with them.</p>
+<p>The distinction between phenomena and S 92</p>
+<p>§ 94. Amongst those who admit Kant's doctrine, is as old as philosophy itself, things-in-themselves we distinguish such as accept is not it, but evade quences,—of these we spoke in the foregoing chapter its conseall philosophy (so far as empirical science nay consciousconcealed under the name) expresses and such as have the courage to adopt not only the</p>
+<p>It was Kant, however, great contrast. ness this transcendental dogma but also the conclusions which basis, by showing that scientific who first gave necessarily follow from is the forms of the Understanding, inherent in our</p>
+<p>This was the way taken by Schopenhauer.</p>
+<p>of which Being-in-itself becomes intellect, by means in many stands remarkable to Kant visible to us as the material world extended in space respects</p>
+<p>Plato to Sokrates.</p>
+<p>All of Kant will rest are at best like therefore</p>
+<p>The appearance and time.</p>
+<p>" imperfect Sokratists."</p>
+<p>the so-called history remain for all time the turning-point</p>
+<p>For an Aristotle wait not future means to</p>
+<p>Thousands of busy of philosophy, and whoever hands are stirring philosophise, must first of all come to an understandcorners all empirical</p>
+<p>But a little while, and the whole world sciences.</p>
+<p>The pith of Kant's doctrine pipilikäbhyas— will ing with his teaching.</p>
+<p>day a priority perceive is the transcendental dogma of the that has dawned.</p>
+<p>Let us hope must decide that under the impending each space, and causality time, are but two salutary revolution which</p>
+<p>Schopenhauer's</p>
+<p>There doctrine whether to accept or reject the domain cause there are but will of empirical science, the it can be rejected grounds on which depth thought may</p>
+<p>Schopenhauer's</p>
+<p>Accordingly not two ways open to those who accept overwhelmed as was that of Plato by Aristotle.</p>
+<p>four classes,</p>
+<p>Kant into fall after philosophers which include all thinkers, present and future.</p>
+<p>Those who reject Kant's teaching can have S 93 are they either, doing two reasons for only unable to convince themselves of the validity of his these exposition our case arguments,— in this bination few primary elements, produces astonishing wealth</p>
+<p><em>Scan pages 30–54 of the <a href="https://archive.org/details/elementsofmetaph00deus">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p32-1">
+<p>too</p>
+<p>objects were</p>
+<p>that of pure</p>
+<p>bodiless</p>
+<p>intelligences, the&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>Cogüo, ergo sum " restricted (as it seems) that which is&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>the</p>
+<p>powerful ")</p>
+<p>are</p>
+<p>therefore</p>
+<p>fre-</p>
+<p>but</p>
+<p>innate</p>
+<p>quently not</p>
+<p>ideas,</p>
+<p>our senses,</p>
+<p>indeed,</p>
+<p>the organs of relation; and There there are three innate functions of the brain,—space,</p>
+<p>therefore,</p>
+<p>but</p>
+<p>are</p>
+<p>vijita-</p>
+<p>tndrtya^^</p>
+<p>samyafa-indriya,</p>
+<p>so- much "whose</p>
+<p>etc.,</p>
+<p>not</p>
+<p>senses</p>
+<p>are</p>
+<p>T- wk'</p>
+<p>paraphrases time, and causality, which constitute the very nature</p>
+<p>Whose will IS not excited by the perceptions of the senses."&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-empirical-standpoint.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. The Empirical Standpoint">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. The Empirical Standpoint
+</div>
+</div>
+</a>
+<a href="appendix-to-the-first-part-of-metaphysics.html" class="md-footer__link md-footer__link--next" aria-label="Next: Appendix to the First Part of Metaphysics">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Appendix to the First Part of Metaphysics
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
