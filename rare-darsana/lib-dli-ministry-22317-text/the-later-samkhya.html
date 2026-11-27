@@ -1,0 +1,698 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-dli-ministry-22317-text/the-later-samkhya.html">
+<link rel="prev" href="the-samkhya-karika.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. THE LATER SAMKHYA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-the-later-samkhya" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. THE LATER SAMKHYA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Samkhya system (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editorial-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+EDITORIAL PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samkhya-in-the-upanisads.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SAMKHYA IN THE UPANISADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samkhya-and-buddhism-and-jainism.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SAMKHYA AND BUDDHISM AND JAINISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-the-great-epic-and-the-origin-of-samkhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE PHILOSOPHY OF THE GREAT EPIC, AND THE ORIGIN OF SAMKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="samkhya-and-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SAMKHYA AND YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sastitantra.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE SASTITANTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="greek-philosophy-and-the-samkhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. GREEK PHILOSOPHY AND THE SAMKHYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-samkhya-karika.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE SAMKHYA KARIKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. THE LATER SAMKHYA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-later-samkhya.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. THE LATER SAMKHYA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-the-later-samkhya" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 THE LATER SAMKHYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-the-later-samkhya" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 THE LATER SAMKHYA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-the-later-samkhya">Chapter 8: THE LATER SAMKHYA<a class="headerlink" href="#chapter-8-the-later-samkhya" title="Permanent link">&para;</a></h1>
+<h2 id="81-the-later-samkhya">8.1 THE LATER SAMKHYA<a class="headerlink" href="#81-the-later-samkhya" title="Permanent link">&para;</a></h2>
+<p>KGrika it appears to be the older:</p>
+<p>this view is not, however, supported by any detailed argument, and certainly does not seem conclusive.</p>
+<p>All that can be said of it with certainty is that Vijianabhiksu in his commentary on the Sara attributed it apparently to the same author as the Sara, being a brief exposition of what is said at length in the Sara, and that the text has, in comparatively recent times, at least in some parts of India, as at Benares, attained a popularity which is much greater than that of the Kari#a.</p>
+<p>The language is not marked by any special sign of date, and Max Miller thought that the different order of categories and the numerous names not elsewhere used were rather a sign of primitive and original character than of lateness,</p>
+<p>On the other hand, it must be said that the relegation to the end of the category of painis certainly curious and artificial in appearance, as contrasted with the position which pain occupies at the beginning of the Karika as giving the tone to the whole system, and the fact that the term 7atfvasamasa shows that the work is @ compendium is surely evidence against the text representing the origina) Sittras of the school.<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">1</a></sup></p>
+<p>After an enumeration and explanation of the twenty-five principles, arranged as the eight evolvents, nature, intellect, individuation, and the five fine elements; the sixteen evolutes, arranged as the five organs of perception, the five organs of action, mind and the five gross elements; and spirit, the tract proceeds to enumerate the three Gunas and to explain their nature.</p>
+<p>Then come brief explanations of the process of evolution and the resolution of the evolved, going from nature to the material elements, and from the material elements back to nature.</p>
+<p>Thereafter the intellect, dividuation, mind, and the ten senses are set out as psychical and subjective over against the objects of their activity and the presiding deities, 2 concept which is decidedly more at home in the Vedanta than in the Samkhya.</p>
+<p>Then come the five Abhibuddhis, which are forms of the activity of intellect, ascertainment, self-reference, desire, wil] to act, and action, terms of somewhat doubtful sense and import.</p>
+<p>Then come the five Karmayonis, sources of action, enumerated as energy, faith, desire bliss, carelessness, and desire knowledge, but also differently explained.</p>
+<p>The next topic is the five breaths or vita] airs; Prana is expiration connected with the mouth and nose; Apana is connected with the navel which draws downwards;</p>
+<p>Samana is connected with the heart, moves equally about, and has been compared, though doubtlessly erroneously, with the circulation of the blood; Udana is connected with the throat and goes upward:</p>
+<p>Vyana is the all-pervader.</p>
+<p>The presence of these five as a special topic is in contrast with the view of the Karka, which does not accept the vital airs as anything more than the joint working of mind and the organs.</p>
+<p>After the vital airs come the five Karmatmans, which are descriptions of the activity of the self:</p>
+<p>they are Vaikarika, the doer of good works ; Taijasa, the doer of bad works; Bhitadi, doer of hidden works ; Sanumana, the doer of what is reasonable;</p>
+<p>and Niranumana, the doer of what is not reasonable.</p>
+<p>The next topics discussed are the five Avidyas, the twenty-eight Aéaktis including the seventeen Atustis and Asiddhis, the nine Tustis, and the eight Siddhis.</p>
+<p>Then come the eight cardinal facts, Milikarthas, which are the existence, unity, purpose, and devotion to the interest of another of nature, the otherness from nature, the non-agency, and multiplicity of spirit, and the temporary union and separation of spirit and nature.</p>
+<p>The next two topics are the creation of benevolence, the production of the gross from the fine elements, and the Bhittasarga, the divine creation in eight divisions, the animal and the vegetable creation in five, and the human creation in one.</p>
+<p>Bondage is then described as threefold, according as it is connected with belief in any of the evolvents as the highest reality, or with belief ina similar position as to the evolutes, such as is shown in devotion to objects of sense, and bondage by sacrificial gifts.</p>
+<p>This curious form of bondage arises when men through misconception give gifts to the priests, and is a distinct sign of hostility to the sacrifice, which is not seen in the Xa@rikd.</p>
+<p>Then come the three kinds of Moksa, release, arising from the increase of knowledge, the quieting of the senses, and lastly, as the outcome of the destruction of merit and demerit by these means, the destruction of the whole, producing the detachment of spirit from nature, and concentration of spirit upon itself.</p>
+<p>Then come three forms of proof, and finally the doctrine of misery, subdivided into three according as it is concerned with and arises from the body or mind, is caused by others, or produced by fate. From this misery release can be obtained by the study of the 7ativasamdasa.</p>
+<p>This summary of the contents of the 7attvasamasa does not suggest that it has any special claim to antiquity: it probably represents one of several forms of arranging the Samkhya principles, of which another form is preserved in the Sas#tantra list of topics... any case, however, as the treatise itself is far too brief to give valuable information regarding the system, the<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">2</a></sup> value of the work is much inferior to that of the Sankhya Karika on the one hand, or the Samkhya Satra on the other.</p>
+<p>It is probably of importance for the later date of the Tattvasamasa that it is not cited by Madhava in his account, written about A.D. 1380, of the Samkhya in the SarvadarSanasamgraha, where he uses as the basis of his exposition of the system the Xa@rikd.</p>
+<p>He also ignores the Samkhya Saira itself, which thus appears to be later than his period.</p>
+<p>On the other hand, it cannot be much later, for it is commented on by Aniruddha, who wrote about A.D. 1500, and by Vijiianabhikgu in the second half of the sixteenth century A.D. The work has also been commented on by Vedantin Mahadeva at the end of the seventeenth century, and Nagega Bhatta at the beginning of the eighteenth; the former in his comment on the last five books follows Aniruddha faithfully, in the first copies Vijfianabhikgu, but has independent value ; the latter is a mere imitation of Vijfianabhiksu.</p>
+<p>Despite, however, the modern date, the Sara is a source of considerable importance, and may contain a good deal of old matter, though in its present form it is certainly not so pure an exposition of the system as the Karzka.</p>
+<p>This is obviously, in some measure at least, the case as regards the criticisms of other philosophies, which make up an essential part of all Indian, as of other, philosophic systems.</p>
+<p>The appended verses to the Karik&amp; expressly say that these critiques are omitted, and much of the omission may be supplied in the Sara. On the other hand, we cannot say how much: the Sara which freely uses the Karzka also uses phrases borrowed from Samkara, and therefore must be treated as a work the composers of which were quite capable of adding much of their own.</p>
+<p>As the text stands, practically all the leading philosophical systems receive their share of disapproval.</p>
+<p>The materialism of the Carvakas is met by the refutation of their denial of the validity of reasoning by the reference to its self-destructive nature, since no amount of perception will give a doctrine any validity, and by the reply to the favourite argument of the production of intelligence from unintelligent things, on the analogy of intoxicating power from an aggregate of herbs, that the intoxicating power is latent in the ingredients, but there is no trace of souls in the psychic organs.</p>
+<p>The Jain doctrine of the co-extension of soul with body is refuted by the argument that, as all that is limited is temporary, souls would be temporary also.</p>
+<p>Objections are raised to the Buddhist denial of the soul, to its assertion of the momentary character of the world, and to its belief in the annihilation of personality as final release.” The special doctrine of the Vijnanavadins, that nothing exists but consciousness, is refuted as well as the nihilism of the Madhyamikas.</p>
+<p>The Nyaya and Vaisesika philosophies are severely criticized: their schemes of categories are rejected as inadequate, their belief in atoms is rejected, and their denial of a primitive material is answered. The doctrine of the eternity of the mind, space, time, the ether and the atoms of the other four elements is denied, as is the atomic size of the mind, on the ground that it must have some dimension in order to act simultaneously with more than one of the senses.</p>
+<p>The derivation of the senses from the elements is equally contested.</p>
+<p>Moreover, the doctrine of causality of the Samkhya, which asserts the permanence of the cause in the product, is defended against the logicians’ view that the product has no existence before its production and after its destruction as such.</p>
+<p>The category of inherence, Samavaya, supported by these schools, is rejected in favour of the simpler view that what it means is really to be expressed by the nature of the object in question.</p>
+<p>The whole theory of soul as really active is rejected, and with it the theory that release consists in the freeing of the soul from certain characteristics.</p>
+<p>The idea of a personal deity which is accepted in the later, if not in the original form of both these philosophies, is definitely rejected, partly because it is unnecessary and interferes with the effective work of transmigration, and partly because to allow such a deity would be to leave him responsible for the misery in the world.</p>
+<p>The doctrine that the Veda is a product of a god is naturally also denied, and in its place is developed a doctrine of the recreation of the Veda at each creation of the world as a result of itself alone, in this point departing from the doctrine of the eternity of the Veda adopted by the Mimamsa school.</p>
+<p>From that school also the Samkhya differs in rejecting the additional means of proof, such as analogy, accepted by that system, and its theories of the eternity of sound, and of the essential connection of word and sound. From the Vedanta of Samkara the system differs by opposing bitterly the doctrines of the unity and the sole existence of the soul, the refusal to accept a primitive material, the doctrine of ignorance and illusion, and the view that the released soul has enjoyment as its characteristic, a view which contradicts the whole theory of the Samkhya that isolation alone is the end. ‘The Sarnkhya also rejects, in its sister system of Yoga, the doctrine of a personal deity and of the eternity of the Sphota, the concept expressed in the complex of letters of the alphabet which make up a word,*</p>
+<p>But in rejecting many of the theories of the other schools the Samkhya Satra shows itself not uninfluenced by one at least of them: the work makes remarkable efforts to prove that its views are in full accord with scripture, to which it attributes conclusive value, and endeavours to show as accordant with the Samkhya itself the statements in scripture regarding the personality God, the unity in the absolute, the joy which is asserted to be part of the nature of the absolute, and the heavenly bliss acknowledged in the Vedanta as a step on the way to final release.</p>
+<p>Indeed, the text goes so far as to hold that obedience to the traditional rules of action has a good effect towards securing final release, and to talk of the attainment of the nature of the absolute. pa.gghte Es Abeug, Festschrift H. Windisch (Berlin, 1914), pp.</p>
+<p>On the main doctrines of the system the later texts throw little new or valuable light.</p>
+<p>Peculiar’ to them is the doctrine that the spirit throws light on the inner organ, or that the spirit serves as a mirror in which the inner organ is reflected.</p>
+<p>The importance of this doctrine lies in the fact that it is held to explain the mode in which spirit is apprehended.</p>
+<p>All perception is due to the inner organ forming in itself a picture of the thing to be perceived, which is reflected in spirit; similarly it forms such a picture of the spirit, and when the spirit reflects itself in the inner organ it brings its reflex, and therefore its self, to conscious knowledge. Another simile used to express the relation of spirit and nature, which is in itself purely unconscious, is that of the reflection of the red Hibiscus shoots in a crystal near which the flower lies: the crystal remains unaffected by the reflection.</p>
+<p>Ingenious as all these comparisons are, it cannot be said that they lend much clearness to the subject-matter with which they deal.</p>
+<p>But they warn us of the danger of treating the evolutes of nature as being essentially material and as made into psychic states by the influence of spirit.</p>
+<p>The conception of the inner organ, consisting of intellect, individuation and mind, cannot be regarded as equivalent, as suggested by Garbe,’? to the nervous system, to which psychic meaning is given by the reflection in spirit or the light thrown by spirit.</p>
+<p>Rather the conception is that all the psychic states of experience in an unconscious condition are present in the inner organ, waiting to become actual by the addition of the element of consciousness given by spirit.</p>
+<p>With this view accords best the fact that the system of the Satra regards as persisting in unconsciousness in the intellect the impressions of experience which give rise psychic dispositions, Samskaras.<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">3</a></sup><sup id="fnref:p112-2"><a class="footnote-ref" href="#fn:p112-2">4</a></sup></p>
+<p>A further development of doctrine, and not a happy one, may be seen in the treatment of intellect and individuation.</p>
+<p>The only tolerable theory is that in some way nature is converted into intellect or consciousness by the influence of spirit, and that the result of individuation is to split up this consciousness, which must be regarded as not having attained to consciousness of itself, into definite individuals possessed definite selves.</p>
+<p>These individuals would essentially possess also individual consciousnesses, as the principle of individuation would carry with it as an essential presupposition consciousness in order to become self-conscious: this fact explains why in the Satra (iii, 9) the constituents of the inner organ, fine body or psychic apparatus, are reckoned at seventeen in place eighteen, intellect and individuation falling under one head,</p>
+<p>From the individual principle naturally can be derived the senses with mind, and, as suggested in the Katha Upanisad</p>
+<p>(iii), the objects of the senses in the shape of the fine elements, from which the gross elements proceed, and this is clearly the main view of the K&amp;rik@,</p>
+<p>On the other hand, the S#fra evidently regards the whole process as being a cosmic one, the principle of individuation producing cosmic organs, and elements, and the corresponding individual principles being derived from the cosmic,</p>
+<p>It is characteristic of the difficulty of the doctrine, and of its absurdity, that the explanation of the derivation is nowhere given: the Sara</p>
+<p>(iii, 10) merely says that from the one psychic apparatus many were produced by reason of the difference of the works, an explanation which is subject to the disadvantage that it begs the question, since the distinction of works presupposes individuals, and individuals presuppose separate psychic apparatuses with which to perform works.</p>
+<p>The probable explanation of the effort to fill up the system is to be seen in the fact that the Xarzk@ itself evidently allows inorganic nature to be in some way directly connected with nature, and not merely, as it should consistently be, derived for each individua] from the fine elements which form part of his psychic apparatus.</p>
+<p>In the third place, the S#ra develops in detail the doctrine of the process of the creation and the destruction of the world, which presents in a more philosophic shape the doctrine of the ages of the world found in the epic and common to the philosophies.</p>
+<p>Nature and spirit are ever ready for creation: the former seeks to develop for the enjoyment and final release of spirit, and the latter is ready to play its part of dnlooker, but, of course, it is impossible to find any beginning in time for the process.</p>
+<p>Each creation follows on a period of destruction in which everything has been resolved back into a state of inactivity, in the sense that the three Gunas, instead intermingling in their constant activity, merely produce each its self.</p>
+<p>Nevertheless, as soon as the result of the work done before has found the correct time, the process commences afresh, all spirits having their psychic apparatuses evolved according to the impressions left upon them by the acts done in their last existences, which have left them with a definite moral character, and with the disposition produced by their failure to recognize the separation of spirit and nature.</p>
+<p>During the period of the continuance of the world in a state of destruction, as the psychic apparatuses of the spirits are existing only ina fine condition and are not evolved, there is no difference as regards actual conditions of existence between the free and the bound spirits, but the evolution exposes the latter to all the woes of existence.</p>
+<p>In each period some escape for ever by the acquisition of the essential knowledge, but the work of nature will never be over, since the total number of spirits is infinite, and the whole can thus never be released.</p>
+<p>In the relation of the fine and the gross elements to the senses, there is clearly a difference of opinion between the Xarzk@ and the Sgira. The former evidently holds the simple view that the senses can perceive the fine elements, and that it is not the gross elements alone which can thus be seen.</p>
+<p>The Séra, on the other hand, restricts to gods and Yogins the power to see the fine elements and accords to the senses the power only of seeing the gross,</p>
+<p>Moreover, it seems probable that the view of the fine elements taken in the Sara was that each of them was only the basis of the senses in question: thus sound represents the base element of sound, not the special sound which is heard, and so forth, this being the explanation of the term Avisesa, without distinctions, which in the X4@riéa@ points rather to the fine elements being each composed of the substance in question alone, and not, like the gross elements, of portions of all the others,</p>
+<p>These fine elements are expressly declared not to be indivisible, and are thus distinguished from the atoms of the Nyaya and Vaisesika theory, which are rejected by the Samkhya on the ground that they could never, in view of their possessing no extension, make an extended object.</p>
+<p>Moreover, the distinction between the fine elements and the subtle portions of the gross elements, which belong, with the fine elements, to the psychical apparatus, is maintained in the later texts, in the form of the doctrine of the Ativahika body (iii, 12; v, 103).</p>
+<p>On the other hand, further details are given of the process of growth of the gross body, which is really composed of earth, not of three elements, fire, water, and food, that is earth, as in the view of the Vedanta, nor of the four, nor of five as in the popular view, which in the epic is attributed to Paficasikha himself.</p>
+<p>The other four elements aid only in producing the stability of the body: water sustains the blood, fire the heat of the body, air the breath, and ether the windpipe.</p>
+<p>The breath, which in the Harika plays a very restricted part, here appears, under the influence of the Vedanta, as the principle controlling the growth of the body under the guidance of spirit, with which, indeed, it seems to be conceived as united even before the production of the embryo.</p>
+<p>The kind of body is determined by the power of former action, but not the building up of the body,a point in which the Samkhya differs from the Nyadya and Vaigesika doctrine.</p>
+<p>The other organic beings, those of station superior to man, beasts, and plants, are similarly composed, but plants are, though endowed with bodies, deprived according to the later texts, but not according to the epic, of outer senses, so that spirits in them cannot act, but merely undergo penance for previous actions.</p>
+<p>The union of spirit with the inner organ, the senses, the fine elements, and the body produces the empiric soul, Jiva, a term which is mainly Vedantic, while the inner organ and the other elements, which produce from spirit the soul, are styled Upadhis, again a term proper to the Vedanta.</p>
+<p>The individual soul has, however, no real existence at all: itis not an entity;</p>
+<p>all that exists on the one hand is the body and the psychic apparatus, and on the other hand pure spirit, which is really unaffected by the Upadhis, but which by its light causes them to emerge into consciousness.</p>
+<p>Release consists in the realization that spirit is not bound by the Upadhis, and cannot be so bound.</p>
+<p>The parallelism of this view with that of the Vedanta is too marked to be accidental, and doubtless the influence of that school must here be recognized.</p>
+<p>The connection of spirit and its psychical apparatus is absolutely continuous and without beginning in time, though it can be ended:</p>
+<p>it arises from the failure to discriminate between spirit and nature, and this failure in each life is a consequence of a failure in the preceding life, which leaves in the empirical soul an impression which becomes real in its next existence. The result of the attainment of discrimination is made very much more clear in the Sgéra than in the Karika: the fate of spirit is existence, but entirely without consciousness, as follows inevitably from the fact that there is now no object for the subject to become united with.</p>
+<p>Moreover, the idea that such a state is one of bliss is properly and logically in accordance with the KG@rika@ expressly rejected, as against the Vedanta theory,</p>
+<p>On the means of proof the later text gives little new light:</p>
+<p>the appeal to the evidence of scripture is far more frequent than might be expected in a system which lays such great stress on reasoning, but this appeal is accepted in the AX@rik@, and there is not the slightest reason to assume’ that the term Aptavacana, which is the normal designation of this branch of proof, ever meant merely skilled instruction.</p>
+<p>But a real advance is made on the A@rzka@ in the assigning of a definite character to space and time, which are made to be qualities of nature regarded as a unity, and to be eternal and all-present.</p>
+<p>In the empiric world both appear as limited, and are explained in a quite inconsistent way by origination from the ether through its conditioning by the masses of corporeal nature, on the one hand, in the case of space, and by the movement of the heavenly bodies in the case of time.</p>
+<p>The first conception is no doubt superior to that of the Vedanta, which produces space from the Atman, but it is not much superior to the view of the Nyaya and Vaisegika, which call space and time substances,” nor in any of the cases is the real problem of either space time seriously faced or realized.</p>
+<p>The S#ira also includes many points which the Karika leaves out as unessential,</p>
+<p>It deals doubtfully with the old question of works as opposed to knowledge and is inconsistent, in one place allowing them value, while in others the more consistent view of their total valuelessness comes out, a fact which accords with the lack of any ethical side to the Samkhya system.</p>
+<p>The necessity of a teacher is laid down, and the only true teacher is one who has attained the saving discrimination in the period before his final release in death: the winning of such a teacher is the result of good deeds in previous lives.</p>
+<p>A real furtherance, but not a means to secure release, is indifference, Vairagya, which, again, is a motive for refraining from doing good deeds, with which it is incompatible: moreover, the same quality is definitely opposed to a man’s association with other men, which is a hindrance to the desired end. difference is divided into the higher which arises only<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">5</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">6</a></sup> after the attainment of discrimination, and the lower which precedes it: if the latter is carried to its furthest limit, the result is birth as a god in the next world period, pending which the person is merged in nature. Mere hearing of the teaching of the truth is not enough: it must be accompanied by reflection and meditation, and in a marked degree, in contrast to the earlier Karika, the Saira adopts large masses of the Yoga technique as a means of producing the desired isolation of spirit and nature.</p>
+<p>Moreover, the Stra also accepts from the Yoga the doctrine of the high value asceticism and the Yogin’s power to see all things future and past, a power which, as we have seen, is consistent with the Samkhya doctrine of the reality of the product in the cause.</p>
+<p>It is characteristic of the Samkhya that it does not restrict, like the Vedanta, the saving knowledge to the three upper classes of the Aryan community to the exclusion of the Sudras.</p>
+<p>This generosity of outlook is seen already in the great epic (xiv, 19,61), where the result of Yoga is distinctly declared to be open even to women and to Siidras, and the same sentiment can doubtless legitimately be recognized in the fact that the system, despite its fondness for sub-divisions, actually classes in its theory of the kinds of living creatures men in one division only, while divine beings fall under no less than eight.</p>
+<p>The motive for the difference of treatment doubtless lies in the fact that the Simkhya, like the Yoga, does not build on the Veda exclusive foundation, and therefore, unlike the Vedanta, it does not fall under the rule which excludes Sidras from even hearing the Veda recited.</p>
+<p>The fact that the Veda formed one of the sources of proof of the system was not any more inconsistent with the system being made available to all, than the fact that the epic which contains Vedic quotations was equally open to Sidras to hear.</p>
+<p>The tendency to obliterate the differences between the Samkhya and the more orthodox philosophies appears in the most pronounced form in the commentary of Vijfianabhiksu on the Samkéhya Satra, and in his Samkhyasava, written about the middle of the sixteenth century A.D.</p>
+<p>Vijfianabhiksu, as is seen also in his other works, was convinced that all the six orthodox systems of philosophy contained the absolute truth in their main principles.</p>
+<p>This paradoxical result is achieved by holding that the Nyfya and Vaigesika systems are true in so far as they treat of the difference between the self and the material body, but that in attributing agency to the self they merely use popular terminology, which is corrected in the Samkhya system. That system is in appearance atheistic, but Vijfidnabhikgsu explains this difficulty away in various modes. The atheism of the Samkhya is in his view merely a concession to current phraseology, again advocated in order to prevent men failing to obtain true enlightenment by devotion to the ideal of attaining divine rank, or again, as suggested in the Padma Purdya, the doctrine is expressed in order to mislead evil men and prevent their attaining the true knowledge. After this achievement, it is easy for Vijianabhikgu to overcome the difficulty that the Vedanta teaches the non-existence of individual souls, and the doctrine of the unity of the absolute, while the Samkhya believes in innumerable individual souls and denies an absolute. The unity of souls of the Vedanta is resolved into a denial of difference in kind, and the monism of scripture is either attributed as a view for the mind devoid of the discriminative understanding, or is asserted merely to mean the absence of separation in space of the souls and matter, which accords with the Samkhya view that souls and matter are alike all-pervasive.</p>
+<p>Similarly, the assertion of the Vedanta that nature is not real, as in the Samkhya, but a mere illusion, is explained away by the adoption of the view that the Maya of the Vedanta is really equivalent to the matter of the Samkhya.</p>
+<p>While in these views of the Vedanta Vijianebhiksu is following in the main the original sense of the Brakma Sara, it is perfectly clear that his treatment of the Samkhysa is radically in contradiction with the atheism of that system, which is set out with arguments in the very text (v, 2-11) which he professes to expound.</p>
+<p>The attitude adopted by Vijnanabhikgu is significant of the theistic spirit of his age: in his exposition the six systems present themselves as nothing but atheistic exposition of the universe, presented less directly in the four systems of the Nyaya and Vaigesika, Samkhya and Yoga, and brought out in the clearest manner in the Vedanta.</p>
+<p>By this device the Samkhya philosophy brought into the main current of Indian thought and relieved from the disadvantages of its atheism, which doubtless accounts for the comparative disfavour which the Samkhya system had long fallen in India, and to which Vijfianabhiksu himself bears emphatic testimony.</p>
+<p>We owe to Vijiianabhiksu the clearest exposition of the nature of the Gunas as constituent elements, and on certain points of interest he develops views different from those of Vacaspati in his exposition of the Karika, Vacaspati holds that there is no contact (samyoga) of any state of intellect with spirit, but that there is a reflection of spirit in intellect, through which the state becomes transformed into consciousness,</p>
+<p>This obviously leaves unintelligible the process by which spirit is held to be the experiencer of the state of intellect, and</p>
+<p>Vacaspati’s only contribution the explanation of this difficulty is the doctrine that there is not indeed contact between intellect and spirit, but a proximity (samnidhi) consisting in a peculiar fitness {yogyata), in virtue of which spirit appears to be united with intellect and intellectual states are ascribed to spirit.</p>
+<p>Vijfiainabhiksu holds, very reasonably, that this ascription of fitness to spirit leaves release inexplicable, since, if spirit had this quality, it would necessarily continue always to enjoy the experiences represented in the intellect.</p>
+<p>He admits, therefore, a real contact of spirit and intellect, while denying that contact involves any change in spirit; change is confined to intellect alone; when these changes are reflected in spirit, there arises the idea of spirit as an experiencer, and, when spirit is reflected back in intellect, its states appear as conscious.”</p>
+<p>It may be doubted whether this explanation is any more intelligible than that of Vacaspati.</p>
+<p>Vijiianabhiksu again holds that the senses perceive directly things as determinate without the intervention of mind, to which are assigned the duties merely of desire, doubt and imagination, while Vacaspati accepts the view that the senses by themselves give mere sensations and that it falls to that function of mind known as imagination (sasekalpa) to work up these indeterminate data into determined percepts. Vacaspati, of course, is here adopting the view current in logical circles in his time.?</p>
+<p>Vijiinabhikgu again accepts the view that the separation of Ahamkara and the evolution of the Tanmatras take place in intellect, while Vacaspati derives the latter from the former, and hints at the doctrine that individuation produces hot the senses and their objects by a sort of desire or will.</p>
+<p>While the attempt of Vijnanabhikgsu could not expect to result in the establishment of the authority of the Samkhya as a system, the influence of that philosophy may doubtless be traced directly in the free admission of elements of the Samkhya into the texts of the later Vedanta,</p>
+<p>This interfusion of Vedanta and Samkhya elements is seen in the Bhagavadgita, but the doctrine of Gunas was distinctly repudiated by Samkara, and its reappearance in texts, which accept his general principles and believe in the illusory character of the world, is a clear proof that the reasoning of the Samkhya was felt to have great weight.</p>
+<p>Of this syncretist tendency, which is seen clearly in the Paficadasi of Madhava in the fourteenth century A.D,, the classical example is to be found in the Vedaéutasara of Sadananda, a work written before A.D. 1500.</p>
+<p>Sadananda identifies, as in the Svetasvatara<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">7</a></sup><sup id="fnref:p121-2"><a class="footnote-ref" href="#fn:p121-2">8</a></sup> Upanisad, the Maya, or Avidya, of the Vedanta with the Prakrti of the Samkhya, and by accepting the view thet Prakrti is composed of three elements obtains the means of fitting much of the Samhkhya system into the Vedanta.</p>
+<p>From the Brahman, which is regarded by him as essentially Caitanya, or spirit, is produced through envelopment with ignorance in its constituent of Sattva the world-spirit, [Svara, whose causal body out which he creates all things is composed of the whole of ignorance.</p>
+<p>On the other hand, from the Caitanya through envelopment with Sattva in an impure form, that is mixed with the constituents, Rajas and Tamas, arises the individual spirit,</p>
+<p>Praja, which has causal body out of which it creates individuation, etc., and which is composed of only a part of ignorance. further result of envelopment is the creation of the world-soul, Sitratman, and the individual soul, Taijasa, from the world-spirit and the individual spirit, by the production, through the effect of the constituent Tamas, of the fine body.</p>
+<p>From the Caitanya enveloped by ignorance through the predominance of Tamas arises the ether; from the ether, wind; from wind, fire;</p>
+<p>from fire, water; and from water, earth. each of these elements, however, which are only in a fine state, there is a portion of the constituents Rajas and Sattva as well as of Tamas.</p>
+<p>From these five Tanmatras arise the fine body, consisting of five organs of perception produced from the Sattva portions of the corresponding five elements, of five organs of action arising from the Rajas portions of the elements, of intellect and mind consisting of united portions of Sattva from the elements, and of the five breaths, consisting of united portions of Rajas from the five elements.</p>
+<p>In intellect and mind, thought, Citta, and individuation are held to be included, and in this respect, as in the giving of an independent position to the five breaths, the Samkhya doctrine is abandoned. Similarly, in the view of the production of the elements from one another in a series, Sadananda follows the Taittirtya Upanisad (ii, 1} and not the Samkhya. the other hand, the development of the gross world-body and the individual body, Vai&#36;vanara and Viéva, takes place according to the Samkhya rule of five elements, not according to the Vedanta rule of three.</p>
+<p>At the same time it must be noted that the influence of the Samkhya is clearly limited in extent:</p>
+<p>the whole system of four states, Brahman, [évara and Prajiia, Stitratman and Taijasa, Vaigvanara and Viéva, is based on the Vedanta view of the four conditions of the self, in its conditions of freedom from bondage, deep sleep, dreaming, and waking, respectively, as set out in the Brhadaranyaka</p>
+<p>Upanisad</p>
+<p>(iv, 3-4), the</p>
+<p>Mandakya Upanisad (3-5), and in a developed form in the Wrsisnhottaralapaniya</p>
+<p>Upanisad.</p>
+<p>It is, however, possible that in the care taken to insist on the cosmic character of the process, which in the earlier</p>
+<p>Upanisads expressly restricted to the states of the individual souls, there may be seen the influence of the Samkhya, with its insistence on the cosmic character of the development of Prakrti, and, despite the constant variation of detail, the importance of the Gunas in the system is obvious.</p>
+<p>While the interaction of Vedanta and Sarmkhya is thus marked, there are few traces of close connection with the Nyaya school.</p>
+<p>The most important is the exposition the doctrine of inference found Vacaspatimiéra’s commentary on Samhkhya Karika 5, which appears to mark an independent development by the Samkhya of principles adopted, more or Jess uncritically in the first instance, from the Nyaya rather than to contain a record of a doctrine presupposed by the early form of Sathkhya.*</p>
+<p>In this view inference divided into direct (vita) and indirect (avifa); the latter category coincides with Sesavat, and means proof by the elimination of alternative explanations;</p>
+<p>the former includes parvavat and samauyaio drsta, which differ in that the result of the former is a judgment dealing with realities which can be perceived, while the latter<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">9</a></sup> gives alternative of such imperceptible entities as the senses or the soul.</p>
+<p>An alternative suggestion is made by Jacobi,’ who also rejects the theory that the distinction of direct and indirect belongs to the early Samkhya.</p>
+<p>The Nydya Stra and the Bhasya of Vatsyayana appear to hold that proof should be effected by likeness and dissimilarity (sadharmya and vaidharmya); thus ‘‘ sound is perishable, because whatever comes into being is perishable, like a pot” gives a proof by similarity, while “‘sound is perishable, because what does not come into being is eternal like the soul’’ is a proof by dissimilarity.</p>
+<p>To this view the Buddhist logicians, from Dignaga onwards, objected that the distinction of modes was merely formal, not real, and Uddyotakara, replying to their criticisms on Vatsyayana, recognizes in effect their view as valid, and gives, therefore, a new version, in which proof by dissimilarity is interpreted as applying to that form of proof known in the Nyaya henceforth as negative only (Aevalavyatirekin), in which the proof must rest on a negation in the absence of any possible positive form; such a case is the establishment of the dogma that a living body must have a soul, since, if not, it must be without the breath; only that which is without soul is without breath, and a living body is never found without breath.</p>
+<p>This form of argument he styles Avita, and it is made clear by Vacaspati that the view was taken from another school.</p>
+<p>To some exponent of the classical Samkhya the innovation must be due;</p>
+<p>he was clearly after Vatsyayana and probably also after Dignaga, and before Uddyotakara in the seventh century A.D.*<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">10</a></sup><sup id="fnref:p124-2"><a class="footnote-ref" href="#fn:p124-2">11</a></sup></p>
+<p>INDEX</p>
+<p>Atharvaveda 28, 36</p>
+<p>BAMMON 75</p>
+<p>Abhayadleva 70</p>
+<p>Atheism 23, 32, 55,71, 105, 114, Abhibuddhi 102</p>
+<p>115</p>
+<p>Ativabika body 110 ‘Abhimina 41, 42</p>
+<p>‘Atman 5, 6, 19, 56, 58, 63 Aboriginal influence 17, 63</p>
+<p>Atomic six, of spirit’ 49, 50; of ‘Absolute, 5,6, 7, 13, 23, 24, 60, 61, roind 105 106, 114; and see Brahman Action, see Karman ‘Adrsta 28 ‘Ages of the World 21, 109</p>
+<p>Aupapatika Sitra 70 Aharhkara 10, 20, 24, 27, 41, 42,</p>
+<p>Avidya ignorance, 27, 71, 96, 98, 89-92, 102, 108, 116</p>
+<p>99, 102, 117 Abisbsa</p>
+<p>AviSesa 43, 54, 93, 110</p>
+<p>Avita, form of inference 118, 119 ‘Ahirbudhnya Sarkhite 70, 71 Air or wind, element 110, 117 ta 9, 37, 84,85, 90; and see Aisvarya a ure ‘itareya Aranyaka 17</p>
+<p>BADARAYANA 7,61 Aitareya Upanisad 9 Aja 12</p>
+<p>Bala 42, 46 lara 26</p>
+<p>Beasts 41, 111 Anaxagoras 75</p>
+<p>Belvalkar, S. K. 73n, 74n, 79, Anaximander 75</p>
+<p>80n Aniruddha 40, 42</p>
+<p>Bhagesodss ts 35, 36, 37, 40, 65, Aniruddha, commentator 104</p>
+<p>Bhagavatas 39, 42, 57 Anugtid 35, 37, 38, 40, 41, 43</p>
+<p>Bhautika 67 Anufravika 72</p>
+<p>Bhavas 11, 22, 69, 70, 95, 96 Anuyogadvira Sutra 70</p>
+<p>Bhoga 71 Anvikgiki 55, 67, 68</p>
+<p>Bhrgu 45 Apana 44, 102</p>
+<p>Bhiita 15 ‘Arada or ‘Arada 25, 26</p>
+<p>Bhatadi 102 Aristotle 76</p>
+<p>Bhitasarga 103 ASakti 72, 96, 103 Asambbiti 19</p>
+<p>Bhiitatman 14, 43</p>
+<p>Blind mag, simile of 31, 86</p>
+<p>Body, ae Gross body and Subtle Asiddbi 72, 103</p>
+<p>98, 103 ‘Asita Devala 45, 47</p>
+<p>Besage the 5,</p>
+<p>6, 13, 14, 37, 39, Asmité 96</p>
+<p>P02,</p>
+<p>40,82,</p>
+<p>47,55, 56, 88, 65,90, Asuri 46, 47, 49 ASvaghosa 25, 26 jrahman (masc.) 37, 40, 45, 52,</p>
+<p>Dharnigdherman 2B</p>
+<p>Dignaga = 71, 94, 115</p>
+<p>Drea 42, ‘7 Brahma Siitra 6, 34m, 61 Brahmavidya 55 Brahmanar doctrines of 6,</p>
+<p>18, 56,</p>
+<p>Dvesa 96 Breath, see Prana</p>
+<p>EARTH, clement 10, 12, 43, 110, Brhadaranyanka Upanisad 6, 8,</p>
+<p>117 v7, 19, 38,</p>
+<p>55, 60, 87, 118</p>
+<p>Ecstacy 63, 77 Brilliance 6</p>
+<p>Edgerton, F. 137, 630 Buddhacarita 25 ge, cosmic 20, 39, &#36;2 Buddhi 42, 89-93, 102, 107, 115,</p>
+<p>Eee sets of 35 116, 117 Buddhindriyas 42, 89, 91, 102</p>
+<p>Elements 12, 15, 93,94, 110; and Buddhism 14, 18, 23-33, 51, 82, see Mahabhita and Tanmatra</p>
+<p>Empedocies 75 105 ; bome of 88</p>
+<p>Energy 85 Bark, A, 82%, 188</p>
+<p>Epic and Sathkbya 35-62</p>
+<p>Epicurus 75 CAITANYA, 7</p>
+<p>Eschatology</p>
+<p>44, 98, 111</p>
+<p>Caraka, Sathkhya in 460</p>
+<p>Ether 43, 76, 93, 110, 117 Carvikas</p>
+<p>81, 104</p>
+<p>Ethics 44, 96, 112, 113 Causal series, in Buddhism 25, 26-29</p>
+<p>Evolution of nature 9, 10, 14, 41, Causality, doctrine of 29, 32, 83,</p>
+<p>89, 96, 102, 109 Chandogya Upanisad 6, 9, 12,</p>
+<p>FINE elements, see Tanmitra Sot 17, 19,</p>
+<p>55,93</p>
+<p>Fire element 10, 12, 110, 117</p>
+<p>Flower, with nine doors 20, 56</p>
+<p>Food, as element, see Earth tier, Chinese tradition 48, 69, 79, 80</p>
+<p>Form 26, 27, 28</p>
+<p>Four stages of self 118 Christianity, possible influence of</p>
+<p>Four truths 30 Citta 10, 41, 67, 117 ag SS will, and determination 44, Connection’ between spirit matter 22,37, 38, 49, ttn, BS,</p>
+<p>GARBE, R. 362, 431, 50, 53, 58, comiclogy 6, 37, 52, 53, 94, 95,</p>
+<p>63,69, 75, 76, 88, 90m, 101n, 103, 109</p>
+<p>107, 112% Creation and destruction of the</p>
+<p>Garbha Upanisad 21</p>
+<p>Garga 45, 52 world 109 Calika Upanisad 21</p>
+<p>Gaudapida 79, 80, 91n, 93, 94,</p>
+<p>1195</p>
+<p>Gantama 45 DAuLMANN, J. 54-58</p>
+<p>Gnosticism 71</p>
+<p>Dana 96</p>
+<p>G08 ii ds. 71, 74m, 105, 106; Dancer, simile of 31 proof of existence of 82;'devo- Deities ay over the senses tion to, as source release 44,</p>
+<p>100; and see Yevara Demccritos 7,</p>
+<p>Gods</p>
+<p>94, 110, 113 Deussen, P. Sn, On, 1dn, 29, 64,</p>
+<p>Gough, A. E. 139, 17%, 63n, 1070 81s, Son</p>
+<p>Grace of God 44. 100 Dharma 71</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0125.jpg" alt="Page 125 of the scan: a picture, a plate or a page with little text." loading="lazy" width="495" height="745">
+<figcaption><strong>Scan page 125.</strong> Page 125 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 106–127 of the <a href="https://archive.org/details/dli.ministry.22317">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p106-1">
+<p>Size Systems of Indian Philosophy, pp. 318. The later date, after A.D. 1400, is preferred by Garbe, Sambhya Philosophie, pp. 04, 95. it is before A.D. 1550.</p>
+<p>best-known commentary on'it is the ‘Sarhkhyakramadi</p>
+<p>pika.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Above, chap. v.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>How far the Kariéa recognizes this doctrine is wholly uncertain,&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-2">
+<p>‘Stshbhya Philosophie, p. 317. The doctrine of the inner organ as a unity is probably derived from the Vedanta.</p>
+<p>Cf. A. E. Gough, Philosophy of the Ubanishads, p. 39.&#160;<a class="footnote-backref" href="#fnref:p112-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>See Garbe, Saskhya Philosophie,</p>
+<p>pp. 84, 213 f.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>Cf. Frazer, Indian Thought, pp. oF</p>
+<p>98; Keith, Zndian Logic and Atomism, pp. 232 ff.&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>Oni, 19; vy, 101; Vacaspatl on Kéri£a, 66. See S. Dasgupta, Indian Philosophy, i, 203&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-2">
+<p>See Keith, Judian Logic and Atomism, pp. 68&#160;<a class="footnote-backref" href="#fnref:p121-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>As suggested by A. Birk, Vienna Oriental Journal, xv, 259, 261, followed by Garbe, Sathya Philosophie, pp. 210 ff.&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>GOllingische gelehrte Anzeigen, 1919, pp. 9 f. See Nydyavartiska, pp. 126, 138, 141; Dharmakirti, Nydyadinds, p. 108,&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-2">
+<p>Gaudapada ignores this distinction, taking sdmdnyato drsta as referring to a general conclusion drawn from an instance in which it is necessarily</p>
+<p>implicit, but we cannot thence safely conclude that be wrote before it ad</p>
+<p>beer invented.&#160;<a class="footnote-backref" href="#fnref:p124-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-samkhya-karika.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. THE SAMKHYA KARIKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. THE SAMKHYA KARIKA
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
