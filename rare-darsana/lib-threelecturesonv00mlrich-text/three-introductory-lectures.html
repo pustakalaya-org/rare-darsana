@@ -1,0 +1,976 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-threelecturesonv00mlrich-text/three-introductory-lectures.html">
+<link rel="prev" href="table-of-contents.html">
+<link rel="next" href="lecture-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>THREE INTRODUCTORY LECTURES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#three-introductory-lectures_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+THREE INTRODUCTORY LECTURES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Three lectures on the Vedanta philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="three-lectures-on-the-vedanta-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+THREE LECTURES ON THE VEDANTA PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+THREE INTRODUCTORY LECTURES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="three-introductory-lectures.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+THREE INTRODUCTORY LECTURES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#three-introductory-lectures_1" class="md-nav__link">
+<span class="md-ellipsis">
+THREE INTRODUCTORY LECTURES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#three-introductory-lectures_1" class="md-nav__link">
+<span class="md-ellipsis">
+THREE INTRODUCTORY LECTURES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="three-introductory-lectures">THREE INTRODUCTORY LECTURES<a class="headerlink" href="#three-introductory-lectures" title="Permanent link">&para;</a></h1>
+<h2 id="three-introductory-lectures_1">THREE INTRODUCTORY LECTURES<a class="headerlink" href="#three-introductory-lectures_1" title="Permanent link">&para;</a></h2>
+<p>of the Vedanta</p>
+<p>Philosophy.</p>
+<p>Origin</p>
+<p>The Importance of Philosophy. I AM fully aware of the difficulties which</p>
+<p>I shall have to encounter in trying to enlist your interest, possible, your sympathy, for an ancient nay, system of Indian Philosophy, the Vedanta</p>
+<p>Philois no easy task, even within the walls sophy.</p>
+<p>to obtain a hearing of this</p>
+<p>Institution, scientific for a mere system of philosophy, whether new or</p>
+<p>The world is too busy to purely listen old.</p>
+<p>it wants exciting experitheoretical speculations</p>
+<p>And yet ments and, if possible, tangible results. I remember one who ought to be well known to remember our of you dear this place, all new</p>
+<p>Tyndall, over theory, friend rejoicing</p>
+<p>' Thank</p>
+<p>God, because, said, not will produce any one will ever practical results a patent and make money able take out suppose, took no</p>
+<p>Leibniz, patent for</p>
+<p>Isaac Newton</p>
+<p>Calculus, nor his</p>
+<p>Differential</p>
+<p>Sir theory of gravitation.</p>
+<p>Trusting for his that spirit of Tyndall's, which has been long the presiding spirit of this busy laboratory of thought, may hope some and that there friends walls, who admirers of his left within these are willing to listen to mere speculations,—speculations which will never produce any tangible results, in the ordinary sense of the word, for which certainly no one can take out a patent, or hope, if he had it;—and yet to make any money by secured these speculations are bound up with the highest and dearest interests of our life.</p>
+<p>What is important and what is merely curious.</p>
+<p>The system of philosophy for which</p>
+<p>I venture to claim your attention chiefly concerned with the Soul and</p>
+<p>It comes to God.</p>
+<p>relation its from</p>
+<p>India, and is probably more two than</p>
+<p>Now thousand years the soul not old.</p>
+<p>Even popular subject in these days.</p>
+<p>existits ence is not denied has long- been altogether, ranged among subjects on which folly</p>
+<p>However, were claim your wise.'</p>
+<p>Greek</p>
+<p>German attention system for</p>
+<p>I were tell you what philosophy,</p>
+<p>Plato Kant have said about the is just possible soul, their sayings might least be that considered</p>
+<p>But must say at once acrious.</p>
+<p>that this satisfy me would not look upon that all. word lazy and curious most objectionable</p>
+<p>If a man says,</p>
+<p>' Yes, that word.</p>
+<p>is very curious,'</p>
+<p>What he what does he mean ?</p>
+<p>really means this,— very curious, but no</p>
+<p>' Yes, that more.' But why</p>
+<p>Not because more ?</p>
+<p>of no importance but simply because the itself, pigeon-holes of his own mind, there is no place as yet ready to receive</p>
+<p>; simply because the chords of his mind it, and do are not attuned not in harmony with vibrate simply because he</p>
+<p>To a well-stored has no real sympathy with mind and to a well-arranged intellect there ought to be nothing that is simply curious nay it has been truly said that almost every great discovery, progress in human knowledge is due all real those who behind what could discover the world at large seemed merely curious, something really important, something pregnant with results. The has been spark the lightning electric curious as long as the world it seems but exists yesterday that it has become really important.</p>
+<p>If my object were simply to amuse you</p>
+<p>I could before you a very large collection of soulplace curios, tell you ever so many curious things about collected from uncivilized and the sayings soul,</p>
+<p>There first of all, the from civilized races.</p>
+<p>are, names of the soul, and some of them, no doubt,</p>
+<p>Among the names applied interest. full soul, some mean breath, others heart, others the midriff, others blood, others the pupil of the eye, all showing that they were meant for something connected with the body, something supposed to have its abode in the the the heart, eye, blood or the breath, yet different from every one</p>
+<p>Other names of these coarse material objects.</p>
+<p>as when soul was the are purely metaphorical, it was believed to be bird, not because called a it seemed a bird, caged in the body, but because winged in its flights of thought and fancy; or when it was believed it was called a shadow, not because to be the actual shadow which the body throws on a wall (though this is held by some philosophers), something was shadow, because but like perceptible, yet immaterial and not to be grasped. Of course, after the soul had once been likened called a shadow, every kind of superstito and persuaded themselves people tion followed, till that a dead body can no longer throw a shadow. Again, when soul had once been conceived the in Greek</p>
+<p>&gt;|rux'7, was its name, and named, transferred to a butterfly, probably because the butterfly emerged winged from the prison of the chrysalis. And in and here, too, superstition soon stepped departed of the represented pictorially the soul mouth shape the from issuing his tribe, however</p>
+<p>There hardly a butterfly. uncivilized and barbarous, which has not a name something from that for different soul, for it and hard at work the body, yet closely allied to received from</p>
+<p>It was but lately that within the Bishop of North Caledonia a new metaphor have a word</p>
+<p>The</p>
+<p>Zimshian</p>
+<p>Indians for soul.</p>
+<p>When which means soul and both fragrance.</p>
+<p>Bishop on the the questioned the subject, repHed not man's soul Indians his body what flower ?</p>
+<p>the fragrance the as good a metaphor This, no doubt, any, it may place by the side of and fairly claim</p>
+<p>' Phaedo,'</p>
+<p>where metaphor the Plato's harmonious music compares the the soul that can be drawn from a lyre.</p>
+<p>I wished to excite your interest in a collec-</p>
+<p>I might place before you ever tion of such curios, so many names, ever so many metaphors, ever so many sayings with</p>
+<p>Nay, reference the soul. if looked upon as contributions to a study of the evolution of the human mind, as documents for or human history of human wisdom folly, the such curious sayings might even claim a certain scientific value, as giving us an into the insight ancient workshop of the human intellect.</p>
+<p>The Importance of the Vedanta Philosophy.</p>
+<p>I may say once not</p>
+<p>But that shall however with metaphors, poetical satisfied you and placing before that beautiful, have the Veddnta</p>
+<p>Philosophy far outline wish claim the higher view.</p>
+<p>objects sympathy your mind, but of your not only</p>
+<p>Indian the profoundest thoughts heart for doubt about</p>
+<p>After thinkers the soul.</p>
+<p>all, whether has lost with of us the soul really all that charm which it exercised on ancient thinkers.</p>
+<p>' What profit a man, if he say, shall still own world, and the whole gain lose his shall</p>
+<p>And how can we even to have soul ?</p>
+<p>claim if we do not know what we mean a soul to lose, by soul.</p>
+<p>But it seem strange to you that the old Indian philosophers should have known more</p>
+<p>Greek about than</p>
+<p>Mediaeval the soul let us remember that howmodern philosophers, ever much the telescopes for observing the stars of heaven have been improved, the observatories soul have remained much the same, of the for cannot convince myself that the observations now made in the so-called physico-psychological laboratories of Germany, however interesting of much physiologists, would have proved help</p>
+<p>The rest and peace to our Vedanta philosophers.</p>
+<p>for deep thought or which required are for curate observation of the movements of the soul, were more easily found the forests silent of our noisy so-called India than the streets centres of civilization.</p>
+<p>Sir W. Opinions of the Vedanta by Schopenhauer,</p>
+<p>Jones, Victor Cousin, P. Schlegel. Anyhow, let me tell you that a philosopher so with the thoroughly acquainted historical all and</p>
+<p>Schopenhauer, philosophy systems certainly not a man given to deal in extravagant praise of any philosophy but his own, delivered of the Vedanta</p>
+<p>Philosophy, conhis opinion in the Upanishads, in the following words tained ' In the whole world there is no study so beneficial that of the Upanishads. and so elevating as has been the solace of my life, it will be the solace of my death.'</p>
+<p>If these words of Schopenhauer's required any endorsement,</p>
+<p>I should willingly give of my own during experience the result life devoted to the study of many philosoa long phies and many religions.</p>
+<p>If philosophy is meant to be a preparation for</p>
+<p>I know of no better a happy death, or Euthanasia, it than the Vedanta Philosophy. preparation for is Schopenhauer by any means the only</p>
+<p>Nor authority who speaks in such rapturous terms of the ancient philosophy of India, more particularly of the Vedanta Philosophy, no mean</p>
+<p>Sir William authority</p>
+<p>Jones, remarks as a scholar, as well classical oriental is impossible to read the Vedanta or the ' that many fine compositions in illustration of it, without believing that Pythagoras and Plato derived their sublime theories from the same fountain with the</p>
+<p>(Works, Calcutta sages</p>
+<p>India.'</p>
+<p>clear whether</p>
+<p>Sir not quite 125,</p>
+<p>127.)</p>
+<p>Greek meant ancient William that the</p>
+<p>Jones from borrowed philosophy philosophers their did, he would few adherents</p>
+<p>If he find India.</p>
+<p>time, because a wider study of mankind our one what was possible taught that has</p>
+<p>But the country, was in another possible also.</p>
+<p>remains nevertheless that the similarities fact philosophical between two streams these thought in India and in Greece are very startling, nay sometimes most perplexing.</p>
+<p>Victor Cousin, the greatest among the historians of philosophy in France, when lecturing at</p>
+<p>Paris</p>
+<p>1828 and the years</p>
+<p>1829 on the history of modern audience, we philosophy, before an are of two thousand spoke gentlemen, told, the</p>
+<p>' When we read with following terms attention the poetical and philosophical monuments of the East, above all, those of India which are beginning</p>
+<p>Europe, we there many spread discover truth, and truths so profound, and which make such a contrast with the meanness of the results at which</p>
+<p>European sometimes the genius has that we stopped, bend are constrained the knee before the philosophy of the</p>
+<p>East, and this cradle of the human see race the native land of the highest philosophy.'</p>
+<p>(Vol.</p>
+<p>German philosophers have always been the most ardent admirers of Sanskrit literature, and more</p>
+<p>One of Sanskrit philosophy.</p>
+<p>particularly, the students the earliest</p>
+<p>Sanskrit, true discoverer of the existence of an Indo-European his work family of speech, Frederick Schlegel, in</p>
+<p>Indian Language, Literature, and</p>
+<p>Philosophy</p>
+<p>471), remarks:</p>
+<p>'It cannot be denied that the Yearly Indians possessed a knowledge of the true jpod their writings are with replete all sentiments and expressions, noble, clear, and severely grand, as deeply conceived and reverentially exin which men in any human language pressed as</p>
+<p>' Even</p>
+<p>And again have spoken of their God.'</p>
+<p>Europeans, the philosophy the the loftiest forth by Greek of reason, set idealism comparison with the appears, philosophers, light and vigour of Oriental idealism, abundant like a feeble Promethean spark in the full flood of heavenly glory of the noonday sun—faltering and feeble, and ever ready to be extinguished.'</p>
+<p>And with regard more especially to the Vedanta</p>
+<p>' The divine origin of man Philosophy, he says stimulate his efforts continually inculcated struggle, and to animate him the return, incite him to consider a reunion and reincorporation divinity as the one primary object of every with action and exertion ^'</p>
+<p>The Vedanta, both Philosophy and Religion.</p>
+<p>What distinguishes the Vedanta Philosophy from the same other philosophies that all</p>
+<p>See Mana/zsukharama Suryarama, ViHrasagara, p.</p>
+<p>With religion and a philosophy. time a us the prevailing opinion seems to be that religion and philosophy are not only different, but that they are antagonistic.</p>
+<p>true that there are constant attempts made to reconcile philosophy and</p>
+<p>We can hardly open a Review without religion.</p>
+<p>new between and seeing</p>
+<p>Eirenicon</p>
+<p>Science read not Religion.</p>
+<p>only</p>
+<p>Science Reliction, but even of a Reliorion of Science.</p>
+<p>But very attempts, whether these successful not, show at all events that there has been a divorce</p>
+<p>And why ? between the two.</p>
+<p>Philosophy as well</p>
+<p>; then why should as religion is striving after truth there be any antagonism between them ?</p>
+<p>It has been often said that religion places truth all before us with authority, while philosophy appeals is, to our own private to the spirit of truth, that judgment, and leaves us perfectly to accept free</p>
+<p>But such an reject the doctrines of others. . opinion betrays a strange ignorance of the history</p>
+<p>The founder of every new religion of religions.</p>
+<p>first no possessed greater authority than the</p>
+<p>Many founder of a new of philosophy.</p>
+<p>school of them were scorned, persecuted, and even put their last appeal was always, what death, and it ought to be—an appeal spirit of truth to the of angels, us, and twelve legions not within later times, to the decrees of Councils, nor, as the written letter</p>
+<p>Papal</p>
+<p>Bulls,</p>
+<p>Nowhere, however, do we find a sacred book. what we find in India, where philosophy is looked upon as the natural outcome of religion nay, as</p>
+<p>Whether its most precious flower and fragrance.</p>
+<p>philosophy philosophy, leads religion inseparable, and two the are</p>
+<p>India religion, they would never have been separated with if the fear of men had not been greater than the fear of God or of Truth.</p>
+<p>While in other countries the few who had most deeply pondered on their religion and most fully entered into the spirit of its founder, were liable to be called heretics by the punished many, nay were for actually ignorant the good work they had done in purifying religion always from superstition that will that crust in India the few were honoured gather around it;</p>
+<p>revered, even by those who could not yet and follow them purer atmosphere free the into</p>
+<p>Nor was in India there and unfettered thought. any necessity for honest thinkers to screen their doctrines behind the name of Esoteric ReHgion.</p>
+<p>to become If religion order to be esoteric allowed to live, as us, what is with it often is the</p>
+<p>Why should religious convictions ever use of it ?</p>
+<p>light of day ?</p>
+<p>And, what is even more fear the to the believers and creditable ancient philosophers of India, they never, in the exalted position which was allowed to them on account of their looked down knowledge and superior sanctity, disdain on those who had not yet with risen their own height.</p>
+<p>They recognised the previous stages of submissive studentship and active citizenship as essential steps towards the freedom which they themselves enjoyed nay, they admitted no their companionship who had not passed one through obedience and these stages of passive</p>
+<p>Three things they preached practical usefulness.</p>
+<p>as with a voice of thunder: Damyata, to them Subdue yourselves, subdue the passions of the of pride and</p>
+<p>Datta,</p>
+<p>Give, be senses, selfwill liberal and charitable to your neighbours</p>
+<p>; and Dayadhvam, Have pity on those who deserve your<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">1</a></sup></p>
+<p>These three commands, each beas yourselves.' ginning with the syllable Da, were called the three Da's, and had before any higher to be fulfilled was hoped</p>
+<p>(Br/had to be</p>
+<p>Ara;^yaka for light Upanishad V,</p>
+<p>2), before the highest goal of the Veda, the Vedanta, could be reached.</p>
+<p>The Upanishads as Vedanta. (Vedanta means the end of the Veda, whether we take it in the sense of the final portion, or the</p>
+<p>Now the Veda, as you final object of the Veda~^'</p>
+<p>Brahmans, and know, the old</p>
+<p>Bible the whatever sects and systems may have sprung up three thousand during the within their religion years of its existence, they all, with the exception of Buddhism, agree in recognising the of course Veda authority on the highest religious all questions.) The Vedanta philosophy thus recogits very name nises by its dependence the Veda, and the oneness of religion and philosophy. If we take the word in its widest sense, Veda, as it has become you know, means knowledge, but special name of the Hindu</p>
+<p>Bible, and that the the Sawhitas, of three Bible consists portions, collections of metrical prayers and hymns of praise, the Brahma;/ as, or prose treatises on the sacrifices, and the Ara/^yakas, books intended in the forest, the most important for the dwellers is formed by the Upanishads. portion of which These</p>
+<p>Upanishads are philosophical treatises, principle might seem with and their fundamental subversive religion.</p>
+<p>these all Upanishads the whole ritual and sacrificial system the Veda not only but ignored, directly</p>
+<p>The nay rejected useless, mischievous.</p>
+<p>the Veda are no longer recogancient gods</p>
+<p>And</p>
+<p>Upanishads yet these are looked nised. upon perfectly orthodox, nay the highest consummation of the Brahmanic religion.</p>
+<p>This was brought about by the recognition of a very simple fact which nearly all other religions seem have</p>
+<p>It was ignored.</p>
+<p>recognised India from very early times that the religion a man cannot be and ought not to be the same</p>
+<p>; and again, that with the growth as that of a child old man mind, ideas of an of the the religious active man of the must differ from those of an deny world.</p>
+<p>useless attempt such</p>
+<p>Origin of the Veddnfa.</p>
+<p>We know them time when from the facts.</p>
+<p>all first emerge from the happy unconsciousness faith, and have to struggle with imof a child's press upon us from portant that facts sides, all from histor}-, from science, and from a knowledge of the world and of ourselves.</p>
+<p>After recovering man from these struggles generally takes his stand certain convictions which believes he can honestl- hold and honestly defend. that There are certain questions which he thinks are settled once for all and never to be opened again there are certain arguments to which he will not even listen, because, though he has no answer to them, he does not mean</p>
+<p>But to them.</p>
+<p>yield when the evening of life draws near and softens the lights and shades of conflicting opinions, when to agree with the spirit of truth within becomes far dearer to a man than to agree with the majority of the world without, these old questions appeal him once more, long-forgotten like friends he learns to bear with those from whom formerly he differed and while he to part with willing non-essential—and most that religious difall non-essentials—he ferences seem from arise firmly to the few strong and all the more clings carry him the planks that are into solid left harbour, no longer very distant from his sight.</p>
+<p>credible how completely other hardly all religions have overlooked these simple facts, how tried to force on the old and wise they have the and how that was meant they food babes, for alienated and and have their best thereby lost</p>
+<p>It is therefore a lesson, all the strongest friends. more worth learning from history, that one religion at least, and one of the most ancient, most powerful, and most widely spread religions, has recognised this fact without the slightest hesitation.</p>
+<p>The Four Stages of Life.</p>
+<p>the ancient canons of the Brah-</p>
+<p>According faith, each man has to pass through manic three</p>
+<p>The that discipline, four stages.</p>
+<p>first of manthe age which lasts from childhood young man</p>
+<p>During years the hood.</p>
+<p>these sent away from home to the house of a teacher or Guru, whom he implicitly, and to obey and who has every way, return serve is necessary for life, and more teach him all that the Veda and what pertains particularly his</p>
+<p>During all that time the pupil religious duties.</p>
+<p>mere supposed passive recipient, learner and believer.</p>
+<p>Then second follows the the stage stage, a man has manhood, during which to marry, rear a family, and perform duties which all those are prescribed for a householder in the Veda and</p>
+<p>During</p>
+<p>Law-books.</p>
+<p>two the these periods doubt ever hinted the truth their binding form law which the of the religion, everybody has obey.</p>
+<p>period, which begins when</p>
+<p>But with the third white, and he has seen a man's hair has turned a new the children children, opens, his life during which the father of the family may leave his home and and village into the his retire</p>
+<p>During with without that forest his wife. period he is absolved from the necessity of perthough he may forming any or must sacrifices, penances, some undergo self-denials and certain of them extremely is then allowed painful.</p>
+<p>freedom on meditate with perfect the great</p>
+<p>And problems life and purdeath.</p>
+<p>for that</p>
+<p>OFTHF</p>
+<p>UKlVEi^SITT,</p>
+<p>Upanishads, the expected study pose contained in the Ara/^yakas or Forest-books, or rather, as books did not yet exist, he is expected the mouth from doctrines learn their</p>
+<p>Upanishads not only quaHfied teacher.</p>
+<p>In these but very the are duties rejected, sacrificial all to whom of the Veda prayers gods the ancient to make room were addressed, are put aside for the One Supreme Being, called Brahman'.</p>
+<p>to Brahman (the</p>
+<p>Relation of the Soul (Atman)</p>
+<p>Parama-atman ),</p>
+<p>The had same</p>
+<p>Upanishads then explain that Brahman, between the the true relation Supreme Being, and the soul of man. (The soul of man was called Atman, literally the also self, self ;j and sub- 6^ivatman, after the the living self with unity of the living or individual stantial or Brahman had the Supreme been</p>
+<p>Being dis-</p>
+<p>Brahman was</p>
+<p>Highest the called covered, that</p>
+<p>These terms Brahman Self or Parama-atman.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">2</a></sup> and Atman, 6"ivatman and Paramatman have carefully remembered order underthe Vedanta you stand philosophy.</p>
+<p>Self, will more name abstract than perceive, far meant what but express other soul, have expressed by terms, nations less abstract</p>
+<p>Every one such as sold, auima, rrv^vfia.</p>
+<p>i^^XV names has these something"</p>
+<p>left still its moving power, such predicative original breathing, while atman, self, before it was chosen as a name for soul, had become a mere pronoun, and from any metaphorical asserting free taint, nothing beyond existence or self-existence.</p>
+<p>new</p>
+<p>These were terms terms not technical</p>
+<p>Some of them are very coined by philosophers. old terms which occur oldest Vedic comthe hymns, and the</p>
+<p>Brahma?/as, the positions,</p>
+<p>Upanishads.</p>
+<p>the finally</p>
+<p>The original, meanetymological, that the ing of Brahman doubtful, and it would take much were our time present, too examine attempt the explanations all been proposed by</p>
+<p>Indian and it which have hope European return scholars.</p>
+<p>For can say afterwards the present onl}'</p>
+<p>Brahman have meant seems that what breaks bursts originally forth forth, whether the shape of thought and word, in the shape of creative power or physical force.</p>
+<p>The etymology of atman also difficult, and this very difficulty shows that both these words, brahman and atman, are very ancient, and, from of view</p>
+<p>Sanskrit, belong the point historical</p>
+<p>But whatever layer of Sanskrit. to a prehistoric was the etymological meaning of atman, whether the Veda anything had, breath else, already, become a mere pronoun it meant self, it was after it meant ipse, and like the Latin just it was used to express the that ipseitas ipse, of man, and man, essence the soul likewise of God.</p>
+<p>Unsystematic Character of the Upanishads.</p>
+<p>can watch the growth of these thoughts</p>
+<p>Upanishads, and more the systematic their</p>
+<p>When we read treatment in the Vedanta-sutras.</p>
+<p>See infi-a, p. 149. the</p>
+<p>Upanishads, leave on the impression they our mind the}' are sudden that intuitions inspirations, which sprang up here and there, and</p>
+<p>And were collected afterwards.</p>
+<p>yet there is a common system these dreams, there all background</p>
+<p>There is even these visions.</p>
+<p>all an abundance of technical terms used by different the same speakers so that one exactly in sense, feels certain that behind all these lightning-flashes of religious and thought philosophical there of which we a dark background distant past, know never</p>
+<p>There beginning. shall the are words, there are whole are phrases, there lines and verses which recur</p>
+<p>Upanishads, different and which must have been drawn from a common but we receive no hint as to who treasury coltreasury, or where it was hidden, and lected that yet accessible to the sages of the Upanishads.</p>
+<p>name of Upanishad means This etymolo-</p>
+<p>' sitting near a person,' the French sdance gically session, and these Upanishads may represent</p>
+<p>' gatherings the outcome</p>
+<p>' sittings which under mighty took place the shelter forests, where saees and the trees old their disciples met together and poured out what they had gathered during days and nights spent</p>
+<p>When we speak solitude and quiet meditation, of forests, we must not think of a wilderness. India the forest near the village was like a happy cool and flowers and silent, with retreat, birds, bowers and</p>
+<p>Think what with huts.</p>
+<p>their life must have been these forests, with few cares</p>
+<p>What and fewer ambitions should they think if not how they came to be where and talk about, and what they were, they were, and what they</p>
+<p>The form would hereafter.</p>
+<p>of dialogue very common and these works, they also contain the discussions of a larger number of sages, who are terribly earnest their endeavours that they heads after truth willingly offer their prove them their adversaries, they can wrong.</p>
+<p>But while there a complete absence of systematic teaching in these Upanishads, they more once valuable offer the spectacle not is now the fashion only of what call evolution, but of real historical growth.</p>
+<p>Growth of Religious and Philosophic Thought before the Upanishads. There are indeed a few traces left of a previous growth in the spiritual life of the Brahmans, and we must dwell for a moment on these antecedents</p>
+<p>Upanishads, order understand the the whence</p>
+<p>Vedanta from philosophers point the have often pointed out that the started.</p>
+<p>real importance, nay the unique character of the Veda so much will always not purely chronoits though great the logical antiquity, opportunity which of watching the affords active process of the fermentation of early thought.</p>
+<p>the Vedic hymns see the revelation first and</p>
+<p>Deity, the expressions surprise first behind discovery suspicion, the that this first visible and perishable world there must be something imperishable, eternal divine.</p>
+<p>invisible, No one who has read the hymns of the Rig-veda can doubt any longer as to what was the origin earliest Aryan and mythology.</p>
+<p>the religion Nearly all the leading deities of the Veda bear the unmistakable traces physical character.</p>
+<p>their Their very names that they were in the tell names phenomena beginning the great and nature, water, storm, sun rain fire, and moon, of heaven and</p>
+<p>Afterwards, earth. we can see how these so-called deities and heroes became the centres mythological traditions,</p>
+<p>Aryan wherever whether the speakers settled, in Asia or in Europe.</p>
+<p>This result gained all, and once for light has shed its rays this far beyond the Vedic mythology and and religion, lightened up the darkest corners the history of the mythological and religious thoughts of the other Aryan nations, nay of nations unconnected of Aryan language with speakers their the speech.</p>
+<p>the same way the growth the divine</p>
+<p>Veda idea bare the laid eyes who where before our see the else.</p>
+<p>of heaven and powers were bright earth that became the Devas, the Bright ones, or the Gods,</p>
+<p>We see how these the deities of other countries. individual and dramatic deities ceased satisfy their early worshippers, and we find the incipient postulating One God behind reasoners the all</p>
+<p>As early a writer deities of the earliest pantheon. as Yaska about 500 b. c. has formed to himself and systematic represents the theolog}', all Vedic deities as really three, those like the</p>
+<p>Fire, is on earth, those like Indra, whose whose place and</p>
+<p>Sun, place the those the like air, whose place nay he declares in the sky that it is owing- to the greatness of the deity that the it were many ^ one Divine Self is celebrated as if</p>
+<p>Belief in one God.</p>
+<p>We see, however, in the ancient hymns already, say</p>
+<p>1500 yearning</p>
+<p>Incipient traces this one</p>
+<p>The</p>
+<p>God.</p>
+<p>though separate gods, after represented are not limited individualities, god other gods, but each the time for being implored as supreme, a phase of religious thought, which has been described by the name of Henotheism, as distinguished from the ordinary ^ The same ideas are well summed up in one of the Upanishads (B;Vh. Ar. Up. Ill, 9), where we are told that there were at first more than three thousand and three hundred gods, but</p>
+<p>2, to i^, and at last that they were reduced to 33, to 6, to 3, to to one, which One</p>
+<p>Self, and his name is the breath of life, the is That.</p>
+<p>Thus one of the Vedic gods, Indra, Polytheism. the god of the called Vi^vakarman, the air, Maker the Sun things, while all</p>
+<p>(Savitar) invoked</p>
+<p>Lord</p>
+<p>Pra^apati, the living all</p>
+<p>In some this One beings.</p>
+<p>places neuter, is called the great Divinity of all the gods, mahat devanam asuratvam ekam (R.V.</p>
+<p>Ill, 55,</p>
+<p>These were indeed giant strides, and we can watch them clearly in different parts of the Veda, from unknown the simplest invocations the agents behind sun and moon, heaven and earth, to the discovery of the One God, the Maker of heaven and earth, the Lord and Father, and lastly in one Divine Essence (Brahman), of to the faith which the Father or Maker of all things is what they call the pratika or face, or manifestation as we should the persona, the mask, say, the person.</p>
+<p>This was the final outcome of relioious thought, beginning with a most natural faith invisible powers starding drama of or agents behind the in One Great and ending with nature, belief Power, the unknown, or rather the unseen God, worshipped, though ignorantly worshipped, through</p>
+<p>It was many years by the poets of the Vedic age.</p>
+<p>thought which treasure of ancient reHgioiis this of the Upanishads inherited from their the sages see what forefathers, and we shall now have and how they made they discovered use between what we the true relation call last</p>
+<p>Infinite, as seen objectively in the Divine or the nature, and the Divine or the Infinite as perceived soul of man.</p>
+<p>shall then subjectively in the understand how they erected able better at the same on this ancient foundation what was time the most sublime philosophy and the most satisfying religion, the Vedanta.</p>
+<p>Two Forms of the Vedanta.</p>
+<p>philosoph)- we</p>
+<p>When we of Vedanta speak in which we distinguish between two forms must it. We possess it in an unsystematic form, possess nay as a kind of wild growth in the Upanishads, and we have it once more, carefully elaborated, the Vedanta-sutras. and systematized fully</p>
+<p>Badaraya;ea These</p>
+<p>Sutras are ascribed</p>
+<p>This Vyasa Baclaraya;/a can hardly be, as Weber and others whose date,</p>
+<p>They do not as usual, disputed. form a book, in our sense of the word, for they really no more than headings are containing the quintessence</p>
+<p>Vedanta the philosophy. themselves they would completely unintelligible, but if learnt by heart, as they were and still they would doubt are, form very useful thread through the labyrinth the</p>
+<p>Vedanta. By the side of these</p>
+<p>Sutras, however, there must always have existed a body of oral teaching, and was probably teaching which this traditional was gathered up at last by 5ahkara, the famous teacher the</p>
+<p>Vedanta, comhis so-called mentary or Bhash)a on the Sutras.</p>
+<p>That Bhashya, however, so far from being a mere commentary, may in fact be regarded the real bod)- of the Vedanta to which</p>
+<p>Sutras form no doctrines, the more than a useful index.</p>
+<p>Yet these Sutras must soon have acquired an independent authority, for<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">3</a></sup></p>
+<p>Origin of tJic Vcdduta. they were interpreted in different ways by different philosophers, by 6'ankara, by Ramanu&lt;^a ', Madhva, others, who became the founders Vallabha, and of different Vedantaappealing the sects, all Sutras as their highest authority.</p>
+<p>The most extraordinary feature of this Vedanta</p>
+<p>I remarked before, philosophy consists, as its being an independent system of philosophy, yet<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">4</a></sup> entirely dependent on the Upanishads, a part of the Veda, nay chiefly occupied with proving that all its doctrines, to the very minutest points, are derived from the revealed doctrines of the Upanishads, onl}- properly understood, that they are in perfect harmony with revelation, and are no that there whatever between the various contradictions Upanishads themselves. Upanishads treated as Revealed, not as Historical</p>
+<p>Books.</p>
+<p>It was necessary to do this, for the Upanishads revelation, and were believed to be divine this belief was even established that the firml)-</p>
+<p>India had boldest philosophers reconcile their own doctrines with those ancient their the most</p>
+<p>This is done teachers.</p>
+<p>with inspired extraordinary ingenuity and a perseverance worthy</p>
+<p>To us the Upanishads have, of a better cause'.<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">5</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">6</a></sup><sup id="fnref:p46-3"><a class="footnote-ref" href="#fn:p46-3">7</a></sup></p>
+<p>We watch of course, a totally different interest.</p>
+<p>them growth the philosophical historical<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">8</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">9</a></sup><sup id="fnref:p47-3"><a class="footnote-ref" href="#fn:p47-3">10</a></sup></p>
+<p>therefore by the thought, and are not offended contrary, we variety of their opinions.</p>
+<p>the expect to find variety, and are even pleased when find independent thought and apparent contradictions between individual teachers, although</p>
+<p>Thus the general tendency of the same.</p>
+<p>all side by side such the utterances find</p>
+<p>' In the beginning beginning there was Brahman,'</p>
+<p>was was beginning the there there</p>
+<p>Self,'</p>
+<p>beginning the there nothing.' water,'</p>
+<p>w^as there was beginning something,'</p>
+<p>the translate these two sentences more correctly into of our European language philosophy, the</p>
+<p>We meet even beginning there was the Upanishads themselves with discussions proand voked statements these contradictory as when we read reconcile them, intended how</p>
+<p>Up. VI,</p>
+<p>'But could that the which is, be born that which not ? my son, that only which is, was the beginning,</p>
+<p>But while one only, without a second '</p>
+<p>the Upanishads these various guesses at truth seem haphazard, they were afterwards thrown out woven patience and together with wonderful</p>
+<p>The uniform purpose running through genuity.- all of them, was clearly brought out, and a system of philosophy was erected out of such diverse materials, which not only perfectly coherent, but quite clear and distinct on almost every point</p>
+<p>Though here and there the Sutras of doctrine. admit no doubt divergent interpretations, left on any important point</p>
+<p>^'ahkara's philois more said of any sophy which than can be system of philosophy from the days of Plato the days of Kant.</p>
+<p>7, Sacred Books of the East, xv, p. 58.</p>
+<p>See Taitt. Up.</p>
+<p>See Vedanta-siitras I, 4, 14-15. Moral Preparation for the Study of the Vedanta. The study of philosophy in</p>
+<p>India was not only an integral part of the religion of the Brahmans, it was based from the very beginning on a but</p>
+<p>We saw already that no one moral foundation. was admitted to the study of the Upanishads who had not been properly initiated and introduced by teacher, and who had not qualified fulfilled the duties, both civil and religious, incumbent on</p>
+<p>But even that was not enough.</p>
+<p>householder. No one was supposed for true philofit speculation who had completely sophical not</p>
+<p>The subdued his passions.</p>
+<p>sea must no longer be swept by storms, the reflect light of the sun divine calmness and purity.</p>
+<p>all its Hence, even the hermit in the forest was expected ascetic, and to be an to endure severe penances as a help for extinguishing all the passions that</p>
+<p>And might it was disturb peace.</p>
+<p>not only his the body that had to be subdued and hardened against external disturbances such heat all and cold, hung^er and thinos had</p>
+<p>Six thirst.</p>
+<p>mind, namely acquired the tranquillity ^ collectedness, restraint, self-denial, long-suffering, and</p>
+<p>It has been thought- that this faith.</p>
+<p>c^uiethardly the best ness for philosooutfit pher, who, according to our views of philosophy, pile Ossa on Pelion in order to storm the is to to conquer new and realms fortress of truth</p>
+<p>But we must remember earth and heaven.</p>
+<p>that to show that we object of the Vedanta was the have really nothing to conquer but ourselves, that we possess everything within us, and that nothing shut our eyes and our hearts is required but to illusion of the world order to against the find</p>
+<p>Even than heaven and ourselves richer earth.</p>
+<p>^, which given has special offence faith,</p>
+<p>.&lt;rraddha as a requisite for philosophy, because philosophy,</p>
+<p>Descartes, ought to begin with according omnibus diibitare, has the legitimate place its Vedanta</p>
+<p>Kant's philosophy, philosophy, for, like it leads us on to see that many things are beyond ^ ^ama, Dama, as relinquishment</p>
+<p>Uparati explained</p>
+<p>(often of all sacrificial duties), Titiksha, Samadhi, .S'raddha. ^ Deussen, System, p. 85.</p>
+<p>is left out in some texts. the limits of human understanding, and must be accepted or believed, without being understood.</p>
+<p>How religiously philosophy was seriously and taken up by the Vedantists, we see from what are considered the essential requisites of a true philo-</p>
+<p>He ought to have surrendered all desire sopher.</p>
+<p>come. for rewards the this life life He ought therefore never to dream of acquiring school, of gaining a name wealth, of founding a ought not even of any think history this may sound recompense</p>
+<p>All in a better life.</p>
+<p>cannot help thinking very but that unreal, for why were</p>
+<p>India these things ancient real,</p>
+<p>Life was should they have been imagined ?</p>
+<p>that there was no yet so simple, unartificial,</p>
+<p>The</p>
+<p>Brahmans excuse ancient for unrealities.</p>
+<p>pose—they never seem hardly had public</p>
+<p>There were no other nations to watch to pose to.</p>
+<p>if there were, they were barbarians in the them, or their applause would eyes of the Brahmans, and</p>
+<p>I do not mean to say have counted for nothing.</p>
+<p>philosophers were made ancient Hindu that the stuff than we of a ourselves. altogether better I only mean that many of the temptations to which our modern philosophers succumb, did not exist in the days of the Upanishads.</p>
+<p>Without wishing to draw any disparaging comparisons, thought it necessar)' to point out some of the advantages which the ancient thinkers of Incha enjoyed their solitude, in order to account for the extrafact that after 2,000 years their works are ordinar)</p>
+<p>rivet our attention, while with able still spite of advertisements, of friendly and unfriendly philosophical book of the season reviews, the so often the book of one season only.</p>
+<p>In India the prevailing philosophy still the Vedanta, and now printing of ancient Sanskrit has that texts profitable, there are more new set in and become editions published of the Upanishads and ^ankara and than</p>
+<p>Descartes</p>
+<p>Spinoza</p>
+<p>India</p>
+<p>Why believe much Europe.</p>
+<p>that ?</p>
+<p>of the philosophers excellency the ancient</p>
+<p>Sanskrit undisturbed by the is due their having been thought of there being a public to please or critics</p>
+<p>They thought nothing but the appease.</p>
+<p>Britisli Museum, of Sanskrit Books in the</p>
+<p>See Catalogues by Haas and Bendall, s.v. Badarayawa. work they had determined to do their one idea was to make it could be made.</p>
+<p>it as perfect There was applause they valued, unless came from equals pubtheir their betters editors, and not yet log-rollers did lishers, exist. Need we wonder then their work was done that it could be done, and that as well as it has lasted</p>
+<p>The ancient Upanishads for thousands of years ? describe the properly qualified student of philosophy following words</p>
+<p>(Brz'h. Up, IV, 4, the therefore who knows the</p>
+<p>Self, after having become subdued, quiet, satisfied, patient, and collected, sees</p>
+<p>Self, sees self</p>
+<p>Self.</p>
+<p>all not overcome Evil does him, he overcomes all</p>
+<p>Evil does not burn him, he burns evil.</p>
+<p>all evil. Free from evil, free from spots, free from doubt, he becomes a true Brahma;^a.'</p>
+<p>Mistrust in the Evidence of the Senses.</p>
+<p>Another student essential requisite for philosophy was the power to distinguish between what eternal and what</p>
+<p>This not.</p>
+<p>distinclies no doubt tion at the root of all philosophy. Philosophy begins when men, after having gazed start, and the world, suddenly stare and ask. What</p>
+<p>There minds perfectly thou ?</p>
+<p>are art appear, and they quite satisfied with things of apprehending anything except what incapable</p>
+<p>They would hardly know is visible and tangible.</p>
+<p>meant by anything what invisible eternal, least of all could they bring themselves to believe real and that what alone eternal, invisible is by its very nature unreal while what is visible perishable, and, or phenomenal only, changeable,</p>
+<p>And might have they learnt yet non-eternal.</p>
+<p>the things from</p>
+<p>Paul</p>
+<p>Cor.</p>
+<p>that temporal but the things which seen are are the Brahmans which are not seen, eternal. to be able to mistrust the evidence of the senses philosophy, and they was the very step first had from remotest times the lesson the learnt all secondary, nay all primary qualities also, that are and can later times subjective only. they reduced these ancient philosophical intuitions to a system, and they reasoned them out with an exactness which may well excite our surprise and admiration.</p>
+<p>cr THE aiSriVEHSITY^</p>
+<p>Metaphorical Language of the Upanishads, earliest period of philosophic thought, the to us by some of however, which is represented the Upanishads, they were satisfied with prophetic visions, and these were often expressed preg-</p>
+<p>The metaphors phenomenal world nant only. was them mirage the the desert, like but but never exciting visible, unreal, thirst,</p>
+<p>The terror of the world was quenching like occasioned by what seemed snake the fright light of day or of truth, dark, but in the the asked why proved rope the only.</p>
+<p>perceived by us should Infinite qualified,</p>
+<p>Look they answered at the air in the sky, yet we cannot help not blue seeing it as blue.</p>
+<p>the One If asked how the One</p>
+<p>Being,</p>
+<p>Infinite without a Second, could appear as many in this</p>
+<p>\: Look at the waves of the world, they said sea, and the rivers and the the lakes ripples every one there is the sun reflected a thousandfold—yet we know but one that there sun, though our eyes cannot bear its great glory and its dazzling light.</p>
+<p>how however, observe interesting, guards carefully against the abuse</p>
+<p>.^'ahkara</p>
+<p>He knows that omne metaphorical illustration. simile claiidicat.</p>
+<p>illustrative says simile, very truly, is meant illustrate one point only, would not otherwise not all simile.</p>
+<p>goes on to remark comparison that the Brahman</p>
+<p>Highest the</p>
+<p>Self, reflected the variety of this universe, with the sun or moon, water, may seem reflected the not quite admissible, because the sun has certain form, and comes water which contact with the different from it and at a distance from</p>
+<p>Here we can understand that there should be an image</p>
+<p>But the Atman or the of the sun in the water. Highest</p>
+<p>Self has no form, and present everywhere and is identical with there are all limiting conditions different from</p>
+<p>But he continues, if therefore it should be objected that the two parallel, we not answer instances are ' The parallel instance (of the sun's reflection the water) holds good, since one common feature with to which alone the comparison reference instituted—does exist.</p>
+<p>Whenever two thino-s are compared, they are so with reference to some particular point only which they are thought to have in common.</p>
+<p>Entire equality between two things can never be demonstrated it could be indeed would end demonstrated, that there comwhich particular relation gives rise</p>
+<p>^ankara therefore was fully aware parison.' the dangerous nature of comparisons which have often done so much mischief in philosophical and discussions, by being extended beyond religious</p>
+<p>But even then he their proper limits.</p>
+<p>is not yet</p>
+<p>He seems to say,</p>
+<p>I am not answerable satisfied.</p>
+<p>the Veda for the comparison it occurs itself, in the Veda, must be and whatever occurs right. This shows that even a belief in literal inspiration</p>
+<p>He then adds is not a new invention.</p>
+<p>that the special feature on which the comparison rests only the participation 'in the increase and decrease.' What he means image the that reflected the sun expands, when the surface of the water expands, and contracts when the water contracts trembles when and water trembles, that the divides when water thus the divided.</p>
+<p>attributes and conditions the participates all real sun remains of the water; while the all the</p>
+<p>Brahman, time the same.</p>
+<p>Similarly the the Supreme reality uniform and</p>
+<p>Being, although never changing, it were, the participates, attributes and of the body and the other states</p>
+<p>(or upadhis) within which limiting conditions it grows with them as abides it were, decreases them and</p>
+<p>Hence, with it were, things compared possess two certain features common, no valid objection can be made the comparison.</p>
+<p>This will show you that, however poetical and sometimes chaotic the language of the Upanishads may the author of the great com-</p>
+<p>^'ankara, how mentary on</p>
+<p>Vedanta-sutras, knows the reason accurately and logically, and would be able his own against any opponent, whether to hold Indian or European.</p>
+<p>There well-known another simile the Upanishads, intended the doctrine illustrate that Brahman is both the material and the efficient is made not cause of the world, the world that</p>
+<p>How can that be ? only by God, but also of God.</p>
+<p>' Look at the pupil asks, and his teacher answers the spider who with the utmost intelHgence draws its own its wonderful net out the threads</p>
+<p>What he meant was of course no more body.'</p>
+<p>should help pupil that his than illustration to understand what was meant by Brahman being material and the same time the efficient the</p>
+<p>But what cause of the web of the created world.</p>
+<p>Some of the has been the consequence ?</p>
+<p>earliest missionaries related that the god of the Brahmans in the centre of was a large black spider sitting creating the world by drawing the universe, and its own body. it out like threads from dangerous you things,</p>
+<p>Comparisons, are see, cautiously, and though the unless they are used poetical metaphors we Upanishads abound with shall see that no one could have availed himself of these philosophical similes with greater caution classical work on than ^'aiikara, the author of the</p>
+<p><em>Scan pages 15–60 of the <a href="https://archive.org/details/threelecturesonv00mlrich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p28-1">
+<p>Love your neighbours pity, or, as we should say,&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Brahman as a neuter</p>
+<p>is paroxytone, as a masculine oxytone, Brahman.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>supposed, the same as the Vyasa Dvaipayana, the reputed author</p>
+<p>The character of their works of the Mahabharata.</p>
+<p>is different, and so are their names.</p>
+<p>Badaraya;/a, the author of the Brahmasutras,</p>
+<p>is generally</p>
+<p>to about 400 a.d., though without</p>
+<p>referred very conclusive evidence. Sarvadarjana-sangraha the transl. are told Cowell) that Ramanu^a, who Hved in the twelfth century, found the previous commentary composed by Bodhayana too prolix, Ramanu^a says and therefore composed his own. so himself -Sribhashya, and informs other teachers before that his him had done same Thibaut, the (Ved.-siJtras, transl. vol. against whom some of ^ahkara's V/7ttikara the xxi). the same Bodhayana, to be intended his remarks are said date would be previous at least to 700 a.d.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>In some cases the different expositors of the Vedanta-sutras</p>
+<p>Thus in</p>
+<p>i, 15 the text of the do actual violence</p>
+<p>to the text.</p>
+<p>This</p>
+<p>Vikara-.fabdan Sutras</p>
+<p>X'en</p>
+<p>pra/J'uryat.</p>
+<p>iti</p>
+<p>suffix maya</p>
+<p>in anandamaya does not meant</p>
+<p>to show</p>
+<p>the</p>
+<p>that</p>
+<p>idea of change</p>
+<p>or degree, which would necessarily convey the</p>
+<p>to Brahman, but</p>
+<p>it conveys the idea of not be</p>
+<p>applicable</p>
+<p>that abundance (pra/^urya).</p>
+<p>But Vallabha explains pra-^uryat not as</p>
+<p>ablative but as a compound</p>
+<p>i. e. going towards</p>
+<p>pra/('urya-at,</p>
+<p>abundance,</p>
+<p>because</p>
+<p>material</p>
+<p>world</p>
+<p>reaching</p>
+<p>itself</p>
+<p>this</p>
+<p>of abundance. Brahman, which</p>
+<p>the</p>
+<p>condition</p>
+<p>has</p>
+<p>attained ( Sha^/darj-ana-z^intanika III, p. 39.)&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>Thus in the commentary on Ved.-sutras&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>1, we read&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-3">
+<p>In matters to be known from Scripture mere reasoning is not</p>
+<p>As the thoughts to be relied on for the following reason</p>
+<p>also. of men</p>
+<p>reasoning which</p>
+<p>are</p>
+<p>altogether</p>
+<p>unfettered,</p>
+<p>disreorards rests on only, has no texts, and opinion the holy individual We see how arguments, which some clever proper foundation. men had excogitated with great pains, are shown, by people still more ingenious, to be fallacious, and how the arguments of the are refuted in their turn by other men that, on latter again diversity of men's is impossible account of the opinions, Nor can accept mere reasoning as having a sure foundation. we get over this difficulty by accepting as well-founded the reasoning of some person of recognised mental eminence, may he be that even men of since we observe Kapila or anybody else the most undoubted mental eminence, such as Kapila, Ka«ada, other founders of philosophical schools, have and contradicted is true that this line of reasoning is objected to one another.' because in reasoning against reasoning, we implicitly admit the But the end&#160;<a class="footnote-backref" href="#fnref:p46-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>the</p>
+<p>holds</p>
+<p>that authority of reason.</p>
+<p>-.S'afikara</p>
+<p>nature of the cause of the world, on which</p>
+<p>final emancipatrue tion depends, cannot, on account of</p>
+<p>its excessive abstruseness,&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>The even be thought of without the help</p>
+<p>of the holy</p>
+<p>texts.'&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-3">
+<p>which</p>
+<p>is eternal and</p>
+<p>the source of knowledge, Veda,' he</p>
+<p>adds, may be allowed to have for</p>
+<p>its object firmly established things,</p>
+<p>perfection of that knowledge which</p>
+<p>founded and hence</p>
+<p>the on the Veda cannot be denied by any of the logicians of the past,</p>
+<p>We have thus</p>
+<p>the perfection of present, or future.</p>
+<p>established this our knowledge which reposes on the Upanishads.'</p>
+<p>says: "Do</p>
+<p>not apply</p>
+<p>27: 'As</p>
+<p>the Pura«a See</p>
+<p>also</p>
+<p>The mark</p>
+<p>of the unthink-</p>
+<p>to what</p>
+<p>is unthinkable reasoning</p>
+<p>Therefore</p>
+<p>the</p>
+<p>above</p>
+<p>material</p>
+<p>causes." able</p>
+<p>that</p>
+<p>all</p>
+<p>is based on the holy texts cognition of what</p>
+<p>is supersensuous</p>
+<p>or THE</p>
+<p>[Skt.] 6V,' and the beginning there was the the But—our opponent will say—even the holy texts cannot only. make us understand what Brahman, you say, is contradictory. which parts undergoes a change, but not the is without entire If Brahman Brahman. it does either not change is without parts, If, on it changes in hand, all, or entirety. the other its it changes partly and persists partly, a break is effected said that its nature, and from it consists of parts, it follows that that Here 6'ankara admits a real difficulty, but he explains in Brahman away by showing break the result that the The Avidya reasoning applied in (nescience) only. sam.e I, 31 and elsewhere.&#160;<a class="footnote-backref" href="#fnref:p47-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="table-of-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: TABLE OF CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+TABLE OF CONTENTS
+</div>
+</div>
+</a>
+<a href="lecture-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. LECTURE II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. LECTURE II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
