@@ -1,0 +1,691 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-philosopabhevedntarich-text/i-philosophy-of-work.html">
+<link rel="prev" href="vedanta-philosophy.html">
+<link rel="next" href="ii-secret-of-work.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. I. PHILOSOPHY OF WORK - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. I. PHILOSOPHY OF WORK
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedânta philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDANTA PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. I. PHILOSOPHY OF WORK
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="i-philosophy-of-work.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. I. PHILOSOPHY OF WORK
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-i-philosophy-of-work" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 I. PHILOSOPHY OF WORK
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ii-secret-of-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II. SECRET OF WORK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-in-work.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. III. IN WORK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-to-be-a-yogi.html" class="md-nav__link">
+<span class="md-ellipsis">
+How to be a Yogi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saviors-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+Saviors of the World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="human-affection-and-divine-love.html" class="md-nav__link">
+<span class="md-ellipsis">
+Human Affection and Divine Love
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="divine-heritage-of-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+Divine Heritage of Man
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="self-knowledge-atma-jnana.html" class="md-nav__link">
+<span class="md-ellipsis">
+Self-Knowledge (Atma-Jnana)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-and-her-people.html" class="md-nav__link">
+<span class="md-ellipsis">
+India and Her People
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sayings-of-sri-ramakrishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Sayings of Sri Ramakrishna
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gospel-of-ramakrishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Gospel of Ramakrishna
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-i-philosophy-of-work" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 I. PHILOSOPHY OF WORK
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-i-philosophy-of-work">Chapter 1: I. PHILOSOPHY OF WORK<a class="headerlink" href="#chapter-1-i-philosophy-of-work" title="Permanent link">&para;</a></h1>
+<h2 id="contents">CONTENTS<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h2>
+<p>Secret of Work in Work .... Duty or Motive III.
+16G</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0009.jpg" alt="Page 9 of the scan: a picture, a plate or a page with little text." loading="lazy" width="569" height="940">
+<figcaption><strong>Scan page 9.</strong> Page 9 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0010.jpg" alt="Page 10 of the scan: a picture, a plate or a page with little text." loading="lazy" width="569" height="940">
+<figcaption><strong>Scan page 10.</strong> Page 10 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 9–10 of the <a href="https://archive.org/details/philosopabhevedntarich">original scan</a>.</em></p>
+<h2 id="11-i-philosophy-of-work">1.1 I. PHILOSOPHY OF WORK<a class="headerlink" href="#11-i-philosophy-of-work" title="Permanent link">&para;</a></h2>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0012.jpg" alt="Page 12 of the scan: a picture, a plate or a page with little text." loading="lazy" width="569" height="940">
+<figcaption><strong>Scan page 12.</strong> Page 12 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0042.jpg" alt="Page 42 of the scan: a picture, a plate or a page with little text." loading="lazy" width="569" height="940">
+<figcaption><strong>Scan page 42.</strong> Page 42 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 11–42 of the <a href="https://archive.org/details/philosopabhevedntarich">original scan</a>.</em></p>
+<p><sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">1</a></sup></p>
+<p>Those who understand the Philosophy of Work and act accordingly, are pure heart and enter into the life of Blessedness.</p>
+<p>of work this philosophy</p>
+<p>Sanskrit</p>
+<p>Karma</p>
+<p>Yoga.</p>
+<p>one the called of Truth methods by which the final goal may be</p>
+<p>There are three others realized. —that of love, that of wisdom, and that of concentration and meditation</p>
+<p>; but all these like so many rivers which paths are ultiof Truth, and mately flow into the ocean is suited to the mental and each physical</p>
+<p>One conditions different individuals. in whom the feeling of worship is predominant will naturally choose the path of love another, more and devotion philosophical, will take that of discrimination</p>
+<p>; a third concentration prefer the practice will and meditation; while those who have an tendency work,</p>
+<p>W'ho are instinctive philosophical nor able to concenneither trate or meditate, and who find difficult to believe in a personal God, may, without worship reach devotion, realization the knowledge through the secret right action.</p>
+<p>Karma Yoga means literally skill or dexterity in work, and it deals with all activity whether of body</p>
+<p>Recognizing mind.</p>
+<p>is an inevitable condition that activity life, that no human being can live w^ithout performing some kind of work, either menit seeks through tal or physical, its teaching to show how this constant output may energy acquire the utilized and enlightenment greatest spiritual attain to perfection and absolute freedom. This can be accomplished, as we are told</p>
+<p>Bhagavad chapter the the fourth Gita, by seeing in the midst of activity that</p>
+<p>" He who beyond which action.</p>
+<p>all that inaction well sees activity is above in the midst which all action the activities of mind, body, and senses, true Karma wise among mankind, Yogi, and a perfect doer of all actions."</p>
+<p>with ourselves</p>
+<p>Ordinarily identify that we doing, and the work being are driven on by the relentless necessity to act, we make ourselves like machines, laboring last we grow without cessation until</p>
+<p>When, weary, discouraged, and unhappy. however, we realize that there is within us something which transcends activity, all which is unchanging, immovable, and eternally at rest, then we accompHsh our daily without discouragement or tasks loss because have strength, learned the</p>
+<p>There are conditions necessary for five the accomplishment of all mental or physi-</p>
+<p>First, we must have a physical cal labor. body, the storehouse of energy.</p>
+<p>for If we are without a body, we can do nothing the</p>
+<p>This physical plane.</p>
+<p>body, furthermore, must be in good condition. If there is disease of any kind, it is unfit for</p>
+<p>Second, there must be presright work. ent the sense of the " ego " as the doer or</p>
+<p>We must be conscious of the " I " actor. who to work and the impulse profeels</p>
+<p>Third, We ceeds to follow that impulse. must have the instruments with which to work; these are many: there are the sense organs—the eyes, ears, nose, tongue, and sense touch;</p>
+<p>instruments the five physical work—the hands,</p>
+<p>; and feet, etc. the internal instrument, the brain or mindsubstance, with all its faculties—the power of will, cogitation, determination, memory. Fourth, we must have the desire or motive to work; and there must be some fifth,</p>
+<p>Without environment. sort this last, and external senses, instruments, brain would hear sound avail little. with our ears we must have the air; to see, there must be light and a medium to trans-</p>
+<p>; while the body cannot move mit its waves without space.</p>
+<p>These five conditions are to every kind of work, whether essential</p>
+<p>; and in the practice of Karma good or bad Yoga we must be perpetually mindful them, confounding one never with the other, but holding ever before us the body, the Knower or its instruments, and self-distinct one from conscious actor the other. The results of actions performed under these five conditions are of three kinds those that are desirable because they help fulfil our aims life, and bring us comfort and pleasure; second, those which third, those which desirable; and are not are partly desirable and partly undesirable.</p>
+<p>is not possible to escape some one moment our every these results been existence;</p>
+<p>has already since, organism our never the activity said, speaking, there</p>
+<p>Practically canceases.</p>
+<p>body mind. not absolute rest Even when the body seems the rest, mind continues substance state when and again, vibration;</p>
+<p>here, all apparently conscious activity stops, deep subconscious the case sleep, goes organic the activity still actions of the system, such as unconscious cerebration, digestion, breathing, circulathrough are learning the tion;</p>
+<p>for that the unconinvestigations science scious mind extends over a much larger area than conscious mind;</p>
+<p>the also that conscious there.</p>
+<p>activity rises first all Each of mind, of these furtheractivities is bound to produce some kind more, result.</p>
+<p>inevitable and therefore, activity result, what each action must produce its can we do to make all such results harmonize with the highest ideal of life?</p>
+<p>in the midst searching for that which, of mind our and body, varied activities</p>
+<p>When we have remains always inactive. found and have recognized that understood the purpose of the Philosophy of Work, and can make our every effort lead us to the final goal of all religion, to the realization of Truth, and to the attainment</p>
+<p>If we cannot</p>
+<p>Blessedness. this, we shall be forced to go on reaping actions and the of our continue fruit misery which we now suffering and the endure.</p>
+<p>teachings practising the of Work,</p>
+<p>Philosophy the the other hand, we shall not only bring freedom to rise above all law and the soul, but shall</p>
+<p>From the live on a plane above motion. minutest atom up to the grossest material</p>
+<p>Nowhere form, there is constant motion.</p>
+<p>One thing, however, moves is there rest.</p>
+<p>; one thing is at rest, and Karma Yoga not is, how we may realize explains what that it and make ourselves one with</p>
+<p>That which beyond something all is called in Sanskrit ''Atman." activity</p>
+<p>If we use a higher is the Knower discrimination and to understand the try nature of the Knower, by observing our internal processes while we are doing anyshall discover that the Knower thing, we</p>
+<p>The reader knows that he is constant. sitting" and that reading.</p>
+<p>also other words, he distinguishes two distinct of knowledge; but the consciousobjects ness with which he perceives them, remains</p>
+<p>In like manner, the Knower of the same.</p>
+<p>of mind and these different activities all</p>
+<p>When we hear body is always identical. a sound, we know that we hear; when we we know that we see a</p>
+<p>; but light see knower from the sight the different knower sound?</p>
+<p>That which knows the object of sight or the object of same; sound always does the not</p>
+<p>It was the same years ago change.</p>
+<p>ten</p>
+<p>The same and to-morrow.</p>
+<p>the will Knower of all the experiences of our childone who hood same the the just what we</p>
+<p>If we knows doing now.</p>
+<p>are this, we study and that realize find shall</p>
+<p>Knower unchangeable and not the bound by the conditions which govern the it were otherwise, and changeable.</p>
+<p>and unchangeable were changeable sub-same not the conditions, only ject would contrary the estabUshed order of things, but must cause great confusion, since there would be no way of difchangeable from unchangeferentiating able.</p>
+<p>That which is subject to time, space, and is changeable; while that which causation is beyond</p>
+<p>Time, unchangeable.</p>
+<p>these for instance, means " succession," which is of thought; and space means a condition " coexistence."</p>
+<p>The mind, activities being either in succession or simultaneous, produce the ideas of time and space; they</p>
+<p>Kant them, conditions, are calls</p>
+<p>One thought forms thought.</p>
+<p>following another gives us a conception of intercall time; while, when two vals which we ideas rise simultaneously, that which separates them is what we</p>
+<p>Thus, call space. that which exists between the idea " me " and the idea " sun " we classify as space is purely a mental concept, having yet for who mind;</p>
+<p>outside the existence knows any concrete thing designated</p>
+<p>Hence, space?</p>
+<p>since these of time ideas and merely space conditions are thought, they must be subject to change, because our thought is continually chang-</p>
+<p>Any thing which takes form in the ing. mind and is conditioned by time and space must change; but the Knower, not being of mind limited by time condition and does not change.</p>
+<p>space, certain thought rises in our minds and passes, then another takes followed place, its again by still another; yet the witness or knower of all these thoughts, whether of gross objects or of abstract ideas, remains</p>
+<p>The Knower, when the same.</p>
+<p>identified changes mind, becomes with the the knower and</p>
+<p>Thinking is an thinker. tivity of the mind substance;</p>
+<p>is a vibra-</p>
+<p>; and when tory condition of this substance the Knower takes upon that conitself becomes knower and dition, thinker. When it identifies itself with sense powers, and sense perceptions, it becomes knower and perceiver; and it becomes conthe scious mover or the physical man when is one with conditions and the activities of the body.</p>
+<p>if we our mental this way, analyze activities and study nature the the Knower, we find that is the permanent mind above and source intelligence, beyond thought, that it is in reality neither</p>
+<p>The Atman or Knower thinker nor actor. can have neither desires nor passions, for</p>
+<p>When they are purely mental conditions. the Knower is identified with any mental activity, we that we have true, feel, in reality we are desires and passions, but</p>
+<p>When we are only the Knower of desire. angry, the mind is put into a certain state of vibration which is unpleasant.</p>
+<p>first we perceive that anger is rising in us</p>
+<p>; then gains strength, covers gradually, the whole mental plane and reflects on the Knower.</p>
+<p>Lacking the power to separate condition, we ourselves from the mental become identified with the wave of anger and we say, " I am angry."</p>
+<p>At the outset we saw anger as a state of mind, but it becomes from degrees inseparable the Knower in us until at last we imagine one manner, with ourselves this when the Knower comes to be identified mind, with conditions the the the organs of work, and of the body, we appear doers and seek of our to be the results work.</p>
+<p>When we are identified with the body, we feel pleasant and unpleasant sensations</p>
+<p>Environmental changes proin the body.</p>
+<p>effects upon our system and duce certain we fancy that we are one with these effects, and that they cause us pain and suffering; but in reality these changes do not affect the Knower of sensation.</p>
+<p>If, for instance, the weather changes, there will be a corresponding change in the physical organism;</p>
+<p>if we can separate ourselves from the yet it may change experience such body,</p>
+<p>If we our can without learn feeling</p>
+<p>Knower the dissociating lesson this of body and mind, and all changes from never confounding our mental and physithe immutable being conditions with cal us, we have made great within stride of the towards realizing the ideal</p>
+<p>Philosophy of Work.</p>
+<p>To accomplish any work there must be present knowledge, of knowlthe object edge and</p>
+<p>Knower.</p>
+<p>For the instance, before we from can one place another, we must be conscious of the act of going; such knowledge is indispensable, knowledge—that and the object where we are going—is equally necessary, without while neither can the exist Knower.</p>
+<p>Knowledge, of three again,</p>
+<p>First, the knowledge of the thing kinds.</p>
+<p>not the sense-object,</p>
+<p>We have it appears to reality but as knowledge—sound, the objects five</p>
+<p>These we savor, and touch. color, odor, and can with our perceive senses five channels we through these acquire this</p>
+<p>We learn of knowledge.</p>
+<p>that first stage exist around such knowlbut things limited, we do edge being not arrive an understanding of these things as they</p>
+<p>We say ordinarily, for examreally are. pie, that we hear a sound or see a color, locating sound and color outside of us. however, we analyze the nature of sound or of color, we find that sound is nothing but vibration of air carried by the auditory nerves to the brain where we perceive the sensation, which when projected outside, becomes external sound.</p>
+<p>it can</p>
+<p>Similarly be shown that the color we is not see in the luminous rays which the object or emanate from the object, but is caused by ether waves certain degree of vibrain a</p>
+<p>That vibrant ether coming in contion. tact with retina and optic nerve, produces a kind of nervous stimulation which results in the sensation of color in the brain. projecting these sensations outside of our bodies we locate them on distant objects and then say that we see this or that color.</p>
+<p>if we are going to some</p>
+<p>Again, place, we may think that we are walking toward the north at the rate of two miles an hour; but our knowledge of this fact is only relaestimate our speed tively correct, for accurately, we must know the condiall</p>
+<p>How can tions which affect our w^alking. we say that we are moving northward hour, when we of two speed miles an know that the earth is rotating on its axis from west of twenty-east the rate five thousand in twenty-four hours, miles one over thousand miles hour? Again is whirling round the sun at the rate of eighteen miles per second, or sixty-thousand hundred four eight miles per hour; while the sun and the whole planetary system are travelling with a tremendous grand, velocity far-sweeping spiral motion around some other centre. Such being the facts, how imperfect is the knowledge which makes us think that we are moving towards the north.</p>
+<p>In reality</p>
+<p>From north nor there neither south. our standpoint we may seem to be walking at the rate of two miles an hour, but our speed will be increased a thousandfold direction when we another take into motion consideration the diurnal the earth and its annual revolution round the it can be shown that</p>
+<p>Furthermore, sun. from the standpoint of the universe we are not moving at</p>
+<p>Since the whole uniall.</p>
+<p>where verse reality unit, will move?</p>
+<p>It cannot move anywhere.</p>
+<p>Therefore as a part of it we are not moving and can go nowhere.</p>
+<p>Thus by proper analysis we have been carried from the to the second kind first knowledge—from knowlthe limited edge under the conditions w^hich the body seems to be moving, higher to the knowledge of the conditions as they actually are, and not as they merely appear to</p>
+<p>From this we may pass to the third of knowledge, which or highest kind</p>
+<p>With veals to us the unity of existence.</p>
+<p>this knowledge we the help learn look at things from the standpoint of one which absolute the eternal reality Knower</p>
+<p>The moment the universe. that we think that our body a part of the universal body, our mind not separate from the cosmic mind, and that our souls, being parts of one universal Soul, are most connected one with another, intimately all activity assumes a new meaning for us, it becomes and impossible act for from selfish motives or to do wrong.</p>
+<p>when, account our imperfect knowledge, we identify our true</p>
+<p>Self, the Knower, with the limitations of mind and body, that we become selfish and are ready to do the things which bring us suffering</p>
+<p>If, however, we remain conand misery.</p>
+<p>of the oneness scions of the universe, the laws that govern mind and body, of the relation which one soul bears to another, and of the various planes existing the universe, we make any cannot mistake</p>
+<p>The of true knowledge whatever.</p>
+<p>light dispels the darkness of ignorance which selfishness, and the cause the reveals true nature of the Knower which is above all activity.</p>
+<p>That knowledge which the highest brings us into conscious harmony with the makes universe, wdiich that realize the Knower separate from the object known, and that nothing in the universe can ever exist without depending upon the existence of one universal Knower, which through manifests each form.</p>
+<p>individual knowledge of oneness This highest kills of separateness and resolves the the idea phenomenal objects into multiplicity</p>
+<p>The that underlying Reality which is one. phenomenal objects of the universe, such as sun, moon, and stars, are in truth like so many eddies in the vast ocean of matter</p>
+<p>Apparently they are separate in motion. from one another, but they are closely connected each with the other by the underenergy, which current that primordial the various manifests forces itself</p>
+<p>The sum energy nature.</p>
+<p>total this increased nor the universe neither diminished, but is eternally one.</p>
+<p>It is also inseparable from the Infinite Being, which of existence and consciousis the source</p>
+<p>Being deluded by appearances, we ness.</p>
+<p>of separateness and see one get the idea distinct from another; but when body as we go below surface and the seek that it back to which produces variety, tracing the energy, cause, eternal final its inevitably arrive at the knowledge of one-problem which</p>
+<p>This the every ness. individual will have to solve.</p>
+<p>It has been solved already thousands of times by the and best thinkers philosophers the world, but their solution cannot bring satone person has isfaction others. realized the oneness of existence, he will wisdom, freedom from possess true all delusions, and unbounded peace of mind the same cannot however, gain another, result until he has risen to realizalike</p>
+<p>With the attainment of this highest tion. knowledge of oneness all questions will be all doubts cease; but answered, will impossible to make the unawakened mind grasp what this means, for to understand, one must have experienced it for himself.</p>
+<p>The first kind of knowledge, as has been already said, is the most limited.</p>
+<p>is the knowledge fleeting appearance of the</p>
+<p>Animals know sense-objects reality.</p>
+<p>they hear sound, they their food, smell, taste, and feel the changes of the weather;</p>
+<p>They do not understand but that all.</p>
+<p>; their mind the causes of their sensations does not function on a plane higher than that of the senses, hence they know nothing the things imperceptible the who</p>
+<p>Those are living senses.</p>
+<p>this plane of sense-perceptions are like animals. They do not believe the existence things which cannot revealed by the matter they cannot senses;</p>
+<p>differentiate from spirit, soul from body, or the Knower from the object known; consequently they always identify themselves with their men-</p>
+<p>The majority tal and physical activities. of people in every country have not as yet advanced beyond this first stage of knowl-</p>
+<p>; and edge this reason that they for are so narrow in their ideas, so selfish, so intent on seeking the comforts of the body and senses without the pleasures the</p>
+<p>Many thought even others.</p>
+<p>are still below the higher animals in the matter of and devotion, care their faithfulness, young.</p>
+<p>Such knowledge, however, reality of Work ignorance; and</p>
+<p>Philosophy the strives to lead us out of this state of darkness to that of the highest enlightenment, by which we may recognize the true relation of the individual to the universe, and</p>
+<p>Ordiultimately realize the goal of unity. nary unconscious people are this oneness as they are of the fact that they are carrying a weight of fifteen pounds to every square inch of the surface of their</p>
+<p>Think what weight bodies.</p>
+<p>total this means!</p>
+<p>So great, indeed, that if the body were put into a vacuum, where this atmoswould pheric pressure longer it would immediately burst.</p>
+<p>Yet exerted, people bear this burden day after day without knowing it until they try to climb some is with the knowledge steep ascent.</p>
+<p>Having no of their true nature.</p>
+<p>realizathey have believe that they tion because have learned everything, they learned to care for the body; but the wise man laughs at such primitive conceptions</p>
+<p>At every step we meet this ordinary of life.</p>
+<p>is based on some knowledge, which particular idea, narrow and limited scope, w4th no element of higher knowledge it; and this ignorance which the cause of our mistakes.</p>
+<p>avoid all them, we must continually ask the ques-</p>
+<p>Who work?</p>
+<p>doing the tion:</p>
+<p>Spirit,</p>
+<p>Who body? mind, the senses,</p>
+<p>If we wish to put the Philosophy worker? of Work practice, we must keep this</p>
+<p>Then we thought constantly mind. should next ask: What special work must we do of the attain to the realization Knower?</p>
+<p>all, we must train our minds.</p>
+<p>First We must open our eyes to the conditions under which we work; and when we have learned to distinguish between the Knower and the actor, we shall find it easy to apply this knowledge to our every-day life. must remember that the conditions five already described are absolutely necessary for any kind of work; but they can in no way influence or affect the Knower.</p>
+<p>Intellect, mind, body, and senses exist in relait and cannot be active if cut tion to off from it</p>
+<p>; but they are perpetually changing,</p>
+<p>He who realizes while it is unchangeable. this—that mental things the all exist only so long as they physical plane are in relation to the Atman, the absolute source of life and knowledge, sees that one which is inactive in the midst of all activity, and becomes</p>
+<p>Such worker.</p>
+<p>right an one to perfection through attains his work.</p>
+<p>body</p>
+<p>Let work, the then, while remember mind and that the the sense organs which are working, and that we are in reality the Knower, the Atman. Anything permanently not conelse</p>
+<p>We have taken this body nected with us. for the time being and are using it for the highest purpose of the fulfilment life but through ignorance of the fact that our is above true all physical conditions,</p>
+<p>Self have ourselves with our identified</p>
+<p>Not material instrument.</p>
+<p>realizing that we transcend all activity, we have imagined ourselves one with our mental modifications and our organic functions</p>
+<p>; and having fettered ourselves with desires, we are</p>
+<p>When, howstruggling satisfy them. ever, we recognize that these desires are not permanently related to the true</p>
+<p>Self, that they exist in mind only, and that we can use them as a means of attaining to then freedom, they cease perfect will bind us and we shall find rest and peace in midst our</p>
+<p>If anger the troubles.</p>
+<p>us, we surge up within hatred desire have only to separate ourselves from that mental change and it will vanish.</p>
+<p>If passion arise, we have only to remember that we are the witness-Hke Knower of passion is when we forget and it will subside. that we are the Knower, and become identified with anger, passion, or hatred, that fall under their dominion.</p>
+<p>By studying the conditions under which we perform all work, we can separate our</p>
+<p>Self from and those conditions true</p>
+<p>Then we work without considerhappy.</p>
+<p>; but the moment that we think ing results end, we of gaining some delude specific work and ourselves the ignorantly, for knowledge possessed at that time is partial and imperfect.</p>
+<p>Perfect knowledge reveals the Knower which is above activities all and which underlies phethe reality all this, we nomenal understanding objects; live in the world and labor, without being like ordinary workers, by desire enslaved, for work or outthe for results.</p>
+<p>its sider we may appear to be like other workers, but our mental attitude different; and though we may outwardly resemble them, we are not, as they are, affected by the tasks which we perform with our body, mind, and senses; nor are we prompted by selfish motives.</p>
+<p>Wise men work ceaselessly, being conat the same time that they are not scious body and mind working;</p>
+<p>allowing the nothing seeking but return.</p>
+<p>act, According to the Philosophy of Work, all the they above zation that are fact</p>
+<p>Such change.</p>
+<p>have persons learned all</p>
+<p>They of work.</p>
+<p>the are secret peaceful, and workers the true blessed, this earth.</p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p11-1">
+<p>PHILOSOPHY OF WORK. **Even wise men</p>
+<p>point, what</p>
+<p>are deluded on</p>
+<p>this action and what</p>
+<p>I shall tell thee the philoso-</p>
+<p>is inaction. phy of work, by know^ing which thoo</p>
+<p>shalt</p>
+<p>attain</p>
+<p>Bbagavad Gtta, absolute freedom from all imperfections.*' Ch. /K, V. j6.&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="vedanta-philosophy.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: VEDANTA PHILOSOPHY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+VEDANTA PHILOSOPHY
+</div>
+</div>
+</a>
+<a href="ii-secret-of-work.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. II. SECRET OF WORK">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. II. SECRET OF WORK
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

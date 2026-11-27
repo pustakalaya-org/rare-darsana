@@ -1,0 +1,682 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/karma-yoga.html">
+<link rel="prev" href="a-great-superstition.html">
+<link rel="next" href="bhakti.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. KARMA YOGA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-karma-yoga" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="karma-yoga.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-karma-yoga" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 KARMA YOGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-karma-yoga" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 KARMA YOGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-karma-yoga">Chapter 7: KARMA YOGA<a class="headerlink" href="#chapter-7-karma-yoga" title="Permanent link">&para;</a></h1>
+<h2 id="71-karma-yoga">7.1 KARMA YOGA<a class="headerlink" href="#71-karma-yoga" title="Permanent link">&para;</a></h2>
+<p>TO remove our ignorance, to open our eyes now blindfolded by Maya, and lead us back to the fountain of bliss, our own Inner Self, is. the purpose of all the scriptures of the world, and has been the one endeavour of the great sages who, by their lives and teachings, blessed our sad planet.</p>
+<p>The lives of these latter were all voluntarily dedicated to the service of suffering humanity, and all of them have uniformly striven to draw us nearer and nearer the centre of our being. With this glorious and unselfish end in view, they have clearly marked out for us the road to salvation, and also indicated the milestones in that road, the successive stages through which the spirit progresses towards its goal.</p>
+<p>Especially in our country, the idea of there being a something beyond this world of change and suffering, this penal colony as it has been styled, is presented to us at every turn in life, in marriage, in our daily observances, in funeral ceremonies.</p>
+<p>Sraddhas, nay, even’ eating for the satisfaction of our hunger, the Varahopanishad says, should be looked upon as a sort of worship of the Atman within.</p>
+<p>Indeed, in few countries has the evolution of the soul been traced from its earliest starting point to its final destination so fully as in ours ; and nowhere else has the path for liberation been indicated with so much clearness.</p>
+<p>That path has in our books been divided into four sections, the first of which is called Karma Yoga, the second Bhakti Yoga, the third Raja Yoga and the fourth and the last Gnana Yoga.</p>
+<p>Yoga means the path or method whereby the soul attains its union with the Supreme. These four Yogas are somtimes also called four feet.</p>
+<p>Of these, Karma Yoga is the first from the bottom; it is the first rung in the ladder to Heaven; for it is farthest from the ideal, vz., the cessation of all sense of duality and consequently of all action.</p>
+<p>Karma Yoga, rightly practised, lead to Bhakti Yoga; which in its turn leads to Raja Yoga; which last gradually brings us Gnana or wisdom, the realisation of one-ness with the Brahman who alone really exists.</p>
+<p>A sense of difference is the very life of action, for all action implies a doer, a deed different from the doer and an object or instrumentt of action different from both; but says the Sruti, ‘Those who believe in duality are not masters of their own selves and go to perishable regions, while he who realises the reverse becomes his own king.’</p>
+<p>‘There is duality in Bhakti Yoga also, z.e., in the earlier stages, but bhakti lessens the restlessness of the mind and proportionately destroys the illusion of manifoldness, for the bhakta sees only the Lord of his love in all the universe.</p>
+<p>Bhakti</p>
+<p>Yoga is thus higher than Karmg Yoga while Raja Yoga is superior to even the former, for it is a conscious effort at union with the Deity which, during its fulfilment, forms what is called Gnana Yoga. The course of evolution thus begins with Karma Yoga and ends with Gnana Yoga.</p>
+<p>That this is so, not merely stands to reason, but is also the opinion of the scriptures, as may be seen’from verses 8 to 11 of Chap. XII of the Bhagavad-Gita.</p>
+<p>It is not however for a moment asserted that Karma ceases as soon as Bhakti'begins, and Bhakti as soon as Yoga, and that Karma, Bhakti and Yoga are all absent in the gnani.</p>
+<p>For, as we have already seen that the gnani is the best Karma Yogin and that thoroughly motiveless action is possible only in the case of the gnani.</p>
+<p>So in the case of Bhakti also, the highest or Para Bhakti is’ very nearly equal to wisdom, so much so that</p>
+<p>Sankara has defined Bhakti in his Vivekachintamani as meditation on one’s own Self.</p>
+<p>Again the words Yogi and Gnani are indiscriminately used for each other in several passages of the Upanishads and the Gita. Karma,</p>
+<p>Bhakti,</p>
+<p>Yoga and Gnana do not therefore mutually ‘exclude each other.</p>
+<p>On the otherfiand, every Yoga is a fulfilment of the preceding one.</p>
+<p>Bhakti is the fulfilment of Karma, Yoga of Bhakti and Karma, and Gnana of all the preceding three.</p>
+<p>What is meant then by saying that these four Yogas are'‘distinct divisions of the trunk road to release is only that Karma or action is predominant in Karma Yoga, Bhakti in Bhakti Yoga, and' so on.</p>
+<p>Every Yoga is named after au: element which is predominant in it.</p>
+<p>Phe question may be asked, why oe four owes ? The reply is, because the Vedanta philosophy i is amaverea) -°&lt;'% Wide drtiole on Para Bhakti, and covers the whole. ground of human .evolution. One method will not suit alli men.</p>
+<p>‘Some men have mystic tendencies; they must realise God by means of inner searching, by examining into the nature of mind in all its working.</p>
+<p>Others are of emotional tendencies and must adopt devotional methods; they must concretise their ideals in a Personal God.. Qthers are philosophers pure and simple; to them the idea of dependence upon a Being outside of themselves does not appeal, and reason and sheer force of will alone can help them.</p>
+<p>Lastly, there gre men who require activity in order to make progress and for them is the Science of Karma Yoga.’</p>
+<p>Although the germs of Karma Yoga are contained in the Upanishads, and although ‘it.is a natural inference from the lessons which they inculcate, yet we owe it to the genius, of Sri Krishna that action which is a necessity of our nature has been shown, if performed properly, to go a great way towards liberating us from the thraldom of. Mayé.</p>
+<p>The Bhagavad-Gité is the book on Karma: Yoga, and no where else do we find the path of action indicated with so much of clearness and beauty. Indeed it was Sri Krishna who elevated action to the dignity of a Yoga.</p>
+<p>The Karma Yoga of the Git&amp; should not however be confounded with what is known as Karma Marga, as opposed to Gnana. Marga, which -is'sometimes styled Dhfima Marga, the smoke-filled path, by: which per formers of. sacrifices and other rituals enjoined inthe Karma ‘Kanda’ of the Vedas, the Purva Mimamsa and the . Smritig -based. upon: them, attain to celestial regions such as the world of gods, the world of‘ the forefathers, and 80 on.. The Karma Yoga of the Vedanta means the path whereby one progresses towards liberation by the proper performatce of the work that comes to hand.</p>
+<p>Karma in the latter has a much broader sense than in the former.</p>
+<p>In its broadest sense in which it is often used: in. the Git&amp;, it applies to any kind of activity either.of body, mind or the sense, as Sankara says in his commentary on verse IV, 18.</p>
+<p>More specifically, it means duty or work in which one engages.</p>
+<p>In the term Karma Marga, on the other hand, it denotes Vedic sacrifices and rituals: by which one secures the right for entering higher and higher worlds of enjoyment: after death. Fhe Karma Yoga of the Gita brings about purity of mind;</p>
+<p>and -through it wisdom; Karma of ‘the Karma Kanda is Kfmya, i.e., for:the gratification:</p>
+<p>of desires, while Karma in the Gita is NishkAmya, #.e., free from desire and motiveless. “Oot</p>
+<p>Arjuna,” says Sri Krishna,</p>
+<p>“Kamya' ‘Karma is much ‘lower than Nishk&amp;amya Karma; therefore take thou to the latter which leads to wisdom.</p>
+<p>Those who desire for fruit feel miserable’ {Gtta, II. 49). Action, as we have already seen, can never give us Hberation. ‘Perfection,’ says Swami Vivekdnanda,: ‘can never be attained ‘by work. We may work through all eternity, but ‘there will be no way out df this’maze’ you may work on and on afd on, but there will'be no end.’ ‘Wise mén;’ says’ the. Naradaparivrajakopanishad;</p>
+<p>‘#scape death by knowing the Brahman: There is‘no other ‘road to salvation.</p>
+<p>That even Vedic sacrifices areno better than other Karma in procuring us our salvation clearly expressed in the following verses of the Mundaka Upanishad:</p>
+<p>‘Perishable and transient are verily the eighteen supporters of the sacrifice on whom, it is said, the inferior work (K4mya Karma) depends.</p>
+<p>The fools who consider this work as the highest, undergo again even decay and death.</p>
+<p>In the midst of ignorance, fools fancying themselves wise and learned, go round and round, oppressed by misery, as blind people led by the blind.</p>
+<p>Living in various ways in ignorance, youths imagine, we have obtained our end.</p>
+<p>Beaause the performers of work from attachment are not wise, therefore suffering unhappiness, they lose heaven, when the fruit of their works has become nought.</p>
+<p>Fancying oblations and pious gifts to be the highest, fools do not know any thing good.</p>
+<p>Having enjoyed the fruit of their works on the high place of heaven which they gained by their actions, they enter again this world or one that is lower’ (I, II, 7-11).</p>
+<p>Then the Upanishad proceeds to say, ‘Let the Brahmana, after he has examined the worlds gained by works, renounce the world, reflecting that there is nothing that is not created, all being the effect of work.</p>
+<p>For the purpose of knowing that (which is not created), he approaches, sacred wood in his hand, a teacher who knows the Vedas, and who is solely devoted to Brahman.’</p>
+<p>- To go to tite teacher, and that with the senses sybdued and:imind at .rest, as required in the next verse of the above Upanishad, is however not possible for most men. ‘Many there are who, though aware of ‘the insufficiency of work, are yet, too active and: rajasic'in their character and are by the principles in their nature; bound * to be up and doing,’ like Arjuna to whom Krishna said, ‘O son of Kunti, thou that: art bound by past Karma and the duties of thy order art going to fight even against thy will, as one compelled to do so’ Gtté, XVIII,</p>
+<p>It is for such men that Karma Yoga is meant. It will raise them a ‘step nearer the ideal which they are unable ‘to approach by any other means.</p>
+<p>‘In’ this world,’ says Sri Krishna, ‘there is nothing so purifying as Gnana; but the Karma Yogi realises for himself that Atma Gnana in course of time’ (Gita, IV, 38). Karma Yoga’ then stands midway between Karma Marga and Gnana Marga.’ Karma of the Karma Marga not only does not' liberate man but’ binds him more and more, for it creates newer and newer desires, while the practice of Karma Yoga kills out desire, and secures emancipation from the thraldom of Maya.: Says the Gita’ “ The Karma Yogi attains the release which comes of: ‘wisdom by leaving off desire for the fruits of action, while hé who being prompted by desire is attached to them becomes: bound.” (V. 12);</p>
+<p>‘Two elements are indispensably required in Karma Yoga—non-attachment or indifference to the fruits of action, and dedication of the work to God.</p>
+<p>Krishna says to Arjuna, ‘.O Dhananjaya, do thy duty with thy mind fixed upon the Lord, leaving of all attachment and without caring for the. fruite ‘of thy. action. Equanimity of mind whatevér may be the consequences of one’s action—this is what is called (Karma) Yoga, Gita, II, 48.</p>
+<p>Both these elements are necessary and great the virtue of action performed with utter indifference results and dedicated to the Lord. “That which is done as Nishkamya Karma will never be vain: there can be no harm caused by it. Evena small portion of the virtue of such Karma will enable. man to overcome much fear.”</p>
+<p>(Gétéd, II, 40). Karma Yoga then though the first of the four Yogas productive of wonderful results.</p>
+<p>Indeed, when two such elements combine as non-attachment and a feeling of worship, what doubt is there that the result will be glorious ?</p>
+<p>the first place, non-attachment brings about freedom from grief and fear; attachment is the first child of M&amp;y&amp; and nearly all the misery of the world is directly due to it.</p>
+<p>To be non-attached is to be fearless.</p>
+<p>Bhartrihari says, ‘“ Everything in the world is fraught with fear.</p>
+<p>It is non-attachment that makes one fearless.”</p>
+<p>A man who works unattached is above grief and fear.</p>
+<p>Secondly, as the Karma Yogi dedicates his work to God, he approaches nearer and nearer the centre of his being, his inner Self.</p>
+<p>The God-idea gradually grows upon him, until he realises that he, as a member of the phenomenal world, is simply an instrument in the hands of God, that it is God that speaks through the universe.</p>
+<p>A steady practice of Karma Yoga will enable a man to say with Thaiyumfnavar, ‘ Everything is thy property,</p>
+<p>O God; everything is Thy doing; Thow pervadest the whole universe‘; and he will realise the meaning of the celebrated verses of the Brihadaranyaka Upanishad, which describe the glory of the Antaryamin, the ‘Inner Ruler, immortal,’ such as,</p>
+<p>‘He who dwelling in the mind is within the mind, whom the mind does not know, whose body is-the mind, who from within’ rules the mind, is thy Soul, the Inner Ruler, immortal.” (Bri. Upa., III, vii).</p>
+<p>It has been well said ' Prudent men abandoning ' the fruits of action attain wisdom and obtaining release from the bonds of life reach that state which is free from grief.’ (Gité, II, 51).</p>
+<p>Jt is in the nature of all Karma to destroy Tamas, laziness and the like, but Nishkamya Karma gradually kills out rajas also for, as non-attgchment and worship form its elements, it is the best antidote for pride and selfishness.</p>
+<p>True</p>
+<p>Satvic humility characterises such Karma, and it is only this Karma which can be properly said to involve self-sacrifice.</p>
+<p>For,’ however glorious may be the work which one might perform, if he does it with a sense of self-consciousness and pride or with motives such as fame, there is no sacrifice of self but propitiation, and is much inferior ordinary Nishk&amp;amya Karma, not to speak of such a memorable act as that of Emperor Civi who cut off flesh from his own thigh to save a pigeon, or that of the rishi Dadhichi who gladly gave his backbone to Indra who asked for</p>
+<p>“Ordinary Karma is much lower,’ says Krishna, ‘than that which is Nishkamya’ (G#té, TI, 49).</p>
+<p>The'great Bhishmacharya of the Mahabharata was a wonderful example of:a Karma-Yogi.</p>
+<p>The story of his resigning:</p>
+<p>his throne and taking the Brahmacharya vow for the sake of his father and step-brother is too well-known to need mention here.</p>
+<p>Before the great war, took hold of every possible opportunity to advise Duryodhana to make peace with the Pandavas. He told him, times without number, that his cause was unjust and would not succeed, and that not even gods could resist the Pandavas in: battle.</p>
+<p>That obstinate and evil-minded prince heeded not his words however, and often charged him with being partial to the Pandavas.</p>
+<p>The battle of Kurukshetra was the result, and though Bhishma had, till the very eve of ‘battle, pleaded for the Pandavas, yet when duty called him, he fought better than all the rest together, causing immense havoc among the Pandava army.</p>
+<p>Yet he had no enmity against the Pandavas or attachment to the Kauravas ; fighting as he did was in his eyes a duty, and being called upon to perform it, he did so as a true Karma-Yogi without attachment and without caring for the results.</p>
+<p>Even his death was, as it were, due to his sense of duty.</p>
+<p>died because the situation required it, because -he thought he was bound to die. How gladly brought about his own death will, though well-known, bear repetition: here.</p>
+<p>In a war council held: in the Pandava camp Yudhishtira proposed to consult Bhishma himself as to how they may obtain victory over the Kauravas.</p>
+<p>Bhishma had told him ‘TI will give thee counsel, but fight I shall never for thee, since I shall:have to fight for Duryodhanats sake.’ Dharmaputra's proposal was approved, arid accordingly Krishna and Pandavas went to the grand old man and asked him, ‘Tell us, O grandsire, the means by which we may vanquish thee in battle, by which sovereignty may be ours;‘and, by which our army may not have to undergo such destruction as you are now causing.</p>
+<p>The great Bhishma replied, ‘As long as I am alive, victory cannot be yours.</p>
+<p>Truly do I say this unto you.</p>
+<p>After however I am vanquished in fight, you may have victory in the battle.</p>
+<p>If therefore you desire victory in the battle, smite down without delay.</p>
+<p>I give you permission, ye sons of Pandu, strike me as you please. After I am slain all the rest will be slain.</p>
+<p>Therefore do as I bid.’</p>
+<p>Then he frankly told them that he would be killed by Arjuna fighting against him placing Sikhandin in the front.</p>
+<p>Really a remarkable incident this! Our poor world has not seen many such heroes as Bhishma who would lay down their lives'purely out of a sense of duty.</p>
+<p>Because he had promised to give counsel to the Pandavas, he gladly told them, when they asked him, how he himself might be killed !</p>
+<p>Though such ‘man-mountains ’ are not met with in modern days, our ancient literature abounds in instances of* heroic self-sacrifice.</p>
+<p>For were not Rama, Lakshmana,</p>
+<p>Bharata,</p>
+<p>Janaka, Sita, Krishna, Buddha and others mighty :Karma-Yogis? One thing common to these heroes is spirituality.</p>
+<p>By spirituality is not here meant any adherence to doctrines, to narrow théological dogmas and beliefs, but a strong faith in Something beyond this’ world of selfishness and hate, a :gentempt,.for earthly life and prosperity and an incapacity ‘for meanness.</p>
+<p>The world was nothing in their eyes, and. they ‘lived wedded, as it were, to eternity.</p>
+<p>It is this spirituality which was the secret of their heroism.</p>
+<p>They were-great Karma-Yogis because they had strength of character and an unshakeable. faith in the supreme-—not like the little worms that we are, crawling on earth with no better ambition than to hoard up its dust and no better occupation than to steal, fight and kill.</p>
+<p>The ‘sage of Chelsea is perfectly right when he says, “The question between. man and man always is, will you kill me or shall I kill you?” Mean. and petty scrambling for. the propitiation of our false self as if there is nothing higher than that—this is our lot.</p>
+<p>But. those great men of old. moved in a world much higher than: ours; they loved each other even when fighting and readily sacrificed themselves for the. sake of duty.</p>
+<p>All this they did because they never lost sight of the ‘Star above the storm.’</p>
+<p>Without this element of spireunlity, Karma- Yoga is impossible.</p>
+<p>work. for work’s sake, without motives,’ is all very well in words, but when one begins to follow it in practice then the difficulty will be present. That is why in almost every verse of the Git&amp; which speaks of Karma-Yoga, both the elements—non-attachment and the sense of worship—are combined.</p>
+<p>Indeed, the first is almost impossible without the second, for the mind is unable to leave off desire unless it recognises the existence of something better than the things desires.</p>
+<p>Absolute. non-attachment is. an impossible condition,</p>
+<p>The mind can leave hold of lower things only if it is.sufficiently attracted by higher things. Service of man and worship of God should therefore go hand in hand until they’ become one and identical. has been wisely observed; ‘Service on the physical plane is good ; service on the mental or psychic plane is better. the altruistic effort involved in both requires the impulse of the higher worship as a goad.’</p>
+<p>The absence of this impulse robs the Karma-Yoga of Buddhism (not the Buddhism of modern days) of half its worth and makes it nearly impracticable.</p>
+<p>Besides, it is an immense advantage that we are, aS in our system, reminded:of God at every turn in the course of our évolution.</p>
+<p>Not merely is Nishkamya Karma of advantage to the individual, but even as:work, it will be much better than that which is done with motives.</p>
+<p>That work is the best which contains in it the least quantity of personal equation.</p>
+<p>He is the best actor, for example, who, for the time being, identifies himself with the part he is playing.</p>
+<p>The greatest works of art were executed by men who forgot themselves in the work.</p>
+<p>He is the best musician who loses his little self while singing.</p>
+<p>All high work is impersonal and spiritual, being free from the considerations of self and the hankering after results.</p>
+<p>Nishk&amp;mya Karma is therefore the best Karma. very much helps the individual’s growth and at thé same time brings about the greatest results. But he who attempts to practise Karma-Yoga because it is so beneficial, is not a Karma Yogi, for he works with motive. “Honesty is the best policy, but he who acts on'that principle is not'an honest man’ is the saying.</p>
+<p>In the same way, Nishk&amp;mya -Karma is the best Karma and brings about most marvellous results;</p>
+<p>but he who attempts to do such Karma because it is so, is not a Karma-Yogi and cuts the ground under his own feet.</p>
+<p><em>Scan pages 128–141 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-great-superstition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. A GREAT SUPERSTITION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</div>
+</div>
+</a>
+<a href="bhakti.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. BHAKTI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. BHAKTI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

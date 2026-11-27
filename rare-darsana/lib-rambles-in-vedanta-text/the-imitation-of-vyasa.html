@@ -1,0 +1,1434 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/the-imitation-of-vyasa.html">
+<link rel="prev" href="symbology.html">
+<link rel="next" href="pitfalls-in-the-vedanta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>23. THE IMITATION OF VYASA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#231-the-imitation-of-vyasa" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-imitation-of-vyasa.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-the-imitation-of-vyasa" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#231-the-imitation-of-vyasa" class="md-nav__link">
+<span class="md-ellipsis">
+23.1 THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-23-the-imitation-of-vyasa">Chapter 23: THE IMITATION OF VYASA<a class="headerlink" href="#chapter-23-the-imitation-of-vyasa" title="Permanent link">&para;</a></h1>
+<h2 id="231-the-imitation-of-vyasa">23.1 THE IMITATION OF VYASA<a class="headerlink" href="#231-the-imitation-of-vyasa" title="Permanent link">&para;</a></h2>
+<p>[Under this title will appear such short stories, fables, anecdotes, sayings and the like, ancient and modern, as are worthy of the memory of the great Father of the Puranas whose genius delighted in combining instruction with amusement.</p>
+<p>No originality is claimed for any of these and the greater number are in the words of others.]</p>
+<p>4. Man never alone.</p>
+<p>Thou thinkest: I am single and alone,</p>
+<p>Perceiving not the great eternal Sage,</p>
+<p>Who dwells within thy breast.</p>
+<p>Whatever wrong</p>
+<p>Is done by thee, he sees and notes it all.</p>
+<p>— The Mahabharata.</p>
+<p>Heaven, Earth, and Sea, Sun, Moon, and Wind, and Fire</p>
+<p>Day, Night, the Twilights, and the</p>
+<p>Judge of Souls,</p>
+<p>The God of justice and the Heart itself,</p>
+<p>All see and note the conduct of a man.</p>
+<p>— Ibid.</p>
+<p>9. What is the nature of. God.—A ertain philosopher was once’ asked what the naturg of God was. He wanted three days to think over the question. the fourth day the question was repeated and the sage asked for three days more,</p>
+<p>. After that time the question was again asked and the sage wanted another three days and at last said in reply: “The more I think of Him, the more indescribable He becomes.”</p>
+<p>Tit for tat.-——-A Christian missionary was preaching to a crowd in India.</p>
+<p>Among other sweet things, he was telling the people that if he ave a blow to their idol with his stick, what could it do? One of his hearers sharply answered, ‘If I abuse your God what can he do?” “You would be. punished; ’. said the’: preacher, ‘ ghee die.’ “So my idol will punish you when you die,” said the villager.</p>
+<p>Love God for love’s sake.—The virtuous King Yudhishtira was driven from.his throne by his enemies and had to take shelter in a forest.in the Him4layas with his.queen; and-there, one day Draupadi asked him how it was that he should suffer so much misery and yet love God, and Yudhishtira answered:</p>
+<p>‘ Behold, my queen, the Himalayas how beautiful they are ;I love them. They do. not give me anything, but my nature is to love the grand, the beautiful and therefore I love them.</p>
+<p>Similarly,. I. Jove the Lord., He is ‘the source of all beauty, of all sublimity.</p>
+<p>He is ‘the only object to be loved; my nature is tao love Him, and therefore I love. ‘I do not pray for anything; I do not ask for anything.</p>
+<p>Let him place me wherever He likes.</p>
+<p>I must love Him for love’s sake. I cannot trade in love.”</p>
+<p>A story of Emerson.—One day as Theodore: Parker and Ralph Waldo Emerson were walking, in’ concord, aman, greatly excited rushed up to them say-. ing: “The world is very near an end.”:'“ Well my friend,” said Emerson, “suppose the world is coming to an end, I suppose I can get along without it.”</p>
+<p>How few could say this with confidence, particularly in an age in which “the world is too much with us ”.</p>
+<p>6. Where is God.—A certain school boy said to another,</p>
+<p>“ Brother, if you tell me where God is, I shall give you a mango.”</p>
+<p>The latter replied, “I shall give you two mangoes, if you tell me where God is not.”</p>
+<p>7. Transmigration.—Muhammad Sharif looking at some large blocks of stone lying about near his house, exclaimed with a sigh:</p>
+<p>“ All these helpless things are only waiting to assume human form.” . 8 A simile.--There are three dolls—the first made of salt, the second made of cloth and the third made of stone.</p>
+<p>. If these dolls be immersed in water, the first will get dissolved and lose its form: the second will absorb a large quantity of water and retain its:'form: while the third will be wholly impervious to the water.</p>
+<p>The first doll represents the man who merges his self in the universal and all-pervading Self becomes one‘ with it. The second represents a true lover of God, ‘who is full of Divine bliss and knowledge and the third represents a worldly man who will not admit: ¢ven the.least trace of true knowledge.</p>
+<p>The Siddhis.— A Yogi went toa sage and claimed that he could fly in the air, remain underground for months together, lie on the surface of water and perform such other wonderful feats.</p>
+<p>The sage coolly replied<sup id="fnref:p449-1"><a class="footnote-ref" href="#fn:p449-1">1</a></sup> is there in your doing what the lower animals do.</p>
+<p>Try and imitate God, become divine in your love for others, in wisdom and humility.</p>
+<p>Above all, leave off vanity.</p>
+<p>The mystery of creation.—One night three opium-smokers were standing by the side of a river. The reflection of a light from the opposite bank was playing with the ripples in the river, and thus making the light appear to be burning in it.</p>
+<p>All of them wanted to smoke and for that purpose desired to ignite a piece of charcoal to put it upon the pipe.</p>
+<p>One man just went to the brink of the water and there held out the charcoal thinking it to have reached the light, for opium-smokers see distant things as though swimming before their eyes..</p>
+<p>But staying for a while in that position, he found that the charcoal was not ignited and went back to his companions thinking the light to have lost its heat.</p>
+<p>Then one of them rebuked him for his folly, saying that every one who had eyes could plainly see that the fire was in the river just where the ‘water was knee-deep, and he snatched the charcoal from his hand and went into the gtream where it was knee-deep, and there held out the charcoal just before him fully believing that it would soon be ignited; but, unfortunately he also had to come back concluding that the fire had grown cold in coming in contact with the water.</p>
+<p>Then the third man rebuked his two companions saying, “ Well friends, strange it is that you have become .so foolish, Why can you not see that the light is just in the middle of the river?” So saying he went into the river with the charcoal in hand and proceeded until the water reached the arm-pits and there held it towards the seeming fire, till, shiveting with cold, he had to return unsuccessful, just as his other companions had done.</p>
+<p>Similar is the case with our knowledge of the creation of the universe.</p>
+<p>We think ourselves to be wiser than our ancestors, simply because we know a greater number of facts than they did:</p>
+<p>but this only makes the matter more intricate... Our limited mind will always remain ignorant of the mystery of the limitless creation.</p>
+<p>A Strange Teaching.—-Bahva, being questioned about Brahman by V4shkalin said, ‘ Learn Brahman, O friend” and became silent.</p>
+<p>Vashkalin waited a long time for a reply, but seeing nothing coming forth questioned Bahva a second and a third time, and at last the latter said, “I am teaching you indeed, but you do not understand.</p>
+<p>Silence (mauna) is that Brahman.”</p>
+<p>142.</p>
+<p>Truth.—Once on atime a thousand Horse-sacrifices and Truth were weighed against each other in the balance; and the latter weighed much heavier than the former.</p>
+<p>Truth is the highest refuge; Truth is duty; Truth is penance; Truth is 208 and Truth is the eternal Brahman.</p>
+<p>Bargaining with</p>
+<p>God. =athere was a settata great king who went to hunt in a forest, and theré he happened to meet asage.</p>
+<p>He had a little conversation with this sage and became so pleased with him that he asked him to accept a presentfrom him.</p>
+<p>“No,” says the sage, ‘I am perfectly satisfied with my condition: these trees give me enough fruit to eat; these beautiful pure streams supply with all the water I want; I'sleep in these caves.</p>
+<p>- What do I care for your presents, though you be an emperor.”</p>
+<p>The emperor says, “Just to purify myself, to gratify me, take some presents and come with me into the city.”</p>
+<p>At last the sage consented to go with this emperor, and he was brought into the emperor’s palace, wherein were gold and jewelry, and marble and most wonderful things. Wealth and power were manifest in this palace, and there that poor sage from the forest was ushered in. The emperor asked him to wait a minute while he repeated his prayer, and he went into a corner and began to pray,</p>
+<p>Lord give me more wealth, more children, more territory.”</p>
+<p>In the meanwhile the sage got up, and began to walk away.</p>
+<p>The emperor saw him going, and went after him.</p>
+<p>“Stay, Sir, you did not take my present, and are going away.</p>
+<p>The sage turned round to him and said:</p>
+<p>‘Beggar,</p>
+<p>I do not beg of beggars.</p>
+<p>What can you give? you have been begging yourself all the time.”</p>
+<p>What is the difference between Love and Shopkeeping, if you ask God to give you this and give you that?</p>
+<p>The Tree of Samsara.—It grows upon Brahman as its root, out of the world-fiction Mayé as its seed. It {s an: asvattha., (holy fig) tree, liable to destruction ‘every moment, rooted above and branching below. -It is watered by the cravings of migrating souls whose actions through the Law of Karma prolong the existence of the spheres of metampsychoses.</p>
+<p>Its trunk is Buddhi, the senses are its.hollows;</p>
+<p>the Great Elements</p>
+<p>§ its boughs, the sense-objects its leaves and twigs, Dharma and Adharma its blossonis and its fruits are the pleasures and pains of living things.</p>
+<p>The spheres of recompense are the nests in which gods and migrating souls dwell like birds.</p>
+<p>It rustles with the cries, the weeping, and the laughter, of the souls in pain or for the moment happy.</p>
+<p>Though so huge:‘and eternal in its nature, it is unreal like the waters of a mirage and vanishes in the light of intuition of the one and only Truth, the Self beyond it.</p>
+<p>Wanting God.—A certain old man used to go to the temple and pray for a very long time that God may be pleased to take him to His holy feet.</p>
+<p>Everyday he would stand for a number of hours after all others had left the temple and beg to be absorbed in the Deity with tears flowing from his eyes by force of habit. He fancied himself to be a very pious man and to excel even saints in his devotion.</p>
+<p>By his tarrying so long in the temple everyday he caused considerable inconvenience to the temple priest, who felt that his devotion was insincere and wanted to put an end to his practice.</p>
+<p>For this purpose, one day while the old man was standing begging and weeping, the priest hid himself behind the image of God and suddenly cried in a strange unearthly tone, “Come here, thou old: man, I shall absorb thee.</p>
+<p>Come at once.’</p>
+<p>The old man thought: that it was God that was speaking and ran away frightened lest he might be swallowed up by Him.</p>
+<p>From:that day forward not merely did he never step into the temple, but ‘was afraid to be alone even in his house,-and would not sleep unless: in the’ midst of several persons for fear that: the wicked God might steal him away all at once. how many of us want God in this fashion !</p>
+<p>146.</p>
+<p>From</p>
+<p>Heaven to Hell.-—King</p>
+<p>Yayati was admitted into Heaven on account of the numerous acts of self-sacrifice and virtue which he did while on earth. There he saw the famous Kalpaka tree, KAma Dhenu the</p>
+<p>Divine cow,</p>
+<p>Chintéaémani the rare jewel, and diverse other wonderful things.</p>
+<p>There the divine damsels paid court to him, and Narada and other celestial rishis eulogised him on his newly acquired happiness.</p>
+<p>Seeing all this the king felt conceited, thinking that he had acquired Heaven by means his ability and merit and that there were few others equal to him.</p>
+<p>This idea no sooner entered into his head than he found himself in Hell amidst a multitude of tortured souls.</p>
+<p>147.</p>
+<p>From Hell to Heayven.—King Vidheha was being ded to Heaven by the servants of Yama, the God of Death.</p>
+<p>On his way he saw innumerable souls suffering in Hell and crying for help... He was very much moved at this miserable sight and addressing his conductor said, “T ghall stay here rather than go to Heaven while so many poor souls are being tortured here in this fashion. Leave me alone and go.” ‘They went and reported the matter to Yama.</p>
+<p>At once he himself came down and accosting the king said, “Thy virtues, Oh. king, are innumerable, so that I myself have come down to take thee to Heaven.</p>
+<p>This is not a fit place for thee to stay</p>
+<p>Come up with me to Heaven.”</p>
+<p>The king replied, “It is selfish to seek my happiness while so many of my brethren are suffering.</p>
+<p>If my virtues avail anything let them go to these my brethren, and let me suffer here in their place.”</p>
+<p>Hardly did he speak thus, when Yama disappeared and Hell stood transformed into Heaven and all its denizens metamorphosed into Gods.</p>
+<p>148.</p>
+<p>A Wonder.—Under a banyan tree there sit a Guru and four disciples; the Guru is young but the disciples are very old; the Guru teaches by silence and the disciples have all their doubts cleared.</p>
+<p>The scene of which Sri Sankar&amp;ch&amp;rya speaks in these words is familiar to every Hindi.</p>
+<p>The Guru is Lord Dakshin&amp;- mifirti and the four disciples Sanaka, Sanandana, San4tana, and Sanatkumara who were created to teach the Nivritti</p>
+<p>Dharma</p>
+<p>(Renunciation)</p>
+<p>to the world.</p>
+<p>The latter are old and the former young because ignorance (ajnfdna) is much older than wisdom (jnfna).</p>
+<p>It is in illustration this truth that child Skanda—BAéla Subrahmanya-—-is represented vanquishing the R&amp;akshasa Sfira who was many millions of years old.</p>
+<p>The Great Beyond.---There is no reply in words to the question what is in the great Beyond ? nor can there be.</p>
+<p>Self-Sacrifice.—After the battle of Kurukshetra, the five Pandava brothers held a great sacrifice and made very large gifts to the poor.</p>
+<p>All the people expressed their wonder at the greatness and magnificence of the sacrifice and said that such a sacrifice the world had never seen before.</p>
+<p>But, after the ceremony, there came a little mungoose’; half his body was golden, and the other half was brown, and he began to roll himself on the floor of the sacrificial hall.</p>
+<p>Then he said, to thase around “ You are all liars ; this is no sacrifice.’ What,” they exclaimed, “ you say this is no sacrifice; do you not know how money and jewels were poured out upon the poor, and every one became rich and happy ? This was the most wonderful sacrifice any man ever made.”</p>
+<p>But the mungoose said, “There was once a little village, and in it there dwelt a poor Brahmin with his. wife, son and son’s wife:</p>
+<p>They were very poor and dined on alms gained in preaching and teaching for which men made little gifts to them.</p>
+<p>There came in _that:land a three years’ famine, and the poor Brahmin suffered more than ever.</p>
+<p>For five days together the family starved, and on the sixth the father brought home @ little barley flour, which he had been fortunate enough to find and he divided it into four parts, one for eavh of them.</p>
+<p>They prepared it for their meal and just as they were about to eat it a knock came atthe door.</p>
+<p>The father opened it and there stood a guest.</p>
+<p>A guest being sacred and god for the time being, the poor Brahmin, said,</p>
+<p>‘Come in, sir, you are welcome,’ and set before him his own portion of food ; and the latter quickly ate it up and said ‘Oh, sir, you have killed me; I have been starving for ten days and this little bit has but increased my hunger.’</p>
+<p>Then the wife said to her husband ‘Give him my share,” but the hysband said ‘Not so.’</p>
+<p>The wife however insisted, saying,</p>
+<p>‘Here is a poor man, and it is our duty as house-holders to‘see that he is fed, and it is my duty as a wife to give him my portion seeing that you have’ no more to’ offer ‘him.’</p>
+<p>Then she gave him her share and he ate it up and said he was still burning with hunger.</p>
+<p>So the son said, ‘Take my portion also; it is the duty of a son to help his father to fuJ§l his obligations.’</p>
+<p>The guest ate that, but still remained unsatisfied.</p>
+<p>So the son’s wife gave him her portion also.</p>
+<p>That was.sufficient and the enon departed blessing them.</p>
+<p>That night those four people died of starvation. A few grains of the flour had fallen on the floor and when I rolled my body on them half of it became golden, as you see</p>
+<p>Since then, I have been all over the world hoping to find another sacrifice like that, but never have I found one and so the other half of my body has not been turned into gold.</p>
+<p>That is why I say this is no sacrifice.”’</p>
+<p>Imitation and Reality.—A certain man had the peculiar power of grunting exactly like a pig, so much so that whenever he grunted where pigs were grazing, they would all turn round to see if any new member had come into their fold.</p>
+<p>This man’s fame spread abroad and he began a tour to obtain money by means of his art. Wherever he went he erected a pandal and issued tickets for admission, all of which got exhausted very soonsuch was the eagerness of people to hear him grunt, While he was thus making money in a village, a sage happened to pass by with his disciples, and it struck him that he could teach a good lesson to them through this incident.</p>
+<p>Accordingly he orddred a small pandal to be erected and advertised that even better grunting could be. heard there than in the other pandal and that free of cost.</p>
+<p>The people were naturally very eager to hear.-it and they rushed in.</p>
+<p>What did the sage do? He brought a pig before them and squeezing it a little, made it grunt. Really the grunt was much better than the eee the people exclaimed,</p>
+<p>“ Pooh, is this all? We hear every day, but what is there in it? Itis nothing wonderful” and went away.</p>
+<p>In spite of the loud tom-tom which he engaged not one would enter his pandal, while that of the man-pig was crowded to suffocation every few minutes.</p>
+<p>After all the people had left his pandal, the sage addressed his disciples and said, “ Here is a splendid lesson for us.</p>
+<p>Men seldom care for reality but always go in for imitation.</p>
+<p>That is why this world exists which is a mere imitation, a: reflection in the distorting mirror of M&amp;y4, of the great Atman. external help is required to sée the Self; but very few want It and even if you eagerly advertise It, none will go to you except those who love Truth for Truth’s sake. Reflect on this.”</p>
+<p>Going round the World. see seated with P&amp;rvati, once called to Him His two sons Ganapati and Subrahmanya, and addressing them, said, “I have a rare fruit in my possession and shall give it to that one of you, who goes round the world and returns to me first.” Subrahmanya, eager to win -the prize, started on his peacock at once, which flew with its Divine burden quicker than lightning, while Ganapati sat quiet—until His brother disappeared: out of sight and then slowly rising, went round His parents ‘and asked for the fruit saying, “All the worlds that are, that were, and that will be, are within you, and by going round you, I have gone round all of them.</p>
+<p>Therefore the fruit is mine.” Parvati and Parameswara were delighted with the reply and gave Him the precious fruit.</p>
+<p>Long after this was over, Subrahmanya came sweating on his peacock, only to find that He had been outwitted.</p>
+<p>The story should not be taken literally.</p>
+<p>It is the philosophy in it which is essential.</p>
+<p>The lesson briefly stated is, that God being known, ‘everything else is known and no study of the external world, however comprehensive that may be, can ever yield us the precious fruit of wisdom.</p>
+<p>‘“ Knowledge course will come, but wisdom with its peace and bliss will linger on the shore.”</p>
+<p>The Value of Books.— Once upon a time there was a meeting of Rishis on Kailas.</p>
+<p>They had met for obtaining a view of God Parameswara.</p>
+<p>While they were waiting, a Rishi came in, loaded with a cart-load of books.</p>
+<p>He had books in his hands, on his shoulders, on his back and on his head.</p>
+<p>The books were all very valuable, and he had a passionate love for them.</p>
+<p>At his entrance in this strange manner, the other Rishis burst out into a laugh, and when he asked them why, one of them said, “God will never appear unto you, so long as you are addicted to book-learning.</p>
+<p>Here is a learning which is not in books and which indeed is the unlearning of all that you have learnt, and until you get that, you cannot see God.”</p>
+<p>The Rishi felt the truth. of the advice and threw all his books into the sea; at once, the oe adds, God appeared in their midst.</p>
+<p>The Great Samsari.—God Maheswara once came home. very late, and Parvati, the blessed Mother, asked Him. where He had been all the while.</p>
+<p>And He replied, “I had been to give food to my children, who are innumerable and fill all the worlds.”</p>
+<p>P4&amp;rvati asked “ Art Thou the real feeder of all the mouths in the universe, the sustainer even of the worms and the ants?” “ Yes,” replied the Lord and there the matter ended.</p>
+<p>Next day the blessed Mother hid an ant in a cocoanut shell and carefully concealed it in her lap; and when the Lord returned after having measured out nourishment to all creatures, asked him if He had done the day’s work and if all souls had. been fed without exception.</p>
+<p>The Lord replied, “yes” but Parvati triumphantly took out the cocoanut. shell and said “ There is at least one creature, which your munificence has not reached.”</p>
+<p>Siva however replied,</p>
+<p>“ First look into the shell and then speak.” She' did so, but what. was her surprise when she found that the little ant had in its mouth a fresh rice grain which was more than enough for its need.</p>
+<p>At once Parvati fell at the feet of the Lord, ‘“ Thou mighty Ruler of, the. worlds, ‘Thou art the blessed fountain of love and mercy,:Thy charity is universal and in the fulness of Thy grace, Thou. neglectest.not the tiniest worm that crawls the earth ; andiwho could sing the glory of Thy grace and the motherly care Thou takest of the creatures below ?”’ '., Thus the. Gitacharya’ has said, “I am the father of this world, the mother. the supporter and the grand sire, the knowable, the purifier, the. syllable Aum and alse the Rik, the Sama and the Yajus.”</p>
+<p>What is there in Him? —A certain Mumukshu (seeker after salvation) was going to his guru with offerings in his hand, when a self-styled yogi, a pretentious and peevish man, came to him and said, “ Your guru knows nothing, you are a fool and he is a bigger fool ; he cannot work any miracles, cannot walk on-water, nor fly in the air, nor lie buried in earth,asIcando.</p>
+<p>He knows nothing, why do you waste your time in going to him. He is an idiot and an impostor.”</p>
+<p>The wise Mumukshu heard these words and calmly replied, “I go to him because he does not speak ill of others, nor gets angry, which I consider the greatest of miracles.”</p>
+<p>The so dissant yogi felt the force of the reply and went away abashed.</p>
+<p>26. A Good Story.—Moses in his wanderings in the wilderness, came upon a shepherd, who was praying to God in the fervour of his soul and saying, ‘°O My master, my Lord, would that I knew where I might find Thee and become Thy servant; would that 1 might tie Thy shoe latchet and comb Thy hair and wash Thy robes and kiss Thy beautiful feet and sweep Thy chamber, and serve the milk of my goats to Thee for whom my heart erieth out.” And the anger of Moses was kindled and he said to the shepherd, “Thou blasphemest.</p>
+<p>The most High has no body, no need of clothing nor of nourishment nor of a chamber nor of a domestic.</p>
+<p>Thou art an infidel’”’; and the heart: of the shepherd was darkened, for he' could make to himself no image of one without.a bodily form and corporéal wants, and he gave himself up to ‘despair and ceased to serve God.</p>
+<p>Then God spake unto</p>
+<p>Moses and said, “Why hast Thou driven the servant away from me.</p>
+<p>Every man has received from me his mode of being, his way of speech.</p>
+<p>Words are nothing to Me, I regard the heart.”</p>
+<p>So said the Lord in the Git&amp;é “In whatever form men worship Me, in that same form I appear unto them.”</p>
+<p>A Text and a Commentary.—-There were five men, students of a certain sage who regarded themselves as very learned. One day they went toa village where they saw a quiet-looking man in rather humble circumstances.</p>
+<p>In the course of a conversation in which they displayed all their learning, the villager remarked “ One must truly die and the death of one’s self is the real mukti</p>
+<p>(salvation).”</p>
+<p>The learned</p>
+<p>Veddntins did not understand the remark and almost ridiculed the idea. However they stayed with him the whole day and took their night’s: rest in his house.</p>
+<p>That same night it so happened, that thieves entered the house and were carrying away the little property that was there.</p>
+<p>The visitors woke up by the noise and roused their host from what. they ‘thought his sleep.</p>
+<p>The latter rose, and in spite of their tumultuous exhortations to run after the thieves and arrest them, remained unconcerned as if it were somebody else’s house that was plundered.</p>
+<p>His conduct appeared to them as even more absurd than his remark during the day, and the next day, when they went to their guru, they reported the whole matter to him, and he said, “ Friends, his conduct in the night the commentary on the text which he gave out in the day, namely. that the death of the self is the real, mukti.” So saying, he teok his disciples along with him and paid his respects to the village gentleman whose philosophy was not mere theory but practice in daily life.</p>
+<p>Right Learning.—Dharmaputra, while a boy, was taught along with other boys in school a primary reader which was full of moral precepts.</p>
+<p>The first two of these precepts were “ Wish to do good” and “ The one thing to be subdued is anger.”</p>
+<p>The language was very simple and.all the other boys learned the whole book by rote and recited all its contents tc their teacher.</p>
+<p>But Dharmaputra could not proceed beyond the above two precepts.</p>
+<p>The teacher got angry with him and said, “Dull boy, the book is so very easy, that I am surprised to find you have not been able to go through it, while all the other boys know it by heart.”</p>
+<p>Yudhisthira replied, “T have not yet fully understood even the first two precepts and they have not yet come into my practice, and so I am not able to proceed to learn the rest.”</p>
+<p>A Sharp Reply.—A gentleman in prosperous circumstances and with bright prospects before him, carelessly remarked, “ Vedanta, they say, is a very grand philosophy, but somehow it does not enter into my head.” A friend who sat by, sharply replied, ‘ What has now happened to you that you should study Vedanta.”</p>
+<p>The Vedanta is. not meant for those who are intoxicated with the fancied pleasures of life. but for those who have realised their vanity and hollowness.</p>
+<p>The Glory of Mental Worship.—A certain king had built a magnificent temple in honour of God Vishnu, and: fixed a day for opening it in a grand, regal style. He had set apart a fabulous amount ef money for the celebration of the Kumbhdbhishekam ceremony and was arranging to send invitations to all the people of the neighbouring kingdoms and their R&amp;jahs, when God appeared to him in his dream and said, “ A poor potter has built for me a temple in his heart and is going to dedicate it to me on the very day which you have fixed for the opening of your temple.</p>
+<p>Do you, therefore, choose some other day, for I cannot disoblige my great bhakta.”</p>
+<p>The king woke in the morning and reflecting upon his dream said to himself,</p>
+<p>“The poor potter’s imaginary temple is much more sacred and dear to God than mine, of which I was so foolishly proud.</p>
+<p>Ah! how much greater is bhakti than wealth.”</p>
+<p>So thinking, he went to. the potter, and falling at his feet requested No-Re adopted as his disciple.</p>
+<p>God in Everything.—Sage</p>
+<p>Kabir Das had a piece of bread and ghee ready for his dinner and was about to sit at the table, when suddenly a dog came running to the spot and taking the bread in its mouth yan away.</p>
+<p>The, Bhakta at once ran after it with the ghee in his hand crying, “‘O Lord, dry bread is not good, is not palatable without ghee.</p>
+<p>Kindly deign to take this also.”” And he fed the dog with the bread soaked in ghee and himself went away without dinner.</p>
+<p>To him the very dog was God... Ah! the glory of such love! -</p>
+<p>Where is God.—The enraged Hiranya: said to his son Prahlada, “ Where, O fool, is that Ged of whom you. aré so enamoured and. whose meaningless names -you incessantly -repeat like a mad man?” The boy sage replied, “To me, whatever’ I see ws God, whatever I hear is God, whatever</p>
+<p>I smell is God, whatever I touch is God, whatever I taste is God, whatever I feel is He and none else, though to your dull eyes.</p>
+<p>He is nowhere.”</p>
+<p>38.. The Efficacy of Prayer.— Two men were travelling on the same road.</p>
+<p>One of them was a sceptic and the other a bhakta.</p>
+<p>On their way they came across a ruined temple when the bhakta piously went round it three times while the other contemptuously stood aside. As chance would have it, a thorn stuck into the foot of the former in the course of his pious circuit round the temple way, while the latter was rewarded for his impiety with a piece of silver coin which lay just before him on the ground.</p>
+<p>The bhakta returned limping and joined his companion, who, shewing his find, ridiculed him for his thankless piety.</p>
+<p>The bhakta felt the irony of the.thing and exclaimed, “There seems to be no God, otherwise such absurdities would not take place”; just then a sage appeared on the spot and noticing that one was laughing while the other was almost weeping, inquired and learnt what. the matter was. and then addressing the sceptic said, “ Your karma has ordained for you at this moment a rich treasure but on account of your impiety you got only a silver piece.’”’</p>
+<p>Then turning to the bhakta he said, “In this bad hour you might have been bitten by a serpent, but because of your pious act you got off'so lightly.”</p>
+<p>The explanation satisfied both and they went their way, the one confirmed in -his bhakti, the other regretting his scepticism.</p>
+<p>34,. Going to Heayen.--There was in the Tamil land a poetess of the name Auvaiyar, of whom the following story is told.</p>
+<p>Two of her friends were going to Kailas and: invited her also.</p>
+<p>But she was engaged just then in the worship of Ganesa, and, saying that she could not go with them, did -the pijas leisurely..as usual.</p>
+<p>Lord Ganesa was pleased, and, as soon as the pfija ended, lifted her in his mighty arm and placed her in Kailas long. before her companions reached.it.</p>
+<p>The story need not be taken literally, but it is the meaning that is \: Important.</p>
+<p>Our Religious Differences. --Four men, an Arab, a Persian, a Turk, and a Greek, agreed to club together for.an evening meal; .but when they had done so, they quarrelled as to what it should be.</p>
+<p>The Turk proposed Azum; the Arab, Aneb; the Persian, Anghur; while the Greek insisted on Slaphylion.</p>
+<p>While they were thus disputing, before their eyes passed a gardener’s ass laden with grapes.</p>
+<p>At once every one of them sprang to his feet and pointed with eager hand to that purple load. “See: Agum,” said the Turk; “see Anghur,” said the Persian; “what should be better, my Aneb, Aneb, it is,” cried the Arab.</p>
+<p>The Greek said “this is my Slaphylion.” They then brought: their grapes and ate them in peace. The fight amongst them -was simply oneof words. Hence realise Oh, man! the sublime words of the Rigveda-— “That which exists is one; the sages call it variously.”</p>
+<p>A King and a Sage.-—King Vijayaranga Chokkalinga of. Trichinopoly onoe: presented the great sage Th&amp;yum&amp;navar with a costly shawl,which he specially got for the.purpose.from Cashmere.</p>
+<p>\: The sage accepted the gift and blessed: the king.: Ofcourse, he: did not attach that value to the shawl the king did, and :one day he found a poor pariah. woman all in rags and suffering from cold and. gave away the shawl to her.</p>
+<p>The poor woman feared ta take it, but Thayum4navar urged it upon her most imploringly and made her accept it.</p>
+<p>‘Report at once reached the king thdat:the sage had insulted him by giving away so costly a present made: with his own hands, to a dirty pariah woman ; and he, as might be expected, got exceedingly offended with the sage and ordered bim to be brought to him bound hand and foot. Thayumanavar took this treatment.'in the same spirit: and with the same equanimity of mind as he did the shawl and when the angry king asked-him, ‘ Where is the shawl I gave you ?”’ ‘he coolly replied, “ I gave it to mother Akhilandegwari (the divine mother of the vast universe).</p>
+<p>She blesses you for it.”.</p>
+<p>The king got at once ashamed of his conduct and begged the sage’s pardon.</p>
+<p>To the real sage, everything he sees, everything he hears, everything he does,</p>
+<p>God.</p>
+<p>Yadyatpasyati chakshurbhyam tattadatmeti bhavayeth—whatever he sees with the eye is to Him God—says the Sruti.. Who in the king’s eye was a pariah woman, was in sage’s eye, none but. Akhilféndegwari.</p>
+<p>37, Fate</p>
+<p>Inevitable.—It was: uianiené ‘A dim oil-lamp.</p>
+<p>was: giving light to a low-built hut in. the village.'of: Subarnapure in Lower. Behgal.</p>
+<p>The occupants of thé hut,.a young Brahman. and his spouse, were locked up-in:’ the fond arms of profound slumber. With a sudden. start the husband awoke: and found:a straw ‘from the thatch falling down on the floor. In the twinkling of an eye the straw changed ‘into a cobra-decapello, and bit the sleeping wife,: who groaned and died in consequence.</p>
+<p>The Brahman was very much astonished at this curious.</p>
+<p>incident.</p>
+<p>Leaving the cremation of his.:-wife to his relations, he followed the reptile; ‘which ‘in an. instant left the hut.</p>
+<p>After crawiling a' few yards, the snake turned into a jackal and killed a boy..who had just come out of'a house:</p>
+<p>The jackal then left that village and entered into another village and was transformed into a mad dog and killed two pedestrians.</p>
+<p>The Brahman was silently following this wonderful creature and watching its movements unseen.</p>
+<p>He had resolved to see it to the very end.</p>
+<p>Now it was morning; the great orb of the day was appearing in the eastern horizon.</p>
+<p>‘The hitherto sleeping nature was reviving to fresh animation.</p>
+<p>The mad dog again changed shape, and turned into a big buffalo and gored to’ death some more persons.</p>
+<p>This being done, it left that place and took the Grand Trunk Road, and after proceeding afew miles changed into a beauteous: damsel: of sixteen. and sat' under the cooling shade of a Bar tree.</p>
+<p>. It so happened that two up-country R&amp;jput brothers were returning honie by this: road after their long: service in Upper Bengali» No sooner did the female figurei met their: eyes, than they were ¢namouredeof her,beauty.</p>
+<p>Both went .mear the charming damsel and the. elder brother enquired her..of ‘her whereabouts, but ere she had answered:-his questions, she said. she. was.</p>
+<p>dying. with. thirst and wanted a glass of water...The elder. brother hastened to the nearest well with his lota and durt, and asked the younger to take care of the stranger. in his absence. In a few minutes the elder returned with’ a lota of water, but was amazed to find that the girl was beating her breast, tearing her hair and crying piteously. . The girl in. a bewailing. tome. informed the elder Rajput that his brother had attempted to ravish her in his absence, that she had entreated him to desist from the attempt, that he had given.no heed to her. entreaty, and that her honour was saved only by his timely arrival,</p>
+<p>The elder Rajput’s anger knew no bounds, he threw off the /ota, and quick. as lightning drew his sword from its sheath.</p>
+<p>Though the younger knew that his brother was labouring under a misapprehension, he could not wait to give an explanation, as none but a coward</p>
+<p>Rajput would delay in measuring his sword with his antagonist when challenged.</p>
+<p>-A fight ensued: Both were expert warriors.</p>
+<p>Their swords clashed and flew fire.</p>
+<p>The fight was desperate.</p>
+<p>To kill or to die was their resolution.</p>
+<p>The duel went on for about half an hour, in the course of which both the. brothers were mortally wounded; they began to lose blood, fell down faint and expired at the damsel’s feet:</p>
+<p>. The damsel, who had all this time been iswahing in the sleeve, stood up and made toward a neighbouring forest;</p>
+<p>and when she was. im:the ‘midst of it, changed to an ald Brahman. The young.:Brahman, who had hitherto been silently watching:this wonderful creature, now came forward and asked the old Brahman,:</p>
+<p>who and what-he was.</p>
+<p>The old Brahman gave no answer rand a his speed to avoid his pursuer:'</p>
+<p>- The young. Brahman followed the old one in quick pace, and overtook him shortly.</p>
+<p>The following dialogue then passed between the two:</p>
+<p>“Young Brahman.—I::have been. Satori your actions from the very beginning.</p>
+<p>Pray tell me who and what you are, and why you: committed so many foul deeds.</p>
+<p>i Old Brahman.—Don't interfere with me,</p>
+<p>Begone, or remain at your peril.</p>
+<p>Young Brahman.—Had I not washed my hands of my life,</p>
+<p>I would not have followed you to this lonely forest.</p>
+<p>I fear not death.</p>
+<p>Pray, let me know what I want to know, or I will kill myself in your presence, and thus you would be the cause of my death. ‘ -- Old Brahman.—I a messenger of Yamaraja (Death) and to carry out the behest of my master I did what you saw me doing.</p>
+<p>If, in the natural course of events the commission of an act becomes impossible, we, the messengers of death, step in for. the fulfilment of: the same.</p>
+<p>Now depart. in peace and leave me unmolested.</p>
+<p>Young Brahman.-One word more and I have done, Pray, tell me, how, ween and where I shall meet my death.</p>
+<p>Old Brahman.—lI- scenes Leave me,</p>
+<p>Young Brahman.—I will not, ‘unless end until you ¢ell me what I' want to know.</p>
+<p>Seeing further parley with the irresistible young man of no use, the messenger of Death replied thus, and vanished...</p>
+<p>“ At the 50th year of your age, in the river Bhagirathi, you will be devoured by an alligator.”</p>
+<p>The young Brahman became very much terrified on learning his sad destiny.</p>
+<p>However, to avoid it, he resolved not to return home, and he retreated to a place where even the name of the river Bhagirathi was known only to a very few.</p>
+<p>Here he lived in the house of a rich man who had no issue.</p>
+<p>\: During the Brahman’s stay at the rich man’s house, the wife of. the latter presented him a handsome boy; this made the Brahman’s advent in the house an auspicious. event, and he..was.</p>
+<p>all the more adored for it.</p>
+<p>Time went on and the boy grew in age.</p>
+<p>The Brahman was engaged as tutor to the boy, and in a short time the boy grew very fond of: his teacher.</p>
+<p>It'so happened that a grand yog for bathing in the Bhagirathi drew near.</p>
+<p>People bathing there on this yug occasion will have their sins of the past and present lives washed off.</p>
+<p>The rich man proposed to go to the Bhagi-. rathi with his family and child, and bathe in it on the holy occasion.</p>
+<p>Every preparation was made for the journey.</p>
+<p>The rich man desired his .son’s tutor to accompany him, but he flatly declined to do so.</p>
+<p>When the boy came, to know that his teacher was not going with them, he sternly refused to go along with them; the mother would not go without the child.</p>
+<p>The rich man was in a fix,</p>
+<p>Now the teacher mustigo with the family, or they would lose this golden opportunity for washing off their sins.</p>
+<p>When much pressed, the tutor révealed all, and plainly told his patron why he feared to bathe in the Bhagirathi.</p>
+<p>The rich man argued that prophecies af not always fulfilled; in any case, they Were perfectly on the safe' side, as’ the bathing ghat would be fenced up with stout: iron ‘railings and the water in it: dragged. The tutor ‘reluctantly gave way. fn due time the party reached the sacred bank of mother Bhagirathi. The family perforrtied their ablutions. Now the tutot went-to the river and dived, but no sooner was he under the water, than his pupil jumped down into the tiver, turned into a big alligator, caught the teacher’s neck and disappeared, saying, “O! Brahman, you have given me no end of trouble for my weakness in yielding to your request, but, see, a man can never avoid his destiny.”</p>
+<p>Silence is Golden.—Three men were once going to Heaven together:</p>
+<p>On their way, they observed a kite carrying off a serpent; one of them, said, ‘“ AH, what a pity, this‘ poor serpent is thus carried off by the wicked Kite’: and at once he fell down to eatth.</p>
+<p>Seeing his fate; another of his companions exclaimed, “ The wicked Serpent well deserves its fate”; and at once, he too fell down.</p>
+<p>The third kept quiet, and safely reached Heaven.</p>
+<p>Phe wise man never hastens to judge, but always a6es silently acquiesce in the ways’ of Providence. \: 7 §&#36;® “The Mind, a: Maddened Monkey.“</p>
+<p>How hard it'is to cohtrol the mind, ‘well has it been’ compared te the maddened monkey. ‘There was a nionkey, restless by his own nature, as all norikeys are.’ As if that</p>
+<p>423 were: not enough, some one made:him drink. freely of. wine, 'so that he became still more restless. Then a scorpion stung him.</p>
+<p>When a. man is stung by a scorpion, he jumps about for a whole day; so that the poor monkey found his condition worse than ever. ‘complete his misery, a demon ‘entered into him.</p>
+<p>What language can describe the uncontrollable restlessness of that monkey</p>
+<p>?. The human mind is like that- monkey, incessantly active by its own nature; then it becomes drunk with the wine of desire, thus increasing its turbulence:</p>
+<p>After desire takes possession, comes the sting of the scorpion of jealousy of others whose desires meet with fulfilment; and last of all, the denron of pride takes possesion of the mind, making it think itself of all-importance.</p>
+<p>How hard to control:such a mind!”</p>
+<p>40. Thirst for God.—A disciple went to his master and said: “Sir, I want religien.”</p>
+<p>The master looked at the young man, and did not speak; only smiled,</p>
+<p>The young man came every day, and insisted that he wanted religion.</p>
+<p>But the old man knew better than the young man.</p>
+<p>One day, when it was very hot, he asked the young: man to go to the river with him, and take a plunge.</p>
+<p>The young man ‘plunged in, and the old man after him and held the young man down under the water by main force.</p>
+<p>When the young man had struggled ‘for a good while, he tet him go, and, when the young man came up; asked him what he wanted most: while he was underwater. ‘A breath of air,” the disciple answered. “Do you ‘want:God-that way ? If you do; you will get him in a moment.” Until. you have that thirst, that: desire, you cannot get religion, however much you may struggle with: your intellect or your books or your forms.</p>
+<p>\: Until that thirst is awakened in you, you are no better than ary atheist, only that the atheist is sincere and you are not.</p>
+<p>A Child: and a Sage.— There was a good sage in the olden’ days well versed in all the scriptures.</p>
+<p>These scriptures did not at all satisfy the cravings.</p>
+<p>of his mind, for, he wanted to know: nothing less than the whole of God. ‘Finding no help in the scriptures, he went away. to,a solitary place far from the haunts of men, and there built a hermitage to devote himself entirely to realise the full knowledge about God.</p>
+<p>This hermitage was situated a: little way off from an arm. of She sea and unless the sea were very stormy no dashings of waves and breakers could be seen or heard.</p>
+<p>All around was very placid and calm and peaceful.</p>
+<p>‘At such: a quiet nook, the hermit whose desires were very. few, devoted his whole day and night for the realisation of the one desire of. his heart.</p>
+<p>Days and months passed, but he could not make-out any thing about God.</p>
+<p>Years after years rolled away;</p>
+<p>the persevering and assiduous: hermit was ignorant as before.</p>
+<p>Youth passed away and grey hairs began ‘to. peep out from amongst his long brown locks, and still ithe problem remained unsolved quite ‘as before: One day, he was walking on the beach ‘with a dejected and pensive look, thinking about his unsuccessful struggle and considering whether he might give up the attempt or not, when, casting. his eyes before him: he saw at some distance;a:little boy, just onthe brink of the water, busy with something. Thinking that a certain fisherman's child had been left there by its father who had gone perhaps to the open sea to catch fish, but not satisfied as to why the father should bring.such a little child.from home and leave it there thus alone, he went up to it to inquire.</p>
+<p>The. child was, however, quite unconscious of his approach, for it was very busy throwing water from the sea on the ‘sands with its tiny hands.</p>
+<p>Atsucha novel sight, the curiosity of the sage was roused to its utmost degree, and he began to interrogate the boy as to who he was, why he was throwing water in that way, where his father. had gone, and sundry other things, to all of which the boy had notime to answer—the little pretty: creature was so engrossed in its apparently fruitless work.</p>
+<p>At last, when the sage grew too importunate with his questions, the child without wanting to be disturbed any more, answered him once for all “ Sir, I have no, time to'talk with you.</p>
+<p>Don’t you see that I have to throw off all the water of this ocean and thus dry it up.?.” “ Are you mad,” ejaculated the sage, “ you little' creature! you want to dry up the whole of this limitless ocean which the whole human race together can never think of attempting?” “ Why, sir?” answered the cherub-like pretty figure before him with a petulant look “Is it impossible for me to dry up this finite ocean and see. what.is concealed in its depths, if it be possible for you to know and unravel'the infinite profundity of God ?”. With this, the child vanished from the spot and _was seen no. more,.. But its sweet words which had found entrance into. his, heart, always rang in his ears and filled him with unspeakable joy.</p>
+<p>From thatiday forward he gave up his vain pursuit, and instead of trying to know God, he began to /ove Him.</p>
+<p>Afterwards he became a great devotee, and whenever he wanted and wept for the child who had thus saved him from a fruitless struggle, the child: would surely appear dancing before him and talk with him’ so sweetly that he would cry out to the. child, ‘Thou art my God, O my darling, 1 ‘have found Thee out at last” mee go into a state of ecstasy.</p>
+<p>An Old Man and Sri Krishna. _There was once a certain old Brahmin -who professed to be a great Bhakta, whatever he did,‘he used to say, : Krishna, Krishna, this is Thy doing.’</p>
+<p>One day some paddy had been spread at his door for getting dried in the: sun, when a cow came and ate'it.</p>
+<p>The Brahmin at onse took a stick in his hand and severely beat the poor cow, which consequently fell down and expired.: At onge, the Brahmin ‘began to exclaim; ‘Hari-Hari-Krishna-Krishna. This is Thy doing.’ Just then Rukmant happened to be with Krishna and she addressing her Lord said, “ O. my Lord, what a sin has now fallen to your account.” Krishna replied, “ Fear not) my dear, the sin of having killed the cow is the Brahmin’s and not mine.’ You will nubs see how it is so.” '</p>
+<p>‘A few days after, the old man was eviee feast to Brahmins! when Krishna assuming the guise of a dirty éld Brahmin, entered his house, ‘spat on the gréund here tid there and ‘committed diverse kinds of murisance. The hidet thereupon began to rebtike Him saying, “Is this the reward for my charity ? Why do you come and disturb the feast which I am holding?” The disguised Krishna replied,</p>
+<p>“ Who are you to rebuke me? Are you the real host?” The Brahmin got exceedingly angry and said, “Did I not tell you that I was the host ? I will show you who I am”; and so saying,. he began to shove him out. At once Krishna showed his real form ard'said. “The merit of this feast is yours, while the sin of killing fhe cow is mine, I suppose.</p>
+<p>A very fair division be sure.</p>
+<p>Let both be yours,” and so saying he’ disappeared.</p>
+<p>Like the Brahmin in this stone: how often are we prone to take the merit of our successes and good deeds to ourselves, while ascribing our failures and evil deeds to the Lord.</p>
+<p>Science,</p>
+<p>Religion,</p>
+<p>Truth.-——Science:</p>
+<p>“Do you mean for me to believe in something I have never seen ? God? Show Him or ene I tell you that all this talk about a God nonsense.”</p>
+<p>Religion: “ Do you believe that ches are stars?’</p>
+<p>Scienee:</p>
+<p>‘ Certainly.”</p>
+<p>Religion: “ You know it; but nertelly. sucaning have you ever seen a star?”</p>
+<p>Science: “No, but the light, the vibrations.”</p>
+<p>Religion: “Then you do not know that the stara exist!”</p>
+<p>Science: “ Oh yes,—</p>
+<p>Religion: “How then? You said Show me your God, and I wilt believe that there is-One’; now I say to you, ‘show me your star, or I will not believe you.’”..». '</p>
+<p>Science: “ But I can prove it!”</p>
+<p>Religion: ““Socan I; God is not a mere disave but a fact. You yourself, Science, have proved that ‘ex nihilo nihil fit’; something must come from something.</p>
+<p>This universe was evolved, not created, has always existed and Shall ever continue to be.</p>
+<p>You, yourself, have declared the indestructibility of force and matter. God is eternal, omnipotent, omniscient.</p>
+<p>The First Cause. is: eternal, omnipotent, omniscient, for there is nothing 4° know outside of that, nothing with power except in that, since it includes the all.</p>
+<p>So the First Cause answers to our definition of God.</p>
+<p>This universe was projected from the First</p>
+<p>Cause and became the effect-—effect and cause being the same.</p>
+<p>Science, tear the veil from your eyes! Look at that twinkling mite there in the sky, beyond that there is yet another, universe, and another. Where is the limit ? You stagger! Ah, mind is not all; there is something. beyond it. that staggers not; it knows, and that is the Soul.</p>
+<p>You see the stars ? To-morrow you are blind, how know you then if they ever were? You weigh and measure matter;.suppose your sense of touch should vanish, where now your proof.that matter is ? One little blow, a slight cut, an almost imperceptible jar to the brain and you know not. whether aught nor naught exists.</p>
+<p>But: far beyond the Mind is Soul,— Eternal,— Free! Realise but once thy God; That is the nese the Changeless, and only That.”</p>
+<p>. Science.: “ And how to realise ?”’</p>
+<p>Religion: “Gaze inward; know thyself.</p>
+<p>Hand in hand shall we find the peace you seek, and hand in hand must we pursue our journey onward, not, as two, but as one, and our name shall be Truth! ., 44,. The Heroism of a Missionary’s Life.</p>
+<p>“T hear that you are going away, Millie, is that so?”</p>
+<p>“Yes, I'm going next week, guess where ?”</p>
+<p>“O, I can’t!”</p>
+<p>“Well, don’t faint; I’m going to...</p>
+<p>China! and as a Missionary !”’</p>
+<p>“Millie, you are joking !”’</p>
+<p>‘No, Miriam, I’m not joking at all, next week I will be bound for China and as a Missionary! You know that has been my desire since a little girl when first I went to Sunday school.</p>
+<p>you do not know what a pleasure, intense joy it will be to spread the doctrine of our perfect religion— Christianity !”</p>
+<p>“But Millie, have you thought of what you are doing? Thought not only of the voyage,:' your new environments, and the burst of feeling that will be set free, but of the effect on the Chinese also? They are brought up under circumstances far different from ours, and facts and ideas that we, perhaps, never dream of as existing, literally branded into them from. generations back.</p>
+<p>There they peacefully attend to their own duties hardly dreaming of ‘such a disturbance as an American missionary,</p>
+<p>Dare you tear their ancient doctrines from their souls, dig them up by the root, tell them that they are wrong, and—”’</p>
+<p>“ Miriam!”</p>
+<p>- “Yes, I mean it.</p>
+<p>Can’t -you understand ? See the world ‘through the: Chinaman’s eyes and it will look very different. You cannot teach a baby logic, much less put Christian views. into a follower of Confucius Dare you crititise their..God ? Does not He, the same, watch over all -his: children?</p>
+<p>understand the doctrines of Chinese as little as they do ours.”</p>
+<p>“ Miriam ! how you do talk; are you a Christian ?”</p>
+<p>“Yes, I am; but don’t you understand me.? don’t you see that if you only look on your side of the question it will be one-sided ? Indeed, you are doing a very noble thing to give up your awn dear land and live a stranger among heathen, and. more -noble still: it is, more heroic that you give up‘ali those endeafing home ties. that alone make life bearable sometimes ; but do you. do good to any one else? That is what you are striving to do, I think.”</p>
+<p>“Miriam, Miriam, how you do turn things, and how funny you see everything.</p>
+<p>Think of our glorious religion’ which has made us what we are—the most civilised of all nations—-compare that religion with the empty formule of the Chinese, and then ask me if I am doing geod to any one else. They do not realise how glorious it is to have a Christ; and then Miriam, has any other religion direct revelation from God ?”</p>
+<p>“Well, I don’t know! ”.</p>
+<p>“ You don’t: know, Miriam!”</p>
+<p>-“Wo;-do- you ? ”</p>
+<p>“ Miriam ! !-! ”</p>
+<p>“Yes, I know you think me terrible but' let me iiusteatéd Imy view of the case.</p>
+<p>Here you live in New York ‘and with to reach Paris; in Asia, let us suppose, is your friend who ‘adgo :is bound for. Paris :. yoy two cannot reach your destination by the same road, you must take different. paths but in the end reach the same place. So with the. Heathen and the Christian, they</p>
+<p>-are on different spiritual planes and must therefore: take different roads, but in the end reach the. same goal.</p>
+<p>To say that the religion of Confucius is:.:wrohg. is as absurd as to exclaim: ‘There is no latiguage except: the English, all others are mere delusions!’ But Millie, no one can deny that a Missionary’s life.is heroic and proves how firmly fixed are the roots of Christianity, when you are willing to live amid strangers the Christian's life of patience, peace, and purity.”</p>
+<p>“Well Miriam, time will tell; we'll know better a few years from row.”</p>
+<p>‘Yes, dnd when many years have passed, years of Jabour and heroism, pain.and misunderstanding, when the lesson ‘of tolerance ‘shall have been learned by bitter experience, then: Millie [ am sure that each heart, whether Jewish or Buddhist, Christian or Pagan shall in the fulness of its love exclaim;</p>
+<p>“* Master, 2of one but al/; in every style, in every: tongue thy sacred name shall echo!’”</p>
+<p>45. Saved and Lost.—-One of the most axdellent of a number of. good! stories told at the Chicago Parlament of Religions was given by a Russian Representative. A wemaen iof very bad character, a thief,a cheat, and of generally. evil. repute: was dying; and on her death, bed was frightened a&amp; the prospect of what might follow. Though ..she had had, during a leng life of evil doing, no thought of religion or of God; yet now she began ‘to cry loudly, and yet more loudly, to God-to have mercy on her.</p>
+<p>So much ‘did she cry ‘that at:last she attracted the attention of the Angel Gabriel,;</p>
+<p>who: came to'see what the matter might be. ‘Oh Sir,” said: the woman, ““ what am I todo?” “What is the matter?” asked the. angel. ‘! Sir, all my life I have done not one good thing, and now, I am about to die. What will become of me?” “Is there not one good act of which you can remember? Think,”’ replied the: angel.</p>
+<p>After much thought the woman remembered that when she was a young woman she was almost starving, and found a carrot, which was the only food she had had for two days.</p>
+<p>As she was about to eat it, another: woman, as badly off as herself, came to her, begging.</p>
+<p>Though it was contrary to her usual nature, the carrot was divided between them.</p>
+<p>‘This incident the dying woman apoldgetically related to the angel, who replied—” Hold on. ‘to that: carrot and it will save you.”</p>
+<p>The woman did hold:on, and presently died. she was being drawn up to heaven by the carrot, many others who had died after leading a life as evil as her own began to cling to her, in the hope of sharing her escape. At that she got-‘jealous and cried out,</p>
+<p>“Get off; the carrot is: mine.” That instant the carrot broke, ene she fell-‘back into the aueale of torment.</p>
+<p>Thus, though’ one saneails dedd (of eieeelas nes had been sufficient to outweigh her. bad karma, her selfishness undid; in a moment,'the previous good,</p>
+<p>He .who has not conquered his self (selfishness) is his own enemy (Gitd, VI, 6).</p>
+<p>‘ Release and bondage,” says: the Sruti, “ Both depend on the two ideas, me and mine.”</p>
+<p>The Abode of God.—In the course of his exile, Sri Rama met Valmiki in the:Chitrakfita mountains and requested him to suggest a place where himself and Sita might conveniently live for some time.</p>
+<p>The sage softly smiled and replied as follows:</p>
+<p>“Thyself art the sole and supreme abode for all‘the worlds, Oh Rama, and the whole creation is Thy place of residence.</p>
+<p>As Thou sayest however, that Sit&amp; (Chit- Shakti) is also to live with Thee, hear, O: foremost of the Raghus! what is the proper place for Thee to live in. Dwell in the hearts of the calm and the even-tempered, of those who know no hatred or attachment, whoever worship Thee and are satisfied having performed their only duty in the world.</p>
+<p>Live, likewise, in the minds,of men who are above all desires, above the influence of pleasure and pain and other pairs of opposites,:in whom the sense of self has vanished and who dedicate all their actions to Thee... Make a home for self and Sita, Oh Rama, in those who do not get elated with joy nor afflicted with grief, who have no concern for the conventions of the world of Samsara and whose hearts have been steadied in Thy worship by continued exercise. You will find.an excellent home in those who see Thee as being beyond the reach. of the, six Vik4ras (lust, anger, avarige, etc); and the cravings. of the senses, who see Thee, as pervading all, as the One and the Infinite and as Existence and Consciousness absolute.”</p>
+<p>47. .Reforming the World.—There was a poor man who wanted some money, and, somehow, he had heard, that if he could get hold of a ghost or'some spirit, he could command him to bring money or anything he liked; so he was very anxious to get hold of a ghost. He went about searching for a man, who would give him a ghost and at last he found a sage, with great powers, and besought this sage to help him.</p>
+<p>The sage asked him what he: would do with a ghost.</p>
+<p>“I want a ghost to. work for me; teach me how to get hold of one, sir,</p>
+<p>I desire it very much”; replied the man.</p>
+<p>But the sage said,</p>
+<p>“Don’t disturb yourself, go home.” The next day the man went again to the sage and began to weep and pray “Give me a ghost; I must have a ghost, sir, to help me.”</p>
+<p>At last the sage was disgusted and said “Take this charm, repeat this magic word and a ghost will come, and whatever you say to this ghost he will do. But beware;</p>
+<p>they are terrible beings and must be kept continually busy.</p>
+<p>If you fail to give him work he will take your life.”</p>
+<p>The man replied: “That: is easy;</p>
+<p>I can give him work for all his life.” Then he went to a forest, and after long repetition of ‘the magic ‘word, a huge ghost appeared before him, with big teeth, and said: ““I am a ghost.</p>
+<p>I have been: conquered by your magic.</p>
+<p>But’'you' must keep me constantly employed.: The moment you stop I will kill you.”</p>
+<p>The man said: “ Build me a palace,” and the ghost said, “It is done, the palace is built.”</p>
+<p>‘Bring me money,” said the man...“ Here is your money,” said the ghost, “Cut this forest down, and build a oity in its place.” “That is done,” said the ghost; “anything more?” Now the man began to be frightened and said: “I can give him nothing more to do; he does everything in a trice.”</p>
+<p>The ghost said: “Give me something to do or I will eat you up.”</p>
+<p>The poor man could find no further occupation for him, and was frightened.</p>
+<p>So he ran and ran and: at last reached the sage, and said, “Oh, sir, protett my life!’’ The sage asked him what was the matter, and the man replied: “I have nothing to give the ghost to do. Everything I tell him to do he does in a moment, and he threatens to eat me up if I do not give him work.”</p>
+<p>Just then the ghost arrived saying, “I'l eat you up;</p>
+<p>I'll eat you up,” and he would have swallowed the man.</p>
+<p>The man began to shake; and begged the sage to save his life.</p>
+<p>The sage said: “I will find you a@ way out.</p>
+<p>Look at that dog with a curly tail.</p>
+<p>Draw your sword quickly and cut the. tail off and give it to the ghost to straighten out.””</p>
+<p>The man cut off the dog’s tail and gave it to the. ghost, saying, “straighten that out for me.”</p>
+<p>The ghost took it and:slowly and carefully straightened it: out, but as soon.as he let go, it instantly curled up.again.</p>
+<p>Once more he laboriously straightened it‘ out, only. to find it again curled up as soon as-he attempted. to let.it go.</p>
+<p>. Again he patiently straightened ‘it out, but as soon ashe let it go, it curled up again. he went on for days and: days, until he was exhausted, and said, “Iwas never in such trouble heforein my life. I am. an old véteran ghost,..but. never before:</p>
+<p>was I in such. trouble.</p>
+<p>I will make compromise with you,” he said to the man.</p>
+<p>“ You let.me off: and I will let you keep all I have:given you, and will promise not to harm you.”</p>
+<p>The man was much mienee and : menue’ the offer gladly.</p>
+<p>This world is that sacs sou tail, nd people have been striving to straighten it out for hundreds of years, But when they let it go, it curls up again.</p>
+<p>How can it ibe otherwise ? One must first know, how to work without attachment, then he will not be a fanatic.</p>
+<p>-When we know that this world is like a dog’s curly tail and will mever straighten, we shall not become fanatics.</p>
+<p>They can never do real work.</p>
+<p>If there were no fanaticism in the world it would make much more progress than it does now. «It is all silly:nonsense to think that fanatic- ‘ism makes for the progress of mankind.</p>
+<p>It is, instead, @ retarding block,. by: making hatred and anger and causing people to fight with each other, and making them unsympathetic.</p>
+<p>Whatever we do or possess, we think the best in the world, and those things we do not possess are of no value.</p>
+<p>.So always remember this curly ‘tail of-the dog whenever you have a tendency to become a fanatic.’ Yow need not worry or make yourself sleepless} the world will goon.</p>
+<p>When you have avoided fanaticism ‘then alone will you work well.</p>
+<p>It is the level-headed man, the calm man, of good judgment and cool nerves, of great sympathy and love; who does good Ahustes The fanatic has no sympathy.</p>
+<p>. 48: What is Daty ?—A'‘certain young: SanyAsi went to:a forest’ and. there: meditated and -worshipped and practised Yoga for a long time,</p>
+<p>After twelve years of hard work and practice, he was one.day sitting under a tree, when some dry leaves: fell upon his head. looked up and saw a crow’ and a crane fighting on the top of the tree, and they made him very angry. said: “What! You dare throw those dry leaves upon my head!”</p>
+<p>and as he looked upon them with anger, a flash of fire burst from his. head—-the Yogi’s powep—and burnt the birds to ashes.</p>
+<p>He was very glad; he was almost overjoyed at this development of power; he could burn, at:a glance, the crow and the crane,</p>
+<p>After a time he had to go into the town to beg his bread.</p>
+<p>He came and stood at a door and said:</p>
+<p>‘‘ Mother, give me food.” A. voice came from inside'the house:</p>
+<p>“ Wait a little: my son.”</p>
+<p>The young man thought:</p>
+<p>* You wretched woman, dare you: miake me wait! You do not know niy power yet.”</p>
+<p>While he was thinking thus, the voice came again:</p>
+<p>“Boy, don’t be thinking too much of yourself.: Here is neither crow: nor crane.”</p>
+<p>He was astonished; still he had to wait.</p>
+<p>At last a woman came and he fell at her feet and said: “‘ Mother, how did you know that?” She said: “My boy, I do not know your Yoga or your practices.</p>
+<p>I am a common, every-day woman, ‘but: I made you wait because my husband is ill, and. I was nursing him, and that was my duty.</p>
+<p>All my life I have struggled to do my duty.</p>
+<p>As a daughter when I was unmarried,:I did my duty';:and now, when I ani married, I still.do. my duty; that is all the Yoga I practise, and by doing my duty I have become illumined thus, I could read your thoughts and what you had done in the forest. But if you want to know something higher than: this go to such and such a town and to the ‘market, ahd there you will find a butcher and he will tell you something that you will be very glad ta learn.”</p>
+<p>The Sany&amp;si thought:. “Why go to that.town and to a butcher.”</p>
+<p>(Butchers are the lowest class in our country; they are Chandalas'; they are ‘not. touched because they re butchers; they do alao: the duty of sca veneers, and eoforth)'</p>
+<p>But after what ‘he iad seen, his mind was opened a little.</p>
+<p>So he went, and’ when he came near the city he found the market, and there saw, at a distance, a big, fat butcher, slashing away at animals, with big knives, fighting and bargaining with different people.</p>
+<p>The young man said, “ Lord, help me, is this the man from whom I @m going to learn ? He. is the incarnation of a demon, if he is anything.” In the meantime this man looked up and said, ‘ Sw&amp;mi, did that lady send you here? Take a seat until I have done my business.” .The Sany&amp;si thought, “What comes to me here?” but he took a seat and the fian. went on, and after he had finished all his: selling and buying, took his ‘money and said to:the SanyAsi, * Gome here, sir; come,to my home.”</p>
+<p>§&#36;o they went there and the butcher gave him a seat and said, “ Wait there.’’</p>
+<p>Then he went into the house and there were his father and mother.</p>
+<p>He washed them and fed them, and: did all he could to please them, and then. came ‘and: took a:seat beford the Sany&amp;si-and said, Now, sir,.you are come here to see me ; what can I do for you?‘ Then: this great SanyA4si: asked:, him a-faw questions about soul and God, and this butcher gave him a lecture which is a very'celébrated book in India, the “ VyAdha-Gité’’.</p>
+<p>It is one of the highest flights in the Vedanta, the highest flight of metaphysics.</p>
+<p>You have heard of the Bhagavad-Gité, Krishna’s sermon.</p>
+<p>When you have finished that you should read the “ Vy&amp;dha- Gita”.</p>
+<p>Itis*the extreme of Vedanta philosophy.</p>
+<p>When the butcher had finished, the Sany4&amp;si was astonished. He said, “ Why are you in that body, with such knowledge as yours? why are you ina butcher’s body, and doing such filthy, ugly work?”</p>
+<p>“ Myson,” replied the: Chandala, “ No duty is ugly, and no duty is impure. My birth, circumstances and environments were there. my boyhood I learned the trade; I am unattached, and I try to do my duty well.</p>
+<p>I try to do my duty asa householder, and I try to do.all I can to make my father and mother happy.</p>
+<p>I neither know your Yoga, nor have become a Sany4si ; never went out of the world, nor into a forest, but all this has come to me eanromey doing my duty in my position.”’</p>
+<p>Let us do that duty which is ours by birth, and when we have done that, do the duty which is ours by our position.</p>
+<p>Each man is placed in some position in life, and must do the duties of that position first.. There is one. great danger in: human &#36;nature, that man never looks at himself.</p>
+<p>He thinks’ he is quite as fit to be on the throne as the king.</p>
+<p>Even if-he is, he must first show ‘that he has done the ‘duty of his own position; and when he has aone that, ‘higher duty will come’ to him. ° ae wk wee a SN</p>
+<p>49. Each is Great:.in his. own Place.~-A. certain King used: to inquire of all the Sanydsins that came to his country,</p>
+<p>“ Which ‘is the greater man—he who gives -up the world and becomes a Sanydsin, or he who lives in the world and performs ‘his duties as a householder?” Many wise men tried to solve this problem.. Some asserted that the Sanydsin was the greater, upon which the King demanded that they should prove their,.assertion..</p>
+<p>When they: could not, he ordered them to marry and become householders.</p>
+<p>Then others came and said “‘ Thé householder who performs his duties is ithe greater man.”</p>
+<p>-Of them, too, the King demanded proofs. When they could not give them he made them also settle down as householders.</p>
+<p>At last there camea young Sanyadsin and the. King put:the same question to him. He:. asiswered,:“’ Each, O King, is equally great in his place.” “Prove this to me,” said. the King.</p>
+<p>“I will praye to you,” said the Sanydsin,</p>
+<p>“ But you must first come and live as I do for a few days, that I may be able to prove to you what [say.”</p>
+<p>The King.consented and followed the Sanydsin. out of his own territory and passed through many territories, until they came. to another kingdom.</p>
+<p>In the capital of that kingdom a great ceremony.</p>
+<p>was going on.’</p>
+<p>The King and the Sanydsin: heard the sound of drums and music, and criers and the people were assembled in the streets in gala dress, and: a great proclamation was being made.: The King: and the Sanydsin. stood there to see what was going on.</p>
+<p>The. crier was saying that the: princes,. the daughter of the King of that country, was going: to choose a husband from amorg those assembled before her.’</p>
+<p>It was'an old custom in India for princesses to choose husbands in this way, and each one had certain ideas of the sort of man she wanted for a husband ; some would have the handsomest man;</p>
+<p>others would have only the most learned, others would have the richest and go on.</p>
+<p>The princess,.in the most splendid: array, was carried on a throne, and the announcement was made by criers that the princess so-and-so was about to choose a husband.</p>
+<p>Then all the princes of the neighbourhood put on their bravest attire and presented themselves before her,</p>
+<p>Sometimes they, too, had their own.- criérs: to enumerate their advantages, and the reasons why they hoped the princess would choose them.</p>
+<p>The princess was taken round and she looked at them and heard what they had to offer, and if she-was not pleased she asked her bearer: ta: move on, and no more notice was taken of the rejected suitors.. If, however, the: princess was pleased with any one of them she threw a gatland upon him and he became her husband.</p>
+<p>The princess of the country to which our King and the Sanydsin had come was having one of these interesting ceremonies.</p>
+<p>She was the most beautiful princess of the world, and the husband of‘the princess wowld be the ruler of the kingdom after her father’s death. ‘The idea of this: princess was to marry the handsomest man, but she could not find the right one:to please her. Several: times these meetings had: taken place, and yet the princess had not selected attyone.- This meeting waa: the most splendid ofall ; more people than ever had come to it, and it was a most gorgeous scene.</p>
+<p>The princess came in on a throne, and the bearers carried her from place to place.</p>
+<p>She does not seem to care for anyone even on this occasion, and everyone has almost become disappointed that this meeting too is to be broken up without anyone being chosen asthe husband of the priscess.</p>
+<p>Just'then comes a young man, a Sanydsin as handsome as if the sun had come down to the earth, and he stands in-one corner of the assembly seeing what is going on.</p>
+<p>The throne with the princess comes near him, and as soon as she sees the beautiful Sanydsin she stops and throws the garland over him.</p>
+<p>The young Sanydsin sejzes the garland and throws it off exclaiming “ What nonsense do you mean by that? [ama Sanydsin; what is marriage to me?” The King of that country thinks that perhaps this man is poor, so does not dare to marry the princess ; so he says to him'’ with my daughter goes half my kingdom now, and the whole kingdom after my death,” and puts the garland again on the Sanyésin. The young man throws it off once more saying</p>
+<p>“ What nonsense is this? I do not want to'marry,” and walked quickly away from the assembly.</p>
+<p>Now the princess fell so: much in love with this young man that she said.“ I must marry this.man or I shall die”; and she’ went after him to bring him:-back. Then our other: Sanydsin, who: had brought our King there because of the controversy,’</p>
+<p>said: to the King— “King, let-us follow:</p>
+<p>this’ pair'”; so they walked after’ them, but’ at a. good distance behind.</p>
+<p>The young Sanydsin who .had refused marry. the princess, walked out into the country for several miles, when he came .to a forest, and struck into it and the princess followed him, and the other two followed them. Now this young Sanydsin was well acquainted with that forest, and knew all the intricate passages in it, and suddenly he jumped.into one of these and disappeared and the princess could not discoverhim,</p>
+<p>After trying for a long time to find him, she sat down under a tree and began to weep, for she did not know the way to get gut of the forest again.</p>
+<p>Then our King and the other Sanydsin came up to her and said “ Do not weep, we will show you the way out of this forest, but it is too dark for us to find it now.</p>
+<p>Here is a big tree; let us rest under it, and in the morning we will go early and Ene you the road to get out.”</p>
+<p>Now a little bird and his wife and three little baby birds lived on that tree in a nest.</p>
+<p>This little bird looked down and saw the three people under the tree, and said to his wife,‘ My dear, what shall be done; here are some guests in the house, and it is winter, and we have no fire?” So he flew away and got. a bit of burning firewood in his beak and dropped it before the guests and they added fuel to it and made a blazing fire.</p>
+<p>But the little bird was not satisfied ; he said again to his wife “My ‘dear, what shall we do,i there is nothing to give these ‘people to eat,.and they are hungty and we are householders ; it is our. duty to feed anyone who comes to-the house. I must: do what I can, I will.give them my body.”</p>
+<p>So he plunged down’ into the:midst of the fire and perished.</p>
+<p>The guests saw him falling and tried to save: him, but he was too quick for them, and dashed into the fire and was killed:</p>
+<p>The little bird’s wife saw what her’ husband did, and she said “ Here are three persons and ‘only one little bird for them to eat; it is not enough; it is my duty as a wife not to let my husband’s effort be in vain; let them have my body also,” and she plunged down into the fire and was burned to death.</p>
+<p>Then the'three baby-birds; when they saw what was done, and that there was still not enough food for the three guests, said “Our parents have done whaé they could and still it is not enough; it is our duty to, carry on the work of our parents ; let our bodies go too,’ and they all dashed down into the fire.</p>
+<p>The three people could not eat these birds, and ‘they were amazed at what they saw.</p>
+<p>Somehow or other they passed the night ‘without food, and in the morning the King and the Sanydsin' showed the ‘princess the way, and she went back to her father.</p>
+<p>Then the Sanydsin said to the- King: “King, you have seen that: each is great in his own place:</p>
+<p>If you want. to live in the world, lfve like those birds, ready &amp;t any moment to sacrifice yourself for others.</p>
+<p>If you want to renounce the world be like that young:‘man, to whom ‘the most beautiful woman and‘a kingdom were as nothing.</p>
+<p>If you want to bea householder hold your: life a sacrifice for the welfare of others; and if you choose the: life: of renunciation, do not even see beauty and rioney and power. ! Bach is great in’ his own place; but: the’: duty of the one is not the duty'of''the other.”</p>
+<p>ters</p>
+<p>§®. Theodora.—Once upon a time there was very kind and charitable woman. called Theodora (God-given),</p>
+<p>She loved every: one and was ways: striving to help the poor and needy, and to teach little children, and nurse the sick and helpless.</p>
+<p>One day she felt that all she could do was’ so little, and that there was so much ‘suffering in the world and s0 much work to be done that all ‘her efforts seemed avail, and. she felt discouraged and said to herself.'‘I am of no use in this great sea of human misery, all I can do is of so little avail, I shall never be able to be of much help to these poor people.’</p>
+<p>As she sat alone, mournfully thinking these sad thoughts, she fell asleep and dreamed.</p>
+<p>In her dream she found herself in a vast studio where there were hundreds and thousands of pictures.</p>
+<p>What appeared strange to her was that not one was finished, but they were all in varying stages of completion.</p>
+<p>Some stood on easels and were covered from sight by white cloths thrown over them, but the larger number stood on the floor, or were ranged around the walls in endless confusion. Theodora stood there silent and wondering what all these covered canvases could contain, an old man—tall, stately and beautiful entered the studio.</p>
+<p>He did not seem to notice Theodora, but went at once to one of the easels and uncovering the picture standing on it, began to paint.</p>
+<p>He only gave it a few touches however and then carefully covering it over again, he went to the next easel and repeated the process. After silently watching the old man for some time, Theodora approached him, and encouraged by his kind and benignant countenance, she ventured to ask him</p>
+<p>‘“ What are you doing, sir?” The old man turned towards her with a bright smile and said in sweet and gentle tones “I am the artist of the King of Kings.</p>
+<p>All these are portraits of His children, who are made in His likeness.</p>
+<p>As they grow more and more to resemble their Father in Heaven through love and devotion to Him and through pure and holy living, I gradually paint their portraits, adding here a touch and there a .touch, until the likeness is complete.</p>
+<p>Then the finished picture is taken away from here and hung in the palace of the King of Kings to be with him forever more. These pictures on the easels are the most advanced; some are nearly done.</p>
+<p>Those on the floor are at a standstill, waiting for the originals to again devote themselves to the endeavour to grow like the Father, while some are mere outlines, with not a single stroke filled in and many are blank canvases, waiting for even an outline of spiritual aspiration to be drawn upon them.”</p>
+<p>Then Theodora understood that all her. struggles and all her work were but intended to make her grow more and more like the King her Father —that slowly, slowly the likeness grew, here a line, there a line, until perfection’</p>
+<p>was reached. A great peace filled her heart and when she awoke it remained with her.</p>
+<p>. She felt happy and encouraged to persevere with her efforts help others, feeling sure.all the while; that are likeness to: the Father in Heaven was slowly growing, under the faithful hands: of the great artists to the King of Kings.</p>
+<p>51. Who is the Real Chandala:—A recluse belonging to the Brahmin caste who had been for a number of years performing severe austerities ‘on the banks of a sacred stream, had by degrees come to regard himself as a most.holy and pious man.</p>
+<p>His so-called piety consisted in holding himself aloof from the general public, whom he considered as too low to associate with, and whose touch and even near proximity.</p>
+<p>he thought would defile him.</p>
+<p>He imagined that his daily ablutions in the holy water, his taking a solitary meal cooked by no other hands. than his own, his constant recital of sacred verses with closed eyes for several hours, and his living far away from the habitations of other men had transformed him into a pure and virtuous man.</p>
+<p>He had not a spark of love in the whole of his heart, nor an atom of pity for the frailties and weaknesses of human nature, nor any wish to make the slightest sacrifice in order to help and guide erring mortals.</p>
+<p>His. heart was like a deep abyss, awfully dark and bleak—shut out from the genial warmth of sun, or the purifying influence of air. He resented any familiarity with him and would not allow any one to approach his abode as if his presence carried contagion with it.</p>
+<p>Although leading a life of penance, he was'a man of violent temper, which when once roused, he found it difficult to control.</p>
+<p>A washerman, who was a new arrival in the neighbourhood and quite ignorant of the residence of this recluse, came to wash his linen in the very stream near which the hermit was at the time muttering his prayers with ‘closed eyes—hidden by. a clump of trees.</p>
+<p>The Dhobi began to dash some dirty linen against a board so close to the hermit that the sprinkle flew towards the latter. and fell on his body. .Opening his eyes he discovered that the unwelcome intruder was a Dhobi--a Chand&amp;la who had dared to approach his sanctuary and there to. defile him with the sprinkle of dirty washings. His rage knew no-.bounds. He abused and cursed the man and then in a very angry and loud tone ordered him to desist from his dirty work and instantly leave the place.</p>
+<p>The poor Dhobi who was lustily. beating his linen did not hear the hermit, and innocently went on with his work.</p>
+<p>Finding his commands thus slighted, the hermit lost all self-control, and rising from his seat ran to the washerman and belaboured him mercilessly with his fists and legs till he felt quite tired.</p>
+<p>His victim stood speechless and astonished at this sudden and uncalled for attack.</p>
+<p>But perceiving that his assailant was a holy Brahmin, he could only mutter a feeble remonstrance and said, “ My Lord, what has this slave done to incur your displeasure?’’ The hermit replied angrily, “Why Sirrah, how darest thou approach my hermitage and defile me by pouring the lane of dirty washings upon my holy person ?’”’</p>
+<p>The Dhobi finding that he had been an aawitaan intruder upon forbidden ground offered a humble apology and prepared to depart.. The hermit now perceived that he: had defiled himself by coming in contact with a Chandéla and must cleanse himself.</p>
+<p>He avcordingly went to the stream and bathed himself, thus purifying himself. from the momentary defilement. The Dhobi also followed. his’ example.</p>
+<p>The Recluse did not understand ‘the meaning of this proceedihg and asked why he had washed himself,</p>
+<p>‘The Dhobi said, “Sir, far the same reason that you. washed yourself.” The hermit was still more surprised and rejoined, “ I washed myself because I touched you—a low born washerman— a Chandalaand thus defiled myself:</p>
+<p>But why did you bathe ? Surely the touch of a holy man like me cannot carry ony defilement!”</p>
+<p>The Dhobi weakly said, “My Lord,.one far worse than a Chand&amp;la just now touched me through you.</p>
+<p>For the burst of passion which caused you to forget yourself and lay your hands on me was more accursed and un- Glean than a ChandAala by birth.</p>
+<p>I came in contact with him through vou and was thus defiled.”</p>
+<p>The scales: fell from the eyes of the hermit on hearing this.</p>
+<p>He pondered over this answer of the Dhobi which taught him a lesson which his vaunted austerities and penance had hitherto failed to do, viz.: that he wha conquers: his passion is more mighty than he who subdues a kingdom, and that there is no worse Chandéla than one’s own ungoverned temper.</p>
+<p>The hermit then compared himself—proud of his piety yet a slave to the sudden and violent gusts of temper—with the Dhobi who remained calm and. unmoved even on receipt of the gravest provocation, and found, how superior to him the latter was and which of the: two had then acted the part of a.real Chandéla.</p>
+<p>§2.. Ahankara or Egoism.—There was once a war between. the. Devas and the Asuras headed by Sambara, In successive encounters, Sambara, and.his hosts were! defeated’</p>
+<p>by the Devas and put to serious loss.</p>
+<p>Sambara, then created through his M&amp;yavic power, three other Asuras named Dama, Vy4la and Kata.</p>
+<p>“They were not subject to the bond of Vasanas (mental impressions) and’ were devoid of desires and egoism.' They knew neither death nor life, neither pleasures nor pains, neither victory nor defeat, neither waging war nor retreating.” Being endowed with an enormous quantity of blind and bratal energy, they fought, as it were, mechanically and untrammelled by any anxiety as to the results of the contest.</p>
+<p>They committed fearful havoc in the camp of the Devas who all fled in despair and hid themselves in caves.</p>
+<p>After a time, the Devas went to Brahma, and told him what had happened and solicited his advice. Brahmé, after meditating for a while,’ addressed the Devas thus:</p>
+<p>After the ‘lapse of a thousand years, Devendra will kill the Asuras in the war between himself and</p>
+<p>Sambara, who is now overpowering his enemies.</p>
+<p>Till then, we would advise you to act thus.</p>
+<p>Go to those:Dama and others and give out that you intend to war with them. But only make a show of fighting and when they attack you, you better retreat as best youcan.</p>
+<p>Repeat this process over and over again.</p>
+<p>In the meantime, the insidious. Ahank&amp;ra will have somehow crept into these Asuras.</p>
+<p>When this idea of “I” gets a firm footing in their minds, they will be in bondage like birds caught in a:trap and can be easily vanquished.</p>
+<p>Ahankdra which generally identifies itself with the world) its pains and its pleasures, generates desires, and desires are the worst foe of man.</p>
+<p>The Devas followed the advice of Brahma, and how splendidly the ruse succeeded! In a long course of fighting in which the Asuras invariably won and their enemies were defeated, the Asuras became self-conscious by sheer contrast.</p>
+<p>This Ahank4ara brought with it also hopes and fears which the Asuras had not previously. “ How can we maintain our health in best condition, how to strengthen our side, shall we win, or the Devas?” Such thoughts now began to torment the Asuras and in course of time ate up. all their strength.</p>
+<p>At length, they fled away panic-stricken in search of a safe refuge.</p>
+<p>Sambara now saw the folly he had comniitted. True, he endowed his Asuras with strength enough to rout the Devas in fight.</p>
+<p>But he had omitted to arm them against a more formidable foe, the insidious Ahank4ra, to whose attacks they were liable.</p>
+<p>So, he now called into existence, other three Asuras named, Bhima, Bhf&amp;sa, and Drudha, who were endowed with Atmajnana.</p>
+<p>With the enormous strength born of their knowledge of the eternal Reality and of their enjoyment of eternal Bliss, they fought quite with ease and confidence; for they fought not to secure their own ends—for they had none—-nor in hope of success or dread of defeat, but because their maker asked them to fight. God himself fought as it were from behind them, and no wonder, they were able to put the Devas to flight.</p>
+<p>It has, accordingly, been said ‘‘ Stand aside in the coming battle,-and though thou fightest be not thou the warrior, look for the warrior and let him fight in thee</p>
+<p>... then it will be impossible for thee to strike one blow amiss.</p>
+<p>But if thou look not for him, if thou pass him by, then there is no safeguard for thee.</p>
+<p>Thy brain will reel, thy heart grow uncertain, and in the dust of the battle-field, thy sight and senses will fail, and, thou wilt not know thy friends from the enemies and thus ruin thyself” like the hosts of Rf&amp;vana, who, under the influence of Mohan4stra, saw R&amp;ma in each other among themselves and thus killed themselves.</p>
+<p>The foregoing story taken from the YogavAdsishta, besides teaching. how we are to war against our foes internal as well as external, indicates also the course of the evolution of the “apparent man”.</p>
+<p>First, being a mere unruly mass of matter and energy, he then becomes self-conscious and gets enthralled by the pains and the pleasures of the world, and lastly, he shakes off the world and its bondages or deals with them quite sportively, like Krishna with his</p>
+<p>Gopis, holding on to a higher and more permanent Reality which is of the ‘jature of Intelligence and Bliss.</p>
+<p>It will also be observed from the above story that the Ahank4ara in man is far more powerful than natural forces including even electricity, and the conquest over the former-—which is man’s real mission on earth—is immensely more difficult than victory over the latter. It might.also have been noticed that the Asuras created by Sambara on both the occasions were alike powerful and desireless.</p>
+<p>The strength in the one case, however, was merely. the strength of the perishable materials of which the-Asuras had been built,</p>
+<p>453 while, in the other, it grew out of and was maintained, by undying Atmajnana.</p>
+<p>Similarly the: dulness of Dama and others who were of the nature of brutes had nothing in common with the discriminating serenity and self-possession of Bhima and his companions who were Intelligence and Bliss themselves.</p>
+<p>Real Faith.—Once upon a time Siva and P&amp;rvati were travelling together in the heavens when they happened to pass over Hardwar, where the holy Ganges debouches from the hills into the plains.</p>
+<p>It was the time of the fair of Kumbha when thousands of people had gathered there from all quarters of the Bharatvarsha to have a plunge in the sacred stream and cleanse themselves of their sins. The spectacle that met the sight of the celestial pair was quite a unique one.</p>
+<p>Men and women of different races and creeds wearing various costumes in the colours of the rainbow and talking various dialects, were gathered together at ‘the door of the Ganges’. Seeing such a mass of humanity surging on the banks of the Bhagirati, the consort of Siva who was at that time having a spiritual discourse with her Lord and was discussing the doctrine of transmigration, exclaimed “My dear, behold what a large concourse of people has met at this sacred place to bathe in the holy Ganges. The scriptures gay that a single dip into it emancipates a human being from re-birth and secures him salvation for ever.</p>
+<p>The thousands who are assembled here to- day will thus obtain ‘ Moksha,’ and the world will be empty of its inhabitants to that extent.</p>
+<p>As this fair takes ‘place every six years, millions of human beings will thus be saved in a century.</p>
+<p>This is very hopeful for the mass of humanity, steeped in abject misery and sin.” Siva replied “My love, all the human beings you-see here to-day are not destined to be saved.</p>
+<p>There is probably one person in a million who deserves emancipation from sin.”</p>
+<p>‘ How, my lord,” rejoined Parvati, “ are then the Scriptures.false when they promise Mukti to every one who bathes in this most-holy stream ? Is this assurance a mere delusion and fraud?” Siva answered “No, O! lotus-eyed one, the Scriptures are quite true. and I will just give you a most convincing proof of what I said.</p>
+<p>I will transform myself into an old decrepit man affected with the loathsome disease of leprosy, and lay myself down on the banks of the Ganges as nearly dead. You become a beautiful woman of blooming sixteen, and give out that I am your husband and have come to Hardwar to wash myself of all my sins.</p>
+<p>Ina short time I will die, and then you should weep and lament, and beg people to help you in cremating the body—but when they approach you, tell them that only those who are entirely sinless and perfectly pure should touch the corpse and perform its funeral rites.</p>
+<p>Let not any one come near the body who does not assure you that he is free from all sins and impurities.</p>
+<p>You will then receive a complete answer to the question yoy have just put to me regarding the. truth or otherwise of the promise of salvation held out by the Scriptures to those who marae in the holy ‘Ganga</p>
+<p>Siva accordingly shanwed himself into an old.man, bent with infirmities of age with his face wrinkled, sight</p>
+<p>495b dimmed and the whole body covered with.the sickening leprosy—a sight most repulsive to the eye.</p>
+<p>Leading him by the hand appeared a blooming maiden of sixteen, of transcendent beauty, but with a sad and careworn face.</p>
+<p>The pair sat near the “ Har-Ri-Pairi,” and: the old man seemed suffering intensely from his malady. He lay himself down on the pavement to die.</p>
+<p>In a few minutes he breathed his last, and then the fair girl began to weep and lament piteously.</p>
+<p>Attracted by her cries, 4 large crowd of people gathered near her, and some began to offer her consolation.</p>
+<p>Others agaip charmed with her beauty stood there to gaze at her with admiration. Some few whose hearts were really touched with the miserable sight that met their eyes, came forward to assist the fair widow in. removing the body to the current of the holy rivet.. But with a sudden wave of her hand, she forbade them.and exclaimed “Do not, please, touch the body unless you’ are wholly sinless and pure in mind, body and.:speech.</p>
+<p>For no one must handle the corpse who does. not assure me on solemn oath that he is free from all the sins committed in this or former births, and that his heart is as stainless as crystal.”</p>
+<p>. Hearing this; those who were eagerly pressing forward at once drew back. ‘The lady waited for a time:to see if.any one.else would advance to assist her in the’ removal and cremation of the corpse, but unfortunately, learning that: no one must: touch the body unless he -was perfectly: pure and. sinless,.no@.man dared to approach it... The fair widow: had thus ‘to stop the whole day at the “ Har-Ri-Pairi,” with the body of her husband lying uncremated before: 456 her.</p>
+<p>She’ made several piteous ‘appeals. for help,.and although her forlorn condition and cries moved hundreds 40 compassion, yet knowing her irrevocable vow, they stood apart quite helpless, gazing at her with eyes dimmed with tears.</p>
+<p>The day waned'and the sun loomed over the western horizon about to leap into the lap of “Prachi” (west); and still the body lay unburnt. the hundreds of thousands assembled there, not a single being considered himself fit to touch the body.</p>
+<p>The bereaved widow was beginning to despair of cremating her ‘husband’s remains without surrendering her vow; when .a man was descried hastening towards her. Approaching her, he addressed her respectfully, and said “ Mother, will you let me assist you in carrying the body to the edge of the river, and there performing the last rites.”</p>
+<p>The lady benignly said, “My son, I have no objection to accept your kind offer of help, if you'can assure me that you’ are perfectly pure and sinless. trust you have already heard of my vow.”</p>
+<p>The man at once replied,</p>
+<p>“ Lady, I am the most sinful being on the face of the earth, but a dip into the holy Ganges which I am going to have, will thoroughly cleanse me of all my sins’ and impurities.”</p>
+<p>Suiting the: action to his words, he instantly plunged into the river, and emerging from it,’ exclaimed; “Now, mother, I am.as pure as newly fatlen snow, and am so confident of my: holiness, that I will without any further parlance, perform the funeral obsequies of your husband.”</p>
+<p>No sooner.did he: utter these: words than both the widow ant her dead: husband vanished.</p>
+<p>Tea . .P&amp;rvati rejoining her husband in his spiritual form, said “‘“My dear, the farce just played at your suggestion has ‘furnished a complete answer to my question and I no longer doubt your word.</p>
+<p>Although thousands have come here to bathe in the Ganges, few have an atom of faith ‘in her sanctity and purifying power.</p>
+<p>It seems they have come here for any purpose but of securing salvation from their sins.</p>
+<p>In the whole of this vast mass of humanity, there is only one person who has real and unswerving faith in the Ganges, and will ultimately be saved.</p>
+<p>I perceive that faith—the true unwavering faith—alone is the secret of ‘Mukti,’ and unless and until man has such faith, he can never obtain salvation, although in the present age every one glibly talks of it as a saleable commodity.”</p>
+<p>Needless to add that Parvati and Parameswara appeared in their real form before the man that so readily offered his help and took him along with them to Kailas.</p>
+<p>Iswara and Brahman.—“ Jywara is.the sum-total of individuals, yet he is an individual, as the human body is a unit, of which each cell is an individual. Samashti, or collected, equals God; Vyashti, analysed, equals the Jiva.</p>
+<p>The existence of /swara, therefore, depends on that of Jiva, as the body on the cell, and vice vers4,</p>
+<p>Thus, Jiva and fywara are co-existent beings; when' one. exists; the other must.</p>
+<p>Also, because, except on our earth, in all the higher spheres, the amount of good being vastly in’ excess of the amount of bad, the sum-total</p>
+<p>(fyvara) may: be said to be all-good.. Omnipotence and Omniscience are. obvious qualities, and need no argument to prove, from the very fact of totality.</p>
+<p>Brahman is beyond both these, and-is nota state;</p>
+<p>it is the only Unit not composed of many units; the principle which runs through all, from a cell to God, without which nothing can exist, and whatever is real is. that principle, or Brahman.</p>
+<p>When I think I am Brahman I alone exist; so when you think so, etc. Therefore, each one is the whole of that principle.”</p>
+<p>Ahankara.—Once, Vy4sa was walking over the field of Kurukshetra, when he found a little. worm crawling away as fast as it could at the sound of his feet, fearing that it might get crushed under them.</p>
+<p>The sage smiled and said to himself ‘“ We regard that creature as worthless and despicable, but look at its anxiety to preserve its life! ah, what a wonder!” and then by virtue of his yogic powers, he found to his great surprise, that it was the eminent sage,.</p>
+<p>Narada, who by some sinful karma, had become the worm and, giving it the power of speech, he asked “ O worshipful:sage: Narada, how is it that, having got into this wretched worm life, you are so anxious to preserve it?” The worm replied, “All praise be to you, O Vydsa ; by a sinful act I was reduced to this. condition, but this is the fatal illusion, that even in this worm life, I think sufficiently well of myself and have enough to do with my own pleasures and pains. Though mean and despicable in your eyes, I am net so to myself and ‘that is why I am anxious to'preserve my life.”</p>
+<p>Thus, while even the worm thinks so.highly of itself, what wonder, that we look so big in our own eyes.: Indeed, from the atom to the’star, every particle in the universe rings with this egoism and it is this, that makes what is called the world.</p>
+<p>If by some magic, this egoism is purged out of the world, the unconditioned, universal Self or God alone will remain.</p>
+<p>Few of us are able to look beyond ourselves, to rise above this foolish I.</p>
+<p>Is Vedanta Pessimistic ?—“ All the criticism against the Vedanta philosophy can be summed up in this: that it does not conduce to sense enjoyments: and we are glad to admit that.</p>
+<p>“ The Vedanta system begins with tremendous pessimism and ends with real optimism.</p>
+<p>We deny the sense optimism, but assert the real optimism of the supersensuous.</p>
+<p>Real happiness is not in the senses, but above the senses; and it is in every man.</p>
+<p>The sort of optimism which we see in the world is what will lead to ruin through the senses.</p>
+<p>“ Abnegation has the sani oul importance in our philosophy. Negation implies affirmation of the real self.</p>
+<p>Vedanta is pessimistic so far as it negates the world of the senses, but it is ope in its assertion of the real world.”</p>
+<p>Manki--the</p>
+<p>Brahmin</p>
+<p>Calf-breeder. -—Brahmaviths value the moral and spiritual instruction imparted by: the veteran</p>
+<p>Veddntin,</p>
+<p>Bhishma, to his disciple Dharmaraja, very highly.</p>
+<p>It is maintained that the Sénti and Anusfsanika parvas of the Mah&amp;ébharata, which are full of purdnic episodes illustrative of the great spiritual truths inculcated in the Upanishads, are the digests: of the spiritual experience of Bhishma and other Brahmavddins. who to popularise the teaching of the Vedanta and render it more lucid and intelligible to the masses narrated many wupakhydnas (anecdotes) touching the characters and spiritual experiences of bygone saints and sages whose lives are worth our study and imitation.</p>
+<p>Santi and Anusasanika parvas of the Mah@abhGrata contain a great deal of practical teaching with practical illustrations.</p>
+<p>Of the eighteen chapters of the Mahabharata they are supposed to be the most important.</p>
+<p>Santi means peace: of mind, and anusdsana injunction or command.:</p>
+<p>It is a matter of’ fact that Dharmar&amp;aja won the field of Kurukshetra at the risk of his peace of mind.</p>
+<p>His mind was so much ruffled that it did not regain its equillibrium before Bhishma put before him the cases of saints of olden days who obtained peace of mind by the adoption of the line of spiritual and moral conduct promulgated in the Upanishads.</p>
+<p>During this long course of instruction,</p>
+<p>Dharmarf&amp;ja asked Bhishma, “Sire, how could one who gives himself up to avarice acquire peace of mind?” In reply to this question Bhishma narrated the incidents of the life of Manki, the Brahmin calf-breeder.</p>
+<p>“There was an old Brahmin by the name of. Manki who desired to amass wealth; but' found he was doomed to. repeated disappointiients.</p>
+<p>At last, with a little remnant of his property he purchased'a couple of calves with a yoke for training them to agricultural labour. One: day the two calves properly tied to the yoke, were taken out for training in the:fields.' Shying at. the sight of. a. camek: that lay down on the road, the animals suddenly .went. towards .it and fell upon jts neck. raged at finding. the calves fall upon its neck, the camel, endued with great speed, started up and ran at.a quick pace, bearing away the two helpless creatures dangling on either side of. its neck. Beholding his poor calves thus borne away by that strong camel, and seeing that, being strangled, they were on the point of death, and that any attempt on his part to save them was of no avail, Manki broke out in the following strain: If wealth be not ordained by destiny, it can never be acquired by even a clever man exerting himself with diligence and confidence and accomplishing with skill all that is necessary towards that end.</p>
+<p>I had before this endeavoured by diverse means and with devotion to earn wealth.</p>
+<p>Behold this misfortune brought about by destiny to the property I had.</p>
+<p>The desire for wealth which hitherto possessed my soul has never allowed me to enjoy peace of mind for evena minute.</p>
+<p>The person that desires happiness should renounce attachment.</p>
+<p>Ho, it was well said by Suka while going to the great forest from his father’s abode renouncing every thing, ‘Of these two, v?z., one who obtains the fruition of all his desires and one who casts off every wish, the latter is the better..</p>
+<p>No one could kill desire by gratifying it. It grows on what it.feeds.</p>
+<p>One desire when satisfied gives rise to another.</p>
+<p>O Desire, thou art the root of evil. keep myself out of thy reach I shall control my mind whence :then dost emanate.</p>
+<p>I shall. thus put an end to thee.</p>
+<p>Fhou shalt. be destroyed with, thy roots.</p>
+<p>The desire for wealth can never bring happiness.. There is misery in acquiring it, and if it ig lost after acquisition, that is felt as death.</p>
+<p>When acquired, one is never gratified with its measure, but yearns for more, and becomes greedy.</p>
+<p>[ am now awakened. : Do thou, O Desire, leave me. Let that desire which has taken refuge in this my body, this compound of the five elements, go whithersoever it chooses:</p>
+<p>Ye all that are not of the Soul, I have no joy in you, for ye follow the lead of Desire and Cupidity.</p>
+<p>Abandoning all of you, I shall take refuge in God.</p>
+<p>Beholding all creatures in myself and devoting my reason to yoga, my life to receiving instructions from the wise, and my soul to Brahman, I shall happily rove through the world without attachment of any kind, so that thou mayest ‘not be able to plunge me again into such sorrows.</p>
+<p>I cast thee off with other. passions from my heart. I shall forgive those that slander or speak ilLof me.</p>
+<p>I shall not injure even when injured.</p>
+<p>With my heart contented and my senses all at ease,</p>
+<p>I. shall live by what I may get.</p>
+<p>Freedom from attachment, emancipation from desire, contentment, tranquillity, truth, self-restraint, forgiveness, and universal compassion are the qualities which will henceforth distinguish me.</p>
+<p>Having cast off Desire, great is my happiness now.</p>
+<p>Like a person plunging in the hot season into a cool lake, I shall soon enter into Brahm, The pleasure which results from the gratification of Desire, or that other purer felicity which one enjoys in Heaven, does not come up to even a sixteenth part of the’ happiness which comes from the abanddning of desire. Entering into the immortal city. of Brahman, 1.4;,'. Jévanmukta state, which is attained through wisdom, I shall spend my days happily like a king, my heart free from desire of any kind, and my soul enjoying its identity with the universal Brahman.”’</p>
+<p>“With these serious remarks, Manki dismissed Desire and did not associate with her any longer,” continued Bhishma.</p>
+<p>“He was happy with the thought that he had up-rooted desire from his mind, which attained such a state of tranquillity as he had not known before.</p>
+<p>Follow, therefore, in the footsteps of Manki, Dharmardja, unalloyed happiness and perfect peace of mind will be vouchsafed unto you.”</p>
+<p>Renunciation has been a trait of character peculiar to the Hindfs, and it is this principle of renunciation that has guided our people through countless ages. The present civilisation brings us face to face with men who denounce the principles that have conduced to the spirjtual welfare of our land of Philosophy and Religion.</p>
+<p>Man works according to the ideal before him. A man whose ideal of life is, like that of our ancient Rishis, to unravel the mystery of life and death, hates material surroundings and pleasures of the senses. the other hand, a man whose faculties of observation do not go beyond this.transitory life, satisfies himself with material:</p>
+<p>environments.</p>
+<p>lover of emancipation (moksha) controls his mind and senses, as did Manki of old; and a lover of worldly pleasures-is controlled by his mind and senses.</p>
+<p>This is the difference between a wise man and. others.</p>
+<p>It is therefore one of the primary duties of a lover of Mukti (emancipation) to kill 464 his desires, or, if it is not practicable to do.so, to reduce them to a minimum inasmuch as he wishes to enjoy that peace of mind to which the .greatest men of the world, sovereigns, statesmen, and warriors are alike strangers.</p>
+<p>The Power of Faith.—-There was a great Acharya or Religious Preceptor, who from time to time revealed to people the method of attaining eternal beatitude.</p>
+<p>This he did in various ways.</p>
+<p>‘lo some he spoke at length about it; to others he. gave laconic formulg, which, if they recited and meditated upon, led them by degrees to a knowledge of the Paramdtman and to the happiness that is the result of such knowledge.</p>
+<p>The period during: which he was to instruct his disciples and others who sought enlightenment at his hands.had come.</p>
+<p>Crowds of people had gathered round his @srama or hermitage.</p>
+<p>Among them, there were many that had mastered the Vedas and Shadangas; many that had studied the various systems of philosophy and gained a very clear knowledge of the arts and sciences in all their branches.</p>
+<p>Many ruling princes had also come with their followers to receive instruction from the Paramahamsa, for Brahmavidyé or knowledge of the Paramdtmun is dear to all-—irrespective of their positions in life.</p>
+<p>The day on which the Preceptor was to begin instructing the people, actually arrived; and all appeared before’ him with. reverential faces, and reciting stanzas from a gréat many poets suited to the occasion and the dignity. of. the Paramahamsa. ‘One after another, the learned approached him and received suitable hints in the Vedanta.</p>
+<p>Every face that returned from the d@srama beamed with. delight.</p>
+<p>Doubts had been destroyed like straws: in a conflagration.</p>
+<p>Truth appeared before them like the distinct orb of the sun at break of day, and the way to final emancipation from the bonds of existence seemed clear and near at hand. Large concourse of the initiated assembled in the woodlands. around the @srama and, comparing notes, found the instruction imparted to them in perfect conformity with the tenets of the Vedas and the Vedéngas.</p>
+<p>The ruling princes also received at the hands of the Paramahamsa such enlightenment as placed them much above the ordinary mortals of the world and filled them with an internal light and peace to which they had long been strangers.</p>
+<p>The eventful day well nigh drew to a close.</p>
+<p>The orb of day was standing on the verge of the horizon, to go down and leave the world to darkness.</p>
+<p>A chanddla or man of the lowest order of human beings. in</p>
+<p>India appeared at some distance before the @srama and prostrating himself before the Paramahamsa who was seated in the @srama said—“ Sire, I have long.</p>
+<p>been desirous of receiving instruction at your hands: vouchsafe to tell me something of the Paraméiman, that will destroy the gloom in my mind and fill it with light and peace.” ‘“ Horror of-horrors —said the Pandits assembled around—“ How can a chandéla ask for Brahmavidyé, and how can the -Paramehamsa impart it to him!”.The Paramdhamsa noted the request: of the :chandéla,:and after looking at him attenaad for some time, said} “Begone!” “ Well said” exclaimed the Pandits—‘'</p>
+<p>Who: knows the law better than the Raramahamsa ?” It was a custom of the dsrama that, the next year, the people then: initiated should present themselves, and shew .the Paramahamsa the progress they made.</p>
+<p>So the next year came, and a large concourse of people’ gathered round the @srama: The Acharya propounded a.query the answer to which would shew whether any of them had really profited the instruction imparted by him the previous year.</p>
+<p>The answer was to be noted on a piece of bark and sent:-up. to the Paramahamsa with the name of the writer. Accordingly a great many pieces of bark went into the dsrama.</p>
+<p>He perused them all, and found that there was only one among them which contained the correct answer.</p>
+<p>It was signed—" Begone!” It was the piece sent up by the chandéla.</p>
+<p>The Paramahamsa declared what had-actually taken place; the learned that were assembled there were astonished at what had Happened: The Paramahamsa addressed them as:follows</p>
+<p>“You must know that faith is a powerful cont the enlightenment of the heart.</p>
+<p>When the: chandaéla asked for instruction, he was told “begone’.</p>
+<p>This he took as: his aphorism, and, meditating on it, first came to the conclusion that he should go away from: the world and its ways, to: maké his path clear towards eternal bliss.</p>
+<p>Thus, by further interpreting the same word, he found: all that was needed for the elucidation of his mind. .He believed and he knew.. None of you was capable of that degree of. belief, for you: have all been ithbued with ideas of your sreatness as scholars Hence it is that the Yogi, ‘Begone,’ as he signs himself, has become a true disciple of mine.”</p>
+<p>. The learned, who heard this speech, were all convinced of what the Paramahamsg said, and immediately adopted a life of extreme humility and faith, The Yogi, “ Begone” became a preceptor to many of them.</p>
+<p>The Glory of Love.—In days of yore, there lived a young Brahman, named Chandrasarma with his wife Saéradaé.</p>
+<p>He. had been brought up in a very careless and idle manner and -by that means had contracted many vicious habits.</p>
+<p>He was surrounded by low companions and bad women; his life was a continual stream of debauchery and carnality.</p>
+<p>At last he fell in love with a woman, sanied Kameie. She was. ‘beautiful, accomplished and young.</p>
+<p>She gradually gained wonderful influence over this young Brahman and ruled him with an iron hand.</p>
+<p>He lost himself in her enticements; he left his house and remained day and night with her.</p>
+<p>One day he went with her to a river side for recreation; but, on their way home, he was bitten by a venomous serpent and dropped down dead.</p>
+<p>Kamala, finding no signs.of life. in his body, ran away for fear’ ‘Of being charged with the murder.</p>
+<p>Next day the corpse was seen by some and an alarm was. raised.. S&amp;rad&amp; and her relatives went.to the spot where his body was lying.:.:S&amp;rad&amp;, looking at the corpse, wildly cried and rolled on the ground with grief. Her relatives and many others tried to console her but in vain.</p>
+<p>Immediately. after, a funeral pile was prepared.</p>
+<p>When the fire began to blaze and burn high, Saérad&amp; bathed and dressed’ herself in pure white.</p>
+<p>She circumambulated the fire thrice, gave away all the ornaments on her body, and all the wealth belongiag to her, to Brahmins and jumped into the fire pronouncing, “ Hara! Hara! Govinda, M4adhava!” Such was the intensity of her love.’</p>
+<p>As soon as she jumped, the great God; in the twinkling of an eye, took her in a Vimana or celestial car to Kailasa; which was the reward for her love.</p>
+<p>In the divine world she always offered prayers to the Lord and His wife, Parvati, and was always absorbed in meditation.</p>
+<p>Parvati was pleased with her firm devotion and asked her, what everlasting blessing she wanted from Her. S&amp;rada replied, “O Merciful Bhavani, please to condescend: to show me my husband.”</p>
+<p>She longed to see her husband, for she was eager to speak to him of the bliss she enjoyed in the presence of God and take him over there if ‘possible.</p>
+<p>“ Very well,” replied Parvati, ““Go to the hill yonder where you will find your husband.”</p>
+<p>Then, Sférad&amp;, with great joy went in an aerial car to the hill where she beheld her husband, in the shape of a devil, walking alone buried in his own thoughts and frequently uttering the words “Kamal&amp;, Kamala”. When she heard it, she burst into tears, “ O my husband,” exclaimed she, “I now know how much love your great heart is capable of, but neither Kamal&amp; ‘nor I, am<sup id="fnref:p518-1"><a class="footnote-ref" href="#fn:p518-1">2</a></sup></p>
+<p>469 worthy of your great love.</p>
+<p>Oh how good it would have been if you had dedicated this immeasurable love of yours to God!”</p>
+<p>The word went into the very depth of the ghost’s (Brahman)</p>
+<p>heart;</p>
+<p>he stood a few seconds in mute astonishment; then he said, “ Yes, S&amp;rad4, you are right, I worked out my own ruin.</p>
+<p>Is there any remedy ? Where can I’ find Him?” S&amp;rad&amp; replied with a smile: “You ask of me,.’ Where can I find Him? But I ask you to tell. me.where you cannot.’”</p>
+<p>. But, on finding him silent,. she continued: “O Chandrasarma, I will now tell you the places where the Supreme Being abides, They, who look upon another man’s wife as their own mother, and his wealth as the deadliest poison, who rejoice to see a neighbour’s prosperity and are grieved for his misfortunes, their heart is.His abode.</p>
+<p>He who has given up al] attachment to tribe, sect, wealth, hereditary religion, worldly. advancement, friend, relations, home and all, and given himself wholly to Him, in his heart is His temple wherein to abide.</p>
+<p>They who never ask for anything but simply love Him, will become absorbed in Him.</p>
+<p>° He is the source of all beauty, of all sublimity.</p>
+<p>is the only object to be loved.</p>
+<p>Yon must, therefore, worship Him alone and nothing else. He is to be worshipped as the one beloved dearer than everything in this and the next life.</p>
+<p>You should give up the idea of ‘I’ and ‘Mine’ and must ever try to be unselfish, and self-sacrificing.</p>
+<p>You should also realise that the soul (the life principle) which. prompts you to work, is neither doer nor enjoyer but‘is simply a witness, If you understand and act up to the principles I have just, mentioned, you will certainly enjoy that mane Bliss which you anxiously thirst for.”</p>
+<p>Scarcely had she finished her instructions when he oried, “Quarter, O Merciful God! Thy might is immeasurable, and immeasurable Thy Majesty; I knew Thee hot.</p>
+<p>I have reaped the fruit of my own actions ; now my Lord, succour ‘me, for to Thee I have come for refuge.”</p>
+<p>When ‘the merciful God heard this most piteous appeal, He took him with his wife; Sarad4, ‘to KailAsa.</p>
+<p>‘60. Helping Others.---We should drown our selfishress in ove, but in helping the poor and doing such things we should never fall into the danger of priding ourselves on that account.</p>
+<p>We are simply instruments, not free agents.</p>
+<p>In a certain village there was once an old woman, who lived by preparing and selling cakes. She would set about her business punctually at 4 a.m. every day.- Sheshad a cock which annouhced to her the break of day as punctually, so much so that in course of time she gradually got into the belief that the day would not break unless her cock raised its trumpet voice. One day it so happened that the village boys offended her: she vowed vengeance afid said, “ Very well, these little fellows do not know who I am.</p>
+<p>I shall.remove with miy ‘cock to the next village and see how thé day could break here; let the fellows suffer‘an eternal night.</p>
+<p>These little fellows offend me!” She did as she vowed that very night, and the next day; when some wieh came to: the second village from the. first, she said to them “ you sée, if you-had’appeased me, all this would have been avoided; poor men, I pity:you ; you have to suffer eternal night.”</p>
+<p>They asked what the matter was and she replied ‘ Why, I have brought my cock over here and so the day would not have broken in your place.” It is needless to add that the men had a hearty laugh at the idiotic woman's self-importance.</p>
+<p>A similar mistake we are all of us committing ; we think that, but for us such and such .a thing would never happen ; we die but the world goes on all thesame.</p>
+<p>We should warn our selves against. such mistakes:</p>
+<p>61. +. Cause of Misery.—“ Once Krishna was walking with Arjuna out of the battle-field.</p>
+<p>A Brahmin was seen going round a fire, with the idea of falling into one moment more, all would have been over.</p>
+<p>Arjuna, learned in the Git&amp; ran to rescue the poor Brahmin.. ‘Poor man,’ said he, Krishna laughing within himself all the while, “why this despair, why this suicide ? O Brahmin, venerable as you are, I shall give you half of my kingdom, go shares with you in all my wealth, only stop ‘from your horrible act.”</p>
+<p>The Brahmin replied, ‘Who are you thus to prevent me? Your wealth, your empires, keep all of them, and take them over with you when you die.</p>
+<p>As for me, my only beloved son is no more, and why should I live? Fire is ready, prevent me not?’ Arjuna ‘dragged him away by his G&amp;ndiva, fell at his feet and exclaimed, “O Brahmin, I shall give you anything, commit not this sin.”</p>
+<p>The Brahmin was ready with his. reply. '¥es, yes, easily said.</p>
+<p>If your son had died; this fire would have devoured you, I know.’ Krishna, apparently: innocent Krishna, said, ‘ It is'true ;. his-grief he only knows.if your.son dies to-morrow, I too know you will do the same.’</p>
+<p>‘No, no,’ replied Arjuna emphatically,</p>
+<p>‘Even if my son dies,'I will not do it.’ Krishna said, ‘It is all words, words.’</p>
+<p>. The Brahmin.added, ‘ My. grief is mine, you may talk but let me die.</p>
+<p>I am sure if your son dies, you will also dothe same.’</p>
+<p>‘No, no,’ said Arjuna, the far-seeing Arjuna; ‘I: promise, I swear.’ ‘Give me the oath’ was the Brahmin’s reply. Arjuna was true to his word,.the Gandiva was down at once; and leapt over it once, twice and thrice. ones, the conjuring Krishna, the magiciam ‘of. magicians drew away the vision; the fire disappeared, and with it the illusory Brahmin; the oath alone remained. Arjuna stared’ at Krishna, and</p>
+<p>Krishna stared at Arjuna in return with his. black eyes wide open (the same eyes which Ravi Varma has so well portrayed), and complimented him. for his extreme unselfishness. Poor, discomfited: Arjuna took back his GAandiva ‘and returned to the battle-field. _The evening sun set with, of course, its usual pomp;:and Abhimanyu’s (Arjuna’s son) soul also set with it, ‘to bid good morning in.a fairer’ clime.’ As:soon as he heard the news, Arjuna wanted a huge fire scorching the heavens to be reared for him and his Gandiva.</p>
+<p>‘ Yes, yes,” said Krishna, ‘Remember your oath:</p>
+<p>one thing for the. Brahmin, another:</p>
+<p>for the Kshatriya; one word for others, another for you,—-I suppose!’ Arjuna-iwas silenced.</p>
+<p>He had to choke all his grief within himself, spoke not a word, and asked: for no fire... Arjuna had advised the Brahmin not to grieve; but. :-whén, the turn came to;him; he was.not able to bear. his own grief.- What was the reason?. The self in Arjuna: had.not: died ;: it asserted itself ; and the result was—one ‘thing for the ‘Brahmin, another for himself, The Gité was not sufficient to silence his self. Krishna’s magic was required in pies</p>
+<p>This low selfishness is the cause of. all our misery.”</p>
+<p>62... The Story of Nachiketa. There was a vaieat ere who had a‘son named Nachiketa.</p>
+<p>Prince Nachiketa did not trouble himself much about mundane matters. He had a devotional turn:of mind.</p>
+<p>His instincts led: him to the Paramf&amp;tman. He was desirous of knowing all about Him. His father performed a great sacrifice, at which all the worldly effects at his command were given away to the officiating priests, the very territories of the king, including the royal domains were given away.</p>
+<p>Nachiketa asked his father in a meditative mood—“ Father, to whom do you give me?” The king replied—"“ I give you unto death.”</p>
+<p>Nachiketa went over ta.the mansion of death, and. lay down on the dais in front of the portal of his garden.</p>
+<p>Three: days had so passed away; Yama turned..up. eventually, and finding the royal.yauth at his gate, said—“ Young man, I am ‘sorry to see you here without food or .drink: for three days.:;.The wise have said that the man, who lies at the gate of another without food or drink for a day takes away a great deal of the good that belongs to him.. You have: been at my gate for three days like that.</p>
+<p>I am.-certainly a loser to a great extent by it.</p>
+<p>Let me compensate myself by granting you three boons.'. Specify them :.as you: please,” Nachiketa . began by saying—".O Yama, my firet ‘boon shall ‘be a mind free from passion and. full: of; peace.” Yama saw-the direction in which the:young man was moving:</p>
+<p>He replied-—-“</p>
+<p>O' Nachiketa,' it. behoves: you to ask for more useful and desirable things than this::; ‘Here are fair women, excellent chariots, concerts of music, immense wealth, luxuries seldom: known to men, take them. all and many' more like them...</p>
+<p>I: shall give you long: life—ay, longer life than the longest yet known on earth, with perpetual youth and vigour.</p>
+<p>Take them all, my good man and be happy.”: ‘Nachiketa replied‘ O Yama, these.are all subject:to ‘the taint of a.tosemorrow'". I want that which is eternal and which knows no begin: ning nor middle nor end.” The young man stuck to his point.</p>
+<p>Yama endeavoured his best to get him. out of it. But all his .efforts: were in -vain. Nachiketa had his wish. ‘The Paramdtman was revealed to him by Yama. The Prince returned to. his father’s house and lived like a Samyamee, or; spiritual anchorite, attending to: the affairs of this. world in the spirit in which one like him alone could:attend to them.</p>
+<p>He used to:'say to every one that asked him—" who attained pre-eminent happiness -—in the words ofseripture, “ Brahmavid apnoti param "’</p>
+<p>“He’ who knows ‘the Supreme Being attains Supreme Bhiss ”</p>
+<p>63. Faith.</p>
+<p>Theu canst not ease tite Nameless;</p>
+<p>‘For nothing worthy proving.can be proven,</p>
+<p>Nor yet disproven : wherefore Thou be wise,» .» Cleave ever to the sunniertide of doubt,</p>
+<p>And cling to Faith beyond the forms of faith:</p>
+<p>475</p>
+<p>Samadhi. For more than once when I. Sat all alone, revolving in myself The word that is the symbol of myself, The mortal limit of the self was loosed, And passed into the nameless, as a cloud Melts into Heaven.</p>
+<p>I touched my limbs—the limbs Were strange, not mine—and yet no shade of doubt, But utter clearness, and thro’ loss of self The gain of such large life as matched with ours Were sun to spark—unshadowable in words, ‘Themselves but shadows of a shadow-world.</p>
+<p>The Nameless! The All-embracing, All-sustaining One, Say, doth He not embrace, sustain, include, Thee? me? himself? Bends not the sky above ? And earth, on which we are, is it not firm ? And does not All—that is, Seen and unseen, mysterious All— Around thee and within, Untiring agency.’ Press on thy heart and mind ? Fill thy whole heart with it—and when thou art Lost in the consciousness of happiness— Then call ‘it what thou wilt, Happiness! heart! Love! God! I have no name for it! 66.. Gnana and Karma.—** When there is no food for the ear, a little may be given for the belly.”—-Kwral.</p>
+<p>In the course of his rambles, Jesus once went into a certain village where a woman named Martha received him into her house.</p>
+<p>And she had:a sister called, Mary who sat at Jesus’ feet and heard his word.</p>
+<p>Marth&amp; was vexed at being left alone to attend to the supper, while her sister without minding her household duties sat listening to Jesus’ preaching.</p>
+<p>So she came to him and said “ Lord, dost thou not care that my sister hath left me to serve alone? Bid her therefore that she help me.” And Jesus: answered and said. unto her, “ Marth4, Martha, ‘thou art careful and troubled: about many things;</p>
+<p>bit one thing alone is really needful in order to live and Mary hath chosen that good: one which shall not be taken away from,her.”</p>
+<p>Referring to this story Pilgrim crite: “The story of Marth&amp; and Mary is a standing protest against our deification of .action—but the churches called after the name of the great Teacher, and whose representatives have become as a rule ‘ mere echoes of the world’s self-seeking’”. have been reduced to accept the world’s apologetic theory that the teachings of Christ are incapable of practical application---indeed, as the author of Scientific Religion points out, the present state of things in Europe.has absolutely made them so.</p>
+<p>But though the literal application of Christ’s teaching has become an impossibility in the West, there are still spots on the earth’s surface where the fever of the modern life has not yet redched, where the lust of wealth’ and: luxury—the Gods or Demons. whom the West : worships—-have no power to quicken the.pulses in many a quiet. household, whose inmates have at least inherited from their nobler ancestors a juster appreciation than is met with in the West of the ephemeral character of life, and a worshipping reverence for those who are capable of true meditation.</p>
+<p>Om! Santih, Santih, Santih.—</p>
+<p>_There was once a great prophet, by name HElijah, who fled away from his countrymen, as they “ forsook God’s covenant and threw down His Altars”.</p>
+<p>He took refuge in a cave and was told that God would appear to him.</p>
+<p>There came a great and strong wind, which rent the mountains and devastated the forests;</p>
+<p>Elijah thought that the Lord had come, but the Lord was not in the wind. After the wind, came the thunder and the lightning but the Lord was not in them either.</p>
+<p>Then came an earthquake; the earth belched forth fire, the rocks were torn to pieces and the mountain was rent to its foundation; Elijah looked for the Lord, but the Lord was not in the earthquake.</p>
+<p>Then followed a beautiful calm, indescribably ‘beautiful; and Elijah knew that God was there, and so He was.</p>
+<p>The above is a beautiful allegory.</p>
+<p>The storm, the earthquake and the other things referred to, symbolise</p>
+<p>“The mind the rage of the senses, the intellect, etc. which follows the tempestuous senses goes to ruin, like a ship tossed about in the middle of the ocean by a</p>
+<p>God dwells in the</p>
+<p>(Gita, II, 67.) (tremendous) storm.”</p>
+<p>“ He who is supreme tranquillity of the mind (Santih). free from desire and without grief, beholds by the tranquillity of his senses the Majesty of the Atman or God, who is subtler than what is subtle, greater than what is great, and is seated in the heart of living beings.” (Kath. Upa., II, 20.)</p>
+<p>“But the man whose charioteer (the intellect) is wise, and the reins of whose mind are well applied, obtains the goal of the road, the highest place of Vishnu (God).”</p>
+<p>(Jdid., III, 9,)</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0445.jpg" alt="Page 445 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 445.</strong> Page 445 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0446.jpg" alt="Page 446 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 446.</strong> Page 446 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 445–528 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p449-1">
+<p>Brother, birds fly in the air, worms lie concealed under the earth for years and fish live in water.</p>
+<p>What merit&#160;<a class="footnote-backref" href="#fnref:p449-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p518-1">
+<p>There is no attempt ‘here to advocate or praise the practice of Sati.. The incident is mentioned only to‘add force to what follows. °&#160;<a class="footnote-backref" href="#fnref:p518-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="symbology.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 22. SYMBOLOGY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+22. SYMBOLOGY
+</div>
+</div>
+</a>
+<a href="pitfalls-in-the-vedanta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 24. PITFALLS IN THE VEDANTA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

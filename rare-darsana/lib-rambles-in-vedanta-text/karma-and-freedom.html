@@ -1,0 +1,661 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/karma-and-freedom.html">
+<link rel="prev" href="free-will-versus-fatalism.html">
+<link rel="next" href="man-his-littleness-and-his-greatness.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. KARMA AND FREEDOM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-karma-and-freedom" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="karma-and-freedom.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-karma-and-freedom" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 KARMA AND FREEDOM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-karma-and-freedom" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 KARMA AND FREEDOM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-karma-and-freedom">Chapter 11: KARMA AND FREEDOM<a class="headerlink" href="#chapter-11-karma-and-freedom" title="Permanent link">&para;</a></h1>
+<h2 id="111-karma-and-freedom">11.1 KARMA AND FREEDOM<a class="headerlink" href="#111-karma-and-freedom" title="Permanent link">&para;</a></h2>
+<p>and, since it is a thing done, it can be undone by the doer.</p>
+<p>The Hindus are not fatalists, but know the difference between fate and free will.</p>
+<p>Says the great law-giver Manu,</p>
+<p>Thou canst not gather what thou does not sow;</p>
+<p>As thou dost plant the tree, so will it grow. (IX, 40.)</p>
+<p>Success in every enterprise depends,</p>
+<p>On Destiny and man combined, the acts</p>
+<p>Of Destiny are out of man’s control</p>
+<p>Think not on Destiny but act thyself.</p>
+<p>(VII, 205.)</p>
+<p>Whatever the act a man commits, whate’er</p>
+<p>His state of mind, of that the recompense</p>
+<p>Must he receive in corresponding body. (XII, 81).</p>
+<p>Let all men ponder with attentive mind</p>
+<p>The passage of the soul through divers forms,</p>
+<p>Of Brahma, gods and men, beasts, plants and stones</p>
+<p>According to their good or evil acts,</p>
+<p>And so apply their minds to virtue only.</p>
+<p>(XII, 22, 42, 86.)</p>
+<p>Here in a nutshell is the whole theory of Karma. The precept is,</p>
+<p>‘Think not on Destiny but act thyself.’ Karma thus, instead of being identical with fatalism, is diametrically opposed to it.</p>
+<p>. lf is an incentive to action, for it does not mystify fate and frighten man, but gives</p>
+<p>127° a most rational and scientific explanation of it and assures him that, though the present of which he himself was the author is irrevocable, he may at least better his future.</p>
+<p>The doctrine of Karma is thus at once incentive to action and a source of consolation. Whatever in the present is unchangeable is the result of past Karma, and there is no use of complaining about it or of pettishly accusing God.</p>
+<p>That which is bad now might be made to pass into good in the future, and that. which is good to better and best, for ‘stronger than woe is will’.</p>
+<p>Fatalism cuts at the root of ethics, while Karma furnishes the strongest basis for it, for it says, ‘By injuring others you injure yourself.’</p>
+<p>Fatalism destroys faith, while Karma is the best safeguard for it, for it says, ‘It is not God that is to blame but yourself.’ This is why scepticism which is making a havoc in other countries is conspicuous in ours by its absence. Fatalism means irrevocablé bondage, while Karma pre-supposes freedom of the will.</p>
+<p>Says the Amritabindu Upanishad.</p>
+<p>Aq Tq AAMT BNO Tatar: {|</p>
+<p>Mind (or will) is the cause of man’s bondage and freedom. Sri Krishna says,</p>
+<p>SRSA ATTRA arta arert dada Agee: 11 ae sseTe TaTHaTCTAT Fa:</p>
+<p>SAAR TAS ada AAT</p>
+<p>‘Man should raise -himself by: himself</p>
+<p>(mind): he should not ruin himself for he (his mind).is his own friend as well as his own enemy.</p>
+<p>The mind is the friend of him who by himself, has conquered it, but to him whe has not restrained himself, the mind becomes an enemy’ (Git&amp;, VI. 5-6).</p>
+<p>In the face of these and numberless other statements of the same kind in our books, it is really surprising that the doctrine of Karma and fatalism should have been confounded with each other by a set of ingenious critics who are honestly struggling to -enlighten us on the dark points in our Sastras.</p>
+<p>Indeed, unless freedom of will be granted, all the scriptures in the world including the Gospels of Christ and our own</p>
+<p>Vedas, containing injunctions such as</p>
+<p>Sirsa saa sre acrfrarea</p>
+<p>“Awake, arise, seek the great ones and obtain wisdom’ (Kath.</p>
+<p>Up., III, 14) might without a sigh be consigned to the bottom of the sea..</p>
+<p>Here the determinist comes forward and says, grant that you have to use your discretion and choose between alternatives every moment of your life, but is’ not your very choice determined by your heredity, temperament, education, environment, and the like, so that you could never have acted. differently from how you really acted? It being so, how do you claim that your will ia free?’ Here is the second of the two limita. tions imposed according to the fatalist on the liberty of the human will, and this we described at the outset as a constitutional limitation which determines man’s menta!] activity and very subtly intermingles in the relation of a cause to its effect, with even the most imperceptible and minute workings of his will.</p>
+<p>This is the last arrow in the determinist’s quiver, the Brahmdstra to which .he resorts as a final.refuge, and we have to reckon with it. It would not do to say, as a recent writer does, “ If any fact ‘is clear, it is the conscious choice, whereby { decide to follow this course in preference to that ; for although every fact in my experience, every trait of character and every ‘circumstance may be such as apparently to determine my conduct for all future time, it is not until I say,</p>
+<p>‘I am ready ’ that the chosen career of self-sacrifice and service, .or whatever the choice may be, becomes a living fact.”</p>
+<p>This is a position which is easily overthrown by the determinist, who says that not merely our final choice but even our waverings, our willingness or otherwise to act, and, indeed, all the minutest workings of our will are determined, and are as rigidly bound by necessity and as completely obey the law of causation as the phenomena:</p>
+<p>of the material universe.</p>
+<p>* You say you are ready,’ says he, “ because you cannot but say so.’ ‘The microcosm ‘is as much governed by law as the macrocosm,: and to place the actions of man on the same footing. with ‘the. workings of Nature would seem to be scientifically unimpeachable and be the only position thoroughly consistent. with the principle of unity which has: been discovered to exist in the world.</p>
+<p>Accordingly Dr./Paul Carus, in his thoughtful: and pre-eminently suggestive book, ‘Fundamental Problems,’ compares a:</p>
+<p>131 man who acts of his free will toa magnet pointing to the north according to its own inherent quality. says, ‘Those who maintain that free will and determinism are irreconcilable contradictions, start from the apparently slight but important error that compulsion and necessity are identical. They think that what happens from necessity proceeds from compulsion somehow. They overlook the fact that there is a necessity imposed from without as well as a necessity operating from within, the former acts by compulsion,. from outward mechanical pressure as it were, while the latter works spontaneously, though necessarily in: accordance with the character of the man, constituting his. free will. For. instance, a mah delivers to a highwayman his valuables because he is compelled to do so by threats or even blows: he suffers violence; his action is not free. But if a man, seeing one of his wretched fellow-beings suffering from hunger and cold throtigh extreme poverty, and overpowered by compassion, gives away all he has about him, this man does not act under compulsion. acts from free will, but, being such as he is, he so acts of necessity, in accordance with his character.’.</p>
+<p>He adds that if a magnet placed without outward pressure on a pivot be endowed with sentiment and gifted with the power of speech, it would say, ‘I am free,.and of my free will I point towards the north.’:</p>
+<p>Dr. Paul Carus admits determinism ‘but very ingeniously points out that determinism and free will are simply different aspects of the same thing.</p>
+<p>“Free wil] and determinism,” he says, ‘‘ do not exclude each other. Free ‘will is the postulate of morals, determinism is the postulate.of science.</p>
+<p>The actions of a free will are not irregular or without law: they are rigidly determined by the character</p>
+<p>-of the man that acts.”</p>
+<p>he doctor is perfectly right when he says that ddterminism does not exclude free will, but in our opinion, he'concedes a little too much to the determinist by agreeing to place the workings of the human will on the same footing with the phenomena of the outer world. We grant that the law of causation is a universal law, that itis the</p>
+<p>‘internal harmony and the logical order of the world,’ and that the actions of man are as much subject to that-Jaw as the occurrences in the physical universe, but here the parallel between them is at an end.</p>
+<p>The magnet points to the north and cannot but do 80, when no pressure is put upon it; it knows no alternatives and has to make no decision ;.a man on the other hand acts in a particular way even when he might have acted otherwise, and he does so because the decision rests with him:</p>
+<p>every step has’ to: choose between alternatives, and his act is determined no doubt in the sense that it is an effect proceeding from proper causes, but one of the causes is his will, which is by its nature free. We do not fora moment: assert that this will is free to the fullest extent and can do whatever it pleases, but it is free under -certain limitations.</p>
+<p>The situations in which it finds 4teelf placed: and the alternatives which present themselves. before it are determined, but not its ehoie betarebn those alternatives.</p>
+<p>‘ Our meaning will become clearer if we examina once again into the doctrine of Karma.</p>
+<p>According te this Ved&amp;ntic doctrine, the only bondage which man is subject to, is the result of his own actions (Karma bandha).</p>
+<p>The doer is by nature free, for Karma implies a free doer, but every act he does produces a twofold result which clings to him, first, a tangible result, and secondly, a tendency good or bad.</p>
+<p>Past Karma influences the present life, therefore, in two ways; first, in the shape of a man’s character or tendencies, and secondly, external fate.</p>
+<p>The self-conscious man, Jiva is by nature free, for otherwise the doctrine of Karma would be meaningless, but he having by his own act imposed upon his freedom this twofold limitation, all that is left to him is only a power ta choose between the alternatives which fate brings before him, and in choosing between them he may either follow his tendencies generated by past Karma or struggle against:them:.</p>
+<p>Both the situation and his tendencies are determined, but within this twofold limitation there is a narrow:scope for free choice.</p>
+<p>The faculty of choosing is what we ¢all will, or, in Vedfntic language, Chitta.</p>
+<p>But for this free Chitta, neither progress nor retrogression would be possible. The will is by its own nature free, and asserts itself every moment of our lives, and every little act that we do is a result of three conjoint forces--our free will, our character, and ourfate.</p>
+<p>The simile‘of the magnet would imply that man is merely a bundle of tendencies, and indeed the doctor says explicitly that it is man’s character that constitutes his free will, which is putting the cart before the horse.</p>
+<p>He is his tendencies, his character plus his will which is free by birthright. According to the nature of his Karma and the character generated by it, this will obtains a wider or narrower field for its play and, though character thus determines‘ to someé-extent its activity, it does not create it, but on the other hand is created by it. The argument therefore that: the minutest workings of human will are determined; and that consequently it is not free, falls to’ the. ground.</p>
+<p>Man’s will is free and.much freer than the blind. force which manifests in the physical universe.</p>
+<p>Here the: determinist will ask, ‘What right have you to place man on an exceptional footing? Do you not'. offend against the all-pervading principle unity that governs the world?’ We answer that the unity underlying the constitution of the world leaves abundant scope for ‘manifoldness, for it is essentially unity in diversity, and embraces an infinite variety of stages in manifestation, and that it is not we that place man on a higher pedestal, but he is so placed by Nature herself by. the very fact of self-consciousness or egoism which in Vedantic parlance is called Ahank4ra. As Ferrier has so rightly observed, ‘Man alone has the capacity to look into himself, and consciousness or ego isihis distinguishing feature</p>
+<p>The. lower animals, though endowed with reason as in building nests, etc., do not know that they éxist.. Man alone lives this double ljfe—to. exist and to be conscious of ‘existence, to be rational and to know that heisso.</p>
+<p>Animals are wanting in* consciousness or self-reference, because conscience: morality, responsibility,- etc.,.based on it are absent in them.</p>
+<p>This consciousness, or rather self-consciousness, gives man a much greater scope than the magnet. gives him a larger tether and, what is more, always keeps telling him that he is free.</p>
+<p>As Swami Vivekénanda says,‘ This curious fact you cannot relinquish, your actions, your very lives will be lost without it, this idea of freedom, that we are free.</p>
+<p>Every moment we are proved by nature to be. slaves, and not free, yet simultaneously rises the other idea, still I am free. Every step we are knocked down as it were by May4 and shown. that we are bound, and yet the same moment, together with this blow, together with this feeling that we are bound, comes: the other feeling that we are free. Something inside tells us that we are free.’</p>
+<p>The idea of freedom is. involved in self-consciousness.</p>
+<p>Had Dr. Paul Carus used the word ‘self-consciousness’ instead. of * sentiment’ in the sentence, “ Were the magnet endowed with sentiment and gifted with speech, it would say ‘I am free and of my free will I point toward the north’,” he would have been in our opinion correct.</p>
+<p>The idea ‘I free,’</p>
+<p>is co-ordinate with self-consciousness. and refuses to die so long as egoism lasts ; hence it is ranked with the latter by the Ved&amp;nta as one of the essential principles, (Tatwas) in the soul, the Jivfatman.: It has been well observed,</p>
+<p>‘We are placed in charge of ourselves by the fact of self-consciousness..</p>
+<p>When man by bad Karma, descends to the lower rungs in, the ladder of life.and becomes; say, a plant orstone, self-consciousness disappears, and with its disappearance the will-degenerates into blind force, devoid of the power of conscious choice between alternatives which constitutes what in man is free will.</p>
+<p>The doctrine of free will is, however, only the exoteric doctrine of the Vedanta.</p>
+<p>For free will depends on self-consciousness or Ahank§&amp;ra, false individuality, the destruction of which is the one lesson of the Upanishads,</p>
+<p>The individual soul,</p>
+<p>Jivatman, is really a figment of nescience (M&amp;y&amp;) and when it realises its falsity and loses itself like a river in the sea, into the one Reality (waaarfyeiaagi), in other words when the truth of such sayings as, ‘O Swetaketu, that art thou ’ ‘ the self is all this,” and the like is realised, the individual will disappears and with it its freedom and its bondage. This oneness (adwaitam), this bhtitma (the Infinite), where one gees nothing else, hears nothing else, understands nothing else (Ch. Up., VIII, xxiv, 1), is beyond the reach of sight or speech or thought 4 qq warresfa a araeafa at aa: (Ken. .Up., I, 3), and could hardly be described in terms of Will or Force, for-all these more or less involve the idea of duality, and are expression more nearly allied to the phenomenal world than tothe Noumenon.</p>
+<p>Again, even in the phenomenal plane, the world, as we see it, is nothing but an extension of the Brahman, as there can be nothing ‘outside the Infinite, and all the actions in it are therefore really the actions of God.</p>
+<p>So says Th&amp;yumfnavar, ‘Every thing is Thy property, O God ;. everything is Thy doing;</p>
+<p>‘Thou pervadest the whole universe.”</p>
+<p>In another place he says, ‘There is nothing which is my doing, as -the state of “I” is impossible without “Thee”.</p>
+<p>So says the Upanishad,</p>
+<p>‘He who dwelling in the mind is within the mind, whom the mind does not know, whose body is the mind, who from within rules the mind, is thy Soul, the Inner Ruler immortal’ (Bri. Up., III, VII). The esoteric doctrine, so to speak, of the Ved&amp;nta is therefore neither that of free will nor that of fatalism.</p>
+<p>It is that whatever is done is really the doing of the Antarya@min, ‘the Inner Ruler immortal,’ and that not an atom can move except at His bidding, for there is nothing outside Him.</p>
+<p>The realisation and the consistent following out of this truth in practical] life are not however so easy as might appear, for there is our Ahankéra, egoism, always asserting itself, and pretending to be the sovereign lord of the universe.</p>
+<p>But when this egoism is subdued and the will which fancied itself to be free is surrendered, miraculous are the results which follow, a truth so beautifully presented in the ‘ Draupadi Vastrfpaharanam’</p>
+<p>scene in the Mah&amp;bh4rata.</p>
+<p>To be able to say at all times and in all the situations of life, ‘O God, Thy will be done ’ is really a privilege, and it will gradually deliver man from the thraldom of Maya.</p>
+<p>Our wills are ours, we know not how:</p>
+<p>Our wills are ours, to make them Thine,— these lines of Tennyson represent correctly the first two phases of thought, and the third and the last in that in which the ours and Thine both alike disappear, and which is glorified by the great oer who says to his wife,</p>
+<p>TH Uiaat waeigend sari aeafamd fama as ara aeaat anata staat seafe ‘Oh Gargi! this immutable One is the unseen Seer, the unheard Hearer, the unthought Thinker, the unknown Knower; there is no seer beside This, no hearer beside This, no thinker, no knower beside This.</p>
+<p>In this immutable One, Oh dear Gargi! is interwoven the akdsa (the last essence of all existence).’</p>
+<p>‘Be thou only my instrument,’ said the Lord to Arjuna (Gita, XI, 33).</p>
+<p><em>Scan pages 175–186 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="free-will-versus-fatalism.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. FREE WILL versus FATALISM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</div>
+</div>
+</a>
+<a href="man-his-littleness-and-his-greatness.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. MAN HIS LITTLENESS AND HIS GREATNESS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

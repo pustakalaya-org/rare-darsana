@@ -1,0 +1,987 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/elements-of-the-vedanta.html">
+<link rel="prev" href="the-glory-of-suicide.html">
+<link rel="next" href="thoughts-on-the-bhagavad-gita.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>20. ELEMENTS OF THE VEDANTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#201-elements-of-the-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="elements-of-the-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#201-elements-of-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+20.1 ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#201-elements-of-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+20.1 ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-20-elements-of-the-vedanta">Chapter 20: ELEMENTS OF THE VEDANTA<a class="headerlink" href="#chapter-20-elements-of-the-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="201-elements-of-the-vedanta">20.1 ELEMENTS OF THE VEDANTA<a class="headerlink" href="#201-elements-of-the-vedanta" title="Permanent link">&para;</a></h2>
+<p>ELEMENTS OF THE VEDANTA</p>
+<p>THE OBJECT OF VEDANTA IT was a very ‘beauteous evening calm and free’</p>
+<p>like the heart of a saint.</p>
+<p>Nature seemed to be wrapt up in herself in blissful meditation—like a sage in Samadhi. The birds had gone to their nests; the cattle were safe in their sheds, and after the day’s toil, man was either saying his prayers, or enjoying the repose that reigned throughout.</p>
+<p>The nightingale alone was pouring forth a flood of the softest‘ melody, which accorded very well with the sublime stillness of the hour.</p>
+<p>The song of any other bird would have appeared silly at that time.</p>
+<p>The gentle, unobtrusive smell of the flowers of the evening enhanced its sweetness, while the gentle stream of the infant moon-light of the time lent to it an ineffable charm.</p>
+<p>The Jumna was flowing on aft its usual majestic pace, and on its silver sands, now become classical by the wealth of associations, and on that splendid moonlit evening, entered Krishna accompanied by the gopis, and Radh4, Janaki and Savitri.</p>
+<p>The favourite flute was soon on his lips, and the tune he sang at that silent hour,—ah ! who can describe it—was to the galaxy that surrounded him a veritable magic spell.</p>
+<p>This harmony was not however to last long, for shortly after, Krishna noticed a calf lying dead at a few yards’ distance from them, and when approached, it was found to be his most</p>
+<p>247 favourite one.</p>
+<p>The sorrow for the loss was weneral, but after musing for a while, Krishna said: ‘No matter: it can be restored to life.</p>
+<p>There is one way for it and only one, and that is, that every one of you should speak out what she most sincerely desires at this hour, what thoughts the moonlight, the river and this evening hour put into her mind.</p>
+<p>This, if honestly and frankly said would..bring back the calf to life.</p>
+<p>Such is the power of truth.’</p>
+<p>This was agreed to; and the ladies began one after another to speak out their hearts.</p>
+<p>One gopf said ‘I should most like to undisturbedly enjoy the music of thy magic flute,</p>
+<p>O my Krishna!</p>
+<p>That I value above all others.’</p>
+<p>Another said</p>
+<p>‘I wish to swim with thee in this delightful moonlight in this Jumna which flows on like melted silver.’</p>
+<p>A third said ‘I have always been longing, and the desire is now intensified, O Krishna, for as ‘much independence as man has, longing to set at naught all social superstitions about women’s modesty, weakness and so forth, all of which merely mean women’s slavery, to wear male attire, and walk about with a stick in hand and shoes and turban just wherever I please. Women’s life, as it is, is simply a curse.’</p>
+<p>A fourth said ‘I should like to be a rishi-saying his prayers on the Himalayas and performing ablutions on evenings like these at the very birth place of the Ganges.’</p>
+<p>‘Anothar said ‘I wish to go about helping the poor, looking after the sick and the wounded and carry consolation and peace to desolate homes.</p>
+<p>What selfish enjoyment could be desired in this world so full of misery?’ ‘I should like to be a: great orator,' said another, ‘ delivering, on evenings like these, eloquent speeches on the reform of gfociety, advancement of civilisation and so on, and be talked about everywhere.’</p>
+<p>‘ These do not please me’ said another ‘I should like to be the very harmony that seigns' in this hour, the inner calm’ that. pervades the world this splendid evening.’</p>
+<p>The turn passed on—one wanted wealth, another jewels, another beauty, and so on—till it came to Savitri and she said ‘my only wish, at all times, is to have you my Krishna, incomprehens.- ible cunning Krishna, all for myself.’</p>
+<p>Then followed R&amp;dha saying</p>
+<p>‘ Beautiful as our bodies are, I wish that we should cast them off and be the very Love that binds us both.</p>
+<p>I wish to be all Love and nothing else.</p>
+<p>There is nothing sweeter or more beautiful.’ Last came</p>
+<p>Janaki’s turn and she said, “My Lord, what a curious drama you. have caused in so short a time!</p>
+<p>All my sisters here have spoken the truth, but what pleased one did not please the rest, and that is because the things desired have no intrinsic virtue of their own.</p>
+<p>One thing however is commen among all here, namely, a desire for happiness and that too for that kind of happiness, knowing which the mind does: not wish to know further and where it permanently abides.</p>
+<p>It is this stability, this fullness of knowledge and this happiness that all seek alike, but they seek for them exactly where they are not.</p>
+<p>The large catalogue of things now desired by them itself shows that it is ‘not in the power of any external thing ta give what they seek.</p>
+<p>I have learnt this, and knowing this, sit calm: and in the myself or rather the self that alone remains (for the my ‘is a changing external thing) are all the three—permanence, bliss and knowledge.</p>
+<p>Atl I :desire is, that I should desire nothing and be the self alone.’</p>
+<p>No sooner were these words spoken, than the calf, which had already begun to show signs of bite, rose up and danced with joy before the lovely group.</p>
+<p>J&amp;naki’s words in the above story are pregnant with wisdom.</p>
+<p>To understand them aright;'we shall study the ‘story. a little:more closely.</p>
+<p>Gopf Lakshmi wants jewels: she thinks that they would make her happy.</p>
+<p>Here, evidently the desire is not, for jewels as such, but for the happiness which she expects them to give.</p>
+<p>Gopi Sarasvati thinks about</p>
+<p>Lakshmi’s' request within herself ‘Jewels I have known, they: please it is true, but only for a while.</p>
+<p>A more lasting pleasure is that of learning; nobody can rob me of thatsso I want learning.</p>
+<p>It will make me perfectly happy.’</p>
+<p>Had Lakshmi already known about the happiness which jewels give, doubtless, she would have asked for something else.</p>
+<p>It is therefore plain that the mind seeks not for mere happiness, but for happiness with a new element of permanence added to it, and it tries one thing after another and says ‘this won’t do: this won’t do.’</p>
+<p>Had the happiness from jewels been stable and all-sufficient, the mind would have rested there, and there would have been no longing to know about learning and the happiness that it could give. ether words the knowledge of jewels is not all-sufficient, because the happiness from it is not all-sufficient and stable. : Where there is perfect happiness there the mind does not seek to know further, for desire means .insufficiency—want.</p>
+<p>Therefore perfect bliss is identical with all-knowledge (7.e,, the absence of necessity to know further), and no bliss can be perfect unless it be all-knowing as well as permanent.</p>
+<p>So perfect happiness means all-permanence, all-knowledge and all-bliss.</p>
+<p>The mind is constantly seeking for perfect happiness, 7.e., for the above indivisible triad.’ Life is nothing but a chain of: experiences and under. the prompting. of the inner impulse to seek this triad, we try one thing after another, wealth, learning, beauty, fame, etc., and after ages and ages of experience come to know what J 4naki said—that. no external thing can ever give what we seek.</p>
+<p>The result is, the mind gives up the futile search and ceases to do its only function—that of projecting itself into the external world, and searching for and collecting experience.</p>
+<p>But the cessation of this function does not mean total annihilation of. life.</p>
+<p>There is an ultimate substratum of consciousness behind the mind, as is daily seen in sound dreamless slumber where the mind is at rest.</p>
+<p>This consciousness is always present, it is permanent.</p>
+<p>Does it want to know anything outside itself, or does it want anything at all? No, for the mind by which it communicated with the outer world, has already given up its work as useless.</p>
+<p>When I go to office, I wear my coat and turban.</p>
+<p>Suppose I resign my office work as nog§ worth my while; then I lay aside the turban and coat and remain free.</p>
+<p>Similarly when the search after external things is found not worth the while, the mind is laid aside and the consciousness behind it lives by itself: it does not want to know anything outside, nor does it want anything at all, and it always is.</p>
+<p>In other words it is. all permanence, knowledge. and bliss.</p>
+<p>. It is this threefold compound which is called ‘the Self’.</p>
+<p>The mind, in all its longings after external things, is, as we have seen, really seeking the above indivisible compound—the Self—only in the wrong place, as the beetle in the story of Sir Walter Raleigh’s escape from prison, that went seeking: after butter smeared: on its own head.</p>
+<p>Therefore does the Upanishad say ‘ Behold, hot indeed for the husband’s sake the husband is dear, but for the sake of the Self is dear, the husband. Behold, not indeed for. the wife’s sake the wife is dear, but for the sake of the Self is dear, the wife.’</p>
+<p>The Self is not myself, or thyself for, the ‘mine’ and ‘thine’ belong to the mind which, as we have seen, must cease before the Self is realised.</p>
+<p>In the light of the Self. the differences of I.and You are not.</p>
+<p>The aim of the Vedanta is to point out where the Self is and how it can be reached.</p>
+<p>Whether we will or no, we or rather all living creatures are really seeking the Self in all their doings and the Vedanta only helps us in shaping our efforts in the right direction.</p>
+<p>HAPPINESS</p>
+<p>To be happy, to possess eternal life, to be in God, to be saved—all these are the same.</p>
+<p>All alike mean the solution of the problem, the aim of existence</p>
+<p>Happiness has no limits becauge God has neither bottom nor bounds, and because happiness is nothing but the conquest of God through love. THE beautiful scene on the Jumna described in the last chapter did not close with the resuscitation the calf.</p>
+<p>JAanaki’s words raised new topics and gave an altogether new turn to the general conversation of the confreres.</p>
+<p>The first to speak after the calf arose was Gopt Maitreyt.</p>
+<p>She said,</p>
+<p>‘Krishna, sister Janaki’s words have created a doubt in me.</p>
+<p>She stated that happiness is the end which all alike seek. Is not that a low and unworthy aim in a world where misery stares us in the face all around ? Had not rather charity and love be set up as the ideal? You only are worthy to clear this my doubt; so enlighten me, O Krishna.’</p>
+<p>*Maitreyi, my love,’ said Krishna, ‘A certain child was weeping, it could not say, it did not itself exactly know what it wanted.</p>
+<p>It wanted something and cried. It was offered a doll; it turned it over and over for a while, but soon cast it away.</p>
+<p>Then a fruit was offered to it; it ate a little bit of it and then threw it away in anger. Then a picture was tried, then a book, then a toy, but the</p>
+<p>253 child did not get composed until it had what it sought. Like that child, you do not know what you really want and try one thing after another, but your mind can never rest unless it obtains what it really seeks--permanent and all-knowing bliss.</p>
+<p>You cannot help seeking this eternal bliss, the great Self, any more than a stone thrown up can help falling towards the earth.</p>
+<p>Everything in the universe is constantly gravitating towards it consciously or unconsciously.</p>
+<p>All other things will please for a time and then will be thrown away.</p>
+<p>How many things have you not yourself tried within these few years and thrown away ? Do you not remember, that once on these very sands, you desired me to get your jewels made like the wild flowers of the forest and put into them their smell too ? I complied with your request, but in a few months you got tired of them.</p>
+<p>Now you want to exercise charity and love and help the world—a much nobler and a more unselfish desire than your former one.</p>
+<p>But in both, the end sought for is happiness, for desire means want, insufficiency of happiness; and you will feel miserable unless you are allowed to help the world.</p>
+<p>Like the child I spoke of, you have not yet understood what you seek.</p>
+<p>The thief who steals, the ruffian who murders, the soldier who falls without @ murmur on the field of battle, the patriot who loves his country more than his home, the lover that is busy weaving love.songs—all alike seek happiness only, but in.extremely different things.</p>
+<p>The end is the same, the means differ, some being good, some bad, others indjfferent.</p>
+<p>But you may be sure of this that no external thing can ever give you what yau seek.</p>
+<p>True and permanent happiness is only possible, when the hunt after external things is given up as futile and the mind subsides.’.</p>
+<p>Maitreyt was satisfied with the reply, but Gopi Gargt asked ‘Is it not selfish, O Krishna, to seek this happiness which you yourself call the self?’</p>
+<p>“No, my dear,” replied Krishna,</p>
+<p>“ The happiness I speak of is all-happiness, all-knowledge, all-permanence; it is‘infinite.</p>
+<p>Do you think that that infinite bliss is immured in what you call ‘ yourself’ and “ myself’? The ocean is more easily swallowed up by one of ‘its droplets, the universe is more readily devoured by an atom, than the great, boundless, unconditioned and eternal bliss called the Self is crammed up within your little frame. ‘Yourself’ and ‘myself’ denote little, exclusive, differentiated and narrow things ; for what is ‘ yourself’</p>
+<p>is not ‘myself,’ and what is ‘myself’ is not ‘yourself’.</p>
+<p>You call your mind and body ‘yourself’; but all notions of your being a body, an external thing, and all the wild-goose-chase of your mind must cease before the happiness of the Self can be realised.</p>
+<p>So long as you think yourself as apart from others, you are little and this infinite happiness cannot be realised.</p>
+<p>Give up your ‘little self and the great Self stands revealed.</p>
+<p>Selfishness is the worst enemy to this high realisation.</p>
+<p>It limits one’s vision, makes one little, reduces one to a worm and how then could the infinite Self be perceived? The higher’ you rise out of the padtaia (dark,'nether world) of ‘your little self: the ‘nearer you:are to the heaven of the Supreme Self.. Charity and love to.others will gradually lift you out of that pétala.. So train yourself that you may love others better than you.</p>
+<p>Sink your little self in the great ocean of love, wear it away to nothingness by constant exercise of charity. and, when by this holy exercise the little self is rubbed away, the great Self stands realised.</p>
+<p>Love is a precious balm, a sovereign cure for the wound of selfishness.</p>
+<p>It polishes your heart, baptises your understanding and purifies your whole nature.</p>
+<p>It transforms.the beast into the man and the man into God.</p>
+<p>Nothing is dearer to God than love. When ali yourself is lost, when you become all.lave, then the highest enjoyment is at hand.</p>
+<p>Happiness therefore is identical with all love.”</p>
+<p>‘Oh, I have made a wonderful discovery, O Krishna,’ cried Seetha.</p>
+<p>‘If so, let us have it,’.said Krishna, ‘and see how wonderful it is.’</p>
+<p>‘My. discovery is,’ replied Seetha, ‘that happiness is not merely all-love, it is also all-knowledge, for where there is the least thing yet to be known, the mind gets into unrest and happiness becomes imperfect.’</p>
+<p>’You are right my dear, you are right ; ah! what a grand discovery and who else could have made it!’ exclaimed Krishna.</p>
+<p>‘Is not this happiness then identical with sieasaekt a asked the serious SAvitri,</p>
+<p>“They are as fire and water, as light and darkness. The one is all-knowledge, the other is all-ignorance. certain poor man begged for bread all day long, but did not. get.enough.</p>
+<p>So. he grieved within himself and was going home, when suddenly on his way, he perceived a bright thing shining like silver; he was rejoiced at its very sight and eagerly took it in his hand, but to his misfortune, he found it was not silver but mother-o’-pearl, The poor man’s grief knew no bounds, he cursed his fate and went home more sorrowful than before.</p>
+<p>Man’s lot: on earth is exactly similar ; he wants happiness, firmly believes that a certain thing could give it, longs for it, gets it and is pleased; but his pleasure is closely followed by pain, for he soon finds he was deceived, that the thing he got does not give him the happiness he looked’ for in it; so another thing is tried, then another and so</p>
+<p>Pleasure then is counterfeit for happiness—the illusion of happiness in a thing which cannot give it, like that-of silver in mother-o’-pearl.</p>
+<p>It is deceptive and fleeting and is bounded on one side by want, and on the other by pain.</p>
+<p>Never confound happiness with pleasure. Pleasure tickles the mind and passes away, happiness is permanent and beyond the mind—the mind must subside before it can be realised ; pleasure is deceptive, happiness is true; pleasure is the child of ignorance and illusion, happiness is all-knowledge ; pleasure is selfish and feeds selfishness; happiness is all-love and involves the killing of the self; pleasure is derived from external things and is dependent on them; happiness is beyond external things, beyond the body and the mind and is independent.</p>
+<p>Dear Savithri, the two things should never be confounded.’</p>
+<p>“Ah! what a splendid evening we have spent and how much have you taught us, O Krishna!” exclaimed the sweet Radh4, “ All things in the universe are consciously or unconsciously seeking happiness, but in the majority of cases, it is sought for in external things: and want, pleasure and pain are the result.</p>
+<p>The mind which carries on the trade with the external world must ‘close its shop,’ before happiness can be realised.</p>
+<p>Happiness therefore is beyond the external world, beyond the body, beyond the mind, beyond the intellect, beyond all sensation, beyond what is known as ‘yourself’ and ‘ myself,’ is permanent, eternal, infinite, all-knowing, all-loving, all-truthful, all-independent, and is the great Self the Atman—nay, it is you, my sweet, precious, loving and artful Krishna.”</p>
+<p>‘I see,’ ejaculated Krishna “I see, you’ have all become philosophers ; henceforth I cannot control you, so I go,’ and accordingly he put his flute to his lips and singing, ‘so I go, so-—I—go, the merry shepherd goes, began to walk forth, and the beautiful gépis one and all of them went merrily running after him followed by the calf which knew not how to walk but danced and jumped. WE have seen in the two previous chapters that all of us, consciously or unconsciously, are every moment of our lives in hot pursuit after happiness, which however acts with us the will-o’-the-wisp.</p>
+<p>There is an Indian play in which a boy is blindfolded and led by another: the former enquires how far a particular place is from where they stand, and the latter replies, ‘ Only a little distance off”; the boy walks a little farther, and then puts the same question ; again walks a little, and repeats the question; but every time the question is put, the same reply is invariably given; and after wandering a long while in this playful fashion, the eyes are unfolded, and the boys return to where they started from.</p>
+<p>Our search for happiness in the external world is like this childish play: what we seek is always just a little way off.</p>
+<p>We therefore concluded that the mind must die; in other words, cease its functions, before happiness, which seems to be not outside but within ourselves, is realised.</p>
+<p>But what do we mean by saying that the mind must die ?</p>
+<p>One morning, a few years ago, I was reading a favourite book of mine, when I came upon the words, “what profits a man to speak, when his mind is not yet dead?’ I could not make out the passage: “the death of</p>
+<p>259 the mind—what does it mean?” I said to myself, “ and how could those speak whose minds are dead?” My curiosity was roused.</p>
+<p>I respected the author of the book so much that I could not call the passage absurd; at the same time, I could not help thinking so.</p>
+<p>The words themselves, owing perhaps to the difficulty of their sense, had a strange fascination for me, and kept ringing in my ears all the day.</p>
+<p>In the evening, 1 was present at a post-mortem examination, and I was closely observing the process of dissecting the human body. The words of the sage I referred to, occurred to me at that time, and suddenly a desire rose in me to see the inner man dissected and laid bare to view as easily as the outer frame.</p>
+<p>I had not of course the materials for such an internal dissection, and so I had to go to bed with my desire unsatisfied.</p>
+<p>At about 4 in the morning, strange vision appeared to me in my dream. sanyasin of rather a majestic stature, in a very venerable appearance, with his long hair matted and folded up, round above round, like the coils of a serpent, with sacred ashes shining in his bright forehead, with a beard which lent to him a rare Rishi-like aspect, and clad in orange-coloured robes, appeared before me. I and a friend of mine, who were talking together, immediately rose and prostrated ourselves before the great Yogin. He commanded us to rise, and gave sacred ashes first to me and then, muttering a few words by way perhaps of incantation, to my friend, and lo! my friend fell down at once, and my own eyes began to whirl; a few seconds more, I felt that my vision had become clearer in some mysterious manf€r, and that I was able to see into the inner reality of things: every thing around me seemed ready: to unfold the secrets of its nature.</p>
+<p>When I looked at my friend, I saw, to my great surprise, that his body melted away like dews before the sun, leaving behind a vast effulgence, which became clearer every second, and finally stood divided into five big luminaries, arranged one above another but still connected together.</p>
+<p>The lowest was a tremendously big mass of light of the size of the moon, and equally bright, but of a beautiful red colour.</p>
+<p>It was constantly rolling and changing within itself, and often projecting itself this side and that like fire burning.</p>
+<p>Above it, and connected with it by a stream of orange light, was a circle of effulgence, much bigger in dimensions, perhaps as big as the sun; it was of a bright yellow colour.</p>
+<p>It was a little steadier and the sight it was really charming; above it, and of nearly the same dimensions, was a huge blue light even steadier; above it still was a vast expanse violet, which seemed to be constantly changing and running occasional streams, towards the three lights below, now towards the one and now to the other. In spite of its brilliancy, it was rather terrible to look at; and constant changes within its body made it even ugly. It was very busy, and had constant transactions with the other spheres.</p>
+<p>It was really a relief when my eyes crossed over this ugly ocean of violet to a vast abundance of brilliant, spotless, white, spreading itself like an ocean of milk as far as eyes can reach, which was above all the other spheres.</p>
+<p>While the latter spheres were constantly changing within themselves, it was in @perfectly halcyon state of repose, without even a ripple to disturb its even tranquillity.</p>
+<p>It was the purest of the group and had in it a beauty, a perfection, a calmness, and a serenity which no words can describe.</p>
+<p>It was the most splendid thing that I have ever seen in my life, and my eyes were riveted. to it.</p>
+<p>I stood spell-bound before it, and was about to lose all my consciousness in the silent music of its splendour when lo! the great yogin who sat by me, gently struck me with a golden wand and directed me to look at the lesser lights.</p>
+<p>The series of the tremendously big and wonderful globes of lights before me, was really a strange vision.</p>
+<p>They covered altogether an immeasurable area on all sides and even my newly acquired vision was not enough to gauge their vast proportions, especially when I strove to have a view of the biggest and topmost light, I had to strain my eyes considerably, and even then, I could have only a glimpse of that ocean of whiteness.</p>
+<p>The strange magician before me touched the lowest light with his golden wand and said, “ By the power lL have from the Lord of Light, I bid thee speak, stop thy mad monkey-like restlessness for a moment, and tell me who thou art and what thy name?” At once that luminous vision bowed to the yogin and replied, “ Master, all honour to thy sovereign feet,</p>
+<p>Iam thy humble servant Manas (that faculty which communicates with the outer world through the senses).</p>
+<p>I am still doing what my master bade me do; my work is to wander forth and gather all I can from whatever opens out to my view, the senses are the doors by which I sally out; nota moment’s rest have I. By the power thou gavest me, and with the help of those above me, I create, sustain and destroy all the world of plants, animals, stars and men, and carry on thy eternal sport.”</p>
+<p>“Very well,” replied the magician, “On with thy work until I bid thee cease.”</p>
+<p>At once the red light began to be réstless as ever.</p>
+<p>The magic wand was then directed to the golden light above, which was imperiously commanded to unfold its secrets at once.</p>
+<p>‘My Lord,” it said, stopping for a while its work, and bowing, “My Master, thy humble servant worships thy golden feet, my name is, as you chose to christen me, Intellect or Reason, people call me thy brightest image on earth.</p>
+<p>My work is to look into the harvest which the wandering Manas hourly. brings, and select the good from the bad. When last we dissolve in thee, 1 shew my neighbouring spheres who and where thou art.</p>
+<p>Without me, they may not know thee.””</p>
+<p>The golden wand next went up to the third circle of light, which said, “ My Lord! accept my worship, thy humble servant sketches forth into action what Reason wishes to see done; myself and he are co-labourers ; and whatever he says, I try to do; desire and deed belong to me, and I am called Will.”</p>
+<p>The conjurer then raised his wand towards the violet mass, and bade it speak.</p>
+<p>It was more haughty in disposition, and cared not even to how before him: “ My name is Ego, the lower self,” it said, “ or Ahankdra, as I am deservedly called,</p>
+<p>All the lower spheres are mine by birth-right.</p>
+<p>JI am their lord and sovereign, and know no superior.</p>
+<p>As with all kings, uneasy lies my head that wears a crown.</p>
+<p>I am in constant worry; and my moods hourly vary : such is the fate of all sovereigns.</p>
+<p>Icreated myself and cannot die; but who are you? [ command thee stand and unfold.”</p>
+<p>‘ Yes,” replied the conjurer with smile, and, raising himself ‘up to his full height, coolly gave a severe blow to the impertinent Ego that would command.</p>
+<p>The wails of my room, in which, strangely enough, all these lights seemed shut up, resounded to the noise of the blow.</p>
+<p>Poor Ego lost all colour and died away in a second’s time, and with it, wonderfully enough, all the other spheres.</p>
+<p>Red, yellow, blue and violet, all died away at once; and what remained—a boundless ocean of brilliant white, the same as the topmost one, but apparently enlarged, if infinity could be enlarged, by the addition of the four great lights that died; a vast effulgence, in the light of which suns, moons, stars were as nothing; a soft calmness which words can describe ;a beauty unheard of in the highest poetry of any land; a spotless radiance, before which my eyes quailed, and to which T''myself was drawn as if by an invisible magnet.</p>
+<p>The conjurer of yogic pomp and mysterious powers, who sat by my side, sprang up as soon as he saw the unseeable brightness before us, and crying,’ “I am thou and thou art</p>
+<p>I,” dissolved.</p>
+<p>in that ocean of light and disappeared once and for ever. I stood like one enchanted for few seconds, and felt a strange sensation of blessedness creeping over':'me, which gradually absorbed me, and, drawing me into the magic ocean of ‘bliss, made me feel like a rain-drop lost in an ocean.</p>
+<p>I do not know how long I remained in that state of unconscious and ineffable bliss ; when I woke, it was 7 in the morning.</p>
+<p>The inquisitive rays of the sun had advanced far into the room; and my children—five of them they were—were sitting upon me, and making desperate attempts to rouse me to a sense of the world in which they were.</p>
+<p>I woke up much against my will, and would fain have resumed my fairy slumber, but that was not to be.</p>
+<p>I felt extremely happy, and the remembrance of the blessedness of my strange sleep did not quit me the whole of the morning.</p>
+<p>I was all kindness and joy that whole day and the wonderful vision I enjoyed on that memorable night, is as vivid to me now as if I had seen it but an hour ago.</p>
+<p>. I thought over the details of my vision, or rather, dream, as indeed it must have been.</p>
+<p>The doubt about the death of the mind which had previously troubled was now solved.</p>
+<p>I found that Manas, Intellect and Will were all of the same essence as God or Atmun into which the sanyasin and myself were both dissolved. They appeared distinct through ahankéra; and when that was destroyed the magician’s wand, they returned to their original common essence.</p>
+<p>Analysing further, and reflecting upon the statements, so to speak, of the several parties, I found that Manas, Reason, Will and Ahankéra were all one in nature, and different only in the functions they performed; for Manas is nothing but knowledge, perception, or consciousness of the outerworld.</p>
+<p>Reason is nothing ,but the knowledge, perception, or consciousness of the mind refined still further; for the mind gathers impressions from the outerworld, and reason selects among them what is good and bad.</p>
+<p>The mind perceives the outerworld, feason in its turn perceives the mind.</p>
+<p>In other words the mind is knowledge acquired through the senses, and reason is the knowledge of that knowledge.</p>
+<p>In the same way, Will is knowledge applied, it is perception directed upon reason, and applied.</p>
+<p>._ Ahankdra is the sum total of these perceptions, the knowledge of the mind, the reason and the will.</p>
+<p>All these are constantly changing, and Ahankéra is: therefore so unsteady in its moods.</p>
+<p>It is nothing but the individual personality of man, the human consciousness which separates ‘you’ from‘ me’ —the sum total of the various states of mind, grief and joy, pleasure and pain, and other pairs of opposites, as they are called.</p>
+<p>It identifies itself at one time with the body, as when we say, ‘I am strong or weak ”’; another time, with the mind, as when we say, ‘I am glad or 1 am sorry, etc.” ; and when we say, ‘I wish orI do,” it is one with theewill.</p>
+<p>The white light eve the sphere of Ahankéra is the knowledge which witnesses all its varying moods; it is necessarily changeless, for, otherwise, there can be no connected consciousness</p>
+<p>.of the varying states of. the: mind.</p>
+<p>It is that faculty in us which perceives the individual personality, and is called Sakshi or Witneas, the higher Ego.</p>
+<p>In every moment of our lives, the inner mun or knowledge, as' we might now call it, or pragndna is performing five functions simultaneously: the first is gathering impressions from outside;</p>
+<p>the second is that of sorting them ; the third that of acting upon them; the fourth that of expressing itself as “I see and think and do’; and the last, that of simply witnessing these various functions.</p>
+<p>It is knowledge itself pure and simple.</p>
+<p>What is termed Mind, 2.e., from Ahankaéra down to Manas, is also knowledge, but dissorted into. distinct appearances through the false medium of the Ahankéra or the lower self.</p>
+<p>The example of a prism will best illustrate this.</p>
+<p>As the prism disperses. one light into several colours, so does this Ahankdra or the assertive personality of man disperse knowledge—which alone really is,, and which is One without a second—into the several appearances of the manas, intellect, etc.</p>
+<p>When Ahankdra is killed, z.e., when man comes to know that his individual consciousness 1s not really different from Consciousness or Pragna as a whole, but only appears so, the manas, the intellect and the will lose their false individuality, and what remains is knowledge undispersed and concentrated. It is this knowledge or consciousness which really is called God or Atman.</p>
+<p>The death of the mind therefore means nothing more'‘than that it knows and realises that it is not really different from universal consciousness or Pragna, but only appears to be so, in other words, it ‘enters into the Kingdom of God by being born again’. IN the course of the three preceding chapters we have established some very important conclusions, viz.:</p>
+<p>1. Wherever there is life, there is a longing foy happiness—which has at the same time to be permanent and all knowing—a seeking, constant and unremitting, though blind, for the great Sat-Chit-Ananda, the Self within.</p>
+<p>2. No external thing, however, can ever give the bliss so unceasingly sought.</p>
+<p>3. To obtain this happiness then, the mind which traffics with the outer world must die.</p>
+<p>The death of the mind means nothing else but the clearing up of its ignorance about itself and realising that it is not, as it believed so long, really different from the Atman or Pragnfna, the ever blissful Self within.</p>
+<p>It clearly follows from the above simple truths that the mind being Pragn&amp;na is itself the seat of all bliss and that like a millionaire going about begging for a few pies not knowing what he is worth, this really blissful mind wanders about seeking for happiness not knowing its own nature (swarfipa). When the mind or rather the inner man, the Jiva realises its identity with the Atman or Pragnéna, in other* words its own real nature and</p>
+<p>268 then alone, the happiness. which it so unremittingly seeks will be obtained, and it will cease to wander, for as the Atmopanishad puts it ‘the wealthy man will not seek poverty.’</p>
+<p>The above truths have been put ina thousand different ways in our books, but all roads lead to Rome.</p>
+<p>are miserable, we want to be happy, but we persistently seek for happiness the wrong place, just exactly where it could not be found.</p>
+<p>The only solution possible for the vast mass of misery is to find out where real and permanent happiness is and to obtain it. We must strike at the very root.</p>
+<p>Temples, chattrams, asylums, hospitals and work-housges can never completely solve the problem. They are merely temporary expedients, make-shifts for the moment.</p>
+<p>This remedy is ‘neither absolute nor final’ as Kapila has so well put it.</p>
+<p>The only solution, the only cure for the ills of life is the removal of ignorance. some mysterious manner of which we shall speak later on, the mind fell into the error of regarding itself as something different from the Atman or Pragnana which alone really exists.</p>
+<p>Here came the fatal mistake, the. primary cause of innumerable rounds of births and deaths, of selfishness, quarrel, hatred and other passions, This primary ignorance, this false sense of separateness which has made us the narrow-minded selfish little things we are, is called in Veddntic Texts Méyd or Avidya.</p>
+<p>Creation with its accompaniments, misery,. transformation and death, began just at the point where the mind thought, ignorantly of course, that it was separate from the Atman.</p>
+<p>So Avidyé or Maya is described as the cause of the world.</p>
+<p>‘The root of non-Atmaic things is Maya—her nature is ignorance.</p>
+<p>She is what is called Mialaprakriti, she is the gunas in their separate states, she is Avidyd.</p>
+<p>In these diverse ways'she it is, that lies spread out the universe’</p>
+<p>(Sarvasd4ropanishad). Through Mayda or ignorance, the Ome became two, and when. it became two, it also necessarily became many. The process of extension through which the unmanifest became manifest is thus allegorically described by the sae mmiaaane Upanishad:</p>
+<p>“Prajapati, the first born embodied soul did not feel ee Therefore nobody, when alone, feels delight. He was desirous of a second.</p>
+<p>He was in the same state as husband and wife are when in mutual embrace. divided this twofold.</p>
+<p>Hence were husband and wife produced.</p>
+<p>He approached her; hence men were born. She’ verily reflected: how can he approach me, whom he has produced from himself? Alas I will conceal myself. Thus she became a cow, the other a bull.</p>
+<p>He approached her.</p>
+<p>Hence kine were born.</p>
+<p>The one became mare, and the other a stallion, the one a female ass, the other a male ass.</p>
+<p>He approached her.</p>
+<p>Hence the one-hoofed kind was born.</p>
+<p>The one became a female goat, the other a male goat, the one became an ewe, the other a ram.</p>
+<p>He approached her.</p>
+<p>Hence goats and sheep were born.</p>
+<p>In this manner he created every living pair whatsoever down to the ants.</p>
+<p>“He knew: Iam veril}'the creation: for I created this all.</p>
+<p>Hence the name of creation.</p>
+<p>Verily he who thus knows (that is that his-Atman is the world) becomes in this creation like Prajapati.”</p>
+<p>I, iv, 3, 4, 5.</p>
+<p>We cannot afford to pause here to consider in detail the meaning of the allegory but its general import is plain.</p>
+<p>It describes how one became many as soon as it became two through the force of space, time and causality, how misery sprang with division and how that misery is curable only through the knowledge of the identity of the one and the many.</p>
+<p>That avidyd which creates two out of one creates the many also is described in the following words by the great Tamil sage Thayumadnavar.</p>
+<p>“When the sense of ‘I’ takes possession of any, the world,—M4&amp;ya, spreads out in wonderful diversity; and whe could describe the ocean of misery that springs out of this? Flesh, body, organs, inside, outside, all-pervading ether, air, fire, water, earth, mountains and deserts, vast successions of visible and invisible things rising like mountain chains, forgetfulness recollection, waves of grief and joy or the ocean of delusion, actions that breed them, religions with various prophets as their founders to cure sins, gods, bhaktas, sAstras and methods and disputations to support them.</p>
+<p>Ah! one might more easily count the sands on the seashore than tell this battalion of evils springing all from one primary cause of this false sense of separateness.”</p>
+<p>The cure for our misery and the only cure that is absolute and final’ is then the removal of avdyd or ignorance.</p>
+<p>If that be removed its child ahankdra the false sense of “I” will die, and in the language of the Adhy&amp;tma Upanishad, the Self will shine of its own accord, freed from Ahunkéra, like the moon freed from an eclipse.</p>
+<p>Gndna or wisdom then is the panacea for the ills of life.</p>
+<p>‘Awake, arise! seek out the great ones and get understanding !’ says the Upanishad (Kath. Upa., III,.14).. “He who obtains wisdom in this life obtains immortality.</p>
+<p>Great is the loss of him who does not obtain it in his lifetime.</p>
+<p>Those heroes who behold the soul in all they see have this world and live in immortality.</p>
+<p>(Ken. Upa., II, 5.) Nothing but knowledge of the Atman can give us salvation.</p>
+<p>Says Thayumfnavar ‘ Though one lives the life of a bhakta, goes on pilgrimage round the whole world and bathes in the sea and in the rivers, though one does penance checking hunger and thirst in the midst of fire, though one satisfies his hunger with fallen leaves, water and air and keeps a vow of absolute silence, though one lives in inaccessible mountain caves, though one cleanses his veins and arteries through yogic powers, though one controls his breath and drinks the nectar from the moon in trance, though one makes his little body live for Kalpus, though one might do all these, can salvation be attained, O blissful guru! except by wisdom ?’ In the same way the Mundaka Upanishad says, ‘In the midst of ignorance, fools fancying themselves wise and learned, go round and round (7.e., from birth to birth), oppressed by misery, as blind people led by the blind.</p>
+<p>Fancying oblations and pious gifts to lead to the highest, fouls do not know anything good.</p>
+<p>Having enjoyed on the high place of heaven which they gained by their actions, they enter this world or one that is lower. ,Those again whe with subdued senses, with knowledge and the practice of the duties of a sany4sin (7.e., one that knows the supreme) in the forest follow austerity and faith, go freed from sin through the sun (by the northern path or gnaénamarga) to where abides the</p>
+<p>Immortal spirit of inexhaustible nature.</p>
+<p>That nothing but gndna wisdom can bring about salvation is repeatedly emphasised in the</p>
+<p>Upanishads and Sankara has elaborately proved that gndéna, not karma, can directly secure salvation.</p>
+<p>this connection the following diseugsion (freely rendered) between the guru and the disciple from that wonderful Tamil book ‘The Kaivalyam’ will be found: interesting</p>
+<p>Disciple: Will not good acts themselves reveal the Brahman ?</p>
+<p>Where is the necessity then for Vedantic inquiry ?</p>
+<p>Guru: If you want, my son! to find out the real man beneath a mask, what will he the good of your running and leaping and jumping and standing on your head and dancing upon a high pole, instead of watching his movements and observing his actions and nature ? In the same way the Self cannot be known by merely the study of the S4stras, or by the performance of sacrifices and penances or by mantras or by ceremonies or by feeding the poor.</p>
+<p>Disciple: A dirty glass, O holy father! can only be cleaned by washing it with one’s hands and not by mere intellect;</p>
+<p>in the same way should not the ignorant mind be cleaned by karmas rather than by ingniry and wisdaqm ?</p>
+<p>Guru: My son, in the case of the glass the impurity is real (but in the case of the mind the impurity false for it only falsely thinks itself separate from the soul),</p>
+<p>In the case of a pebble on the other hand darkness or impurity can only be unreal, merely a shadow. In the former case physical means like washing, etc., are required, in the latter, the mind alone will do to know that pebble is really pure.</p>
+<p>In the same way ignorance of the mind as to its own nature éan only be removed by gndana or wisdom.</p>
+<p>But what is gndna? Says the Niralambopanishad, ‘Gnana consists in knowing that nothing in the phenomenal world exists apart from Chaitanya or the Brahman who is both the seer and the seen, who pervades all things and is equal in them all and who really is not of diverse forms like pot, cloth, etc., and realising the Self through: subduing the senses, serving the guru and hearing and meditating on the Atman and by practising the Sadhana (means) taught by the guru for realisation.’</p>
+<p>This is perhaps the best and the most complete definition that has been given of gnfna.</p>
+<p>According to this definition, gn&amp;na involves first a clear intellectual grasp of the nature of the self through the most searching inquiry, and secondly, the realising for oneself the truth through the grace of the guru.</p>
+<p>Of course we can here confine ourselves only to the intellectual part of the subject leaving the second part which consists in practical realisétion to those who care for it.</p>
+<p>Analysing the first portion of the definition we see that three important statements are involved in</p>
+<p>(1) The seer and the seen are both of the Pragnana or Chaitanya.</p>
+<p>(2) This Pragnana pervades all and at the same time has no limitations of name and form. Even things that are different are teally nothing but Pragnfna, in other words the differences that exist are only illusory.</p>
+<p>It may probably be asked here, is not this definition of gndna too wide? Is it not enough to say that gndna consists in knowing intellectually and then realising through experience that the mind or rather the Jiva is not different but identical with the Atman ? Is it also necessary to say as the definition does that the seer, the seen and Pragndna are all of them one, in other words, the Jiva, the world, and the Atman are all in reality one ? The prime cause of our misery is ignorance of the fact the Jiva and the Atman are identical.</p>
+<p>To cure this, is it not enough to prove the identity of the two, is it also necessary to establish the identity as the definition involves, of the three, the Jiva, the Atman and the world ? We reply, yes.</p>
+<p>In the first place the happiness we seek or the Self within, we have already seen (Chap. II), must be eternal and infinite as well as permanent and all-knowing.</p>
+<p>Therefore it follows that there can be nothing: outside this Self.</p>
+<p>To say that the world is not the Atman is inconsistent with the conclusion that the Atman is infinite.</p>
+<p>To further strengthen our position, let approach the question from another starting point.</p>
+<p>We have already established (Chap. ITI): that the Siva, the inner man whom-we have been loosely calling ‘mind’ is not essentially different from the Atman, and that it is miserable, because it is ignorant of ite real nature.</p>
+<p>Of course, Manas, intellect, will, Ahank4ra, and the S&amp;kshi or the witness, all perform different functions, but it is an axiom that difference of functions does not mean difference in nature or essence.</p>
+<p>One man may at one and the same time be the husband of his wife, the son of his father, the master over his servants and the servant of his master, similarly Pragnfna is at one and the same time Manas, intellect, will, Ahankdra, and Sakshi the witness.</p>
+<p>But what is gained by proving that the mind is really Pragnana if its different functions are all real and have to be performed? The capacity of a husband is different from the capacity of a servant and it will be ridiculous to. confound the two though they both belong to the same man.</p>
+<p>So what good is there in proving that the Jiva is really the Atman and therefore all blissful, if it has to perform different functions and wander and make itself miserable ? I may be really and in law a millionaire but so long as I am kept out of it by an irresistible power and compelled to be poor, what can I do but beg and be miserable and of what use is my wealth to me? Similarly, if the. Jiva be compelled to perform:</p>
+<p>its five functions whith necessarily disperse its glory and make it miserable, what use is it to prove that it is in its nature happy ? Its Happiness is then like a treasure guarded by a blood-thirsty demon.</p>
+<p>True; but is it really compelled to perform the different functions ? Can it not avoid them? The reply is naturally how can it, so long as there is the world from’ which it cannot but take impressions, analyse them, act upon them and eat there from the sweet and bitter fruits of life? A man cannot help being a husband, servant and master, long there ate wives, mastgrs and servants outside him.</p>
+<p>Similarly, so long as there is a world external to the Jiva and with such vast difference as we behold in it, how can it escape being attracted. and repulsed and distracted by it? As Sw&amp;mi Vivekananda says ‘this moment we are whipped, and when we begin to weep, nature gives us a dollar, again we are whipped and when we weep nature gives us a piece of ginger bread and we begin to laugh again.’</p>
+<p>This is how the world deals with us ; and what good will it be for us to know that our real nature is all happiness if we cannot escape being played upon by the world in this fashion ? The only possible way of effecting the desired escape is to know that the world is nothing outside our real nature. Flying away to forests, burying ourselves in caves or closing up our eyes and ears cannot save us from the world.</p>
+<p>The forests and the caves are themselves in the world and the shutting up our senses can be no remedy for there is nothing to prevent us from dreaming.</p>
+<p>The only possible way of escaping from the world is by knowing that it is not the ugly thing it seems, the methodless madness it appears, the tyrant which it seems to be over us but that it also is in reality the Pragn&amp;na and therefore identical with our own rea/ nature..</p>
+<p>‘He who sees himself (¢.e., the real he, the Atman) in all creation and all creation in himself does not go to disgusting states, but becomes liberated.</p>
+<p>When a man beholds all beings as his own Self, in that state in which all beings have become to the wise man his own Self, then to such a one who beholds all alike, where is delusion, where is grief?’ (Isa.. Upa., 5, 6.) As the Brihad&amp;éranyaka Upanishad picturesquely puts it, ‘ Prajapati was afraid, therefore man when alone is afraid.</p>
+<p>He then looked round: since nothing but myself exists, of whom should I be afraid ? Hence his fear departed: for whom should he fear, since fear arises from another.’</p>
+<p>There is no way of escaping nature’s tricks unless we examine and ascertain that the world is nothing outside our mind.</p>
+<p>It has its existence only there.</p>
+<p>When there is another, naturally there is fear, we become subject to attraction and repulsion ; we at once get liable to be played upon.</p>
+<p>It follows then, that to establish the identity of the Jiva and the Atman will be of no avail unless it includes also the identity of the world with them.</p>
+<p>Here will be seen the wisdom of the definition which says that gndna consists in finding out by reason and practical realisation that the seer, the seen and the Chaitanya or Pragn4na are all one. Until the realisation of this grand unity comes, there can be no escape from the world and no cessation of the functions which distract the mind and prevent it from being happy.</p>
+<p>Here in this connection, let us read a chapter from the Upanishads.</p>
+<p>. The question is put, ““ Whom do we worship as the Atman? What his His nature?” and the answer is ‘He is that by which one sees form, by which one hears sound, by which one apprehends smells, by which one expresses speech, by which-one distinguishes what is of good and what is not of good taste.</p>
+<p>“The heart and the mind, self-consciousness, pride of dominion, discrimination, good sense, knowledge of the vAstras, understanding, perception, thinking, the power of endurance, sensibility, independence of mind, recollection, determination, perseverance, the will to live, desire, submission, are all names of knowledge (that is, they are all different aspects and functions of the same Pragn&amp;na).</p>
+<p>“This Atman is Brahm&amp;, this is Indra, this is Prajapati, this, all the gods and the five great elements, Earth, Air, Ether, Water and Fire, this, all those which are made up of fractions of those elements, this is the cause of all what is born from eggs, what is born from the womb, what is born from the heat, what is born from the sprouts, horses, cows, men, elephants.</p>
+<p>Whatsoever has life-—what moves on foot, what moves by wing and all that is immoveable—all this is brought to existence by knowledge Pragna-Netram;</p>
+<p>is founded on knowledge. The world is brought into existence by knowledge; knowledge is the foundation,</p>
+<p>Brahma is knowledge (Pragnana),</p>
+<p>He, Vamadeva, having by that knowledge departed from this world and in the world of Heaven obtained all desires, became immortal.”</p>
+<p>(Aitareya Upa., Ch. iii, Sec. 5).</p>
+<p>According to. this Upanishad, not merely the inner man whom we have been calling the mind and who more correctly should be styled the Jiva is the Atman, but the whole Universe.</p>
+<p>The whole world is brought into existence by knowledge, says the Upanishad. 280 “Knowledge is the foundation, Brahma is knowledge.’ The word ‘knowledge’ by the way is apt to be misleading.</p>
+<p>The word in the text is Pragnana, for which unfortunately there is no proper English equivalent. Knowledge and consciousness detote functions more than the substance, and generally involve three things, the knower, the khown and the act of knowing. Pragnana oh the other hand is no function.</p>
+<p>It is the thing-in-itself of which knowledge, consciousness, etc., ate functions, we shall therefore adhere to the word Pragnana future.</p>
+<p>The above passage from an Upstiishad of the Rig-Veda tells us in the simplest and the most direct form possible that all that exists including you, me, animals, plants and stones are all modifications of the same Pragn&amp;na, ‘sparks from the same furhéce’ as another Upanishad putsit.</p>
+<p>They are Waves, bubbles and froth of ohe vast ocean of consciousness, and as such are different only in name and formh.</p>
+<p>If we succeed in proving this bold assertion of the Upanishads, the theory of the Vedanta would be complete.</p>
+<p>The full truth, however of the grand unity of which the seers speak, could only be grasped by actual realisation—Sakshatkara Anubhava.</p>
+<p>The Rishis spoke what they knew; now we have to begin at the other end; we have to know what they spoke.</p>
+<p>What were truth to them are theories to us.</p>
+<p>We shall first intellectually examine and understand them, and then proceed, such of us as are allowed, to seek:for ourselves independently to realise in its full glory thé grand unity of which the Self-intoxicated.seers so rejoicingly speak.</p>
+<p>THE ATMAN BEFORE compelling the stupendous and ‘real-seeming wotld’ before us to take off its mask and unfold itvelf to us, it may be well to consider in some detail the nature of Pragnfana with which we have to prove its identity:</p>
+<p>We have already seen that it is the real Self within us as distinguished from the false Self or pérsonality and that its nature is Sat-OChit-Ananda. We have also seen that it is really changeless, being the Sakshi or witness to our changing thoods and that Ahankdra</p>
+<p>(our personality), will, intellect and Manas are not different from it in essence but only in functions.</p>
+<p>Let sed what this means.</p>
+<p>All change necessarily in space and time; change is inconceivable unless in space and time and whatever is changeless therefore transcends space and time, in other words, is infinite and eternal.</p>
+<p>Pragnéana being changeless is therefore infinite and eternal ; besides, being changeless, it cannot be an effect, for every change is an effect due to some cause.</p>
+<p>This Pragn&amp;na is our real Self and so we called itthe Atman.</p>
+<p>We are in reality infinite and eternal ; and our regarding ourselves as finite and mortal is therefore a result of ignorance, M@yé or Avidya as it is called.. We shall examine into the nature of this</p>
+<p>281 Mdyé later on, but it is a fact that all of us are really infinite and eternal; we are all Pragnana and Pragnana being changeless and therefore indivisible, there is no real finiteness anywhere.</p>
+<p>There can be no plurality of infinite existence; Pragnfna therefore exists alone without a second and all appearances of finiteness are necessarily unreal.</p>
+<p>They are mere illusion.</p>
+<p>The infinite</p>
+<p>Pragnana appears a multitude of finite things like single sun appearing many different vessels of water—says the</p>
+<p>Vedanta. clearly follows therefore that our Manas, intellect, will and</p>
+<p>Ahankaéra are all illusory modifications of the Atman and all that exists, all these numerable worlds, these suns and stars and moons are only apparently different from the Infinite Pragnanaour own Atman.</p>
+<p>So says, the Sruti, ‘ Verily I extend from below, I extend from above, I extend from behind, I extend from before, I extend from the south, I extend from the north—of a truthI amallthis.</p>
+<p>Verily the Soul extends from below, the Soul extends from above, the Soul extends from behind, the Soul extends from before, the Soul extends from the south, the Soul extends from the north—of a truth the Soul is all this.’ (Chandogya Upa., VII, xxv.)</p>
+<p>The conclusion appears a very bold one to be sure; but the logic of the argument is rigorous and irresistible. We are obliged to admit a changeless factor within us as the necessary background for all our changing moods; and that factor by the very fact of its being changeless is infinite, eternal and indivisible.</p>
+<p>Our Manas, intellect, will and Ahank&amp;ra are, we are bound to admit, not different from it in essence but only in functions ; and these functions, the inner man or Jiva performs, because it fancies itself and the world outside to be different from Pragn4na through ignorance.</p>
+<p>In truth there can be nothing outside the infinite Pragnéna; nor cquld there be anything inside it, for being changeless it is. indivisible.</p>
+<p>Things may be different, says the Vedanta, which by the way is unsurpassed in its analysis ofthe subjects it treats of, in three and only three ways, — different in kind like a tree and a hill, or of the same kind but separately existing like one mango tree and another, or different as part and whole like a tree and its stem.</p>
+<p>The infinite and indivisible Atman cannot admit of anything outside and different from it in kind, for in that case it cannot be infinite, nor could there be a similar thing outside it, for, then there will be two infinities which is impossible, nor could there be any part of it for it is indivisible.</p>
+<p>Therefore the Atman exists alone without a second.</p>
+<p>The Atman is ‘ without distinctions’.</p>
+<p>(Mandakya Upa., 7.) There is nought beside the Atman, say the Upanishads repeatedly and it being infinite and indivisible, all finiteness is mere appearance.</p>
+<p>One thing never becomes many but can appear as many is an axiom.</p>
+<p>‘All this is born of Me (i.e., the real Self), all this exists in Me and all this gets. absorbed in Me ..</p>
+<p>1 am all the wonderful world.” (Kaivalya Upa.)</p>
+<p>‘He is the Self ofall.</p>
+<p>He is all. There is nothing outside Him.</p>
+<p>The changeless Atman is one without a second.</p>
+<p>There is nothing so real as He. He 284 it Sat, He ia Chit, He is Ananda; this Atmanids one without duality’ (Narhsimha Up.).</p>
+<p>‘There is no world outside the Atman. There is no bliss outside the Atman. There is no refuge outside the Atman.</p>
+<p>All the world is (made of) the Atman.</p>
+<p>There is nothing outside the Ativan ahywhere.</p>
+<p>There is not a rush outside the Atman.</p>
+<p>There is not even a husk outside the Atman. All the world is in reality the Atman.</p>
+<p>(Thejobindu Upa., VI.)</p>
+<p>Since diversity in the universe must necessarily be unreal, the same Upanishad adds ‘If there be anything outside Me, it is surely unreal like a mirage. The world may be said to exist if one could be frightened by the words of the son of a barren woman.</p>
+<p>The world may be said to exist if an elephant could be killed by the horns of a hare.</p>
+<p>The world may be said to exist if one’s thirst could be quenched by drinking of a mirage.” ‘Thou art all. Thou art all. Thou artall... There is nought outside Thee.</p>
+<p>It has been established that all that is seen is unreal.’</p>
+<p>(Maha. Nara Upa., I.)</p>
+<p>The universe then has no real existence apart from ‘the Atman and all differences are necessarily mere appearances.</p>
+<p>This a _ logical conclusion which are bound to accept, though its truth can be found out only by Self-realisation—by realising that we are infinite and eternal.</p>
+<p>We shall deal with this subject more fully later on, when we examine the nature of the’ universe itself; we came across this point in'‘our inquiry into the nature of the Pragn@na.</p>
+<p>We have said that the nature of the Atman is Sat- Chit-Ananda, Existence absolute, Knowledge absolute</p>
+<p>THE ATMAN</p>
+<p>285 and Bliss absolute.</p>
+<p>It cannot but be these, for unless it be absolute existence, its infinite nature is impossible. It is knowledge, for its very nature is Pragn4ana (intelligence, or consciousness) ; and absolute, because there is nothing outside it: and we have seen it is Bliss itself. Sat, Chit and Ananda, however, are not qualities of the Atman ; they are its nature(Swartipa).</p>
+<p>They are merely different aspects of the Atman and whatever is Sat is necessarily Chit and Ananda and vice versé.</p>
+<p>If they were qualities, they might exist separately at least in idea from the Atman, but the Atman can he nothing unless it be Existence, Pragn4na and Bhiss; itis impossible to separate them even in idea from it.</p>
+<p>These therefore are not, attributes but different names, as it were, of the same thing according to the aspects from which it is viewed, like the names Buddha, Siddharta and Gautama which denpte, one and the same person.</p>
+<p>It i¢ impossible to predicate any qualities of this absolute Existence-Knowledge-Bliss for they would limit the illimitable and imply duality and all that we could say of it could only be different names of it due to the differeat aspects from which we read it, as for instances, Ancient, Immoveable, Self-creative, Unborn, Unknowable, Pure, Bodiless, Immortal, and so on.</p>
+<p>From what we have hitherto said, the Brahman or God: cannot be different from the Atman.</p>
+<p>The soul of the Universe must be identical with the real Soy] within us; otherwise there would be two infinites,</p>
+<p>But let.us preceed to discuss the nature of the Brahman separately,</p>
+<p>THE SELF IN US WE proposed in the last chapter to proceed to discuss the nature of Brahman; but, on second thought, it appears desirable to add a few more words to what has already been said with regard to the changelessness of the Atman.</p>
+<p>Those who have followed our treatment of the subject ‘with patience would remember our analysis of the mind or the inner man.</p>
+<p>Every act of the mind, we said, involves five different functions—those of Manas, Intellect, Will, Ahank4ra and Sakshi or witness. The last of these, we observed, should be changeless, being the necessary background of the constantly varying states of mind.</p>
+<p>The question has been asked, both in our country and elsewhere, if this witness should necessarily ‘be changeless.</p>
+<p>&lt;A particular school of Buddhistic philosophers, known by the name of Kshanika Vigndéna Védins assert for instance that the</p>
+<p>‘I’ in us is not a changeless entity, but simply a series of cognitions or ideas referring to the ego, called in their philosophy Alaya-Vign4na. There is another series, they say, consisting of ideas referring to external object such:as colour and the like, and this series is called by them Pravritti-Vign4&amp;na. Both: the. series are said to exist side by side with each</p>
+<p>286 other and the first is said to be the cause of the second, According to this school then, not merely are our ideas changing but also the knower, the ‘I’.</p>
+<p>This position has been ably refuted by that eminent champion of Vedic Monism, the great Sankarach4&amp;rya in his</p>
+<p>Sftra</p>
+<p>B&amp;ashya.</p>
+<p>In commenting upon</p>
+<p>Vedanta Stra, II, 2, 25., Sankara says, “And on account of remembrance the philosopher who maintains that all things are momentary only would have to extend that doctrine to the perceiving person (Upalabdhri) also; that is however not possjble on account of the remembrance which is consequent on the original perception.</p>
+<p>That remembrance can take place only if it belongs to the same person who previously made the perception.</p>
+<p>For we observe that what one man has experienced is not remembered by another man.</p>
+<p>How indeed could there arise the conscious state expressed in the sentences,</p>
+<p>‘I saw that thing and now I see this thing,’ if the seeing person were not in both cases the same? That the consciousness of recognition takes place only in the case of the observing and the remembering subject being one and the same, is a matter known to every one; for if there were in the two cases different subjects the state of consciousness arising in the mind of the remembering person would be, ‘I remember another person made the observation,’ but no such state of consciousness does arise.</p>
+<p>When, on the other hand, such a state of consciousness does arise, then everybody. knows that the person who made the original observation and the person: who remembers are different persons, and then the state of consciousness is expressed follows: ‘I remember, that that other person saw that and that.’</p>
+<p>In the case under discussion however, the Vaindsika himself —whose state of consciousness is ‘I saw that and that ’—knows, that there is one thinking subject only to which the original perception as well 4s the remembrance belongs, and does not think of denying that the past perception belonged to himself, not any more than he denies that fire is hot and gives light. We admit that sometimes,.with regard to,an external thing a doubt may arise whether it is that or is merely similar:</p>
+<p>to that.</p>
+<p>For mistake may be made concerning what. lies outside our minds, but the conscious subject never has any doubt whether it is itself or only similar to itself.</p>
+<p>It rather is distinctly conscious that it is one and -the same subject, which yesterday had a certain sensation and to-day remembers that sensation.”</p>
+<p>Referring to the question of impermanent self, Vy4sa says in Satra, II, 2, 31,</p>
+<p>‘And on account of the momentariness of the Alaya-Vignana, it cannot be the abode of mental impressions.”</p>
+<p>In his comment on this Satra, Sankara observes,</p>
+<p>‘“ Unless there exists one continuous principle equally connected with the past, the present and the future, in other words as absolutely unchangeable self which cognises everything, we are unable to account for remembrance, recognition, and so. on, which are subject oe mental impressions oe eetee on place, time and cause.’ . Another’ argument for proving the existence of a ‘changeless, witnessing self is that ideas are not self-illuminating and require something else to apprehend them. “By maintaining the idea to be illuminated by itself, you make yourself,” says Sankara, “ guilty of an absurdity no less than if you said that fire burns itself.’’ He adds, “If you maintain that the idea, lamp-like, manifests jtself without standing in need of a further principle to illuminate it, you maintain thereby that ideas exist which are not apprehended by any of the means of knowledge and which are without a knowing being, which is no better than to assert that a thousand lamps burning inside some impenetrable mass of rocks manifest themselves.</p>
+<p>And if you should maintain that we admit your doctrine, since it follows from what we have said that the idea itself implies consciousness, we reply that, as observation shows, the lamp in order to become manifest requires some other intellectual agent furnished with instruments, such as the eye, and that therefore the idea also as equally. being a thing to be illuminated becomes manifest only: through an ulterior intelligent principle.</p>
+<p>And if you finally object that we, when advancing the witnessing self as self-proved, merely express in other words the Buddha tenet that the idea is self-manifested, we refute you by remarking that your ideas have the attributes of originating, passing away, being manifold and so on, while our ce is one and permanent.”</p>
+<p>We have thus seen that the real ‘I’ in us is a changeless factor.</p>
+<p>The existence of such a changeless entity is inferrible from our fleeting mental states and cognitions, though its best proof is the realisation of the Mahé Vakya (a great saying) ‘I am Brahman’.</p>
+<p>This much however we can understand with the help of our feeble reason, that that entity being changeless is infinite and eternal also, for the fact of-its transcending space and time is involved inthe very idea of changelessness.</p>
+<p>Change is possible only in space and time and everything in space and time undergoes, as we see, constant change.</p>
+<p>The Atman being changeless is therefore infinite and eternal, and from this it necessarily follows, as we have already seen, that Manas, Intellect, Will and AhankéAra are all of them mere illusory modifications of that Atman and that all that exists, all these innumerable worlds, these suns and moons and stars are only apparently different from the infinite Atman whose nature is Pragnana.</p>
+<p>"Where one sees nothing else, hears nothing else, understands nothing else, that is the Infinite,’ says the Chandogya Upanishad (VIII, xxiv, 1). “Whoever sees variety in Him proceeds from death to death’ (Bri. Upa., IV, iv, 19).</p>
+<p>‘The Atman is Adwaitam, i.e., without (the three) distinctidns,’ says the Mandikya Upanishad.</p>
+<p>is without parts, without action, tranquil,’ says Swet&amp;swetara.</p>
+<p>That the Atman is attributeless and undefinable is well expressed in the following Sruti, ‘ This Self is not this, nor aught else. It is unseizable, for it cannot be seized.</p>
+<p>It is not scattered, for it cannot be scattered. It is without contact, for it comes not in contact. It is without colour, it is not subject to pain or destruction’ (IV, v, 15). .“ Where does that Infinity abide, my Lord,’ asked N&amp;ardda of Sanatkumf&amp;ra.</p>
+<p>The sage replied, ‘It abideth. in its own glory or (if you enquire where is that glory I say) it doth not abide in its glory.’</p>
+<p>(Ch. Upa., VII, xxiv, 1.)</p>
+<p>The realisation of the unity expressed in such statements as ‘Verily the Self is all this ’ is the one purpose for which the Upanishads were revealed to mankind. “He who is aware of this, z.e., the Self extending from above, below and everywhere, says</p>
+<p>Sanatkumara, “seeing the Self thus, thinking it thus, and knowing it thus, becomes one whose entire devotion is to the Self, whose recreation is in the Self, whose felicity is the Self, he becomes self-resplendent.</p>
+<p>He is able to accomplish whatever he desires in all the regions of the universe. Those who believe otherwise having others for their masters go to perishable regions.</p>
+<p>For them nothing is accomplished in any of the regions of the universe.’</p>
+<p>‘Such is the glory of the Atman who is to be heard and thought upon and known.’</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0293.jpg" alt="Page 293 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 293.</strong> Page 293 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0294.jpg" alt="Page 294 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 294.</strong> Page 294 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0340.jpg" alt="Page 340 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 340.</strong> Page 340 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 293–340 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-glory-of-suicide.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 19. THE GLORY OF SUICIDE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</div>
+</div>
+</a>
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-footer__link md-footer__link--next" aria-label="Next: 21. THOUGHTS ON THE BHAGAVAD-GITA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,720 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/is-the-world-real-or-false.html">
+<link rel="prev" href="sages-and-their-real-usefulness.html">
+<link rel="next" href="the-war.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>16. IS THE WORLD REAL OR FALSE ? - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#161-is-the-world-real-or-false" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="is-the-world-real-or-false.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-is-the-world-real-or-false" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#161-is-the-world-real-or-false" class="md-nav__link">
+<span class="md-ellipsis">
+16.1 IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-16-is-the-world-real-or-false">Chapter 16: IS THE WORLD REAL OR FALSE ?<a class="headerlink" href="#chapter-16-is-the-world-real-or-false" title="Permanent link">&para;</a></h1>
+<h2 id="161-is-the-world-real-or-false">16.1 IS THE WORLD REAL OR FALSE ?<a class="headerlink" href="#161-is-the-world-real-or-false" title="Permanent link">&para;</a></h2>
+<p>THE unparalleled ‘ boldness, depth and subtlety of speculation,’ of the Ved8nta are nowhere more prominent and striking than in its discussion of the important question of the reality or unreality of the universe.</p>
+<p>This great question’ has been one of the main subjects of inquiry in all systems of philosophy, and all great thinkers have, with more or less boldness, ventured to aim a dart at and pierce through ‘this solid-seeming world,’ but most'often they have been duped into unquestioning satisfaction by the Proteus-like M&amp;y4, the mother of all forms and the tutelary goddess of the universe, merely changing her dress and face and appearing as though she had been slain by the poisoned shafts of those philosophers and had given place to a more decent-looking and worthy successor.</p>
+<p>In reality, however, no black stone had got transformed into a fair Ahalya and the philosophers who would try the criminal world had themselves been tried and found unfit to hold the trial. - A signal instance of what we are saying is to be found in modern western philosophy.</p>
+<p>As successors of the giant doubter Descartes, there ardse on British soil</p>
+<p>184 two great inquirers, one of whom questioned the existence of the innate ideas of man, the inner world, and the other questioned that of the outer world.</p>
+<p>But on account of a fatal error, both of them missed the point, and their successors to this day are fighting over the utterly profitless (from a metaphysical point of view) and deceptive question of the relative superiority of mind and matter.</p>
+<p>one extreme stand the materialists who, like a man trying to stand. on his own shoulders, struggle hard to prove that. mind evolved out of matter and are vexed to find that the phantom they arduously seek ever eludes their grasp. The other extreme is occupied by the idealists, who on a priort grounds seek to establish that ideas alone exist and not the outer world, a veritable wild-goose chase, as Sankara proves—-whose arguments directed against the Indian counterpart of Berkeleyan idealism, the Vignanavada. of the Buddhists are, by the way, the best refutation ‘of all forms. of Western idealism as well. rightly observes that in every act of perception we are conscious of some external thing corresponding to the idea, that the existence of the outward thing apart from consciousness has to. be accepted on the ground of the nature of consciousness itself, as when perceiving.a post and the like we are.conscious not merely:.of the perception, but of a post and the like as objects of our perceptions, that thing and. idea.are therefore distinct and that ideas: being of a fleeting and non-luminous nature require for their very perception the changeless substratum of the ulterior. intelligent Self.</p>
+<p>Between these two extremes of materialism and idealism stand the so-called realists who would well let alone both mind and matter and quietly acquiesce in the existing state of things making only a few minor adjustments, such as giving the credit of secondary qualities like colour, étc., to the mind and leaving the rest like shape, size, etc., to - matter itself,</p>
+<p>We may also. deal unto them as they do unto the world and let them alone recording their quiet harmless and submissive disposition. and ‘the equity of the partition they make between the ‘Day&amp;dis’ mind and matter. All the great philosophers of Britain belonged to one or other of the five schools of philosophy, Nihilism, Materialismg Natural Realism, Constructive Idealism and Pure Idealism, but we need not trouble ourselves here with any of them, for, though they started:'on an examination of the universe, the question soon became for them whether matter alone existed or ideas alone, whether matter was ‘perceivable in itself, z.e., immediately, or whether it was simply a permanent possibility of sensation.</p>
+<p>Strangely enough, they were deluded into the notion that a correct cosmology could be obtained by an. examination matter. from the standpoint of the mind and settling account between these two entithetical: factors which they respectively called: Non-Ego.and Ego, while what ought to have been done ‘was:to look at both mind and matter from a higher standpoint.</p>
+<p>‘Though:they vaguely saw that both these cosmical factors together. made up the phenomenal :world, they divorced cosmology: from ontology with the result that’ while: the latter: became either impossible or grotesque (as,' for’ instance, when ‘idealists began to theorise about: the Divine mind, and so on), the former got dwindled into.the theoretical ‘psychology much.less certain in its theories and less Valuable in practice than physiolagy and other sciences. On account of this divorce they lost the only vantage ground from which a stirvey could be made of both mind and matter; in other words the whole phenomenal world, and consequently their cosmology is neither physics mor metaphysics.</p>
+<p>Rightly says Mr. Ferrier, “The contest between matter and mind is silly and frivolous to the extreme.”</p>
+<p>It reminds us of the old peers between the belly and the members.</p>
+<p>The war between mind and. atte is a to ie ‘Vedanta, for, it always classes what'is ordinarily termed mind along with matter as forming part of the inferior Prakriti of the</p>
+<p>Self.</p>
+<p>Accordingly says Sri Krishna “The great elements, Ahank4&amp;ra, Buddhi and also the Avyakta, the ten senses and the one (the Manas which is composed of thoughts) and the five objects of sense;</p>
+<p>“Desire, hatred, pleasure, pain, the aggregate, in- ‘telligence, firmness: (and all other qualities of the inner sense or mind)—the Kshetra has been thus briefly desoeribed with its modifications ” (xiii, 5, 6). , All these things together constitute the. bedy, so to. speak, or the Self and .are. regarded as matter (Kehetra), because, as Sankara says, ‘They are knowable.’ . The. terms ‘ego’ and ‘nan-ego’</p>
+<p>do not therefere meen, in the: Vedanta mind..and. matter: ds in Western, philosophy, but. relate to: the far,: more natural and scientific distinction of the Knower and the thing known.</p>
+<p>This distinction is most important and is the real beginning of metaphysics. As Mr. Ferrier very well points out “Our apprehension of perception .of matter is the whole subject of metaphysics.</p>
+<p>The old psychologists put a division between perception and matter which is impossible.”</p>
+<p>Elsewhere he says * Both mind and matter change.</p>
+<p>Does the observer also ‘change? No.</p>
+<p>There cannot be a new observer for every new -thing observed.</p>
+<p>If there were, no observation, no Knowledge, no consciousness could ever take place.” The very same thing, namely, that ideas (perception of matter)</p>
+<p>require ulterior permanent observer to apprehend: them—which:</p>
+<p>forms the real subject of ‘metaphysics—-is said by Sankara in a much more defined and elaborate manner.</p>
+<p>Sas '. He says “ By maintaining the idea to be illuminated by itself, you will make yourself guilty of an absurdity no‘less than if you said that fire burns itself.</p>
+<p>Possibly you will rejoin that if the idea is to be apprehended by something different from it; that something also must be apprehended by something different and so on ad infinitum.</p>
+<p>‘ And moreover you will perhaps object that as each cognition is of an essentially illuminating nature like a lamp, the assumption of a further cognition is uncalled for, for;:as they are both equally illuminating, the one cannot give light to the other.</p>
+<p>_ But both these objections are unfounded.</p>
+<p>As the idea only is appre hended::and as'there’ is consequently no necessity to assume something to apprehend the Self- which witnessés the idea (is conscious of the idea),: there results no regressus ad infinitum.</p>
+<p>And the witnessing Self and the idea are of an essentially different nature and may therefore stand to each other in the relation of knowing subject and object Known</p>
+<p>Moreover if you maintain that the idea lamp manifests itgelf without standing in need of a further principle to illuminate it, you maintain: thereby that ideas exist which are not apprehended by any of the means of knowledge and which are without a Knowing Being; which is no better than to assert that a thousand lamps burning inside some impenetrable mass of rocks manifest themselves (without any one to see them).</p>
+<p>And if you should maintain ‘that thereby we admit your doctrine since it follows from what you have said that the idea itself implies consciousness, we reply that, as observation shows, the lamp in order to become manifest requires some other intellectualj.agent furnished with instruments, such as the eye and that therefore the idea also, as equally being a thing to be illuminated, becomes manifest only through an ulterior intelligent principle, and if you finally object that we, when advancing the witnessing Self as self-proved, merely express. in other words the Bauddha tenet that the idea is self-manifested, we refute you by remarking that your ideas have the attribute of originating, passing away, being manifold and so on (while.</p>
+<p>our Self is one'and permanent).</p>
+<p>We thus have proved that an idea tike a lamp: requires ‘an ulterior intelligent: principle to render it meaner: a" —</p>
+<p>(Com, Ved. Sut, IT, 2, 28.)</p>
+<p>The recognition of this ulterior principle, which at the same time is permanent and intelligent is the starting point of. all real philosophy and is the only way to escape out of the paradoxes into which western psychologists have been led. Mr. Mill, who, perhaps more deeply than any other philosopher, examined into the nature of the mind, defines it as a permanent possibility of feeling and at the same time, finds that he is unable to explain the phenomena of remembrance, expectation and the like: on that definition and his confession of this inability is one of the best indirect proofs for our theory of the Atman.</p>
+<p>He says “A remembrance of a sensation, even if not referred to any particular date, involves: the .suggestion and belief that a sensation of which it.-is a.copy or representation actually existed.</p>
+<p>in. the past, and an expectation involves a belief more or. less positive that a sensation or other feeling to which directly refers will exist future.</p>
+<p>Nor can ‘the phenomena involved in these two states of consciousness be adequately expressed without saying that the belief they include is that I myself formerly had or that I myself and no other shall. hereafter have: the sensations remembered or expected.</p>
+<p>(Compare with this what Sankara says, “ Theat remembrance can take place only if it belongs the same person who previously made the perception, for we observe |'that what one ‘man has experienced.is not remembered by another man. How indeed could there arise the conscious. state éxpressed:in this sentence saw that thing and now I see this thing’ if the seeing person were not in both cases the same? ... We admit that sometimes, with regard to an external thing, a doubt may arise whether it is that or is merely similar to that. For, mistake may be made concerning what lies outside our minds, but the conscious subject never has any doubt whether it is itself or only similar to itself,</p>
+<p>It rather is distinctly conscious that it is one and the. same subject, which yesterday had a certain sensation and to-day remembers that sensation.”)</p>
+<p>“The fact believed is * (Mr. Mill continues} “that the sensations did actually form or will hereafter form, part of the self-same series of states, or thread of consciousness, of which the remembrance or expectation: of those sensations is the part now present.</p>
+<p>If therefore we speak of the Mind as a series of feelings, we are obliged to complete the state. ment by calling it a series of feelings which is aware of itself as past and future;:and we are reduced to the alternative of believing that the mind or ego is something different from any series of feelings or possibilities of them, or, of accepting the paradox that sorgething, which ex hypothesi is but a series of feelings, can be aware of itself as a series of feelings " (in other words that ideas are self-luminous, the impossibility of which, we have already seen, has been demonstrated by Sankara). ‘The only conclusion is that the Ego is something different from all series of feelings or possibilities of feelings, which according to Mr. Mill’s definition constitute the mind.</p>
+<p>This is exactly what our great philosopher says, “Unless there exists one continuous pringiple equally connected with the past, the present and the future, in other words, an absolutely unchangeable Self which cognises everything, are. unable to account.</p>
+<p>for remembrance, recognition and so on, which are subject to cares impressions dependent on place, time and cause.”</p>
+<p>(Com.on Sut., II, 2,31.)</p>
+<p>. No proper analysis of the mind is possible without leading to the conclusion above indicated.</p>
+<p>The existence of an unchangeable permanent and intelligent Self which is conscious of all series of feelings, possibility of feeling, and states of mind and at the same time,'as Mr. Mill is forced to admit, different from them, t.e., not identical with them, is an indubitable fact.</p>
+<p>It is present in all individuals and abides unchangingly in infancy, youth and old age.</p>
+<p>It is. the witness of all states of consciousness and is the substratum of all series of feelings and sensations however rudimentary these may be, and, there being nothing in. the world which has not some kind. of sensation however slight, it pervades the whole universe.</p>
+<p>Besides, being beyond mind, it is above time, space and causality which, both in Indian philogsophy and according to Kant, are only forms of thought. Therefore it clearly follows that the Self or Atman is eternal, infinite’: and changeless.</p>
+<p>From this it could easily be seen there could exist nothing outside this Atman, for the real existence of any such thing would contradict what we have proved, namely, that it is eternal, changeless and infinite. Nor could there exist anything in it,,as that would mean that It:is not unchangeable.</p>
+<p>There gre many other ways of arriving at: this conclusion.</p>
+<p>To take only one; after what‘we have said, it will be easily seen that the world is nothing but a combination of three things—matter and mind both of which form the Kshetra and the Self, z.e., the knower which is called Kshetrajna.</p>
+<p>This is exactly what the Gitacharya says: “ Whatever is born, the unmoving or the moving, know Thou, O best of the Bharatas, that to be from the union of Kshetrajna.”</p>
+<p>(XIII, 26.) Upon this verse Sankara observes, ‘‘ Now, of what sort is this union of Kshetra and Kshetrajna meant to be? The union cannot be of the nature of any particular relation through union of part as between a rope and a vessel, inasmuch as Kshetrajna is like 4kasa without parts. Nor can it be of the nature of Samavdya or inseparable inherence, inasmuch as it cannot be admitted that Kshetra and Kshetrajna are related to each other as cause and effect, (each being opposed in its nature to the other).</p>
+<p>“We answer thus: The union between Kshetra and Kshetrajna, between the object and the subject—each being opposed in its nature to the other,—is of the naturg of mutual adhy4sa ; 7.e., it consists in confounding the one with the other as well as their attributes without discriminating between the nature of Kshetra and that of Kshetrajna, just as a rope and a mother-of-pearl are respectively confounded with a snake and silver for which they are mistaken in the absence of discrimination.</p>
+<p>The union of Kshetra and Kshetrajna which is of the nature of adhy&amp;sa—which consists in confounding one with the other (as for instance, when a man says, “I am stout,’</p>
+<p>‘I come,’ ‘I am happy,’ and so on)—is a sort of illusion (mithyAjn4na).”</p>
+<p>The world being a result of this adhyfsa is only apparently real ‘like the elephants and palaces projected by a juggler’s art, or like a thing seen in a dream or like a pandharvanagara: (an imaginary city in the sky).</p>
+<p>This position, though unassailable, has nevertheless been much misunderstood naturally enough, owing to the difference of standpoints from which the question has been viewed, and therefore requires considerable explanation.</p>
+<p>We are however obliged to stop here for the present for want of space, but shall resume it on a future occasion, when the opinion of Srutis, to which we have made almost no reference to-day, will also be expounded at length.</p>
+<p>This so solid-seeming world after all, is but an air image over Me, the only reality; and nature with its thousandfold productions and destruction, but the reflex of our inward force, the phantasy of our dream.— Carlyle. A CAREFUL analysis of the universe leads us, as we have seen, to the conclusion that there is, as a substratum behind the various and constantly shifting states of matter and mind, a permanent and changeless Self ‘which appears to unite with them and be a witness to all their modifications.</p>
+<p>We say ‘appears to unite’ for we have also seen that this union is only Adhy4sa (erroneous ‘superimposition) and consists in confounding the one with the other.</p>
+<p>Says Sankara “It is a matter not requiring any proof that the object and the subject (i.e., the Kshetra and the Self or Kshetrajna) whose respective spheres are the notion of the Thou (the non-ego) and the Ego and which are opposed to each other as much ag darkness and light are, cannot be identified.</p>
+<p>All the less can their respective attributes be identified.</p>
+<p>Hence it follows that it is wrong to superimpose upon the subject whose Self is intelligence and which has for its</p>
+<p>195 196 sphere the notion of the Ego,—the object whose sphere is the notion of non-ego and the attributes of the object, and vice versd to superimpose the subject on the object. In spite of this, it is on the part of man a natural (beginningless)</p>
+<p>procedure which has its cause wrong knowledge</p>
+<p>(Avidya)</p>
+<p>not to distinguish the two entities and their respective attributes although they are absolutely distinct, but to superimpose upon each the characteristic nature and the attributes of the other and thus coupling the Real and the Unreal to make use of expressions such as ‘that am I’, ‘that is mine’.”</p>
+<p>But for this mutual superimposition which is due to Avidya, there will be no such thing as the world; for, as the Lord has said, whatever is born, the moving or the unmoving, is from the union of Kshetra and Kshetrajna.</p>
+<p>The Self does not really unite with the Non-self and the duality of the knower and the: things known into which the world gets reduced is itself a result of Adhyadsa.</p>
+<p>As Sankara says, ‘“ The existence of a knowing personality depends upon the erroneous notion that the body, the senses and so on are identical with or belong to the Self of the knowing person.</p>
+<p>For without the employment of the senses, perception and the means of right knowledge cannot operate.</p>
+<p>And without a basis (the individual soul), the senses cannot act.</p>
+<p>Nor does anybody act by means of a body on which the nature of the Self is not superimposed.</p>
+<p>Nor can, in the absence of all that, the Self which in its own nature is free from all contact becomes a knowing agent.” (Com. Ved. Sut. Introduction.)</p>
+<p>Elsewhere he says “The Immutable Consciousness {the Self) is spoken of by a figure of speech as the cogniser just as in virtue of its heat, fire is said by a figure to do the act of heating.</p>
+<p>It has been taught in the Gita by the lord that the Self has in itself no concern with action or with its accessories or with its results.</p>
+<p>They are imputed to the Self by Avidya and are therefore said to belong to the Self only by a figure’”’ (Com. on the Bhagavad- Gita&amp;, XII, 2).</p>
+<p>The Self by itself is thus neither perceiver nor actor nor enjoyer, but by its being confounded with Kshetra or Non-self, it appears in the form of a finite individual soul acting, perceiving and enjoying and is variously called Jiva, Chetana Prakriti, Kshetrajna (on account of its contact with Kshetra), Purusha and so on. ‘Extrapersonal attributes are superimposed on the Self, if a man considers himself sound and entire or the contrary as long as his wife, children and so on are sound and entire or not.</p>
+<p>Attributes of the body are superimposed on the Self if a man thinks of himself (his Self), as stout, lean, fat, fair, as standing, walking or jumping.</p>
+<p>Attributes of the sense-organs if he thinks I am mute or deaf or one-eyed or blind.</p>
+<p>Attributes of the internal organ when he considers himself subject to desire, intention, doubt, determination, andsoon.</p>
+<p>Thus the producer of the notion of Ego, (that is; the internal organ) is superimposed on the interior Self which in reality is the witness of all the. modifications of the internal organ and vice versé the interior Self (which is the witness of. every thing) is superimposed on the internal organ, the senses and so on.</p>
+<p>\:In:this way there gaes on the natural beginning and endless superimposition which appears in the form of wrong conception, is the cause of individual souls appearing as agents, and enjoyers and is observed by every one.’</p>
+<p>This wrong conception of the eternal and boundless Self being something which is changing and finite, this sense of separateness which is due to Avidya is really the basis of the .phenomenal world.</p>
+<p>Though the Self does not ‘change, it appears to do so and is mistaken to be actor, perceiver and enjoyer, that is, in one word, Jiva and just as when a person is dreaming, the objects seen in his dream appear to him to be real, similarly so long as one fancies himself to be a Jiva apart from the Self, the world which is its play-field and which is composed of the ninefold Samsara of actor, action, acting, knower, knowledge, thing known, enjoyer, enjoyment and the thing enjoyed, isrealto him.</p>
+<p>Nd4rada said to Purfirava “Tf there be I (the individual soul, the Jiva) then there is Thou (things cognised by the Jiva) and the ‘I’ and the ‘Thou’ together make up the world.</p>
+<p>But the moment the I is found to be false, the world vanishes.”</p>
+<p>So also does Sankara say ‘‘ And if the doctrine of the individual soul has to be set aside then the opinion of the entire phenomenal world—which is based on the individual soulhaving an independent existence is likewise to be set aside.”</p>
+<p>Here the intelligent reader. will not fail to ask “‘ Well, let. the Jiva which acts, enjoys and perceives be, if you please, a fictitious entity with reference to the Self from which tt ‘fancies itself:to be separate and let also the world which springs from its identification with Non-self be false.</p>
+<p>But does not this presuppose that there are two things</p>
+<p>Self and Non-self equally real and distinct though only appearing to unite in the shape of the phenomenal universe? How could one say then, as our Sastras declare that the Self alone is real? A very pertinent question to be sure and there are many ways in which one might proceed to answer it.</p>
+<p>But the best method perhaps .is the one suggested by the Gité.</p>
+<p>The Lord says “ Earth, water, fire, air, ether, Manas (Ahankara), Buddhi (Mahat), and Ahankéra (Avyakta combined with Avidya)—thus My Prakriti is divided eightfold. This is the inferior (Prakriti): but as distinct from this know My superior Prakriti, the very life,</p>
+<p>O mighty armed, by which this universe is upheld ” (Gita, VII, 4, 5). In commenting upon these verses Sankara rightly points out that earth, etc., are not gross substances but the rudimental elements, TanmAatras as they are called, which are nothing but the objects of the senses.</p>
+<p>Thus earth here méans odour which appeals to the nose, water, taste which appeals to the tongue, and so on. this grand classification then, the Lord has divided the universe into two factors the Jiva (the superior Prakriti) the perceiver, actor and enjoyer and things which correspond to its activity.</p>
+<p>These together constitute the Prakriti or manifested Nature of the Lord or Self, Both. depend on the Self and owe their existence to It, - and of the one, 2.¢., the Jiva; we know that‘it is a fictitious entity the result of a wrong sensé of separateness, but what is the relation between it and the other the Achetana Prakriti or Kshetra? These two as Mr. Ferrier rightly ‘points out are identical.</p>
+<p>He says “ To think of light without allowing the thought of seeing to enter into the thinking of it is impossible.</p>
+<p>We begin and end in thinking of the seeing of light.</p>
+<p>So with regard to all coloured objects such ‘as trees, ‘houses, etc., they can be thought of only by our thinking of our seeing of them. . .. Similarly with regard to sound and hearing. every objective is found to have a subjective clinging to it'and forming one with.it.</p>
+<p>The faculty and the object are inseparably united.”</p>
+<p>This is exactly what the Sruti says: “Now we will explain how in the same Knowledge (Pragna or Self) all beings are also absorbed. Speech verily milked one portion thereof: its object the name was placed outside as a rudimentary element: the vital air verily milked a portion thereof; its object the smell was placed outside as a rudimentary element</p>
+<p>- the mind verily milked one portion thereof:</p>
+<p>its object,.thoughts and desires were placed outside asa rudimentary element ” (Kaushitaki Up., III).</p>
+<p>On the above section Sankara observes, ‘‘ The organs of sense cannot exist without Pragna nor the objects of sense be obtained without the organ, therefore—on the principle, when one thing cannot exist without another, that’ thing is said to be identical with the other-—just as the cloth being never perceived without the threads is “identical with them, or the false perception of silver being never found without the mother-of-pearl (the. basis of the illusion)</p>
+<p>the false silver is not different from it, so the objects. of sense being never found .without the organs are identical with them and the organs being never found without Pragna are identical with Pragna.” This in other words means that the Achetana Prakriti or Kshetra does not exist independently of the Chetana, but is only another aspect of it and the latter in its turn is not independent of the Self.</p>
+<p>Thus the non-self (the last form of which is the rudimental element of Ak&amp;s) gets merged in the Jiva which as Sankara points out ‘enters within the whole universe and thus sustains it’; and the Jiva in its turn gets merged when it knows itself into the all-absorbing ‘Self.</p>
+<p>It is thus the Jiva which so to speak projects the non-self, for it becomes what it perceives, and when there arises the slightest differentiation in the shape of a Jiva, the footing being lost, the natural result is rolling down and down and the creation of an infinitely variegated universe.</p>
+<p>It is in this sense that the world is compared to a dream.</p>
+<p>Just as the horses, chariots and palaces which one sees in his dream are perfectly real to him so long as the dream lasts, in the same way so long as one fancies oneself to be actor, perceiver and enjoyer, that is, in one word Sams&amp;ri, so long it does not enter one’s mind that the world of effects with its means and objects of right knowledge and its results of actions is untrue, but when he wakes: from this dream of his being something finite and limited then for him all phenomena cease.</p>
+<p>So says the Sruti ‘Where there is as it were duality, there sees another another thing, there smells another another thing, there tastes another another thing, there speaks another another thing, there hears another another thing, there minds another another thing, there touches another another thing, there knows another another thing, but how does one to whom all has become mere Self, see anything, how smell anything, how taste anything, how speak. anything, how hear anything, how mind anything, how touch anything, how know anything ?” (Bri. Up., IV, 5, 15.)</p>
+<p>When by the grace of the Ach@rya, one realises that the individual soul or Jiva is not different from the Self, but only appears to be so, he gets, above all delusion and grief and above the death to which according to the Upanishads he passes who herein sees diversity.</p>
+<p>It is through such realisation that the rishis have declared for the good of us all “ All this is born of Me (that is, the Self) all this exists in Me and all this gets absorbed Me: I am all this wonderful world.” (Kaivalyopanishad) “Verily I extend from below, I extend from above, I extend from behind, I extend from before, I extend from the south, f extend from the north, of a truth, I am.all this: ‘verily the</p>
+<p>Self extends from below, the Self extends from above, the Self extends from behind, the Self extends from before, the Self extends from the south, the Self extends from the north, of a truth, the Self is all this.”</p>
+<p>(Chh. Up., VII, 25.) When this boundless light of the Self is reached, then and then alone can the truth of the unreality: of the universe be fully understood. The opinion of the Srutis which are nothing but the statements of men who realised the Self, to whom the Self was not a mere logical theory, nor a metaphysical unknowable but the only reality, is unmistakable on the’ subject.</p>
+<p>The Tejobindopanishad says “ If there be anything outside Me, it is surely unreal like a mirage.</p>
+<p>The world may be said to exist if one:could be frightened by the words of the son of abarren women.</p>
+<p>The world may be said to exist if an elephant could be killed by the horns of a hare.</p>
+<p>The world may be said.to exist if one’s thirst could be quenched by drinking of the mirage.” Says the Mahopanishad “O Nitaka, a wild elephant is tied up in a hole in a corner of a mustard seed, a mosquito is fighting with a herd of lions in the cavity of an atom, an infant beehas devoured the Mount Mahameru, seated on a lotus seed; think of the world whose. nature is illusion as being only as real as the above ” (i.¢., if the above things be true then it is also true that the world exists).</p>
+<p>Surprisingly bold as these words appear, there is no use of quarrelling or finding fault with them, for their authors speak from a standpoint about which we are utterly in the dark.</p>
+<p>Verily what is daylight to them is dark midnight to us.</p>
+<p>They attained a place where they merged their illusory finiteness into that all-absorbing and all-felicitous immensity, that transcendental Bhima. “where they saw nothing alse, heard nothing else and knew nothing else”.. That was their home, sweet home and that is our home too, but we are far, far away from it wandering in ignorance among the deceiving variety of phenomena.</p>
+<p>In the words of the Sukarahasyopanishad we are sleeping the sleep of ignorance and dreaming the dream of I and Mine (Jiva and the world), because we mistake the non-self for the Self but, as a man who remembers in his dream that he is dreaming, is very near waking, so for those who are firmly convinced. even by intellectual inquiry that the Self alone is real and that the confounding of it with the Non-self is the cause of this dream of the world, the waking may not be far off and the trumpet tongue of the teacher uttering the memorable words ‘That art thou’ may rouse them ere long from their slumber and make them. open their eyes to the right, in the cool bliss of which, they will forget their past sleep and dream and even the gracious voice that woke them up.</p>
+<p>In the meanwhile, to éaii the world unreal while being in it and of it would be an Irish bull, and the soldier who cried that he was dead should be considered much saner than a man who without giving up his little personality and selfish ways, without having approached the Teacher and realised the Self, calls the world a dream, a delusion.</p>
+<p>In this connection it may not be out of place to remind certain Christian critics of the Vedanta that its sublime truths are not meant for mere theoretical comprehension and intellectual criticism, but for practical realisation after a steady course of service and training.</p>
+<p>Somehow we have now the bhava (notion) of our being finite little selves, and the manifold world diversified according to the tendencies that spring up. and develop in every one of us is only a modification (Vik&amp;ra) of this bhAva—this erroneous sense of separateness,</p>
+<p>As the individual souls proceed in the slippery road of Avidya, these tendencies increase in strength and number and.as the result, more and more diversified does the world get for them.</p>
+<p>Now in order to check this suicidal career of creating newer and newer foes and dragging a heavier and more and more lengthening chain at every step, the one thing most needed is a proper inquiry into the nature of the Self and the final cure for the multiplying misery of life in the phenomenal world is to know that one is ‘not this’ “not this °—body, the senses and so on-—but That, that which has no name by which to be called ; and the richest legacy which a most loving father gave to his most beloved son Svetaketu, was a simple sentence of three words “ Thou art that”.</p>
+<p>It should not be understood for a moment that the non-existence of the world is limited to certain states. What the Vedanta says on the other hand is, that the world is not merely unreal in certain states of consciousness, but that it is really non-existent.</p>
+<p>Just as whena rope is mistaken for a serpent the latter does not exist there and never did and there was only the rope all the while, in the same way the Self alone exists and the world is with reference to it an illusion.</p>
+<p>Instead of the Self being a result of the experience of a certain state of consciousness it is the world that depends upon and is limited to such states.</p>
+<p>The Self exists before we realise it and after we realise it.</p>
+<p>It exists at all times and when we realise it, we find that that is the only reality.</p>
+<p>That this is the opinion of the Srutis also is clearly pointed out by Sankara in his commentary on the Ved&amp;nta Sutra (II, 1, 14). He says, “</p>
+<p>Nor can it be said that this non-existence of the phenomenal world is declared (by Scripture) to be limited to certain states; for the passage ‘Thou art that’ shows that the general fact of Brahman being the Self of all is not limited by any particular state.</p>
+<p>Moreover Scripture, showing by the instance of the thief (Kh., VI, 16) that the false-minded is bound while the true-minded is released, declares thereby that the unity is the one true existence while manifoldness is evolved out of wrong knowledge.</p>
+<p>For if both were true how could the man who acquiesces in the reality of the phenomenal world be called false-minded ? Another scriptural passage ‘From death to death goes he who perceives therein any diversity ’(Brih. Up., IV, 4,19), declares the same, by blaming those who perceive any distinction.</p>
+<p>Moreover, on the doctrine, which we are at present impugning, release cannot result from knowledge, because the doctrine does not acknowledge that some kind of wrong knowledge, to be removed by perfect knowledge, is the cause of the phenomenal world. For how can the cognition of unity remove the cognition of manifoldness if both are true ?”</p>
+<p>Though thus the</p>
+<p>Self be the only reality and the universe illusion based upon it, we differ with regard to our attitude towards them not only between one another, but every one with reference to himself:</p>
+<p>Before inquiry we believed things to be what they seemed and had not even an intellectual recognition of a permanent substratum behind the impermanent phenomena.</p>
+<p>After enquiry are able to acquiesce least in theory that the world is not absolutely real. At the same time, speaking from the intellectual plane, it is not absolutely unreal, for, its existence is our indubitable experience and it is at this stage that the Srutis designate May4 as different from both</p>
+<p>Sat, the real and Asat, the unreal, as Anirvachaniya, that is, as something which is inexpressible. The world appears as one vast MahendrAajala, magical illusion, ordained by the Almighty Self.</p>
+<p>So far we can go intellectually.</p>
+<p>There is however a stage in which even this appearance vanishes and where the world is not felt any more than a dream in the waking state. It is here that M&amp;y4 really ends and it is with reference this state that the Sarvasaropanishad says that though M4y4 is beginningless yet she hasend.</p>
+<p>This is the state of Sam4dhi, but realisation does not mean this particular state alone, but includes as well what is: called the Sahajasthiti or natural state being that in which the sage whose mind is filled with peace moves about as the Gita says ‘without attachment, without selfishness, without vanity and rests, happily in the nine-gated city the body having renounced all actions by thought and therefore neither acting nor causing the act.’</p>
+<p>In this state the world appears, but the seer knows that it is utterly unreal and as a mirage appears to be water even after one has known that it is not water, so even after one has realised that what exists is only the Atman, the world will appear to be real, but it is an illusion which can no longer deceive him.</p>
+<p>To reach this,glorious state of freedom from all delusion, one has to practise SamA&amp;dhi fora long time under the instruction of a gracious teacher, and merely to say that the world is unreal will not enable one to reach the reality any more than a man in the dark reach the light by merely crying</p>
+<p>‘ darkness, darkness.</p>
+<p>The reality has first to be seen and then only will the unreal become unreal to us.</p>
+<p>We have discussed at some length one of the most important problems of philosophy though we cannot pretend to have done anything like justice to it.</p>
+<p>The conclusion to which our analysis and discussion led us, though there is only one way of realising it—initiation from the Achfrya and steady practice of SamAdhi—is intellectually provable in many ways and instead of approaching the question from psychology as we did, one may proceed ontologically or cosmologically: and will are sure, reach the same conclusion provided one does not get nervous and stop in the middle.</p>
+<p>THE WAR WAR is the first law of nature.</p>
+<p>If there is one thing which can be said to be the characteristic of the whole universe, it is war.</p>
+<p>There is war in the waters, on the earth, up in the heavens, war everywhere.</p>
+<p>“ Thou hast</p>
+<p><em>Scan pages 232–256 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="sages-and-their-real-usefulness.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 15. SAGES AND THEIR REAL USEFULNESS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</div>
+</div>
+</a>
+<a href="the-war.html" class="md-footer__link md-footer__link--next" aria-label="Next: 17. THE WAR">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+17. THE WAR
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

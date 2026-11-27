@@ -1,0 +1,1252 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/thoughts-on-the-bhagavad-gita.html">
+<link rel="prev" href="elements-of-the-vedanta.html">
+<link rel="next" href="symbology.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>21. THOUGHTS ON THE BHAGAVAD-GITA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#211-thoughts-on-the-bhagavad-gita" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211-thoughts-on-the-bhagavad-gita" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211-thoughts-on-the-bhagavad-gita" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-21-thoughts-on-the-bhagavad-gita">Chapter 21: THOUGHTS ON THE BHAGAVAD-GITA<a class="headerlink" href="#chapter-21-thoughts-on-the-bhagavad-gita" title="Permanent link">&para;</a></h1>
+<h2 id="211-thoughts-on-the-bhagavad-gita">21.1 THOUGHTS ON THE BHAGAVAD-GITA<a class="headerlink" href="#211-thoughts-on-the-bhagavad-gita" title="Permanent link">&para;</a></h2>
+<p>ITl THOUGHTS ON THE BHAGAVAD-GITA OF all the great treasures bequeathed to us by our forefathers, there is none, excepting, of course, the Upanishads, so priceless as the Gita.</p>
+<p>It is a veritable song celestial and in its universality rivals God Himself. There is not one system of ethics, religion, or philosophy that does not silently take a corner in that wonderful little book which is, as it were, the Pantheon of the world.</p>
+<p>The most apparent contradictions find there a common meeting place and in the boundless diversity of its elemente, there is a harmony as sweet and inspiring as that of the rainbow.</p>
+<p>The several. members of the human body do not more willingly work together, the different strings of a well-tuned violin do not more beautifully harmonise, than the great and apparently contradictory systems of the Sankhya, Yoga, Karma, and. Bhakti in that celestial song of the Lord, and in the words of the great prayer “ Akasat pathitham thdyam, etc.,” it may well be said that all the rivers of the great teligions of the world joyously dinpty themselves in the ocean of the Git&amp;</p>
+<p>Here is what an English writer has to say about #t—“ It is the work of the highest spiritual genius, the most deliberate and careful constructive</p>
+<p>295 skill, the most earnest desire of spiritual unity, anda spirit is moving through its speculative depths that could not be found within the limits of any creed—the spirit of universal religion.”</p>
+<p>One great feature of the Gita is, that it is not too high for even the infant inquirer, nor too low for the highest philosopher.</p>
+<p>It provides with a singularity of breadth, for every stage of human evolution and has something to teach every man that makes him better and purer.</p>
+<p>Another feature is that it is infinitely rich in its suggestiveness.</p>
+<p>One reads ita hundred times and even then one cannot say that one has done with it: and the reason for it is that the Gita is not a treatise on philosophy nora handbook of theories, but a conversationa conversation, not however, between one man and another, nor one which took place several thousands of years ago which grandmotherly history has preserved for us, but a daily, nay hourly, minutely conversation between every man and God.</p>
+<p>As there is poetry in every one of our doings-—reading, weeping, laughing, etc., so there is philosophy too, for philosophy is but the higher form of poetry, and we are conversing with God, in the sense of. the Gité, every moment of our lives.</p>
+<p>This is why the Gita is so perennial in its suggestions. appeals to you in ever Wphase of your life, in every mood of your mind, and as you are infinite in your inside, so is the Git&amp;.</p>
+<p>You are living ever in it®presence and there: is @ verse for every one of us there, in that book of life.</p>
+<p>Living as we do, as much under it as under the sky Jet us know where we are and learn to regulate all our actions in its abounding light and live more and more consciously in its presence. It is with this purpose that, that little book has been prescribed, among a host of others, for constant reading (Pardyana). THE TWO QUESTIONS AT THE OUTSET BEFORE entering into the subject of the Gita, # may be well to consider the circumstances under which it was born.</p>
+<p>As it is well known, it was delivered by Sree Krishna to Arjuna on the occasion of one of the greatest battles of the world.</p>
+<p>Here, two very interesting questions naturally present themselves—(i) wh it was delivered to Arjuna in preference to others, and (2) why the particular hour of battle, so apparently unfitted for calm thinking was chosen.</p>
+<p>Taking the first question, it seems exceedingly strange at first sight, that Krishna should have chosen Arjuna for his disciple, while there were better men available in the Pandava camp itself.</p>
+<p>There was, for instance,</p>
+<p>Yudhishtra the very incarnation of virtue. Literature has no better example to present, of human goodness than this Dharmaputra who was in truth the hero as a good man (goodness demands more courage and heroism than wickedness) and whose whole life was one continued proof of the greatness of goodness.</p>
+<p>Once Krishna, with a view to point out the contrast between Dharmaputra and Duryodhana, sent the former on the mission of finding out a handful of wicked men,</p>
+<p>298 and the latter on that of discovering a few really good and faultless men.</p>
+<p>Duryodhana conducted his search with great zeal, for he had been assured that a sacrifice jointly performed by them would totally destroy the P&ndavas; but not one good man was available’</p>
+<p>to him in all the world.</p>
+<p>Dharmaputra’s search was equally vain, for, not even robbers, murderers, parricides and matricides, were in his opinion wicked, but only ignorant: at the worst. To this royal sage endowed with angel's dyes, everything appeared celestial.</p>
+<p>Certainly Krishna could not have obtained in all the world a worthier disciple than this incarnation of purity, virtue and goodfiess.</p>
+<p>And then, there was Sahadeva, who, by his practical asceticism and firm morality, richly deserved a divine teacher like Krishna.</p>
+<p>His inmost conviction,. as he sincerely expressed it on thé occasion, when the gooseberry fruit incautiously plucked by Arjuna had to. rejoin the tree, was, that truth was his mother, wisdom his father, virtue his brother, mercy his friend, humility his wife: and patience ‘his child.</p>
+<p>It would therefore appear, that Sahadeva or Dharmaputra better deserved the privilege of instruction from Krishna than the warlike and. worldly-minded Arjuna.</p>
+<p>The latter had practised none of the austerities they had trained themselves in, and had more even than Bhimasena, gone after worldly pleasures.</p>
+<p>He was indeed a polished gentleman (gentlemen ‘were’ possible even in those. days) with a sweet dispositidn,' pleasant manners, refined tastes and genteel accomplishments.</p>
+<p>He could evidently sing and dance, arid ladies (and &amp; decent lot they were) fell madly in love with him.</p>
+<p>He was certainly the most beautiful of the five. brothers, and with his proud whiskers, broad chest, long extended arms, wel] proportioned limbs and royal mien, and.-with the GAéndiva (his bow) in his hand was really a standard of male beauty and physical perfection and a veritable ‘glass of fashion and mould of frame’ in his days. -The story goes, that [swara himself longed. gee his beautiful. back, and hence arose the idyllic. Himalayan. scéene immortally wedded to Bharavi’s verse. The celestial damsel Urvasi conceived a mad passion for him, while he was unsuspectingly sleeping in one of Indra’s groves; but to be a. gentleman, to be loved by celestial damsels, to be able to sing and dance, however valuable they may be in the harem, are not counted among the qualifications for Vedantic discipleship.</p>
+<p>But-we find that somehow, from the very beginning, Krishna .was more attached to Arjuna and had more to do with him than with his brothers.</p>
+<p>The first important occasion on which we hear of Krishna in connection with the Pandavas, was that of Draupadi’s Swayamyara, and it was under his prompting, that Arjuna &lt;¢ompeted for the hand of the royal maiden.</p>
+<p>He contrived to marry him his sister, undertook to drive his chariot for him, and on the eve of the Bh4&amp;rata war, publicly declared ‘Thou art mine and I am thine, while all that is mine is thine also. O P&amp;rtha, thou art from me, and I am from thee, O bull of the Bharata race! no one ean understand the difference between us.’ This attachment, however was nota matter of mere accident or personal predilection and Bhishma once had occasion to say THE TWO QUESTIONS AT THE OUTSET</p>
+<p>301! that Arjuna and Krishna were Nara and Nar&amp;yana, and were repeatedly born when destructive wars were necessary, that they existed only for the destruction of the Asuras and the establishment of virtue.</p>
+<p>They came into the world of men with a special purpose, and in the great war through which the first part of that special purpose was accomplished,</p>
+<p>Arjuna was the instrument and Krishna the inspirer.</p>
+<p>The second, the more positive and -the more enduring part—the re-crowning of dethroned virtue was accomplished by the deliverance of the Gité and in that likewise, Arjuna and Krishna complemented each other.</p>
+<p>Krishna was born for the whole human race and in. the universal and divinely beautiful idyll of his life and work, there is no chapter greater, more sacred, and more fraught with consequences to humanity than that of the Git&amp;</p>
+<p>For teaching that Git&amp; he could not have found a more convenient disciple than Arjuna who was, as it were, the universal type of man as such, Nara, man not fallen into beastliness nor evolved into divinity.</p>
+<p>By teaching him he taught it to the whole mass of humanity and that is how it is so truly universal and provides for every one from the humblest beginner in religion to the loftiest philosopher.</p>
+<p>A discourse with advanced men like Dharmaputra or Sahadeva would not have started with the rudiments of philosophy, and tnerelore would not be equally universal.</p>
+<p>Arjuna then was chosen not because he was an adikari (one qualified), but because he was not. go into the question a little more fully, there are four qualifications: required.of every s¢eker after wisdom. The first is discrimination of the real.from the non-real, the permanent from the perishing, of God from the world.</p>
+<p>The second is indifference to the fruits of one’s action here and hereafter.</p>
+<p>Attachment is the fetter that binds us.</p>
+<p>Few of us doa ‘thing for itself; we are always going after results and making ourselves slaves to them.</p>
+<p>This slavery must be got over before wisdom can be realised.</p>
+<p>The next requisite is a group of six qualities--Sama, Dama, Uparati, Titiksha, SamAdh&amp;na, and Sraddha.</p>
+<p>Of these Sama is ‘not allowing the mind to externalise’. Dama is‘ checking its internal activity,’ ' ‘Titiksha is ‘non-resistance, forbearance’.</p>
+<p>Uparati is “not thinking of the senses orsense-objects’.</p>
+<p>Samé&amp;- dhfina is the serene concentration of the mind and Sraddha is faith in' the truth of religion and in the teacher.</p>
+<p>The last qualification is an intense desire for emancipation or Moksha, Had Arjuna all these qualifications, when Krishna taught him? The answer is he was lacking éven in the first—a clear and strong discrimination of the real from the unreal, for he was immoderately grieved at the prospect of his friends and relatives being slain in the battle, and: then, what is é¢ven more significant, he prayed Krishna not for. final salvation (Moksha), but for the solution of his immediate problem.</p>
+<p>With any other companion than Krishna, that solution would have rested on comparatively low and common considerations, such as worldly prosperity, social justice, Arjuna's valour, Veeraswargam</p>
+<p>(the heaven of the brave that die in THE TWO QUESTIONS AT THE OUTSET</p>
+<p>303 battle) and would in all. probability, have involved few serious transmundane issues.</p>
+<p>Arjuna might have been appeased and the battle might have been fought all the same but the battle-field of Kurukshetra would not mean us anything more than the plains of Thaneswar.</p>
+<p>Indeed</p>
+<p>Arjuna’s grief -was essentially mundane, there were in it the fear of sin and hell, the fear of misery even if success be theirs and that of social disarder and family extinction, on which point all the Pandavas, Bhima included, were very sensitive, but it disclosed no longing for Moksha without which, in the field of Vedanta, no one is counted as an adhikari for gn&amp;na</p>
+<p>(wisdom).</p>
+<p>It was Krishna’s genius that gave this purely mundane grief of Arjuna an unequalled philosophical dignity, and _ raised his narrow and individual problem into a universal, world-wide one; and all praise and glory to that great ideal teacher, who took hold of a favourable opportunity in friend’s life, give forth to the world his great message of consolation, peace and love, and all honour to the few memorable tears which Arjuna shed on the Battle-field.</p>
+<p>Never before or after, was. human grief assuaged with such heavenly balm, and never before or after, was it assuaged in such a permanent way.</p>
+<p>Of all men, Arjuna had the privilege of such heavenly consolation, not because he was eminently good and virtuous like Yudhishtra, nor because he was wise and contented like Sahadeva, but because he was Nara—the typical man, the standard representative of the world of menthe man, by teaching whom all humanity was taught 304° and not’ merely the advanced or philosophic portion of it.</p>
+<p>All that: has hitherto been said is however superficial, and to the philosopher, who by a sort of divine prerogative perceives the inner truth of things, will appear as a child’s prattle.</p>
+<p>The question has to be asked and answered, who was Krishna and who was Arjuna ? ‘I am the lord of the Universe without birth or beginning, (X, 3} etc.) says: Krishna and he is, as Sree Santananda Saraswati remarked, the best authority on Himself. is ‘The great Atman residing in the hearts of all beings, the cause of beginning, existence and end of the universe, (X, 18) the Innermost Unity, the Supreme underlying Essence in the sun, moon, stars, men, animals, in short in‘all the world—-not one that came and went or was born and died, but the Eternal Teacher, the Lord of the world, the Param&amp;tman.</p>
+<p>And Arjuna is N ara, the typical human mind, the refined mechanism in man which yeasons and distinguishes, which knows what is good and evil; which discriminates right from wrong, and which can, when properly guided, reflect back the great Self.</p>
+<p>‘Nature sleeps in the plant, dreams in the animaf and wakes in men’</p>
+<p>and this waking is the result of the refined upddhi (vehicle) of the Self in man—the human mind.</p>
+<p>Krisjina is particularly attached to Arjuna and is constantly ‘with him, t.e., the Self or Atman is always with the mind and it is through its presence and power that the mind moves.</p>
+<p>Krishna marries his sister to him, induces him to compete for Draupadi’s hand, helps him in -his hunt after pleasure, leads him into the battle-field, drives his chariot and enables him to win. in the end.</p>
+<p>All this has now a new meaning.</p>
+<p>By and through the Atman the mind is brought into contact with Nature, and gathers experience.</p>
+<p>The Atman is with the mind in weal and woe, indeed causes both weal and woe, leads it into the struggle of life, guides it through struggle and finally enables it, by killing both its good and bad vrittis (Duryodhana and his brothers as well the allies of the Pandavas), to gain the victory. Krishna is the constant companion, friend, guide and teacher of Arjuna.</p>
+<p>The Self never leaves the mind, is with it in weal and woe.</p>
+<p>Krishna is the Param&amp;tman: and Arjuna the human mind in which the knowledge and conquest of Nature is completed, and consequently the Self is reflected back on itself—in other words knows itself, and the Git&amp; is nothing but the conversation, between Krishna and Arjuna in the sad and awful hour of battle, i.e, between the Atman and the mind when the latter is repelled by the outer world, is vexed and grieved and forced to seek refuge in TRUTH—in the Atman. But we are entering into the second of the two questions. we proposed to, ourselves at the outset.</p>
+<p>If Krishna wanted to teach Arjuna, why should he have chosen for it the awful and anxious hour of battle ? The tumult of the field, the beating of drumé, the flying of colours, the blowing of trumpets, all rousing the. sleeping: brute. in‘ man, combined: with the braggart shouts of infuriated combatants, the tramping of horses and.‘the rattling of chariots—these obviously were anything but</p>
+<p>. fitted for calm philosophical reasoning. Strangely enough: however, this ‘hour of the battle seems to have been’ peculiarly precious to Krishna. He had long waited for it.</p>
+<p>He had known Arjuna for a very long time, he had been with him in society and in the forest, with others and alone.</p>
+<p>If leisure had been a consideration, no better days: could have been found than those they spent together in the Kandava forest; but’ Krishna knew that the time was not then come; he waited for an opportunity when the heroic heart of ‘his companion would lose confidence in itself, when its rage of valour would subside, and fear which alone is the beginning of all true knowledge would invade that impregnable fort.</p>
+<p>The whole of Arjuna’s previous life was but a preparation for that one moment, in {which, with'tears in his eyes, he cried out, ‘Save me, O Krishna, from this confusion.</p>
+<p>Thou art my teacher, Oteach me what todo’.</p>
+<p>Krishna had busily ripened him for it: he had stood by him in weal and woe and obtained for him every gratification he desired. When he wanted to marry Subadra he contrived to bring them together, when he wanted to marry the daughter of the Pandyan King, it was Krishna that equipped him ‘forth as a snake-charmer and procured him admission into the royal harem.</p>
+<p>In the K&amp;ndava forest the future author of the Gita Initiated his companion into the mysteries of conjugal love.</p>
+<p>In these and similar ways, ‘he had lulled.</p>
+<p>rest by due gratification the. feverish: desire for pleasure, and the days the P&amp;ndavas spent in the ‘ black forest ’ in the company of great rishis, hearing from them. many tales of great moral worth, had softened all of them, Bhima included, most of all Arjuné, so that it was nqt in a sudden fit of grief, but in. the due course of evolution, that he exclaimed Seeing these my kinsmen arrayed, O Krishna, eager to fight, my limbs fail and my mouth is parched, my body quivers and my hair stands on. end, Géndiva (his bow)-slips from my hand, and my skin: burns all over,</p>
+<p>I .am not able to stand and my mind is. whirling’ (1. 28-30) and sank down on his geat. |. Sweatiare the uses of grief: it softens the heart, and ripens the understanding ; it has a mellowing effect like the dews ‘of December, and often has it been the instrument of salvation.</p>
+<p>In all Ved&amp;ntic treatises, the student is made to weep before the guru, before he is saved.’ Sorrow has often made saints of men, and in the intensity "of grief, the sensory organs of mortals have been made alive to sights and sounds far above those of the earth. In the, Peritya Purdna, the child Tirugnénasambandha is represented: as having been rewarded for his wéeping with Parvati’s. milk ; and in life, the weeping ohild it is, that first receives the caresses of the mother.</p>
+<p>The first of the four truths that Buddha discovered under the Bo-tree was that the world is filled with misery ;. and the first right: thing in Buddhism is the recognition of the sorrows of.-life and grief for them.</p>
+<p>. Sorrow is. the sweet unction to: the heart, and as the Lord said, ‘ Blessed are those that mourn for they shall be comforted.’</p>
+<p>* Knock and .it shall be opened,’ is the precept; but no one so happily knocked as Arjuna, and like Daniel who went in ‘search of asses and found a kingdom, he pressed for a solution of his immediate problem. and, for the intensity of his grief and the earnestness of his demand was rewarded with a solution not merely of that problem, but also of the grat one of life.</p>
+<p>No sooner did he get unmanned and let slip this Gandiva, than there came for him an elixir from heaven which ravished his senses and raised him far above the tumult. of the battlefield, and his own question even at so early a stage as the 3rd chapter is no longer, ‘ shall I kill'my brother ot will he kill me?’ but, ‘Shall I attain Méksha and how ?’ All that was requiredof Arjuna was that his heart should lose confidence in itself, and filled with grief and fear, seek for guidance and help.</p>
+<p>The hour of the ‘battle was the first hour in which the manly heart of the warrior felt itself weak, and Krishna had eagerly awaited the hour and ripened him for it in the latter’s interests as well as in those of the world.</p>
+<p>Now, let: us recall: to'mind the true meaning of Krishna ahd Arjuna, and in its light see what the battlefield of Kurukshetra means.</p>
+<p>It is no longer the narrow field of a few areas in which a number of men gave up théir ghosts, and which the geographer and the historian might busy themselves in discovering and explaining, but the whole universe, boundless and eternal,—the arena of the Atman;, the theatre where that: Atman dreams, and:in the dreari bécomes. the Jiva or ‘the habitual self,’ as it has been’ most: poetically’ styled, and finds. itself: in course of time confronted with problems'on every side. Kurukshetra is. literally the ‘field: that: was made and therefore ithe ‘world that-is made by ‘the mind. Similar to mistaking a spatk .of fire fore precious gem is the mistake which the mind first makes, that the world of senses it made is a world of pleasure.</p>
+<p>What was fancied to. be’ a soft: pillow to rest upon is gradually discovered to be a bone under the grinding wheel; the world of pleasure becomes a world of battle ; and in a more special sense the Kurukshetra is the world, discovered when the mind has begun to inquire, to be a world of battle.</p>
+<p>Those who were. or rather were fancied to be friends and relations before the battle are now seen ranged as enemies; the war has‘ to be carried on with the very things we before loved &#36;0 well.</p>
+<p>This battle is to be carried on with the help of some allies, i.¢., the bad vrittis or tendencies of the mind have to be conquered with the help of the good; but in the end both the allies and the enemies are slain, for the nirvdna is where all the outgoings of the mind cease, where there is neither hate nor love, where the mind rests with itself in its native bliss.</p>
+<p>To make the meaning a little clearer, the love of wine, women and wealth all of which begin with pleasing, end in hate—friends and relations become enemies. The love for these things is to be conquered by the love for higher things—-learning, poetry, charity, God, and so</p>
+<p>These are the allies in the battle: but these are valuable not for themselves but ‘for the sake of the Self,” for ‘rousing the great giant,’ for rendering possible the blissful realisation of the Atman where the lower hates and :loves' cease,—the Atman which ‘stands alone and without a second</p>
+<p>To return to.the point, Kartelewa: ‘is- the world which tq the mind which has begun. to discriminate, is full of problems—a veritable battlefield.</p>
+<p>Atman the Jiva or'the human mind with its wonderful faculty of dis- érimination is the hero; the body is the chariot.. ‘Know the’ Jiva as the rider, the body as the car, know the intellect as the charioteer and the mental vrittis as the reins. .They say, the senses are the horses and their objects are the roads.’ (Katha-Upa., III, 3,-4).- The intellect. (/néna Sakts) being the brightest reflection of the Atman ‘is the charioteer Krishna, the Paramatman in human body.</p>
+<p>The great battle of Kurukshetra is not thena matter of antiquarian interest fought sometime ago; and somewhere but a daily, nay, hourly one.</p>
+<p>The sooner we enter into it with earnestness and. zeal, the better will it be for us, for Krishna the Atman will reveal Himself to us in the shape of intellect or Gnana Sakti and guide us sAfely through it, and the victory of salvation is sure tosbe ours in the end.</p>
+<p>Warrior, fight the battle bravely, fight it with a hero’s courage.</p>
+<p>Krishna, Sri Krishna is akways with the. Gopis, the lovers, the Bhaktas:</p>
+<p>Fight on the battle: but not for bread, for money, for fame, for name or with any selfish end in view.</p>
+<p>The emancipated Negroes have a lesson to teach you.</p>
+<p>It is said of them that soon after emancipation they got so wild, that they would eat away the pumpkins of the forest and the paddy that was given to them to sow; and the very seeds were swallowed up; so that there were no means for a fresh harvest.of pumpkins or paddy.</p>
+<p>They could not understand that, if they would onl wait, they would have a richer living the next THE TWO QUESTIONS AT THE OUTSET</p>
+<p>311 year; or, at any rate, they would not undergo the trouble and patience of sowing‘and reaping.</p>
+<p>Most of us are doing just the same things; we are bartering away our highest</p>
+<p>Self, our God, our Heaven, our happiness of to-morrow, for the low pleasures of to-day.</p>
+<p>If only we could wait a little and refuse to pamper the beast within amd fight on bravely, the victory will surely be ours. the grace of Sri Krishna, our, Atman, the inner Empire of peace and joy, infinite and “‘ overflowing the bounds of this world,’ will certainly be ours.</p>
+<p>In that wonderful book</p>
+<p>Light on</p>
+<p>Path occurs the following passage: “You can stand upright now, firm as,a rock amid turmoil, obeying the warrior who is thy self and thy king.</p>
+<p>Unconcerned in the battle save to do his bidding, having no longer any care as to the result of the battlefor one thing only is important—that the warrior shall win; and you know he is incapable of defeat, standing thus cool and awakened, use the hearing you have acquired by pain and by destruction of pain (Part II, Rule 8.) When we are steadily following the warrior within, and when we have given up our clinging to our low self, then, there need be no fear: God’s grace is all ours.</p>
+<p>Remember the Sruti, ‘ Know the jiva as the rider, the body as the car, know the charioteer as intellect, and the mental tendencies as the reins.</p>
+<p>They say, the senses are the horses and their objects are the roads’ (Katha-Upanishad, ITI, 3-4).</p>
+<p>If your intellect be not stained, in other words, if it be as it ought to be, the brightest reflection of the Atman—the charioteer Krishna: —the car on which you are seated will go well, there will be no fear to the rider, provided you know how to hold the reins of mental tendencies.</p>
+<p>The senses, the fleet horses of yours, will run well and stand the war; and you need fear no obstacles on the road.</p>
+<p>The victory will surely. be yours.</p>
+<p>If, on the other hand, your intellect be clouded with sensual and selfish considerations, or weakened by low cares, or enfeebled by vam ambition and avarice, or polluted by prejudice, then, there is a fatal defect in the charioteer (the charioteer was, in the ancient mode of warfare by personal combat, a ‘very important personage; and hence Krishna is the charioteer, and Arjuna the warrior) and you will simply go to ruin.</p>
+<p>THE ANTHEM TO THE ATMAN TO go into the work itself.</p>
+<p>We must remember that the Git&amp; was not written by Sri Krishna.</p>
+<p>It was a mere conversation which lasted for a little more than three “hours—no other three hours have been so profitable to humanity—and the tact with which the grief.stricken Arjuna is carried, through many “a winding path and labyrinthian corridor, into the temple of Wisdom, and there made to bow before the formless but radiant light of its inner close, is simply inimitable.</p>
+<p>The task, however, of tracing the path to the inner recesses of the temple is anything but easy; and the combined but utterly inharmonious light shed by rival commentators, like the light of the wonderfully set mitrors of Dharmaputra’s palace</p>
+<p>(Dharmaputra was the eldest of the P&amp;ndavas) which led astray his poor blind uncle Dritharashtra, has beguiled more vigilant men than the writer into false steps; so that it is no mock humility to preface what is here written by saying that no originality is claimed, and that whatever appears in' these pages ‘on this subject rests upon the authority of men who have fought the battle of life and ventured into the very midst of the temple: and are undisturbedly enjoying its sacred eas, Bi inner light, and upon the authority of the inner meaning of the Vedas which godfathered those men in their lonely ascent along the narrow way.</p>
+<p>The most wonderful thing about the Git&amp; is perhaps its evolution.</p>
+<p>As the train of thought and the links between its successive verses are at times missed, it may not be out of place to very briefly sketch out the plan of.at least its introductory chapters, before entering into its philosophy.</p>
+<p>The first thing that Krishna .did was to sound the depth of Arjuna’s grief.. He ridiculed his melan-’ choly, a perfectly. cousinly fashion, as untimely, mean, infamous, and equally. inimical to his happiness here and hereafter...</p>
+<p>But finding that it was too deep for such. taunts, that Arjuna had contrived to fall into a, deep. pit from which, however, much ridiculed by the most humorous of cousins, he could not help himself out, Krishna seriously set .about his mission on earth. It..was a glorious hour for humanity (let us not forget however the inner meaning), when Krishna like a veritable. land-lord—really he is Kshetragna—saw that the soil had been wetted and ploughed deeply enough for the reception of the seed in season, and sweetly curled his divine lips in smile.</p>
+<p>Ah! how soft that smile and how sweet and full of mercy and love and joy at the arrival of the appointed time!</p>
+<p>“Arjuna,” said: he, “how is vit that you talk like a eae and act like.a coward?” The wise never grieve either. for the living or for the-dead; for, there is really no death, and what appears to be such is simply a change of coat, and nothing else.</p>
+<p>After we leave our present bodies, we pass on to others as naturally as we advance from youth to manhood and from manhood to old age. Grief and joy are incidéntal to the world, and transitory; and he alone is wise and fitted for salvation, who is not affected: by these pairs.of opposites, heat and cold, life and death, grief and joy, honour and dislonour, etc., for these are unreal, and‘soil not the A tman, the inner soul, which is eternal, indestructible and boundless. * The Atman within our bodies slayeth not, nor is slain; It is not born, nor does It die; It is ancient.and unknowable; no one can work Its destruction ; It pervades the whole world and is not slain with the body. °* This Atman is never born, gets never decayed, never dies and never grows; and he that knows It to be such, whom does he slay and who could slay him ? Swords pierce It not, fire burns It not, water moistens It not, winds wither It not. Kternal, ajll-pervading, stable, immovable, ancient, beyond reach of thought, of word, or of sight, and changeless as the Aiman is, there is no cause for you, O-Arjuna, to grieve,’</p>
+<p>(II, 11—25.)</p>
+<p>“Even supposing that it is born with the body and dies with it, you should not grieve ; for sure is the death of him that is born, and sure is the birth of him that is dead.</p>
+<p>These our bodies and other things in the universe are unmanifest in their origin and dissolution, and appear only in the middle (we neither know where we come from nor where we go).</p>
+<p>‘What cause is there then for lamentation ? One looks upon the Atman as marvellous, another speaks of It as such, a third hears of It as such, but none of these has fully understood It.</p>
+<p>I assure you that, even if all our bodies were to be slain, the Atman within them can never be slain; and so, you should not grieve for any creature.’”’</p>
+<p>After this glorious-—-and by Arjuna perfectly unexpectedanthem to. the Atman, which by its vigour and eloquence, had the. effect of stirring.</p>
+<p>his mind, and surprised him out of his untimely grief, Krishna descends to thé earth, and approaches Arjuna’s problem from a mundane point of view.</p>
+<p>Arjuna, we may.be.sure, does not fully follow his companion in his heavenward flight. But the vigorous oration had, like a sudden shower that cleanses the air, or a sudden gust of wind that clears away the germs of disease, the effect of scattering the cloud that hung on him; so that he was not. after it in the same mood as he was in before.</p>
+<p>Surprise has a strange effect on sorrow; and the earthly consideration which Krishna next presented, went home more easily to him than it could have done before.</p>
+<p>As the passages referred to above have given ris&amp; to much misconception and ignorant criticism, it would be well for us to stop here a little; and consider what really Krishna meant.</p>
+<p>=) Cmemrey WE have now arrived at one of the most interesting questions in our consideration of the Gité. The issue has risen from Arjuna to Krishna Himself, and many a hard and insulting judgment has been passed upon the poor author of the Bhagavad-Gita for the advice he gave to Arjuna.</p>
+<p>The judges, as our readers might have already surmised, are our friends, the missionaries, ‘who, in their own noble, refined and exemplary way, have either cast serious doubts on the sanity of Sri Krishna, or worse still, have sought to incriminate Him 6y certain sections the Penal Code.</p>
+<p>Unfortunately, the criminal who has been thus wisely condemned. is not available for punishment, and refuses to be produced hubeds corpus before the tribunal by which</p>
+<p>He’was condemned unheard. Our brethren are more eager to accuse than to understand, and judge before they hear: and, in their eagerness to benefit the world by: their sapient caondemhation, they never stop to question the finality of their judgments.</p>
+<p>Their: moral and religious indignation spares neither Rama nor Krishna;.and the fact of these latter being looked upon ‘as avatars of God by a heathenish ‘nigger’ race, only excites their fury. all</p>
+<p>317 the more.</p>
+<p>“Love,” says an English writer, “is one whether it be called that of Christ, or Krishna, or any other individualised expression of Truth.</p>
+<p>As along as this cannot be seen, there will be war of sects and religions against each other, and sending forth of missionaries to insult and irritate, to teach creedsnot love and truth. .The love of Krishna is deep in the. Hindu heart,: and cannot: be. thus slighted with impunity. ‘Yet, under all these! irritations, the Hindu has yet to be found who wouldretort.by any insult or criticism of the founder of Christianity.</p>
+<p>To the Hindu, such criticism: of the pure and. noble of any race or age, is..a dreadful crime, involving far-reaching retributive effects.</p>
+<p>It:is a pity we do not think the same.” To irritate: and inbult are easier than to understand. We know how Christ has:been. handled in the Free Thought tribunal, and... howe the</p>
+<p>Bible has fared: under. the dissecting Jancet of its opponents.</p>
+<p>We,.for our part, have: no sympathy with scurrilous attacks and rash criticisms of holy’ men and books—no matter of what gountry~—though might not always succeed in understanding them.</p>
+<p>§o much -for the paseeeuninaeds sake hurled against the Gité.by some fanatical missionaries. Now let us turn some of. the moderate criticisms. Krishna advises Arjuna to fight,,‘by telling him.that there is really no death,: that the Atman -is ancient, eternal sand kills not, nor is killed; and that-he alone is wise who is not affected by the pairs of opposites, grief and joy, honour and dishonour, etc., which soil not the Atman.</p>
+<p>Referring to this statement Bishop Caldwell attempts to prove its fallacy, by. supposing it acted upon in common life, in the following words: “A man accused of murder neither denies his guilt nor pleads that he committed the act in self-defence, but addresses the Court in the language of Krishna: ‘It is needless,’ he says, ‘to trouble yourselves about the inquiry any further, for it is impossible that any murder can have taken place.</p>
+<p>The soul can neither kill nor be killed.:: It is eternal and indestructible. _When driven from one body, it passes into another.</p>
+<p>Death is inevitable, and another birth is equally inevitable.</p>
+<p>It is not the part, therefore, of wise men like the judges of the court, to trouble themselves about such things.”</p>
+<p>Would ‘the judges regard this defence.as conclusive? Certainly not:</p>
+<p>.” Indeed, there seems to: be great force in Bishop Caldwell’s arguments, and his logic appears irresistible. Krishna’s advice was really</p>
+<p>.a bold-one.</p>
+<p>Here is Arjuna, unwilling to fight against his friends and kinsmen, he is filled with pity and cries, “ Having beheld, O Krishna, my kindred thus standing anxious for the fight, my limbs fail me, my mouth is dried up, the hairs stand upon: my body, and all my frame trembleth.</p>
+<p>Even Gandiva, my bow, falls from my hands, and my skin burns. I am not able to stand ; my mind, as it were, turns round also. O Kesava, I behold inauspicious omens on all sides.</p>
+<p>When I shall have: destroyed my kindred, shall I any longer look for happiness ? I wish not for victory, dominion, or pleasure.</p>
+<p>For what‘is dominion and enjoyment of life, or even life itself, .when those for whom. dominion, pleasure and enjoyment. were to be coveted, haye, abandoned life and fortune, and stand here in the field ready for the battle.”</p>
+<p>Arjuna’s arguments are apparently very sound, and any man other than Krishna -runless, he was particularly interested in the destruction of Duryodhana and his host—would under such circumstances have simply, it would appear, advised Arjuna to cease eee and turn back from the battlefield..</p>
+<p>. All.the great: gece nel the wera have scan eoeuily catil the doctrine of non-resistance, and Krishna’s advice to fight, given to a man who shrank from fighting, is certainly very strange.</p>
+<p>It. is no wonder, therefore that the arguments employed by him have been charged mith béing casuistic.; and what is worse, the highest philosophy: is invoked to.compel Arjuna to do an apparently unjustifiable deed.</p>
+<p>The. position which Krishna took must: be: reconcilable:</p>
+<p>with the teachings of other great men of the world; or there is only one alternative; namely, that we must he prepared to give up the Gfté and disclaim all allegiance to its-author.</p>
+<p>The principle of non-resistance is really too deeply rooted in the nature of. things: to. be false or erroneous;</p>
+<p>and: one of the sincerest admirers of Christ, Count Tolstoi, vehemently recommends a thorough-going application of this doctrine in all departments of human activity ; and if his interpretation: of the doctrine. be correct, war itself would appear to:have been: condemned. by Christ.</p>
+<p>Plainly put, the case stands thus. All. the great teachers ‘of the world preach non-resistance.</p>
+<p>“Whosoever shall smite thee on</p>
+<p>321 thy right cheek, turn to him the other also,’ is a glorious ethical precept ; and the larger the application it receives, the better should it be for both the individual and the society.</p>
+<p>According to one of his commentators, Jesus Christ, not the least of the prophets of the world, condemns war itself. Peace, peace, peace! is the one cry of the Upanishads.</p>
+<p>In the face of such an overwhelming authority in favour of non-resistance, Krishna advises a man whe is wholly unwilling: to fight, t6 engage in a bloody war; nay worse, He contradicts not merely the other teachers of the world, but also Himself. For, again and again, in the Gita, he reeommends ahimsa {non-injury)—e.g., XIII, 8. Is Krishna right, is the question; and very much-depends upon the answer.</p>
+<p>The case is very strong against Him, and we have arrived at % really critical stage of our discussion.</p>
+<p>But let us see if'a satisfactory explanation could be had for the strange conduct of Krishna, or otherwise, we must be prepared to disclaim Him and His book. For ‘ There is no religion higher than truth’.</p>
+<p>We have stated the case as plainly as possible, and now we shall proceed to look into it closely. What Krishna says may be briefly put as follows: “ How is it that you talk like a wise man and act like a coward ? The wise never grieve either for the living or for the dead, for there is really no death, and what appears to be such is: simply a change of coat and nothing else. The Atman within our bodies slayeth not nor is slain, It is not born nor does It die, It is ancient and unknowable, no‘one can work Its destruction. It pervades the whole world and is not slain with the body.</p>
+<p>This Atman is ‘never born, gets never decayed, and never dies, and never grows; and he that knows It to be such--whom does he slay and who could slay him ? Swords pierce It not, fire burns It not, water moistens It not, and winds wither It not.</p>
+<p>Eternal, all-pervading, stable, immovable, ancient, beyond reach of thought, of word or of sight, and changeless as the Atman is,. there is no cause for you, O Arjuna, to grieve.” — Gita, TI, 11-25.</p>
+<p>Mr, Caldwel] attempts to prove, as we have seen already, the fallacy of this argument by supposing it acted upon. in: common life. His way of reasoning is, perfectly right, and his conclusions are strictly logical; only, his hypothesis is wrong.</p>
+<p>If the hypothesis. is granted, every thing else naturally follows ; but unfortu, nately, it is. fatally erroneous, and therefore, cannot be granted.</p>
+<p>He fancies the scene to be acted in common life, and this is wholly unwarranted by what Krishna says at the very outset.</p>
+<p>Krishna is speaking from the standpoint of a wise man, a Brahmaqgnéni, who has known and realised within himself the truth that life and death are phenomenal and illusory, and that the 4tman which pervades the whole universe is eternal and changeless.</p>
+<p>A mere intellectual grasp of the great truth ‘will never. make a man wise; and, at any rate, it is not of such wise men that Krishna speaks.</p>
+<p>If a comman murderer pleads before the court that the Atman neither slays nor is slain, the best thing that the judge could do is to sentence him to such punishment as he deserves, applying his defence to his own case.</p>
+<p>The judge might retort by saying, ‘Friend, since, by hanging you, your Atman is never killed, we have sentenced you to be hanged.</p>
+<p>Of course the man whom you murdered was never really murdered ; and just in the same way, by being hanged, you will not really die.’</p>
+<p>The illustration which Mr. Caldwell took up is a capital instance of what is familiarly known as gndnapdshandhatwam or counterfeit wisdom.</p>
+<p>Setting aside the Bishop’s pseudo-veddanta, we, shall turn to consider the words of Krishna from the standpoint of a really wise man.</p>
+<p>The real gndni knows by reason and experience that he is himself the Atman, ancient and unknowable, the One without a second, beside Which there is not even a rush, as the Upanishads would put it, that the body which lives and dies is only an appearance, and has no real existence percent on the phenomene plane.</p>
+<p>’ Not that the world is not, not dain you and TI and all the other infinite existences in creation are resolved by a logical quibble into a perfect zero.</p>
+<p>A very great misconception generally obtains among superficial students of the</p>
+<p>Veddnita that it totally denies the existence of this world; and often the question is very naturally put, ‘Tf all this be unreal, why should it have been created?’ The Vedénta is a subject in approaching which we must always remember the well-known line,</p>
+<p>“ Drink deep or taste not the Pierian Spring.”</p>
+<p>Being the loftiest speculation of the human intellect, it must be approached honestly and-with a sincere thirat for knowledge;</p>
+<p>and the full reality of its highest conclusions can never be grasped except by. ‘earnest and thorough-going inquiry and patient practice. Shallow draughts of it will merely intoxicate the brain; and that is why even cultured intellects have, in handling it, been led into miserable pitfalls.</p>
+<p>What the Vedanta says about the world is that it is real, nay, that it is eternal, but its reality and eternality are only relative.</p>
+<p>The colour of the rose is perfectly real, but it is a fact all the same that it is not in the flower itself. Similarly the limitations of name and form, or space, time and causality, are not in the world itself.</p>
+<p>‘Things are not what they seem’</p>
+<p>is an eternal verity.</p>
+<p>It is as true of the whole world as it is of the rose.</p>
+<p>Our perception or rather the perception of all created things has an inherent power to distort and colour the things it comes in contact with.</p>
+<p>What exists is only a boundless, eternal and all-pervading consciousness, pragndnaghana, by the side of which the world is a relative reality ; just es by the side of the rose as it really is, the colour and other things are only relatively real.</p>
+<p>We cannot say that our. dreams are unreal unless we know the waking state (jagra); and similarly we cannot call the world unreal unless with reference the changeless, universal pragnéna which is called the Atman, the only Reality.</p>
+<p>The world then is just like a dream,. nay, it has been called a long dream (dfrghaswapna); it not absolutely unreal, but only relatively To ordinary men who have not realised the absolute Reality, the Brahman within, it is practically a complete reality, just as dream is to the man who is dreaming. To those, blessed souls who have fully realised ‘‘ the Divinity that lies concealed,’ the Antarydmin, as it 1s called, the world does not really exist ; but that does not mean that they are totally dead even to its appearance. To them it is an appearance which can no longer deceive, a dream from which they have awoke, but still vividly remember, a mirage .which has been discovered to be such.</p>
+<p>The outward conduct, the vyavahdra of these wise men is in no way different from that of others, except that it is regulated by the loftiest ethics and by a love which is as spontaneous as it is universal.</p>
+<p>They are conscious actors in the drama of the world, having merged their little narrow selves in the ocean of universal selfhood, and are the freest and the most fearless men and the greatest benefactors that by example and precept, bless our sad planet.</p>
+<p>They see themselves in everything and everything in themselves. “He whose mind is endued with devotion and looketh on all things alike, beholdeth the Supreme Soul in all things and all things in the Supreme Soul.’</p>
+<p>(Gité, VI, 29.)</p>
+<p>‘He that beholdeth'all things in the Atman and the Atméan in all beings despiseth naught.’ (Isa.-Upa., 6:) But this seeing themselves in all and all in themselves does not mean that they are blind to the apparent differences that exist between things, but that the internal eye has been disciplined, cultured and purified by love and wisdom.</p>
+<p>The change is all within, it is of such wise men and not of babblers in philosophy (vaché Vedantins) or lip-philosophers, as they are called, that Krishna speaks when He says, ‘The wise, etc.,....’ The key.to the life of such wise men is, Kriyadwaitam na kartavyam, Bhdvddwaitam sadé kuru.</p>
+<p>Adwaita, the knowledge that what exists is only one thing, is for inner realisation and not for outward action, for,. the moment action commences, the actor enters the phendgmena! plane.</p>
+<p>The motto means—act not your adwaita in conduct:</p>
+<p>but: have it always in mind.</p>
+<p>The gndni ‘should act in life just as other men do, but all the while he should himself never forget that even his action is real only.on the phenomenal plane.</p>
+<p>His narrow personality is a thing of the past, and he has become impersonal even. in life—God himself; and that is why it is said, killing he kills not;</p>
+<p>“He who is free from egotism and attachment—even though he should destroy the world, kills not nor is bound thereby ’ (Gita, XVIII, 17; see also V, 8, 9). That is why it is said that the gnadni does not really do karma.</p>
+<p>(Gita, III, 17.)</p>
+<p>The actions which he does are not really done by him, but by the gunas of the prakritt, which work even after his individuality ceases, by the impetus of, his past karma, just as a wheel continues to roll even after the force that set it in motion ceases.</p>
+<p>It is only the ignorant man who is blinded by his ahankdra or egoism that thinks that the actions really done by the gunas of prakriti (nature) are done by him.</p>
+<p>(G¢té, III, 27.)</p>
+<p>Unless and until the grand truth we have been trying to express, be fully grasped, Krishna’s words in the 2nd Chapter under reference cannot be understood.</p>
+<p>It is too much to expect such a clear grasp of this truth‘from unsympathetic and ill-informed foreigners like Bishop Caldwell.</p>
+<p>Learning is not philosophy, and more than linguistic attainments are required to interpret works like the Bible and the Gita.</p>
+<p>The hypothesis on which the learned Bishop bases his tirade is, as we said, fatally vicious,</p>
+<p>Fearlessness, singleness of soul, the will</p>
+<p>Always to strive for wisdom ; opened hand</p>
+<p>And governed appetites ; and piety,</p>
+<p>And love of lonely study ; humbleness,</p>
+<p>Uprightness, heed to induce naught which lives,</p>
+<p>Truthfulness, slowness unto wrath, a mind</p>
+<p>Which lightly letteth go what others prize;</p>
+<p>And equanimity, and charity</p>
+<p>Which spieth no man’s faults; and tenderness</p>
+<p>Towards al) that suffer; a contented heart,</p>
+<p>Fluttered by no desires; bearing mild,</p>
+<p>Modest, and grave, with manhood nobly mixed,</p>
+<p>With patience, fortitude, and purity;</p>
+<p>An unrevengeful spirit, never given</p>
+<p>To rate itself too high ;—such be the signs,.</p>
+<p>O, Indiay prince! of him whose feet are set</p>
+<p>On that fair path which leads to heavenly birth!”</p>
+<p>{Gita, XVI, 1—3.]</p>
+<p>If the above be the qualities of the man who has but set his feet on the path, what should be those of him who has attained the. goal? A gndnz is nothing but a personification of karuna (mercy), maitri (love), mudita (blissfulness), and wpeksha (the higher carelessness).</p>
+<p>Rare, very rare, indeed, would be the circumstances which would compel such a gnéni to commit the crime of murder, and supposing that he does commit it, which would -never be unless for the benefit of humanity, he would never plead the defence which Mr. Caldwell imagines him to do.</p>
+<p>He would know that the murder, the court, and its punishment whatever it be, are unreal. He would not care to plead for his own sake, nor would he grudge to undergo the penalty for the crime.</p>
+<p>All the while, however—and here is the difference between the wise man and others—he would know within himself that he'‘being the A tman, never committed a crime nov suffered the punishment.</p>
+<p>Krishna never meant his words to be employed in the way Mr. Caldwell uses them, which is as absurd as a man committing adultery and, when arraigned, preaching to the court, the solemn precept of Jesus, ‘Resist not evil’.</p>
+<p>It is a pity that the Bishop failed to notice what Krishna himself said-—‘ The wise never grieve either for the living or for the dead’; what He said, was said purely to hold forth to Arjuna the example of wise men, and He could never have dreamt such an abuse of His sublime philosophy as the Bishop indulges in.</p>
+<p>The truths which he revealed to Arjuna were meant to be realised and acted upon.</p>
+<p>And he who go realises and acts will never attempt to set them up in defence of any crime which, under extraordinary circumstances, he might be compelled to commit.</p>
+<p>When properly understood,</p>
+<p>Krishna’s advice Arjuna under reference is as follows—O Arjuna, remember that life and death are illusory, that-the Atman er God alone really exists, that It is ancient, immovable, neither slays nor-is slain.</p>
+<p>If you fight your battle with your mind: fired upon the Atman, the one Reality, you will have no cause to grieve, for you will not be deceived by the illusion of life and death; and secondly, even fighting, you will not really fight, for actions belong not to the Atman, but are the result:of karma and prakritt.</p>
+<p>We have seen that Mr. Caidwell’s argument is after all a profane parody due to want of proper understanding. After unwarrantedly applying the teaching of Krishna. to the affairs of ordinary life, the learned bishop proceeds to observe, “Here it must be remembered that Krishna does not base his exhortations to Arjuna on the justice of the war in which he was engaged.</p>
+<p>That ground might have been taken with propriety, and Arjuna was evidently persuaded of the justice of the P&amp;andava cause.</p>
+<p>But Krishna’s arguments are not based on the ‘limited ideas ’ of justice and necessity, but upon transcendental</p>
+<p>.doctrines respecting the immortality and impassability of the a which if they proved his point, would equally prove the. most: unjust: war that ever was waged to be innocent.”</p>
+<p>Hasty criticism is the bread and cheese of some people and the bishop seems unfortunately to be one of them; and in his passion for condemning, he forgets that between Arjuna and Krishna there was and there could have been no question: of the justice of the war.</p>
+<p>Arjuna had certainly no scruples on that point for the war wag no sudden or unpremeditated affair; and he did not ask Krishna about it.</p>
+<p>All that happened was that on seeing the wilderness of men arrayed before him in battle order, determined to fall victims to the demon of war before the close of the day, he was struck all on a sudden with overwhelming pity and Krishna told him how a wise man would' behave under the circumstances.</p>
+<p>Naturally the advice of Krishna appears to us at the first sight as strange as bold; and it cannot appear otherwise, so long as we are not wise men—so long as: the idea of our being bodies.does not leave us.</p>
+<p>To the sage’ from: whose standpoint alone does Krishna speak, all that is, is Atman, and the idea of his being eternal and infinite is as natural to him, as that of being mortal and finite is tous.</p>
+<p>The sage simply laughs within himself at the hald which ignorance has over us, blinded by ‘which we attribute death to that which can never die. Our ideas:</p>
+<p>of life and death, however much we may cherish them, are anything but real, and it is unreasonable: that.the sage should give them the importance we attribute..to them. Deagh is simply a changeiof conditions, nay,’ even less, a change:of dress as Krishna puts it. To’ Puranjana, (in Sri Bhagavad), who fancies himself a woman and weeps over her dead husband in the forest, the sage'says, ‘Awake, thou great soul ; remember what thou art. Thou art sexless, who is thy husband? Thou art the only Reality; then why dost thou weep? Remember who thou art and wake up.’</p>
+<p>Similar is the advice of Krishna.</p>
+<p>We are all dreaming and in the long and confusing dream we are in, we fancy ourselves loving, hating, fighting and dying; there are, however, a few blessed souls here and there who have woke up from that dréam and these are the wise men to whom Krishna refers ; and to them there is neither joy nor grief, neither birth nor death.</p>
+<p>They being in an altogether different State of. existence, to criticise them from our standpoint is, to say the least, an act of perversity which those who are anxious to wake from the dream of life will never commit themselves to. Dreaming as we are, it is a privilege -to understand that we are dreaming, and that there .are.men who have woke up from the dream.</p>
+<p>It is a privilege certainly to grasp the idea that what is real to us cannot be real to them also.</p>
+<p>Those who know say that the real spirit of the Vedanta can never be grasped until Krishna’s advice to Arjuna and the story of Jada Bharata are understood in the proper light.</p>
+<p>Both teach the same lesson—that our love being a result of ignorance cannot be real and therefore does not deserve to be glorified.</p>
+<p>It may be useful to us; it. may help us in growing, in drawing out the spirit within us but after a particular stage we shall ourselves see that it is a child of illusion, not different in its nature from mistaking a mother-o’-pearl for silver. We must love not the illusory and perishable bodies, but the deathless Spirit within.</p>
+<p>The sage alone really loves, all our love is selfishness; we love because to love is pleasing to us, and we love only those who are related to us, or are useful to us.</p>
+<p>Arjuna had no scruples of conscience when he slew the innumerable hosts of Kalakeyas and other R&amp;akshasas ; his heart never troubled him then, and now, when he sees Avs kinsmen arrayed before him in the battle order, he is struck with pity and feels unable to fight because they are Ais kinsmen.</p>
+<p>This surely is not love; it is too narrow and selfish, to deserve the name of love.</p>
+<p>The sage on the other hand, loves all alike,:in othér words, loves because his nature is love. And to kill a living being is impossible for him, except when duty compels, and even when he so kills, he will never forget that really there is neither slayer nor the slain,</p>
+<p>This is the drift of Krishna’s advice.</p>
+<p>I.-~—-NATURE AND APPLICATION So far about Mr. Caldwell’s criticism.</p>
+<p>Now we shall proceed consider a question: which we ourselves have raised, namely, whether Krishna’s teaching is consistent with the doctrine of non-resistance which has been uniformly laid’ down in the scriptures of all countries, but whose real meaning has not been understood by its best advocates, and indeed, cannot be understood except in the light of the Vedanta.</p>
+<p>We shall see that Krishna’s advice to Arjuna instead of being opposed as at first: sight it appears to be, to that great doctrine, is in -fact the correct interpretation of it—a point which, if established, will show that, whoever may be the prophet that proclaims a truth, one has to turn to the Vedanta for the correct interpretation of that truth. Indeed, the Vedanta philosophy is universal in its nature and affords the key to the scriptures of all countries alike, and, if they refuse to accept its aid they must go to the wall some day or other.</p>
+<p>But a few years back, there occurred a circumstance which clearly shows that Christ can never be understood except with the help of the Vedanta.</p>
+<p>Count Tolstoi, one</p>
+<p>332 of the sincerest followers of Christ in these days, wrote a book called</p>
+<p>What</p>
+<p>I Believe, which attracted an immense amount of attention both in Europe and America, and the chief theme of which was the precept ‘Resist not Evil’.: And he put the following questions in connection with that teaching:</p>
+<p>“Did</p>
+<p>Christ really demand from His disciples that they should carry out what He taught them in the Sermon on the Mount? And can a Christian then, or can he not, always remaining a Christian, go to law or make any use of the law or seek his own protection in the law? And can the Ohristian, or can he not, take part in the administration of government, using compulsion against his neighbours ?”” And—the most important question hanging over the heads of all of us in these days of universal mnilitary service—‘can the Christian or can he not, remaining: a Christian, against Christ’s direct prohibition, promise obedience in future actions directly opposed to his teaching? And’ can he, by taking: his share of service in the army prepare himself to murder men and even actually murder them?’ These were the questions put and according to the Count’s own conviction, Christ’s commandment,</p>
+<p>‘ Resist not Evil,’ is incompatible with government of any kind, legislation, courts of justice, war, and indeed, everything without which society in these days is impossible.</p>
+<p>He contends for a literal and thorough-going application of the Sermon on the Mount at any cost, and’ believes, that the moment it is done ‘throughout: the world, the: Kingdom of God would come.</p>
+<p>This position naturally provoked a good deal of discussion.</p>
+<p>Some critics said that by following Christ’s commandment, the whole world and. all good men would come to ruin; some that force may be used for defending others though not for selfish purposes—a position obviously not warranted by the precept which admits of no exceptions.</p>
+<p>A few others recognised the commandment; and thought it was nearly cancelled by some other teachings in the.Bible.</p>
+<p>Others, like Farrar, entered into the discussion —but evaded risking a direct reply.</p>
+<p>Sore plainly said that the doctrine of non-resistance was an immoral. doctrine.</p>
+<p>According to others, ‘the teaching of the Sermon on the Mount is a string of very pretty impracticable dreams, du charmant docteur as Renan says, fit only for the simple and half savage inhabitants of Galilee who lived 1,800 years ago and for the. half Savage Russian peasants—Sutaev and Bondarev—and the Russian mystic Tolstoi, but not at all consistent with - a high degree. of European culture.’</p>
+<p>‘Christ’s teaching is of no use, said pagersols ‘because it is inconsistent with our industrial age.’</p>
+<p>This is. how Christ hasbeen understood in the West his teachings are either immoral, or useless, or invalidated by those of others or inconsistent with the progress of the world.</p>
+<p>It must, however, be admitted that there is some sense in this almost unanimous disapproval of the doctrine of non-resistance as presented by Count Tolstoi.</p>
+<p>There is something in us which keeps telling that the commandment is in itself a grand and worthy ideal, but at the same time, it is obviously impossible that a whole society could ever follow it without at once getting wiped out of existence altogether.</p>
+<p>The fact 4s, the commandment of Jesus ts an individual ideal and not meant for the society at large.</p>
+<p>Indeed, students of the Vedanta would readily see that the application of the doctrine to the life of a society is not merely harmful but altogether impossible, for every society is composed of men who are at different stages of spirit-progress, with infinitely different pasts, and infinitely different futures.</p>
+<p>No two men in the world are alike, for the Karmas of no two individuals can exactly be similar, though all of us have to progress on the same lines of evolution.</p>
+<p>There is such an infinite variety of stages in the course of our progress, that it is impossible that all in, the world cangsimultaneously do,a thing or attain a state.</p>
+<p>For instance, to become a sage may be the common ideal for all men, but a whole nation cannot attain to sageship at the same time.</p>
+<p>This, however, does not take away the ideal itself; the ideal is true, and will be true for all eternity, though.a. nation of sages is an unrealisable dream.</p>
+<p>In the same way, non-resistance is the ideal for all men alike, the.end to which we have all of us to attain, though no society as a waere can adopt it as its practical morality..</p>
+<p>Christ’s teachings then, are not really aan to progress and so may be followed more boldly than they appear to be.</p>
+<p>That they were thought immoral and harmful, only. shows that their proper application and nature were.not well understood,</p>
+<p>The Vedanta assures us that they. can at the best only serve as ideals for the individual, though the Western. people to whom the 336 doctrine of Karma is not sufficiently familiar, still persist in dreaming of millenniums and kingdoms of God on earth.</p>
+<p>&lt;All the controversy about the doctrine of non-resistance would have been avoided had it been recognised, as what it really is—tkhe ideal for the individual. It is a pity that even the clergy did-not lay any.stress on the grandeur of the precept, but were content with vegarding it as either impracticable or opposed to other portions of the Bible.</p>
+<p>This really is a melancholy state ef affairs. and shows how little Christ is appreciated.</p>
+<p>Hindus, who can understand his teachings and appreciate them: at their real worth, would seem to be much better. Christians than those who regard the Sermon on the Mount as a steing of pretty impracticable dreams; and we cannot altogether help sympathising with Count Tolstoi when he says, “Strange as it may seem, the church is, as churches have always been and cannot but. be, ‘institutions’ not only ‘alien in spirit to Christ's ‘teaching, but even directly antagonistic to it. With good reason Voltaire calls the church 7’ in fame; with good reason have all, or almost all, so-called sects of Christians recognised the church as the scarlet woman foretold in the Apocalypse; with good reason is the history of the church the history of the greatest cruelties and horrors.</p>
+<p>There is not only nothing in common. between the churches as such and Christianity except the name, but they’ represent two principles fundamentally opposed: and antagonistic to one another. One: represents pride, violence, self-assertion, stagnation and death; the’ other meekness, patience, humility, progress and life.”</p>
+<p>Our object, however, is not to condemn</p>
+<p>Christian churches and so we request the reader to take these extracts at what they may be worth.</p>
+<p>We have now seen the nature and application of the doctrine of non-resistance and now, let us proceed to enquire into the meaning of that great commandment. The Vedanta rightly points it out to be a proper ideal for the individual and the same philosophy may be trusted ta give us its correct meaning.</p>
+<p>II. MEANING</p>
+<p>The commandment appears to be very simple but the moment we begin to apply it to practical life, we find ourselves beset with innumerable difficulties which compel us to question if it is a good ideal or if we have made any mistake in understanding it.</p>
+<p>In the first place, it is important to observe that mere physical non-resistance is not worth the name.</p>
+<p>For instance, A being stronger than B, strikes him, but, B does not return the blow though considerably mortified and goes away cursing A in his heart.</p>
+<p>Here there has been no actual resistance, but this certainly is not what is meant by non-resistance.</p>
+<p>Et is not, however, necessary that to exercise non-resistance, one should have the power actually to resist. If one does not bear any ill-feeling towards another who deals with him unjustly, he virtually exercises non. resistance.</p>
+<p>The real non-resisting man is he who can lave his. very enemies.</p>
+<p>He will be so good as ta be able literally to follaw the injunctions of Jesus, “ whosoever shall smite thee on thy right cheek, turn to him the other also,” and “if any man will sue thee at the Law and take away thy coat, let him have thy cloak also,” end “ whosoever shall compel thee to go a mile, go with him twain’.</p>
+<p>Such goodness, such humility, such heroism is exactly what is involved in the practical obedience to the great commandment, “ Resist not Evil.” ig one of those high ideals which are so fascinatingly grand and which yet are so difficult to be followed. Just as external renunciation may really be no renunciation at all, just as external inaction may not be real mivritti, in the case of non-resistance also, mere abstaining from using force may not be non-resistance. It all depends upon the disposition, the temperament, and the mental attitude of the man.</p>
+<p>This is the first thing to be understood with regard to this great teaching.</p>
+<p>To be non-resisting when the interests of the injured alone are involved, is comparatively an easy affair ; but when another’s right or safety is in danger, there arise very many difficulties in the literal obedience to the commandment.</p>
+<p>For example—suppose my neighbour's house is being pillaged by robbers; I observe them in the wicked act; I might not very much care if I were deprived of my own property and might take no steps against those who rob me; but how am I to act under the above-mentioned circumstancés ? Am I to resist the evil or close my eyes and keep quiet? To take, yet, another instance—suppose a woman is béing outraged by a villain before my very eyes and she cries to me for protection.</p>
+<p>What am I to do? Shall I think, “Christ has said, ‘Resist not evil,’” and go away minding my own business ? These are difficult questions to be sure. Count Tolstoi takes a similar instance, but, unfortunately, skips over the difficulty.</p>
+<p>He says “I see that a man I know to be a ruffian is pursuing a young girl. have a gun in my hand—I kill the ruffian and save the girl,</p>
+<p>But the death or the wounding of the ruffian has positively taken place, while what would have happened if this had not been, I cannot know.</p>
+<p>And what an immense mass of evil must result and, indeed, does result from allowing men to assume the right of anticipating what may happen.</p>
+<p>Ninety-nine per cent of the evil in the world is founded on this reasoning-—from the inquisition to dynamite bombs and executions or punishments of tens of thousands of political criminals.”</p>
+<p>The doctrine of non-resistance, as taught by Christ, is not— “kill not a man nor even wound him,” but “ resist not evil”.</p>
+<p>Tolstoi unfortunately takes extreme instance of killing or seriously wounding the evil doer.</p>
+<p>But resistance is possible without doing either.</p>
+<p>Would the Count have literally followed Christ, had he saved the girl by merely beating the ruffian in the supposed case, instead of killing or wounding him ? ' Nor do the difficulties end here.</p>
+<p>The word " resist” is very general and might well include in it, opposing evil by threats, abuse and the like.</p>
+<p>If so the very teucher, who commanded others to resist from. evil, would have to be exempted from a necessity to act-up to his teaching, for, he uses language towards the Pharisees which cértainly does not err on: the side of kindtiess. Woe unto you Scribes and Pharisees,” exclaims Jesus, “ Hypocrites!</p>
+<p>Ye serpents!</p>
+<p>Ye generation of Vipers! how can escape damnation of hell? ”—language which though occurring again and again surprises us not a little, especially in the mouth of the very teacher who taught,</p>
+<p>“ whosoever shall say to his brother Raca, shall be in danger of the Council, but whosoever shall say, thou fool! shall be in danger of hell fire.”</p>
+<p>The above are some of the difficulties which beset the practical application to life of the commandment of non-resistance.</p>
+<p>If its literal meaning be enforced, Jesus himself would appear to have sinned against it.</p>
+<p>Count Tolstoi, though he has written volumes upon this doctrine, does not help us in the solution of our difficulties, nor do the Christian writers appear to throw any light on them.</p>
+<p>Now let us turn to the Vedanta and see if it oan help us.</p>
+<p>From the standpoint of a Ved&amp;ntin or for that matter of a truly good man, there is in the world nothing which may really be regarded as evil.</p>
+<p>The story of Dharmaputra who, when sent out by Krishna to find out a handful of wicked men, returned without being able to find even one, is familiar to all.</p>
+<p>Evil and good are really different readings of the same thing.</p>
+<p>What appears to be evil for one is good for another, and what is good for one is bad for another.</p>
+<p>As Swami Vivekananda says, “ Life is neither good nor evil.</p>
+<p>It is according to different states of mind in which we look at the world.</p>
+<p>The most practical man would neither call it good nor evil.</p>
+<p>Fire by itself is neither good nor evil; when it keeps us warm, we say, how beautiful is fire ;- when it burns our finger, we blame the fire; still, it is neither good nor bad;</p>
+<p>as we use it, it produces that feeling of good or bad, and so does this world.”</p>
+<p>“ Among frauds,” says Sri Krishna, “I am game and of all things glorious I am the glory.”</p>
+<p>(Git&amp;, X, 36.) ‘‘I am Myself misery, and Myself happiness,” says the sage. (Maitreya- Upa., III.)</p>
+<p>Viewed in this light, there is really neither good nor evil, even from a lower standpoint ; good and evil are but the obverse and reverse of the same coin. There is nothing that is absolutely good nor is there anything that is absolutely evil.</p>
+<p>Everything in the world has two sides, it is Janus-headed as it were. every thing, good and evil are so cunningly mixed that at no time is it possible to single out the one from the other.</p>
+<p>“The divine effort,” says Emerson, “is never relaxed, the carrion in the sun will convert itself to grass and: flower; and man, though in brothels, jails or in gibbets is on his way to all that is good and true.” Such being the nature of evil, the precept, resist not evil, practically means, do not abuse nor commit any act of violence against any man with the idea of resisting evil; for, there is nothing that is really evil in the world. have no right to think that any man is an evil-doer and proceed to chastise him with that impression.</p>
+<p>‘“ Judge not that ye be not judged.”</p>
+<p>This is exactly what Christ should have meant when he said</p>
+<p>“ Resist not evil.”</p>
+<p>It is really one of the grandest precepts that ever were addressed to mankind.</p>
+<p>It means that everything in the world is divine, not. merely in. the sense. that everything rests on divine sanction but everything in. the world</p>
+<p>God, says the Chandogya</p>
+<p>Upanishad,</p>
+<p>“All the world is God.” “All this world is N4&amp;r&amp;yana,”</p>
+<p>says the Narfyana Upanishad.</p>
+<p>Says the YAgnavalkya Upanishad, “Since God is in everything, one should worship the horse, the Chandéla (a man of low caste), the cow, the ass, and other things, prostrating before them like a tree fallen on earth.”</p>
+<p>In a world which is every inch of it a manifestation of the Deity, where naught exists outside God, “what is there which can be regarded as evil?” How grand therefore is the precept ‘Resist not evil’.</p>
+<p>Christ says “Ye have heard that it hath been said, an eye for an eye and a tooth for a tooth, but I say unto you that ye resist not evil.”</p>
+<p>It is a false idea to think that evil exists in the world and :that as if there is no God to remedy it, the burden of resisting and overcoming it rests on our shoulders.</p>
+<p>The sage says, “I am all that is, there jis nothing besides me.</p>
+<p>I am the witness of all the world, nothing could happen except at my bidding.</p>
+<p>I am the ‘murderer and the murdered, the robber and the robbed, the offender and the offended.”</p>
+<p>Thus seeing himself everywhere, how could he fight himself against himself.</p>
+<p>If this be the correct interpretation of the teaching, it may be asked, how it helps us in the solution of our difficulty.</p>
+<p>If everything be ourself, true, complete non-resistance is secured: but how are we to act in the cases we supposed, as for instance, that of the girl who being outraged seeks our protection.</p>
+<p>The girl and the ruffian are both our own Self and how are we to act in the pre-wens wane. “MneS ediniin's reply is,' Do wha duty nds, apart from all other considerations.’</p>
+<p>Do not go and resist the offender with the idea that he is an evil-doer or anything of that sort.</p>
+<p>You are placed in a particular position by God, and therefore do his bidding to the best of your power and leave off all other considerations. According to the Vedanta, the sage, the perfected man is in reality God himself and in the phenomenal plane he is the instrument of God.</p>
+<p>Whatever he does, he knows to be really the doing of God.</p>
+<p>He is free from all responsibility, for, his egoism is dead.</p>
+<p>He is no longer an individual separate from God.</p>
+<p>God speaks and does through him.</p>
+<p>He therefore does at all times what the situation he happens to be placed in requires, and there the matter ends.</p>
+<p>In the case supposed, since the girl solicits his protection he will readily give it and defend her to the best of his power, whether he succeeds or fails will be nothing to him nor would he care to abuse the offender by calling him a wicked man.</p>
+<p>Here is the highest non-resistance.</p>
+<p>A classical example of non-resistance in the truest sense of the word is found in that wonderful book—the Ramayana.</p>
+<p>Even after the first day’s battle when Révana stood vanquished on the field, his head hung down for shame, R&amp;ma said, ‘“ Ravana, you have fought like a hero, but’ your fight is useless.</p>
+<p>This very instant, Ican put an end to your life if I choose, but I shall not choose.</p>
+<p>I have given you a number of opportunities and shall yet give you one more, consider if it will not be good for you to deliver over poor Sit&amp; to me, consider well and act. If you heed my advice you will be prosperaus; 344 otherwise,</p>
+<p>I shall be odliiged to put an end to. your life.”</p>
+<p>Such coolness, such kindness and love for the worst of enemies, these are the marks of non-resistance. Even in a cause where his dearest Sita was concerned, Rima fought not for selfish purposes nor with any wrath or indignation towards his enemy, but for duty’s sake. He was placed ina situation in which he was obliged to act as he did, and not with the slightest idea of resisting evil.</p>
+<p>The intelligent inquirer will, at this stage, certainly not fail to ask how this will be possible.</p>
+<p>The slightest things upset and moral indignation the man of conscience is unable to control.</p>
+<p>The answer is, so long as there is the idea of evil, moral indignation is perfectly natural and quite in place; but, when one rises to the grand conception of the divinity of the universe, evil ceases for him and with it moral indignation.</p>
+<p>Doing what the situation requires and that not with any sense of egoism, but, doing as at the bidding ef God, this will take the place of moral indignation and the like,</p>
+<p>The sage who acts in this way with his mind firmly fixed in the truth of himself being the Brahman, is not responsible for what he does, for, it is not he that really acts; for him, as. the</p>
+<p>Gita says, thére is inaction (akarma) even. in action, even acting he does not act (IV, 17, 27).</p>
+<p>The great Rishi Suka once felt a doubt whether it is possible to live an active life in the world and yet be a real sage.</p>
+<p>For the solution of this doubt he was directed. to go to Janaka the great Raja-Rishi. Janaka answered Suka’s question in a practical way. He ordered one of the criminals who were being tried in his court just then, to carry on his head a flat vessel filled with water without letting “fall a single drop on the penalty of losing his head.</p>
+<p>He was guarded on both sides by soldiers with drawn swords who were commanded to chop off his head the moment a drop of water was spilt.</p>
+<p>His hands were tightly bound with fetters and he was to go round the court in a grand procession preceded by beautiful dancing girls dancing in the most fantastic fashion.</p>
+<p>There were diverse kinds of musical instruments, gaily playing, athletes performing wonderful feats with the applause of the whole court, and he was followed by’ several bands of men all trying their best to divert his attention from the vessel on his head and make him turn round. The criminal, however, was all attentive to the vessel his head and he saw nothing but the bands of soldiers who stood round him with drawn swords.</p>
+<p>Thus he succeeded in going round the court without spilling a drop of water.</p>
+<p>Janaka as soon as the experiment was over, looked at Suka’s face and he said. doubt is now all cleared.</p>
+<p>Your mind is so entirely with the Paramatman as this man’s was with the vessel on his head and though you are ruling a kingdom you have no touch with the world.</p>
+<p>O holy sage, I adore thee as my master,” and took leave.</p>
+<p>Now what Janaka did is exactly what Krishna asks Arjuna to do. Just as that Royal Rishi was punishing criminals, making wars and ruling kingdoms, so is Arjuna advised to fight with his mind, firmly fixed upon God and leaving all other considerations.</p>
+<p>Krishna’s advice then, instead of being opposed to the teaching ‘resist not evil’ is really the triest interpretation of it.</p>
+<p>To do what the situation requires without the limited ideas of good and evtl—this is what is meant by non-resistance and this is what Arjuna was advised to practise.</p>
+<p>have seen that Krishna’s advice to Arjuna, instead of being opposed to the doctrine of non-resistance, which has been proclaimed as an ideal in nearly all the countries of the world, is indeed the truest interpretation of it.</p>
+<p>It was really a bold thing for a teacher of morality, as Krishna was, to advise a man to fight even against his will, and therefore it is no wonder that critics like Bishop Caldwell attacked and censured the Git&amp; with all the vehemence of a foreign Missionary.</p>
+<p>We have done what we can to show that Krishna is not so bad a teacher as our Christian friends in their ignorance represent him to be and that the great Git&amp; sdeservedly called the Song Celestial, is the best key to the scriptures even of other countries.</p>
+<p>The difficulties we had to contend will all vanish and the explanations we had to offer become likewise unnecessary if we call back to our minds the philosophical signification of Krishna and Arjuna.</p>
+<p>Krishna, as we know represents the Paramatman eternally tutoring, counselling, and guiding the human mind which is symbolised as Arjuna.</p>
+<p>According to this allegorical or rather philosophical interpretation of the Git&amp;, an advice which was given to fight unmindful of the ties of brother, father, teacher and friend is perfectly legitimate and easily intelligible.</p>
+<p>Duryodhana and his host represent, as we said, the bad Vrittis, the evil propensities and thoughts of the mind, while the army of the Pandavas and their allies, all stand for those good tendencies, pure Sankalpas and noble thoughts which make for the liberation of the individual.</p>
+<p>In the battle both the good and the bad Vrittis of the mind have to perish, for Moksha or the seat of final release is absolute rest. “That is the highest state,”</p>
+<p>says the Maitrayani Upanishad, “where all the Vrittis of the mind have perished and where there is neither sleep nor thought.” “Let the wise subdue his speech by mind, subdue his mind by intellect, subdue his intellect in the great self and subdue this also in the quiet self.””</p>
+<p>(Kath.-Upa., IIT, 13.) That the highest state is one of absolute rest where the mind is completely dead, as it were, is well described in the following Sruti.</p>
+<p>“The wise think that the Fourth which is cognisant of neither internal nor external objects nog of both, which is not a compact mass of knowledge, is neither intelligent nor unintelligent, which is invisible, not acting; incomprehensible, undefinable, incapable of proof and indescribable and which is the sole essence of J-am-ness with no trace of the conditioned world, all calm, all bliss, without duality.</p>
+<p>This is the Atman; it should be known.” (Mand.-Upa., 7.)</p>
+<p>For attaining to this state, the.:mind must be completely subdued and all activity has to cease ; for action necessarily implies imperfection..</p>
+<p>“ Where there is, as it were, duality, there sees another another thing, there smells another another thing, there tastes another another thing, there speaks another another thing, there hears another another thing, there minds another another thing, there touches another another thing ; but how does one, to whom all has become mere soul, see anything, how smell anything, how speak anything, how hear anything, how mind anything, how touch anything, how know anything?”</p>
+<p>(Bri.-Upa., IV, iv, 15.)</p>
+<p>Saintship, says the Git&amp;, is ‘ceasing from ajl the works’. The man therefore who aspires to realise the Atman, in other words, to know himself, which has been described as *the highest end, the best riches, the supremest world, the greatest joy,’ should strictly follow the Upanishadic precept above quoted—' Let the wise subdue his speech by mind, subdue his mind by intellect, subdue his intellect in the great self and subdue that also in the quiet self.”</p>
+<p>This holding back of the senses and the mind is what is called Yoga.</p>
+<p>“ The state which ensues when the five organs of knowledge remaig with the ‘mind, and intellect does not strive is called the highest aim.</p>
+<p>When all the desires cease which were cherished in one’s heart, then the mortal becomes immortal; then he obtains here (in this world) Brahman.</p>
+<p>When all the bonds of the heart are broken in this life, then the mortal becomes immortal; this alone is the instruction of all the Vedas.”</p>
+<p>(Ka.-Upa., II, vi, 10, 14,15.)</p>
+<p>Such ambitions as that of doing good to the world and so on, however good and useful in their own way, are real hindrances in the way of Yoga and therefore have to be</p>
+<p>349 subdued with effort.</p>
+<p>All restlessness is imperfection and shows lost balance.</p>
+<p>Therefore however good may be the ideas and aspirations that might spring in one’s mind, however helpful they may be in the earlier stages of spirit-progress, the endeavour of one who has advanced so far as to long for release from this world of M&amp;ya, should be to keep them al] down and strive with singleness of aim and intensity of purpose to realise that which is the end of all Karma and whose nature is absolute, blissful and imperturbable rest.</p>
+<p>GNANA—THE DIRECT, MEANS</p>
+<p>TO MOKSHA HAVING thus far dwelt upon a difficulty which will not fail to strike the intelligent reader at the very outset and vindicated Krishna, from the charge of preaching a dangerous doctrine, let us resume the thread of our “thoughts’ and sketch out, as we proposed, the plan of the</p>
+<p>Gité.</p>
+<p>Krishna, saw, began with giving a&gt; philosophical dignity to the problem of Arjuna, and taising it from the plane of narrow practical considerations, he viewed it from the stand-point of the perfect sage.</p>
+<p>After showing how, from the philosopher's point of view, there was no sin in Arjuna’s fighting, he descends to the plane of a Kshatriya and urges his friend to fight and thereby do his cagte duty.</p>
+<p>Then he propounds the philosophy of action and shows how action when performed without caring for its fruits and as a service to the Lord throws open by itself the doer to that exalted state of bliss, where man is free for ever from the liability to be played upon by the world.</p>
+<p>The tact with which Arjuna is made to forget the hour and lose sight of his individual problem is simply admirable, and the question even so early as in the second chapter</p>
+<p>350 GNANA—THE DIRECT MEANS TO MOKSHA 351: is no longer, whether it is just or unjust to kill the Kauravas, but what are the marks of a perfected sage, how would he speak, what will he do and how would he behave?</p>
+<p>(11, 54.)</p>
+<p>The remainder of the second chapter is taken up with a description of what is known as Sankhya-Yoga.</p>
+<p>Then the question comes “If O Lord thou thinkest that wisdom is better than action, why doest thou counsel me to engage in a horrible deed ?” The reply to this question forms the subject of the three subsequent chapters—three, four and five.</p>
+<p>How action leads to wisdom sand how wisdom is surcease from all works, are elaborated in these three chapters with wonderful fullness, so much so, that though the germs of Karma-Yoga are found in the Upanishads, the credit may well be said to belong to the Gité more than to anything else, of having thrown open an almost new path to salvation, which, though by itself not all-sufficient, yet goes a great way towards the end.</p>
+<p>The mutual relation between the two Yogas, Karma and Gnfna is explained in VI, 3, which says that for him who desires Gnana-Yoga, Karma-Yoga is necessary and for him who has attained the former control of mind is the chief requisite.</p>
+<p>It is often erroneously supposed that Karma action forms a distinct</p>
+<p>Yoga sufficient by itself to procure liberation, and when performed with non-attachment is as efficient as Gnfina.</p>
+<p>That this is impossible has been again and again shewn in the pages of this journal both by argument and scriptual authority.</p>
+<p>All that Nishk&amp;amya Karma can do to the individual is to bring about Chittasuddhi or purity of mind and qualify him for the attainment of wisdom, which alone forms the Sakshat-Sddana,</p>
+<p>1.e., the direct’ cause for liberation from the bonds of conditioned existence.</p>
+<p>This has been repeatedly stated in the Git&amp; also, as for instance in thé verse already quoted (IV, 38), which says, “In this world there is nothing so purifying as Gnana;</p>
+<p>but the Karma-Yogi realises for himself that Gnana in course of time.</p>
+<p>There can be no doubt however that the great author of the Gita gives a very high place to Karma-Yoga.</p>
+<p>Not merely does he prefer it to abstinence from work (vide verses from 4 to 7 of Chap. HII and 2 to 5 of Chap. XVIII), but he often goes so far as to say that ignorant men, and not. those that are wise, speak of the Sankhya and the Yoga, i.e, Gnéna-Yoga and Karma-Yoga different (V, 4}. In the next verse he adds “that place which is gained by the followers of Sankhya-Yoga is also attained by the Karma Yogis.</p>
+<p>He who sees that the Sénkhya and Yoga are one, sces indeed.”</p>
+<p>But al) that is meant by such verses, which would appear to contradict the one above quoted (IV, 38) is that the difference between the two Yogas is one of degree ; the latter is placed on the same footing with the former, only to emphasize the certainty of its securing the desired end, wz., Moksha.</p>
+<p>But, since even the Gnani is urged to’ work for the benefit of others, and since action is de« .clated indispensable in the case of all others, a doubt may arise whether Gnana alone by itself can lead to salvation, or whether it requires the help of Karma also to accomplish that end.</p>
+<p>It is‘admitted that the doing of Karma is better than abstaining from it and that action is a necessity of one’s nature so long as he is bound by Avidya (ignorance) and is not. master of himself, but it is asked whether Gn&amp;na cannot make for liberation without the help of Karma.</p>
+<p>The Git&amp; has indeed misled many, and, mistinderstanding certain passages in it, there have not been wanting men to uphold the theory that Gnana by iteelf cannot secure emancipation and that it requires the help of Karma also.</p>
+<p>This view is endorsed by Bhartruhazi, one of the early commentators on the Brahma-Sétras; ‘ Gnfna and Karma are regarded by these people as co, ordinate causes for Moksha and they are compared to the two wings of a bird, and it is said that, just as the latter cannot fly by the help of one wing alone, so man cannot attain liberation by the help of Gnéna or Karma separately.</p>
+<p>It is also asserted not only that Karma should go hand in hand with Gnéna, but that Gnana itself would get destroyed like an unwatered plant but for the nourishing support of Karma.</p>
+<p>In answer to these erroneous views Sankara says in his commentary on the Gita, “ Gnana Kills out all semse of duality and confers liberation. Karma, on the other hand, depends upon the sense of différentiation of its requisites, action, causes (material and efficient) and its result.</p>
+<p>The ideas of ‘J,’ ‘mine,’ ‘I am agent,’ ‘I am enjoyer,</p>
+<p>‘I am a Brahmin,’</p>
+<p>‘I am a householder,’ and the like have been superimposed upon the Atman from eternity through</p>
+<p>Avidy&amp; ignorance.</p>
+<p>The knowledge,</p>
+<p>‘I. am without M4ay&amp;,’ ‘I am not agent,’ ‘I am actionless,’ ‘there is no result which has to be obtained by me,’ ‘there is naught outside me,’ destroys the sense of differentiation, without which Karma is impossible, and Avidy4, which is the prime source of that sense.</p>
+<p>Mere Karma cannot remove this sense of differentiation and Avidy&amp; just as darkness cannot remove darkness.</p>
+<p>Gn4dna the other hand, kills out both, therefore Gn&amp;na and Karma cannot co-exist (and much less can be co-ordinate causes for Moksha).</p>
+<p>Hence only Gnéna can bring about salvation ” (vide his comment on , XVIII,</p>
+<p>In another place, he observes, “Moksha which consists in self-realisation is promised only to the Gn&amp;ni, there is no other road to it except Gnana.</p>
+<p>To go by any other road will be useless like going towards the East with a view to reach the Western ocean (vide commentary</p>
+<p>XVIII, 55).</p>
+<p>Says the author of the Vedanta S4ra, .““ Those learned men who wrote the comments on the Vedénta before the time of Sankarach4&amp;rya, taught that in seeking emancipation, it was improper to renounce religious ceremonies, but that the desire of reward ought to be forsaken, that works should be performed to obtain divine wisdom, which being acquired, would lead to emancipation; that works were not to be rejected, but practised without being considered as a bargain, for the performance of which a person should obtain such and such benefits; that therefore ‘works, and the undivided desire of emancipation, were to be. attended to;-which is illustrated in the following comparison: Two persons being on a journey, one of them loses his horse and the other his carriage ; the first is in the greatest perplexity and the other, though he can accomplish the journey on horseback, contemplates the fatigue with dissatisfaction.</p>
+<p>After remaining for some time in great suspense, they at length agree to unite what is left to each, and thus with ease accomplish their journey.</p>
+<p>The first is he who depends on works; and the latter, he who depends on wisdom.</p>
+<p>From hence it will be manifest that, to obtain emancipation, works and divine wisdom must be united.</p>
+<p>Formerly this was the doctrine of the Vedanta, but SankardAch4rya ina comment on the Bhagavad-Git&amp; has by many proofs shown that this is an error; that works are wholly excluded, and ‘that knowledge alone, realising everything as Brahma, procures liberation.”</p>
+<p>This point may now be considered as fairly settled and indeed, the Gité itself when rightly read gives little room for doubt in that matter for, besides the verses which explicitly give preference</p>
+<p>Gn&amp;ana, the very arrangement of the work shows that Karma is simply a means for attaining wisdom and forms a lower rung in the ladder which leads to Mukti or release.</p>
+<p>At the end of almost every one of the first six chapters Gnana is glorified, and self-realisation is distinctly pointed out as the end to which Karma-Yoga is one of the means.</p>
+<p>At the same time, it cannot be denied that Krishna lays special stress upon the fact that Gn4na, instead of unfitting a man for the world, as it is vulgarly supposed to do, brings about the best adjustment to its ways. A Gn&amp;ni need not be a recluse, he need not fly away from the haunts of men and live in lonely forests and mountain-caves and be dead to the world, but he is to liye in the world and yet be out of it. He should perform actions though not for himself, yet, for the sake of others, for the world follows whatever example the wise men set.</p>
+<p>‘And they should not,’ adds Sri: Krishna, ‘allow a difference of opinion to spring up in the ignorant who are desirous of performing Karma.</p>
+<p>On the other hand, they should themselves perform actions in the regular way and make others also do the same’</p>
+<p>(III, 26).</p>
+<p>This is the essence of Krishna’s teaching in the first few chapters ; and this, he says, he first taught to Sarya —the sun-god, Sarya taught in his turn to Manu, Manu taught to Ikshwaku and then it descended traditionally to kings and sages.</p>
+<p>Here Arjuna properly asks, “Thou wert borm recently and Sfirya was born long ago, how shall I comprehend this which thou sayest, “I was the first to declare</p>
+<p>Krishna’s answer involves an important philosophical doctrine which we shall next proceed to consider.</p>
+<p>I. ORDINARY THEORIES NOW we come to one of the most puzzling questions of Indian philosophy rather theology—the question of Avatars (incarnation).</p>
+<p>In reply to Arjuna’s inquiry “Thy birth was later, and prior the birth of The Sun;</p>
+<p>how should</p>
+<p>I understand that thou taughtest this Yoga in the beginning?” the Lord replied “ Many births of Mine have passed ...</p>
+<p>presiding over My own Nature,</p>
+<p>I am born by My Maya.</p>
+<p>Whenever there is a decay of religion,</p>
+<p>O Bharata, and there is rise of irreligion, then I manifest Myself.</p>
+<p>For the protection of the good, for the destruction of evil-doers, for the firm establishment of Religion I am born in every age.</p>
+<p>.” (IV, 4—9.)- Now what are we to understand from the above ?</p>
+<p>The popular conception of Avatara is that iywara, the Lord, descends from heaven and creates himself in a particular form and that therefore Rama and Krishna were not men, but really Iywara in human form. great Hindi poet makes Brahmé the Creator say in accordance with the popular theory, “O N&amp;rayana, that thou hast. created Thyself as Narasimha is itself enough</p>
+<p>300 to prove that thou art self-created.</p>
+<p>If thou canst thus create</p>
+<p>Thyself at will what wonder that Thou didst create me!” This popular conception is often fancifully elaborated, and it is said that when Rama, Krishna and others were incarnated, Vaikuntam the abode of Vishnu became vacant for the time and that when these Avatars departed from the earth Narayana went back to His Heaven.</p>
+<p>It is expressly stated both in the Ramayana and the Mah&amp;bh4&amp;rata that Mah&amp; Vishnu left the bodies of Rama and Krishna when they died and went to his abode, Vaikunta.</p>
+<p>This conception is on the very face of it unphilosophical, for the Lord being omnipresent, He cannot with any propriety be said to vacate Vaikunta or Kailas and go to some other Loka.</p>
+<p>Of course for the uncultured masses whose intellect is in an undeveloped and: childish state, this picture will do, and indeed it is the ‘best that could be thought of.</p>
+<p>And considering the nature of the people to whom it is addressed, the poetry in: it is more than a recompense for the absence of philosophical accuracy, and inasmuch as anthropomorphism holds sway over the human mind, Rama and Krishna are very rich additions to the Hindfi pantheon.</p>
+<p>Personal God is a stepping stone to the Absolute Impersonal, and is an invaluable help in the earlier stages of spiritual evolution, and, so long as the theory of God descending on earth and assuming the shape of man does not pretend to be an absolute and final philosophical truth, we have no quarrel with it.</p>
+<p>But there is another theory put forward, namely, that whenever any incarnation takes place, the Logos ‘descends to the plane of the soul and associating itself with it works in and through it on the plane of humanity for some great thing that had to be done in the world’. This theory appears to be plausible, but on closer examination, I venture to think that though it has an air of philosophical accuracy about it, it is as much open to objection as the preceding one, and is totally opposed ta the teachings of our S&amp;stras.</p>
+<p>In the first place, The Lord is omnipresent and therefore His descending and ascending have no meaning whatsoever.</p>
+<p>That He is omnipresent and that there is nothing outside Him is repeatedly declared in the Gita itself:</p>
+<p>There is nought else higher than I. (VII, 7.)</p>
+<p>V&amp;sudeva is the all. (VII, 19.)</p>
+<p>By Me all this world is pervaded. (IX, 4.)</p>
+<p>I am the Self, O Gud&amp;kesa, seated in the heart of all beings: I am the beginning, and the middle, and the end as well, of all beings.</p>
+<p>The Lord dwells in the heart of all beings. (XVIII, 61.</p>
+<p>Indeed there are numberless passages in which the omnipresence of the Lord, the Logos is distinctly expressed, and therefore the doctrine that Logos descends and unites with a soul with the object of incarnating is plainly unphilosophical.</p>
+<p>This theory, however is due to a still more vicious doctrine that the Logos is something different from Brahman.</p>
+<p>According to this doctrine the Logos, though not different in essence from Parabrahman, is yet different from it in having an individualised existence and being: one of the many centres of energy manifested by it. 360 This is a view which is not merely not supported by our SAstras, but contrary to the spirit of the whole Vedanta. Both in Vedantic dualism and qualified monism, fywara is the same as Brahman in every respect and in the Advaita it is simply an aspect of Brahman.</p>
+<p>It is Brahtman looked at from the standpoint of the Jiva, the false self, which is bound by nescience;</p>
+<p>it is Brahman reflected in Maya, so to speak, and viewed through that veil. Says Sankardchdrya</p>
+<p>‘“ Brahman is apprehended under two forms; in the first place as qualified by limiting conditions owing to the multiformity of the evolutions of name and form (in the multiformity of the created world) ; in the second place as being the opposite’ of this, t.e., free from all limiting conditions whatever.</p>
+<p>Compare the. following passages; Bri.-Up., IV,5,15... Kh:-Up.,</p>
+<p>VII, 24, 1... Taitt. Ar, III, 12,7... Sv.- Up.,: VI, 19... Bri-Up., ITI, 3, 6... Bri.-Up., ITI, 8,8... All these passages, with many others, declare Brahman to possess a double nature, according as it is the object either of Knowledge or of Nescience. ... And although the one Highest Self only, i.e., the Lord distinguished by those different qualities constitutes the ebject of devotion, still the fruits of devotion are distinct according as the devotion refers to different qualities ” Com. on Ved. Siitra, I,1,11).</p>
+<p>Elsewhere he says “ Thus the Lord depends (as Lord, 7.e., Logos) upon the limiting adjuncts of name and form the products of Nescience... Hence the Lord’s being a Lord, his omnisci®ncé, his omnipotence, etc., all depend on the limitation due to the adjuncts whose Self is Nescience; while in reality none of these qualities belong to the Self, whose true nature is cleared, by right knowledge from all adjuncts whatever.”</p>
+<p>(Com. on Ved., Sitra, II, 1, 14.)</p>
+<p>In the face of such unmistakable statements, the doctrine above referred to, which distinguishes the Logos from Brahman professes to be a correct statement of- Sankara’s teaching! Indeed in his commentary on the Gita itself, this great champion of Indian monism again and..again speaks of Sri Krishna as if He were Parabrahman Itself and not any particular centre of energy which is called the Logos and is supposed to reside in the bosom of Brahman and to sleep in the time of Cosmic pralaya and keep waking at other times.</p>
+<p>In the very introduction, he says,</p>
+<p>“ The Git&amp; S4&amp;stra also expounds the nature of the Supreme Being and Reality known as Vasudeva, the Parabrahman which forms the subject of the discourse.”</p>
+<p>This statement clearly and directly denies what the late Mr. Subba Row, the author, perhaps of the erroneous view under reference, says “ Strictly speaking, the whole of this book (the Gité) may be called the book of the philosophy of the Logos ” as distinguished from the Parabrahman.</p>
+<p>How far this is from being right may be seen from what Sankara says. Commenting on verse [X, 1, he writes, “ The word * Now is imtended to lay stress on the following speciality concerning knowledge:</p>
+<p>this right knowledge alone forms the direct means of attaining Moksha as declared in the<sup id="fnref:p409-1"><a class="footnote-ref" href="#fn:p409-1">1</a></sup></p>
+<p>Again in his comment on verse IX, 14, he expressly says, “They always praise Me, their Lord, the very Brahman, they worship me the self lying in the heart..’ Indeed as a mere cursory reference will show the words tywara,</p>
+<p>VAsudeva, the Self, the Supreme Being are indiscriminately used as explanations for the ‘I’ of the Lord, though as in the XIIth chapter the distinction between worshipping the one and the same Brahman absolute and its nature reflected in M&amp;y4&amp;.</p>
+<p>This difference in worship certainly does not mean, as we have already seen, any difference between the Logos and Brahman, and there is not the slightest authority in Sankara’s commentary for the view held by Mr. Subba. Row who believed that he gave a correct statement of the teaching of that great philosopher (see page 58 of his Notes on the Bhagavad-Gita) and that the majority of the so-called Vedantins have totally misunderstood the latter.</p>
+<p>Next let us see if at least the Gita lends any support to the apparently strange view which we are now discussing.</p>
+<p>Says the revered writer who probably originated this view, “It is generally believed, at any rate by a certain class of philosophers that Krishna himself is Parabrahman—but the words used by Krishna in speaking of Parabrahman and the way in which he deals with the subject clearly show that he draws a distinction tween himself and</p>
+<p>Parabrahman</p>
+<p>It. will be noticed that when Krishna is speaking of-himself he never uses the word Parabrahman, but places himself in the position of Pratyag&amp;tma, and it is from this standpoint that constantly find him speaking. Whenever he speaks of Pratyag&amp;tma, he speaks of himself, and whenever he speaks of Parabrahman he speaks of it as being something different from himself.”</p>
+<p>A number of verses are quoted in support of this view but as to examine them all one by one will occupy needless space, I shall refer to a few only. In verse VIII, 11, the Lord undertakes to briefly declare the ‘ Imperishable goal’ (padam).</p>
+<p>This verse is cited as an authority for the position that Brahman is the seat for the Logos and not the Logos Itself, whereas it proves just the reverse.</p>
+<p>For in the verses immediately following, Sri Krishna Himself says that those who at the time of death think of Him reach the Imperishable goal and that those who think of Him and Him alone at all times easily reach Him, and reaching Him never again become liable to rebirth (VIII, 12, 13, 14, 15 and 16).. From this it is unmistakably plain that the Imperishable Goal is Sri Krishna himself, in.other words, tywara and Brahman are not different.</p>
+<p>Again verse</p>
+<p>21 of the same chapter, as Sankara points out, only describes the nature of the Imperishable Goal the means to reach which the above quoted verses indicate, so that the Akshara is nothing different from the Logos as Mr. Subba Row believes.</p>
+<p>The word Dhama, in the verse means rather Swarfipa than abode.</p>
+<p>Again verses IX, 4, 5, 6, prove just the reverse of what Mr. Subba Row asserts for Sri Krishna distinctly refers to Brahman as his own Unmanifest Swartpa, z.e., that aspect of Him which is beyond M4y4-—the Nirguna aspect.</p>
+<p>Verses 13—17 of the XIIth chapter only prove that there are two modes of worship, Saguna Updsana and Nirguna Upadsana and not as [ have already stated that there are two kinds of entities the Logos and Brahman.</p>
+<p>Verse XIV, 27, says, “I (the Logos) ain the abode of Brahman,” which means just the reverse of Mr. Subba Row’s statement that Brahm&amp;n is the abode of the Logos.</p>
+<p>Indeed this verse is by both the commentators Sankara and Sridhara explained as meaning, “I (Iywara) am the very Brahman,” ¢.e., the Saguna aspect of It, in other words, Its reflection, Its image; in the. world of Maya.</p>
+<p>Lastly, XV, 6, “ That the sun illumines not nor the moon nor fire: ‘That is My Supreme abode which having reached they return not,’ simply means that the real state of iywara which is supreme, 7.e., beyond Maya, is Brahman.”</p>
+<p>None of the above verses which are cited as authorities by Mr. Subba Row indicate, as we have seen, any difference between Brahman and the Logos.</p>
+<p>Besides, there is direct é¢vidence in the Gita itself to show that both are one and the same.</p>
+<p>For instance Sri Krishna first says (XVI, 2) “know me as the Kshetragna,” and then in describing the Kshetragna distinctly calls</p>
+<p>It Brahman</p>
+<p>(XIII,</p>
+<p>12), and verses</p>
+<p>29, 30, VIII, 18, 19, and XV, 18, 19, are some ef the many passages in which Sri Krishna identifies himself with the Supreme Brahman.</p>
+<p>I do admit that he often speaks of Himself as Iywara, but this only strengthens my position;</p>
+<p>or rather the orthodox Ved&amp;ntic position that ‘iywara and Brahman are not two, distinct entities, but only two aspects of the same Being, the Ekamevadwittyam of the Upanishads. Indeed how could the Vedanta whick does not tolerate the multiformity of even the universe find place for two distinct Gods ?</p>
+<p>Even at the risk of digressing from our subject, I dwelt on this matter at such length as it forms the corner-stone of the whale philosophy of Mr. Subba Row and his followers, and the leading idea in his notes on the Bhagavad-Gita.</p>
+<p>Their theory of the Logos being thus shown ‘to have no S4straic authority, their other theory of incarnation according to which the Logos unites itself occasionally with the human soul and incarnates as an avatar also falls to the ground, for the Logos is as omnipresent as the Brahman and therefore does not descend or ascend any more than the latter.</p>
+<p>Ifso, what is the correct explanation for the phenomenon of incarnation if indeed the latter be possible ?</p>
+<p>II. VEDANTIC THEORY</p>
+<p>What, then, is the correct theory of incarnation? It is a truism that, whatever exists, exists only in and through Brahman, and that the whole world is nothing but a manifestation of Him through the medium May4, and as such, in a certain sense, the ant is as much an avatar of God as Valmiki or Suka.</p>
+<p>Says the Svetisvatara. Upanishad: “Thou art the woman, Thou art man, Thou art the youth and the maid, Thou art the old man trembling. on-his staff...</p>
+<p>Thou art. the black bee, the green bird with red-coloured eye, the cloud in yucee ‘womb the lightning che the seasons, and the seas.”</p>
+<p>From this, it does not, by any means, follow that man, woman, the black bee and the parrot are all one and the same.</p>
+<p>They all, doubtless, are in essence, in their inmost Self, one in reality, but, as:‘phenomena, they are widely different from one another, and nothing could be more absurd than to treat them as equal to, or identical with one another in the. vyavahdric (phenomenal) plane.</p>
+<p>Their bodies or forms are in Vedantic philosophy some of the manifold and endless updédhis (vehicles) through which</p>
+<p>Brahman manifests</p>
+<p>Itself, and differ among themselves in the degree in which they manifest Him, just stones, glass and water differ among themselves their capacity reflect the sun. A sage, for instance, reveals more of divinity than does a poet, and the latter more than a miser and so on.</p>
+<p>It is, owing to this difference, that, though in a wide sense, everything in the universe is an avatér of Syvara, only, certain forms of individual existence have been regarded as such, owing to some extraordinary but by no means, supernatural qualities possessed by them.</p>
+<p>To support my statement with proper authorities, the same Sri Krishna who said, ‘I am both the seen and the. unseen, Vasudeva is the All’ says.also, ‘.Wherever there is power or glory in an extraordinary degree know that I am there.’ It is such extraordinary manifestations of power and glory which should be regarded as avatars, for, the Lord is in them in a special sense.</p>
+<p>That this is the correct theory of incarnation is borne out even by the popular conception, for people usually say of any extraordinary individual,</p>
+<p>“Ah, he is an avatdr.”</p>
+<p>History bears out that no man was regarded at his very birth as an avatd@r.</p>
+<p>Even those who are now by common. consent spoken of as gvatdrs of God, were not regarded as such at their very birth but only. by their subsequent deeds.</p>
+<p>Notwithstanding. the poetry. with which Srimat Bh&amp;agavata has depicted the life of our dear Jara Chora Sikh&amp;mani, Sri Krishna, it is easy to see that he was not looked upon as God by his immediate neighbours, friends and relations at his very birth or infancy, though his later deeds, which were extraordinary, impressed most of them with love, veneration and awe.</p>
+<p>To take another example, it is evident, from the life of Sri Sankara that he was not regarded as an avutdr of Siva in his days as he is now, nor was Buddha considered by his contemporaries as an incarnation of Vishnu.</p>
+<p>The Rama of V4almiki is very different from the Rama of Tulsidas and others, and more a man than God.</p>
+<p>By this it should not fora moment be understood that I deny the divinity of these mighty heroes; on the other hand, I affirm that they were God Himself, though in a special sense, in the sense in which the Lord says.</p>
+<p>‘Wherever there is power or glory in an extraordinary degree, know that Iam there,’ in the sense in which Jesus, though a man like ourselves, spoke of himself as the ‘Son.of God”. Rama and Krishna were doubtless divine in.their nature and avatars of God, but in, my.,humble opinion, only in’the above sense; for, any other theory would, as we have already seen, be unphilosophical, and we are bound, on account of the excellence of their character, the purpose of their lives and the service they have done to the world, to speak of them as God.</p>
+<p>One great service which sages have done to us is, to point out their great-mess and the divinity underlying it. ._Now let us examine the passage in the Gita selewing to the theory of incarnation in the light of the above explanation.</p>
+<p>Says the</p>
+<p>Blessed Lord</p>
+<p>“ Many births of mine have passed and of thine.</p>
+<p>All these I know, thou knowest not, O Parantapa.”</p>
+<p>The meaning of this verse evidently is, that the Jiva whose power of vision is obstructed by Avidyé, does not Know its past incarnation, while the Lord, whois born without being born, in other words, appears to manifest himself in the shape ot the variegated Universe, knows all his births being the All-knowing</p>
+<p>Antary4imin</p>
+<p>(inner ruler).</p>
+<p>It certainly does not follow from the above statement of the Lord that.He is actually born like ourselves.</p>
+<p>Indeed, to avoid such a supposition, He proceeds explicitly to state in the next verse that He is really unborn: He says “Though I am unborn, of imperishable nature and I am the. Lord of beings, yet presiding over my own nature ft am born-of May&amp;.”</p>
+<p>In commenting on this verse Sankara properly observes; Yet ruling over nature to which the whole: Universe is subject and by which deluded, the world knows not V&amp;sudeva its own self, the Lord: is born by his own M&amp;y&amp;.</p>
+<p>He has a body and: a birth but not én reality like other people.” Now this: interpretation has _ to ‘be carefully understood: Else it would lead to much of unphilosophical mysticism. It does not mean that the Lord is really born and yet His body unlike that of ours is transcendental as some have wrongly taken it to mean.</p>
+<p>Strangely enough Sankara’s interpretation has by more than one revered writer been understood as meaning that the lord’s birth is real, while His body alone is unreal and transcendental, though</p>
+<p>Sankara himself explicitly says that both the birth and the body of the Lord are alike unreal,: which means that His manifestation is real, only so long as we are under the deluding power of May&amp;</p>
+<p>Iam really surprised to find that. even some authoritative books. lay down the theory that in the case of Avaté&amp;rs: like Rama and Krishna though they actually lived,. moved, and had their being in the world of men, yet their bodies were not composed of matter like those of. ordinary men and this in spite of the direct statement of Anandagiri in his tika on Sankara’s commentary on the</p>
+<p>Méandfikya Upanishad that the bodies of R&amp;ma, Krishna and others were made of elements and therefore gross and material.</p>
+<p>Indeed, Sankara himself is as clear as. desirable.</p>
+<p>According to him the Lord:says “I have a body and a birth but not in reality ” for, He is imperishe able’ and unborn, while the jivas so long as they are mere jivas, have real births and bodies.</p>
+<p>What I méan. is that the latter’s births and bodies are as real as them: selves and last as long as the illusion of manifestation continues.</p>
+<p>Whereas the birth and body of:the Lord are not as real as Himself and are consequently iHusory, For: us, our births, deaths and bodies are real, for wé are in'a state of ignorance while for the Lord who is the ordainer of Maya, they are unreal.</p>
+<p>It clearly follows from what we have seen that Avat&amp;rs are real only in the phenomena! plane and that they are not caused by the Lord vacating His seat in Heaven and descending to us assuming transcendental bodies possessing some advanced individual and uniting with his soul as departed spirits are believed sometimes to do but that they are extraordinary manifestations in the hour of need.</p>
+<p>This exactly ‘is what Sri Krishna means when He says, “ Whenever there is a decay of Religion, O! Bh&amp;rata, and there is a rise of irreligion then I manifest myself.”</p>
+<p>Just as in the life of individuals when there happens any great unbearable calamity or any other sharp and apparently irremediable crisis, there comes forth some sudden help or consolation from a quiet unsuspected corner and in a most miraculous way;.so in the life of nations terrible Social, Political, or Religious crises raise up one or few giant men who, considering the circumstances of the case and the readiness with which they create order out of chaos and their almost superhuman ability, strike their contemporaries as nothing less than heaven-borh. It is these extraordinary manifestations of divine glory and grace which have been deservedly honoured with the glorious appellation of Avatars and have on ag ts ly worshipped as God Himself.</p>
+<p>I request the gentle reader to save me from the sacrilege of attempting to dethrone. Srt R&amp;ama,’ Srt Krishna and other universally recognised avatars from the high pedestal in which they have been placed by common consent,</p>
+<p>My endeavour, on the other hand, is to show that they are God himself and none but God. Certainly, if they are not God, who else is? If Rama the ideal of social and domestic virtues, the miracle of gentleness, goodness and valour, of heroism tempered with humility and prowess combined with mildness, a lion in war and a lamb in peace, the ideal lover, who wept torrents at his separation from Sita, but the dignity of whose character was such, that he would not take her back, unless her chastity was publicly vouched for by the gods above, who wept almost to death on the lap of his apparently dead Lakshmana, but only a few days after, extinguished, by a single arrow, Ravana, the tyrant of all the worlds, the “Suddha Brahma Paratpara Ram” at whose very sight the universe melts away, trembling like a ghost at sunrise but who is dear to poets and Bhaktas in his human form, blue like the sky holding the Kodanda (his bow) in his hands and walking the earth like a poor ascetic, the sweet Ramamiarti, whose name being the ¢éraka mantra, is in the heart of every pious Hindi from the Him@layas to the Cape; if Sri Krishna, the thrice blessed Lord who came into the world to act out in bright and never perishing relief, the divine drama of the universe, with all its apparent absurdities, incongruities and evils and showed that behind them all, was Himself, the Kapata nataka Sitradhéra (the cunning wire-puller of all this puppet-show), the incomprehensible Lord of thieves, who is Himself love and mercy, but is yet the cause of all mischief, hatred and war, the ideal child, whose little pranks which are in the lips of every Hindfi mother, are so many revelations of the meaning of the world’s scriptures, the ideal lover, whose dalliance with the blessed Gopis and beautiful R&amp;adh&amp;, teach more than all the Upanishads do, the cunning diplomatist, whose subtle contrivances are the laws that govern the world, the ideal warrior by whose very presence the world struggles on to truth and justice, the teacher of teachers, who taught all the philosophy of all the scriptures, of all religions, of all the worlds put together in the brief space of three hours, the bachelor with sixty thousand wives, the humble hostage of Satyabhama&amp; whose weight exceeded that of all the jewels of all his wives and loves, but was just equal to that of a small Tulsi leaf of Rukmani, the deceitful friend, who, by just one wink of his eye, transformed Narada himself into a poor woman with many children, the piping, dancing, sporting</p>
+<p>Shepherd, always playful, always cunning, and always love-making, the bright idyll of whose life is unparalleled for the charm of its poetry, or the variety of its incidents and the depth of its philosophy, Krishna the péirna avatar—if these are not God, who else could be? Rama and Krishna must be God, or there is no God at all.</p>
+<p>There can be no other alternative.</p>
+<p>Truly does Lilasuka sing acragrarareaed farmaay frararacaar:.</p>
+<p>fafag qaty asia sofraiguas frags Il ye who are weary of wandering in vain in the wilderness of the S&amp;stras, search for the Meaning of the Upanishads</p>
+<p>(Sri Krishna) in the cottages of the shepherdesses, where is tied down mortar.</p>
+<p>We might add, or on the banks of the Ganges, where It stood embracing a boatman (Guha).</p>
+<p>Our object in discussing the theory of incarnations, is not to prove that Rama and Krishna were men but that God neither descends nor ascends as the other theories on the subject suppose, but that He is everywhere, in the atom as much as in the planet, in the ant as much as in man.</p>
+<p>This omnipresence we may all theoretically recognise, but philosophy or at least the Vedanta is no theory.</p>
+<p>Its. object is to enable us to practically realise what we intellectually comprehend. One great help to such realisation, is to direct our attention to the grander manifestations of divinity, which is almost a necessary preliminary to high er worship, which consists in seeing Him in everything and everything in Him.</p>
+<p>In the Christian Bible, God is represented as having first spoken through thunder and lightning. was long after this, that the Prophet Elijah recognised Him in the beautiful calm of nature, and much later still, did the voice come forth ‘the kingdom of God is within you’.</p>
+<p>Naturally we are‘more readily attracted by the grander manifestations of nature than by the lesser.</p>
+<p>That is why Sri Krishna speaks of his grander manifestations does in the tenth chapter of the Gita where He describes his Vibhfiti</p>
+<p>(wealth of manifestation),</p>
+<p>‘Of the Vedas I am the Sama Veda, I am VAsava of the Gods, etc.,’ before he explains that He is Himself the Kshetrajna in all Kshetras (XIII, 2), in other words, identical with the individual soul.</p>
+<p>These incarnations then, being extraordinary manifestations of God’s power and glory, are pajarha, worthy’ of adoration, but the best way in which a mumukshu (seeker after salvation) could worship them, is to regard them as nothing less than Brahman and always meditate en them as such.</p>
+<p>It is specially with this purpose that the Ramat&amp;apani, Ramarahasya, Gopalatapani, Krishnopanishad, and</p>
+<p>Kalisantharandpanishad, have been composed by the Rishis.</p>
+<p>To look upon them as some Logos or some incarnation of some particular deity vacating Heaven and descending into earth, however good they may be for the many, would not altogether satisfy the longings of the genuine mumukshu, and it is from his standpoint that the subject is discussed here at some length.</p>
+<p>And Sri Krishna himself, whenever He says ‘I’ in the Gita, always talks of Himself as Brahman or ifywara.</p>
+<p>And the same does Rama do in the Sitarfmfnjanéya samvada and the Adhydtma Rémaéyana—facts which confirm the interpretation of Arjuna and’ Krishna as the mind and the Atman with which we started at the outset of this discourse on the Gita.</p>
+<p>Gita—A PRACTICAL SASTRA</p>
+<p>It seems we may be endlessly discoursing on the Gitaé.</p>
+<p>It is one of those books, on every word of which volumes may be written.</p>
+<p>It is infinite like its author, the more one reads it, the more mysterious and suggestive does it become. Numberless commentaries have been written upon it, but it is more than doubtful if it has become more intelligible on that account.</p>
+<p>It seems to be like an impenetrable maze, where a number of gates seem to open out, but only really lead into the interior. Every verse in the book seems capable of being interpreted in a number of ways, each contradicting the rest ; and it is no wonder that it has become the subject of so much of theorisation in these days when thinkerg do little more than theorising.</p>
+<p>For instance, one says that the book is electric in its tendency and attempts, though not with perfect success,.to reconcile all the six ancient schools of Indian philosophy.</p>
+<p>Another says that, it is a Sankhya- Yoga reconciler, another that it is a Yoga-Vedanta reconciler, another that it is all Vedanta, another that it is purely</p>
+<p>S&amp;nkhya and has nothing to do with the Vedanta.</p>
+<p>All these thinkers find authorities for their theories, all in the same Git4, and fight with one another as if the book was meant only for such quarrels, and its value depended. entirely upon the result.</p>
+<p>It.is not ‘always that the fight rests between the contending parties, sacred names are dragged into discussion and it is not rare to hear that such and such a commentator is a fool, such and such is a genius, and.so on.</p>
+<p>Nor is the author himself spared, one calls Him a dangerous teacher, another that He was an ill-qualified teacher who himself had not known the truth, another that he was confused himself and gave utterance to a half truth here and a half truth there with’a lot of contradictions and absurdities.</p>
+<p>I have no idea of deciding between these various theories, for, in my opinion, no amount of such theorisation and discussion upon the merits of the commentators and the author, can lead us tothe truth.</p>
+<p>The primary object of the Gita, that for which it was proclaimed to the world zs to teach the way to obtain undisturbed peace.</p>
+<p>It is the daily experience of everyone, that such peace and ‘happiness are far from one who is attached to the world. The.only wayan which it could be obtained 7s, as repeatedly declared in the Gita, self-realisation.</p>
+<p>All other things are only preliminaries to this.</p>
+<p>Wise men say that there are three great secrets included in the Gita, namely, that one should perform one’s duties in life (Swadharmacharana), secondly, that one should discriminate between the self and non-self, and thirdly, that one should realise that everything that exists, gross and subtle, movable and immovable, and the visible and the invisible are nothing but Vasudeva.</p>
+<p>These secrets are respectively called guhya</p>
+<p>(secret), guhyatara (more secret), and. guhytama (most secret).</p>
+<p>Theifirst.is taught jn the second, third, fourth, fifth and eighteenth Chapters. The second, in the second, sixth, thirteen and the succeeding Chapters.</p>
+<p>.The third, in the seventh, eighth, ninth, tenth and succeeding Chapters...</p>
+<p>‘These three secrets—so called, not because they are to be jealously ‘guarded from the ears of the common many but because they are sacred—represent the essence of the Vedanta, and indeed of all the Scriptures of the world.</p>
+<p>They form the cream of religion, and though they have been expressed in a few words, to understand them aright and realise them is a task which is beyond the reach of more than ninety-nine per cent of the human race.</p>
+<p>We are all accustomed to hear that God is omnipresent and very often say it ourselves too.</p>
+<p>But how few of us understand the idea contained in the word omnipresence and how much fewer still are those who really feel it in everyday life.</p>
+<p>This omnipresence of God is the last and the greatest of the three secrets referred to above and Sri Krishna expresses it in the words</p>
+<p>SCR IRS ET both the sat and the asat am I,O Arjuna.</p>
+<p>Though we are accustomed to the expression that God is everywhere, few of us pause to think in what way God is omnipresent. There are difficulties connected with this idea of omnipresence.</p>
+<p>For instance one might ask, ‘If God is everywhere, why do I not feel it, or argue, ‘ Since he is everywhere, even my wicked thoughts are none but His; and so on.’</p>
+<p>All this is said only to point out that the above mentioned secrets are secrets though we are accustomed to hear of them every day in our lives.</p>
+<p>I+ is a great step in advance to know that they are secrets; for that will lead us to enquire into their real meaning.</p>
+<p>This enquiry can begin only with the help of the Achfrya who has realised the inner meaning and who is. in the position to put those who are anxious:to know the truth in the proper path.</p>
+<p>Unaided effort can avail little in that direction. but when the master is sought and obtained, one will be able to realise more truths for oneself while with the body.</p>
+<p>It is on account of these secrets one is required to study the Gita under proper guidance.</p>
+<p>It is not a mere theoretical book offering hypothetical solutions of the problems of life, but a practical one wherein the reader is asked to realise what is taught and see for himself whether it is true or not. When studied under a teacher, what appeared to be a bundle of tautologies and contradictions unfolds itself to view as a beautiful consistent whole, where idea follows idea in wonderful sequence and a grand philosophy is evolved in all its fulness, and the previously despair-filled, doubting and bewildered mind is feasted witha rich promise of boundless bliss where all things of mortality, finiteness and change will disappear, though the physical may appear to subsist as ever,</p>
+<p>It has been said that the Gita is a divine commentary upon the Vedas, but it is nearer the truth, as a great sage once,remarked, that it is divine compendium of the S‘rutis.</p>
+<p>Every word in it stands for a number of texts and often single expression epitomises a whole Upanishad.</p>
+<p>All this beauty can be perceived when only one studies’ it under a great Ach&amp;rya who, besides teaching him the text, has initiated him into the mysteries and thereby: placed him in an attitude at. least to understand what is taught.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0341.jpg" alt="Page 341 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 341.</strong> Page 341 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0342.jpg" alt="Page 342 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 342.</strong> Page 342 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 341–426 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p409-1">
+<p>Srutis and. the Smriti.” Vasudeva is the All. All this is the Self. One only without a second.&#160;<a class="footnote-backref" href="#fnref:p409-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="elements-of-the-vedanta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 20. ELEMENTS OF THE VEDANTA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</div>
+</div>
+</a>
+<a href="symbology.html" class="md-footer__link md-footer__link--next" aria-label="Next: 22. SYMBOLOGY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+22. SYMBOLOGY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

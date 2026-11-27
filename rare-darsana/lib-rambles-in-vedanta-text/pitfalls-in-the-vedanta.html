@@ -1,0 +1,712 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/pitfalls-in-the-vedanta.html">
+<link rel="prev" href="the-imitation-of-vyasa.html">
+<link rel="next" href="seekers-after-god.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>24. PITFALLS IN THE VEDANTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#241-pitfalls-in-the-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#241-pitfalls-in-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+24.1 PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#241-pitfalls-in-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+24.1 PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-24-pitfalls-in-the-vedanta">Chapter 24: PITFALLS IN THE VEDANTA<a class="headerlink" href="#chapter-24-pitfalls-in-the-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="241-pitfalls-in-the-vedanta">24.1 PITFALLS IN THE VEDANTA<a class="headerlink" href="#241-pitfalls-in-the-vedanta" title="Permanent link">&para;</a></h2>
+<p>PITFALLS IN THE VEDANTA THE path to salvation is, says the Upanishad, like walking on a sword; it is dangerous and difficult and’ requires great caution.</p>
+<p>It is like dancing’ on a rope’ hung over a vast abyss.</p>
+<p>One false step might be fatal. Hence arises the necessity for a guru.</p>
+<p>A‘guru can, however, do little, unless the student moves freely and frequently with him and gets his doubts cleared then and there. A certain king went into a forest, and there ee &amp; sage, fell at his feet, and asked of him the way to salvation.</p>
+<p>““ Absolute renunciation ” (sarva sunga parityagam)</p>
+<p>replied the sage.</p>
+<p>The king asked no further questions, but thanked him and departed; and as soon as he reached his kingdom, he abdicated his throne, took the vow of a sanydsin, retired into the forest, built there an Asrama: and began to lead a lonely life.</p>
+<p>A few years passed in this way but he had not become any the wiser. So he again went to the guru and asked of him the way to salvation and again the guru replied sarva sanga parityagam.</p>
+<p>The king thanked him and departed think. ing, “True. I have left wife, children, kingdom, wealth and power. but I keep here an Asrama and live like a householder”; so he set fire to the hut and began to live in the open air. His body soon lost all vestige of royalty, became pale and emaciated;</p>
+<p>the sun and rain told heavily on his health, till at last he became a skeleton and unable even to move about.</p>
+<p>But the bliss of wisdom had not yet cometohim. Sovhe again went to his guru and asked of him the way to salvation and again the guru said “ sarva sanga parityagam”,</p>
+<p>The poor king got miserably confounded.</p>
+<p>He long thought of what else he had to give up.</p>
+<p>He said, “I have no house, no money, no vessels not even a piece of cloth to wear.”</p>
+<p>It struck him that he should now give up the only thing he had and that was his body.</p>
+<p>Some stories came to his mind of God having presented Himself to his devotees at the critical moment of giving up their bodies.</p>
+<p>At once, he rose up and prepared to hurl himself down from a rock. A few minutes more and all would have been over.</p>
+<p>Just then his guru presented himself before him and asked him what he was about.</p>
+<p>The quondam king replied “I am only carrying out your behest and am sure as soon as this body also is given up, I shall be saved.”</p>
+<p>‘ Good God!” exclaimed the sage, “ what a curious meaning you have put upon my words.</p>
+<p>If this body goes, another immediately comes and where then is your salvation ?. I admire your perseverance, but alas! how misdirected ! True renunciation is not the giving up of your body, but being free from attachment of any kind in your mind. You have touch with external.things, only through your mind and losing that mental attachment is:the only true renunciation.</p>
+<p>You heard a great truth from me, but had</p>
+<p>483 not the patience to ask me what exactly it meant; you may live in the world but not be of it—this is the great secret of renunciation.”</p>
+<p>Renunciation is often misunderstood,</p>
+<p>Though few people carry the error to such an extreme as in the story, many mistake it to be external; and how many homes have been rendered desolate by the mistake! Physical renunciation is really easier than mental and is therefore more common.</p>
+<p>WHAT IS REAL ASCETICISM</p>
+<p>The river</p>
+<p>Jumna has become classical by its associations.</p>
+<p>Much larger rivers like the Amazon, the Missouri and the Mississippi dwindle into littleness by its side; and tradition which is the crystallised poetry of national life has connected it with the name of Krishna, and thereby lent to it an extraordinary amount of sacredness and glory.</p>
+<p>One fine evening, the story goes,</p>
+<p>Radha and</p>
+<p>Krishna were sweetly playing together its silver sands, when the cool breeze of the hour brought with it a rich stream of Vedic music.</p>
+<p>Réadhé, surprised at the sound, asked her lover whence came, and Krishna replied “My dear, it seems come from an Asrama in the neighbouring woods where a Sanydsin lives and does penance.”</p>
+<p>Radha said,</p>
+<p>“ Really, these Sanydsis renouncing their homes, wives and children and living in the forest seem to be the holiest of men: they deserve the grace of 484 héaven best and are sure to obtain it foremost, while a householder living in ‘the midst of his family gets: engrossed with its cares, and however pious he may be, can never attain Moksha.” Krishna coldly replied, “ may be,” and began carelessly to play on his favourite flute. R&amp;dh&amp; was, however, too deeply impressed’ with the forest life. and its poetic associations to let go the topic, and continued her praises of ascetic life.</p>
+<p>“There something sacred,” said she, “in the orange robe and the humble roof of the Sanydsin, and a man living in the company of tall trees and large rivers must certainly be grand himself, and God is better contemplated in the solitude of the forest than in the midst of family strife. ¥ can conceive, my lord, of no holier men than these Rishis of the forest,” and she added, “ shall we go, my lord, to. visit the holy sage who at this hour so full of calmness and repose recites the Vedic Rik? For, the very sight of these holy men is purifying, as the Séstras say.”</p>
+<p>Krishna replied,</p>
+<p>“ R&amp;adh&amp;, my dear, your wish is always my wish, and we shall go.to the yonder Rishi; but to combine pleasure with devotion, we shall go to him. With a funny tale.</p>
+<p>I shall disguise myself as an old hunter, but you will be the rich and beautiful princess you already are, and we shall seek in his abode a night’s shelter against the beasts of prey.</p>
+<p>I shall tell him a strange story about ourselves at which you ought to take care. that you do not smile.”</p>
+<p>«So saying, he assumed to the infinite amusement of the: lotus-eyed: Radh&amp; the guise of an old hunter with wrinkled cheeks, grey hairs, hunch-back and weary feet,</p>
+<p>485 and began to walk forth supported on the arms of the young. princess.</p>
+<p>The Asrama was situated in a retired corner of the forest close to the brink of a beautiful rivulet that branched off from the</p>
+<p>Jumna.</p>
+<p>It was a low’but artistically shaped: hut; and everything about it was neat and tidy, and bespoke of care and taste on the part of its owner.</p>
+<p>The furniture consisted of several mud vessels, household utensils, woodcutter’s implements, neatly shaped wooden seats, and softly tanned tiger and deer skins; all of them arranged with considerable’ housekeeping skill.</p>
+<p>Outside, were a number of tall trees overhanging the hut and lending to it a picturesque templelike appearance.</p>
+<p>There were orange robes. hanging on the branches of the trees and enriching them with a saintly aspect.</p>
+<p>It was a little after sunset when the Yadava pair reached the Asrama, and the moon had just begun to spread her silver beams.</p>
+<p>The monarch of the Asrama was a middle-aged man with a beard more than decent for his years.' He was very fair-looking and neatly dressed in attractive orange robes which shone with a peculiar brightness in the infant moonlight.</p>
+<p>He sat on a broad stone seat outside the hut facing the east; and.no sooner did Radh&amp; and Krishna behold him, than they respectfully fell at his feet.</p>
+<p>The monk blessed them, and inquired who they were and where they came. Krishna said, “O most holy one, this fair princess before you is the daughter of the. king of Suvraja who came. with her and a large retinue on a. hunting expedition to these woods, where this morning'a-+band of wild elephants scattered their company and set them flying in various directions.</p>
+<p>The princess got parted from her father, and when she was running across the woods without knowing where her way was, she perceived a huge tiger pursuing her as if allured by the charms of her person.</p>
+<p>She would have fallen a prey: to the wild animal and her beautiful body torn to pieces by its bloody fangs, had it not happened that at that critical moment I was there and with some remnant yet left of the skill in archery for which I was quite famous in earlier days, aimed a happy dart at the animal’s neck and killed it.</p>
+<p>Then I heard her tale, and taking pity on her forlorn state undertook, in spite of my age, to conduct her to her father.</p>
+<p>We wandered all the day without finding any trace of the hunting group, arid, being weary with' toil and grief and afraid of the dangers of the forest, request shelter of you for the night in your holy abode: Your holintss is sufficient guarantee for our safety in every way, and it is only God that has afforded us such a secure resting place at this hour.”</p>
+<p>The monk expressed'sympathy for the princess in her distress and generously offered them the desired shelter.</p>
+<p>He showed a great hospitality towards his guests ahd supplied them with such refreshments as he had in stock, he praised the old hunter for his courage, chivalry and kindness, was very attentive to his comforts, ‘and ‘kindly gave him a drink which he said would be gréatly refreshing. ‘The crafty: hunter thankfully ‘accepted’ the ‘drink and. in half an hour pretended to have fallen asleep and loudly snored.</p>
+<p>The princess‘also took her bed in a corner of the hut.</p>
+<p>Scarcely had an hour elapsed in this way, when the monk approached the princess and gently awoke her.</p>
+<p>She woke and finding the Sany@sin on his knees by her side wrathfully asked him what he was about.</p>
+<p>“Pardon me, O fair one,” said he, “for my impudence.</p>
+<p>Never, never in my life have these eyes beheld beauty like yours—so captivating, so divine.</p>
+<p>No mortal can resist the power of thy boundless charms ; and how, O my beloved, how can I be calm while such a priceless treasure lies so near me?” “Is this your penance, your holiness, your renunciation,</p>
+<p>O pitiable man,” exclaimed the princess in surprise and wrath “you vile miscreant, your Vedic learning, your holy attire, your sage-like aspect, is it. all a disguise, a sham, a pretence? Do you know”—— ‘Excuse me, Madam,” interrupted the monk, “ penance is painful, and at the best only endured, not enjoyed ; and as for holiness and renunciation, they exist only in name, and nowhere in reality.</p>
+<p>I took to this painful lonely forest life only out of disgust, because my wife, who was beautiful, though not one-thousandth as much as you are, deserted me.</p>
+<p>God has been extremely kind to me in having thrown you, O peerless one, in my way in such happy circumstances.</p>
+<p>The moon is unendurably beautiful and waits only to be shamed by your face, and the old fool lies there snoring.</p>
+<p>The drink I have given him is a strong intoxicant and will not suffer him to rise for three more days.</p>
+<p>Now is the hour, now, O sweet angel, not royal but divine, now is the——” “ Vile wretch,” exclaimed Radha: and she could’say no more, her utterance was choked with anger.</p>
+<p>But hardly had ‘the above words been pronounced, when the apparently sleeping intoxicated old hunter suddenly started up ia the shape of a fiercely hissing, infuriated and terrible serpent, and raised a dreadful hood towards the mis- -creant monk, who frightened beyond measure took to his heels.</p>
+<p>The hunter-serpent Krishna pursued him fora ‘while, till flying with desperate swiftness he disappeared in the woods.</p>
+<p>Radha and Krishna were soon together again, when -Radha said, “ How foolish I was! I was deceived by outward appearances. Renunciation does not consist in——’”’ ‘But before she had finished, Krishna cried out, “ Hold me, Radha, O dear, hold me.</p>
+<p>I am being dragged away, I do not know by what, hold me, hold.” Radh&amp; surprised beyond measure caught his arm and held it in hers, but strange to say felt herself also dragged along with Krishna.</p>
+<p>She tried her best to keep herself firm, but purpose.</p>
+<p>Something, mysterious nameless something, was dragging them they did not know where, at least Radh&amp; did not.</p>
+<p>She felt the electric power of the current that was sweeping them onwards, but could not know whence it came and where it took them.</p>
+<p>She implored Krishna. to account for the strange phenomenon; and on being repeatedly urged by her, he said “I myself do not know; perhaps some devotee drags us on to him by the nameless power of his love,” and playfully. added, “You see how hard it is to be a God.” Thus conversing they were dragged on into a beautiful orchard, where</p>
+<p>- 489 to Radha’s great disappointment she beheld not any bearded monk, or humble devotee absorbed in steady meditation but a gay young man reposing on a softly cushioned cot and enjoying the sweet moonlight in the midst. of six young damsels who were half naked and vying with each other in pleasing him, were performing circular dance, rasamandalu around that august personage.</p>
+<p>“I8 this your worshipper, my lord,” Radha sneeringly asked; but Krishna coolly said, “ We shall wait and see.”</p>
+<p>Indeed, they had hardly to wait, for no sooner was their presence known, than the half-naked young damsels covered themselves in haste and fled away with shame and confusion: and the apparently gay young man sprang forth from his seat with joy, and bowing down before Radhakrishna, said, “OQ God, lord, welcome art</p>
+<p>Thou, welcome.</p>
+<p>My humble heart I offer Thee as thy seat, let my tears of joy wash Thy holy feet and let my love, O Lord, be Thy acceptable feast. All my penance is.a zero before Thy infinite grace.</p>
+<p>Boundless is that grace, O Lord, and unparalleled except by Thy boundless power; and my feeble tongue longs to spend itself in extolling that infinite power and grace, pines to die a martyr to Thy boundless glory—glory, which, in my feeble childish fancy, I may</p>
+<p>‘liken to a vast immeasurable unfathomable ocean of milk’.</p>
+<p>The sun, the. moon and the flood of stars above and below are like the wavelets of that ocean, and conflagrations and deluges are its occasional storms.</p>
+<p>The sky, the seas and mountains and rivers, which we, in our littleness, are wont to call great, are droplets in that mighty measureless ocean.</p>
+<p>The law of its tides, the. music of its mighty roar and the immeasurable wealth of its undiscovered depths, not even gods can understand.</p>
+<p>My feeble eyes lose themselves like rain drops in the ocean, in the beauty of Thy face and form; and if my mind and senses quail even before Thy surface-show, as rocket shot against the sky, if there is nothing but Thyself to be likened to Thee, ‘how can I know Thee, O Lord, except by becoming Thine own self? The Vedas say, ‘Thou art all forms yet formless, all motion yet motionless, all names yet nameless, all time and space yet timeless and spaceless, greater than the greatest and smaller than the smallest.’</p>
+<p>Thou appearest to me now as aman; but -when I look into Thee, Thou risest grander, till all the ‘stars and suns and moons and seas and lakes and men and beasts are seen to be the work of Thy fingers; and when I look closer yet, Thou art Thyself found to be this earth and all this boundless universe ; and -when I look still farther into Thee all these multitudes of worlds disappear, and there is found to be nothing but eternal light, eternal love and _ eternal bliss.: “Grant me, O God, to know Thee as Thyself, to know Thee as Thou canst not be known.’” No sooner had the prayer crossed the lips of the gay young man than himself and Krishna electrically rushed together into a mutual embrace and where they were there appeared to the wonder-filled vision of R&amp;dh4, a mass of burning light, which slowly grew and:devoured star after star until the earth and all the worlds floated in it for a while</p>
+<p>491 as dust in the sunbeam, and finally died a nameless death into a spaceless column of brightness.</p>
+<p>Neither Krishna nor the gay young man was to be seen; and</p>
+<p>R&amp;dh&amp;, to whom alone was it given to see the unseeable, there was one universal noiseless music and ineffable, measureless joy, one bright eternal light, before which starlight, moonlight and sunlight were darkness-—one bliss the enjoyment of which her thought expired.</p>
+<p>A few hours more, and the enraptured</p>
+<p>R&amp;adh&amp; awoke from:her dream-like vision, and. found herself in her palace in the arms of her ever-beloved</p>
+<p>Krishna.</p>
+<p>‘ Enchanter of enchanters,” said she, “Thou hast taught me what true renunciation is.</p>
+<p>It is not the flying away from wife and childrén in body and thinking of them in mind, not the exchanging of houses for groves and the music of women for the song of birds.</p>
+<p>To renounce is a matter of the mind; for physical things are nevér renounced, so long as the body, the grossest: physical thing, lasts.</p>
+<p>The Samsdra to be given up is inside, not outside; for the fluctuations of the mind (Chitta chalana), anger, lust, desire, etc., form the real Samsara.</p>
+<p>To look at you, and in your light to abandon all attachment for thé outer world, to be in itt and at the same time out of it, 1s to realise you; and: in the enjoyment of that realisation, to forget all forms and names--this is true Sanyasa.</p>
+<p>The hypocritical monk left the things of the earth in body, but kept them in his mind: The gay young man lived in them in body, but gave'them up in mind.</p>
+<p>The one was away from God even in the’ ‘solitude of the forest, the other was with God.in the very midst of music, women and dance. That is why, O Krishna, the former did not know you even when you went.to him and fled away from you in shame and fear, while the. latter dragged you over, to him and lost himself in you with prayer and bliss.</p>
+<p>tind</p>
+<p>“Who is a Sanydsin? He is the real Sanydsin, who leaving off all dharmas and the attachment of I-and mine, and taking refuge in Brahman, is convinced through practical realisation of great sayings (Mahavakya) like ‘That art thou’</p>
+<p>‘ All this is Brahman’ ‘and “There is here nothing like many, that he is himself Brahman and moves on.in the: world in undisturbed and changeless Samddhi.. He alone is worthy of worship: he is the real</p>
+<p>Yogt, the real Paramahamsa, the real Avadhita and the real Brahmagnéni.”</p>
+<p>(Nirdlamba-Upani shad. )</p>
+<p>Here snignee or renunciation is identified with the realisation of self; and in conformity with this, the story may be understood in the following way:</p>
+<p>R&amp;édha represents Chit S'akti or the faculty of wisdom, and Krishna is Swardpa.or Atman.</p>
+<p>The hunting (1.€., running after worldly pleasures), the mad elephants of the forest (the calamities of the world), the tiger (fear) are all false to Radh&amp; and Krishna but taken to be real by the monk (rajas or desire).</p>
+<p>. Man, indeed, daily runs after the deer (pledsure), but too often meets with the mad elephant (desire), and ig pursued by the tiger (fear); but all the three, pleasure, pain and fear form a mere</p>
+<p>493 tale in the light of the Swardpa which like a hunter chases fear, the result of mistaking the illusion, away. R&amp;dha&amp; being the faculty of wisdom, 7.e., Buddhi, turned away from the ¢dmasic illusion of the world towards Krishna or Self, can, therefore, afford to smile at the false tale of the tiger and the elephant.</p>
+<p>Though turned towards the self she is not, however, totally freed from doubt, and temptation is the result.</p>
+<p>That is why she is taken to the monk (rajas), though already above tamus, (ignorance or illusion).</p>
+<p>The nearness of the self or the approach to realisation, already made by the fact of Buddhi or intellect having become wisdom, saves her; and the Swaripa plays the serpent and threatens away desire.</p>
+<p>(Gitd, V, 59.)</p>
+<p>After the overthrow of Rajas, Sattwa alone remains (tamas having already been got over), and it drags on to it the swardpa and the faculty of realising it, i.e, Krishna and Radha.</p>
+<p>Sattwa is represented as a gay young man, for its nature is cheerfulness, and the soft cushioned seat is Sukhdsana in its true sense (see Apuroksha anubhithi).</p>
+<p>The six damsels are the mind and the senses, which play round the pure Sattwa though in vain.</p>
+<p>They are half naked and try to tempt, for if fully revealed they will rouse disgust and Gan never tempt.</p>
+<p>When R&amp;dha-Krishna or Upasana Marti, ‘t.e., self, as consciously apprehended by wisdom, approaches, they all fly away; and then Sattwaguna and the Swaripa unite together into a nameless, formless Jyotis which Raédh&amp; or wisdom no longer consciously perceives, but swoons away in seeing.</p>
+<p>Here is the Sanydsa of the Upanishads. 494</p>
+<p>When the above Nirvikalpa samadhi.</p>
+<p>or Nishta is over, wisdom returns to a conscious life, but freed from doubt and future possibility of temptation rejoices in her light and her love to the self, in all its manifestations—hunter, serpent, fewara and Brahman.</p>
+<p>THE WORLD AN ILLUSION</p>
+<p>In the city of M—there once lived'a Swamiar (sage) who, because he was supposed'to live on milk and plantain fruits was generally known: as Milk Swami. He.used to wander with a little bit of garwa cloth about his loins, and everyday there used to gather round him a large number of men to whom he preached that the world was simply an illusion, that everything was false, and so on.</p>
+<p>One day, as he was very eloquently discoursing on the unreality of the universe, it so happened that the temple elephant got. mad, and breaking the chains tied round its feet, furiously rushed towards the place where the right reverend Milk Swami was preaching.</p>
+<p>As soon as they saw the mad animal, his disciples deserted him in the middle of his discourse and fled away.</p>
+<p>The Swami also, in spite of his grand illusion theory, followed them, but, the elephant, as if enraged at the May&amp; doctrine which he was preaching, pursued him unmindful of every one else, and the poor man with his clean-shaven, round ” .head and dirty garua cloth—all that he had in.the world--ran for life, and blinded: fear fell into a ditch.</p>
+<p>The elephant went as far as the brink of the deep ditch, and finding that:its victim had passed beyond its reach, left him to his fate and took a different course.</p>
+<p>After the danger was long past, the dicated disciples of the Sw4mi approached the ditch and jeeringly said to him,</p>
+<p>“ You said that everything was illusion, was not then the elephant false? And knowing that, why did you fly before it and fall into the ditch ?” The Sw4mi replied, “First raise me, my friends, from this nasty ditch, and then I shall answer your question.”</p>
+<p>They complied with his request and raised him from the ditch, btt they all said in one voice, ‘We will no longer give you milk and: fruits, and, instead of calling you Milk Sw4mi, we will in future call you Gutter Swami, for you acted contrary to your own teaching, and jumped into the gutter to escape an unreal elephant.”</p>
+<p>The Swami, finding himself safely raised to the ground coolly replied “ My foolish friends, the elephant is an illusion; that it got mad is an illusion: that it pursued me is an illusion, that I fell into the ditch is an illusion and that you raised me is also an illusion.</p>
+<p>Every thing in the world is illusion.” The disciples applauded the answer and at once ordered a large supply of milk and fruits for the Swami.</p>
+<p>One of them, however, who was more intelligent than the rest said, ‘“ Ah Sw&amp;mi, had you just told us all this when you were in the ditch, we would not have taken the trouble to raise you out of it,” and suddenly throwing him back into the gutter asked him if it was not a mere illusion that he had been again thrown into the gutter.</p>
+<p>The poor Swami could no longer comfortably stand on his illusion theory, for darkness was setting in and he was afraid of: being left all the night in the nasty pit by his over-Vedfntic disciples.</p>
+<p>He had to admit that the gutter at least’</p>
+<p>was not illusory, but. how to say that that alone waa real while all the rest of the world was false? He plainly saw that he could no longer drive a profitable trade’ out of the illusion theory, and therefore withdrew it wholesale, crying at the top of his voice “ The elephant’ was real, its madness was real; the ditch is real and that you: have thrown me into it a second time is also real,” and begged his ex-disciples to raise him up. ' ‘hose who assert that the world is an illusion will have to suffer the fate of the Milk Sw&amp;mi.</p>
+<p>The fact is, the Vedanta does. not say that the world is a mere illusion.</p>
+<p>On the other hand it says that it is real, nay that it is etérnal.</p>
+<p>But its reality and eternality are only relative, for it exists and can exist only in and through Brahman, the changeless substance.</p>
+<p>When Brahman is realised, the world no longer exists, and until then it is a reality which no one can deny.</p>
+<p>We can call a dream'a dream only after we awake, and similarly no man has the right to call the world an illusion, until he has realised the Brahman, until he has ceased to be man and become God.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0529.jpg" alt="Page 529 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 529.</strong> Page 529 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0530.jpg" alt="Page 530 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 530.</strong> Page 530 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 529–546 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-imitation-of-vyasa.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 23. THE IMITATION OF VYASA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</div>
+</div>
+</a>
+<a href="seekers-after-god.html" class="md-footer__link md-footer__link--next" aria-label="Next: 25. SEEKERS AFTER GOD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

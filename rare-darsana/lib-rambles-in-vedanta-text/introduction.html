@@ -1,0 +1,741 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="ideals-of-vedanta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>PROSPECTUS IN the wonderful disposition of Providence, it has been designed that truths revealed, perhaps for the first time to the sages of our country and treasured up by them in a monumental form, should cross oceans and mountains and spread among nations utterly foreign to us both in their past and their present lives.</p>
+<p>The Kantian revolution in Western Philosophy, the outpourings of the Upanishad-intoxicated Schopenhaur, the abstruse metaphysics of the Post Kantians, the revival of Sanskrit Study, the Theosophic Movement, the conversion and activity of Mrs. Besant, the remarkable lectures of Max Miller, the Great Parliament of Religions and the timely appearance of Swami Vivekananda have all been unswervingly tending to the dissemination of those great truths; Kripananda, Abhay&amp;nanda, Yogananda and a whole host of converts to Ved&amp;ntism are springing up everywhere.</p>
+<p>Science itself has become a willing tool in the hands of our ancient philosophy.</p>
+<p>The word Vedanta is nearly as familiar on the shores of Lake Michigan as on the banks of the Ganges.</p>
+<p>In the midst of such revivalistic stirring, noise and fervour abroad, it is painful to notice that materialismsuch is the result of the one-sided Western education given in our Schools and Colleges—should in one form or, another still have a considerable sway in our own country.</p>
+<p>With a view to remedy this sad state of affairs as far as it may be in our humble means, it has been arranged to start a</p>
+<p>Journal devoted to our Religion and Philosophy called the Prabuddha Bhdratu</p>
+<p>(Awakened India). It will be a sort of supplement to the Brahmavadin and seek to do for students, young men and others what that is already doing so successfully for the more advanced classes.</p>
+<p>It will with that view endeavour to present the sacred truths of Hindfi Religion and the sublime and beautiful ideal of the Ved&amp;nta in as simple, homely, ard interesting a manner possible, and amongst ‘others, will contain Pur&amp;nic and Classical Episodes illustrative of those great truths and that high ideal, Philosophical Tales and Novels of Modern type, short articles on Philosophical Subjects written in a simple, popular style free fram technicalities and the Lives and Teachings of Great sages and Bhaktas irrespective of caste, creed or nationality, who are and ever will be the beacon lights of humanity. THE ready response with which our prospectus has been favoured on all sides, the eagerness with which our movement has been welcomed, and the support that has been generously promised to us in several quarters, all show that the time is ripe for similar undertakings, that there is a real demand m the country for spiritual nourishment-—for the refreshment of the soul.</p>
+<p>But afew years ago, the Prabuddha Bhdarata or the Brahmavéddin would have been utterly impossible.</p>
+<p>The promise of many a western “ism” had to be tried, and the problem of life had itself been forgotten for a while in the noise and novelty of the steam-engine and the electric tram; but unfortunately steam-engines and electric trams do not clear up the mystery; they only thicken it.</p>
+<p>This was found out, and acry, like that of the hungry lion, arose for religion and things of the soul.</p>
+<p>Science eagerly offered its latest discoveries, but all its evolution theories and heredity doctrines did not go deep enough.</p>
+<p>Agnosticism offered its philosophy of indifference, but no amount of that kind of opium-eating could cure the fever of the heart.</p>
+<p>The Christian Missionary offered his creed, but as a creed it would not suit ; India had grown too big for that coat. XXiV</p>
+<p>Just.then it was found, and here is the wonder of» Providential disposition, that the eyes of the western world were themselves turned towards India, turned, not as of old for the gold and silver she could give, but for the more lasting treasures contained in her ancient sacred literature.</p>
+<p>Christian Missionaries their eagerness to vilify the Hindi, had opened an ancient magic chest, the very smell of whose contents caused them to faint.</p>
+<p>Oriental scholars, the Livingstones of eastern literature,: had unwittingly invok- éd a deity, which it was not in their power to appease.</p>
+<p>philologists are succeeded by philosophers, Colebrookes and Caldwells give birth to Schopenhaurs and Deussens.</p>
+<p>The white man and his fair lady stray into the Indian woods and there come across the Hindt sage under the banyan tree.</p>
+<p>The hoary tree, the cool shade, the refreshing stream, and above all the hoarier, cooler and the more refreshing philosophy that falls from his lips enchant them.</p>
+<p>The discovery is published pilgrims multiply.</p>
+<p>A Sany4sin from our midst carries the altar fire across the seas.</p>
+<p>The spirit of the Upanishads: makes a progress in distant lands.</p>
+<p>The procession develops into a festival;</p>
+<p>Its noise reaches Indian shores and behold! our motherland is awakening.</p>
+<p>“We all remember the story of Sleeping Beautyhow she was shut up by enchantment in a castle where she slept a hundred -years, how during that time an impenetrable wood sprang’ up around her, and how at last she was disenchanted by a fair young prince and married him.</p>
+<p>India may be likened’</p>
+<p>to that Sleeping</p>
+<p>XXV Beauty : she has slept very long indeed and thick forests of confusing creeds—social, political and religious have grown up around her.</p>
+<p>The enchantment that sent her to sleep was Providence itself, the most mysterious of all kinds of magic.</p>
+<p>When she began to sleep, the fair young prince (the modern civitised world)</p>
+<p>now wooing her was not on the scene. At present, however, the lover’s suit is progressing, the thick forests are clearing away, and the marriage of the east and the west, which promises to come off in no distant date, will be one of the grandest, the most romantic and the most fruitful marriages known to history.</p>
+<p>The awakening we speak of, of which there is an abundance of symptoms on every side will however not be like that of an eagle, which rises from sleep with renewed vigour and strength to roam and to fight; but that of a nightingale melting the hearers’ hearts with its soft sweet melodies.</p>
+<p>Already the message of our</p>
+<p>Motherland has gone to nations burning with social and political fever, and: soothed them.</p>
+<p>To serve in the spreading of that message, and help in clearing away the haze that haturally prevails in our newly awakened country, after so long a sleep will be the ambition of the Journal we have been enabled to bring into life to-day.</p>
+<p>The task we have sét to ourselves is lighter than it would otherwise be, as there are journals like the:': Brehmavddin already working in the: field with wonderful results.</p>
+<p>Ouré-is only a humbte attempt in ‘the ‘direction of ‘these Journals and .simplicity and fervour will be our chief aim.</p>
+<p>We have a great faith in the system of: teaching principles by means’ of stories and indeed, as Sw4mi Vivek4nanda wrote in his letter to us.“ There is a great, great chance, much more than you dream of, for, those wonderful stories scattered all over the Sanskrit literature to be rewritten and made popular.”</p>
+<p>For these stories are not like the unhealthy, sensational, fifth-rate French novels of the day, the cobwebs spun by idle brains, but the natural flowers of great minds that could, from a Himalayanlike philosophic attitude take a. sweeping and sympathetic survey of the human race.</p>
+<p>That is why they ‘bear the stamp of immortality on them.</p>
+<p>Centuries rolled away before the Ramayana and Mahd4bharata appeared, and centuries have yet to roll on before another of their kind can be made.</p>
+<p>They are not older than the mountains, but they will live longer than the mountains, and have more influence.</p>
+<p>One special feature of these stories is that they have a different meaning fon every stage of human growth, and the ordinary man as well as the “philosopher enjoys them, though each understands them in his .own way. The reason for that is,. that these. stories were composed by men, far advanced inthe ladder of human progress, some of whom. indeed, were on the top-most rung.</p>
+<p>Extracts and adaptations from these great ated saa be a chief feature our Journal. oh). It. ia not,, however, intended, to. lh the: whale ama .with stories: only, : ‘Every -igsue will. contain a mumber of articles on serious subjects; but care will be taken to make them simple and interesting, and the technicalities metaphysics will scrupulously avoided.</p>
+<p>We shall endeavour to act up, as far as we can, to the advice which Swami Vivekananda has kindly given us with regard to the conduct of the Journal.—" Avoid all attempts to make the Journal scholarly : it will slowly make its way all over the world, Iam sure.</p>
+<p>Use thesimplest language possible and you will succeed.</p>
+<p>The main feature should be the teaching of Principles through stories.</p>
+<p>Do not make it metaphysical at all</p>
+<p>Go onbravely.</p>
+<p>Do not expect success in a day or a year.</p>
+<p>Always hold on to the highest.. Be steady</p>
+<p>Be obedient and eternally faithful to the cause of truth, humanity and your country and you will move the world.</p>
+<p>Remember it is the person—the life, which is the secret of power, nothing else he has generously undertaken to contribute to the</p>
+<p>Journal as often as he can. - Though an organ of Hindf religion, the ‘ Prabuddha Bharata’ will have no quarrel with any other reliyion : for, really speaking, all religions are simply different phases of the same Truth, different methods of approaching God. “I4am in all religions as the string in a pearl garland,” says the Lord. What humanity is to man, what existence is to living beings, that, Vedantism is to religions: it is their common essence, their inner unity, and as such, it'can possibly have no quarrel with any of them—the whole has no quarrel with the part.</p>
+<p>On the other hand, it approves of the:existing differences, and even: welcomes their multiplication, so. that no: man Xx viii might be left godless for want of a een suited to his nature,</p>
+<p>This Vedantic ideal of religious unity, or rather, of religious variety implies, not merely the spiritual growth of the individual from'stage to stage, but also the growth of society by the due co-ordination of creeds.</p>
+<p>The Prabuddha Bharata will deal with both the aspects of the ideal.</p>
+<p>The individuals make up the society, and the advancement of the former necessarily results in that of the latter.</p>
+<p>At the same time, society acts upon the individual, and conditions him.</p>
+<p>As the two are thus found to act and re-act on each other, it is necessary, ‘that, side by aide with the ideal of individual perfection, that of social perfection should also be presented.</p>
+<p>The ideal society, according to the Vedanta, zs not a millennium on earth, nor a reign of angels, where there will be nothing but thorough equality of men, and peace, and joy —the Vedanta indulges in no such chimeras—but . one, where religious toleration, neighbourly charity, and kindness even to animals form the leading features, where the fleeting concerns of life are subordinated to the’ eternal, where man strives not to externalise, but to internalise himself.more and ‘more, and the whole social organism moves, as it were; with a sure instinct towards God.</p>
+<p>This ideal will be steadily presented in these pages, but no attempt will be made to restore old institutions which have had their day, any more than té restore to life a dead tree... Our object will be to present the.</p>
+<p>ideal, which, fortunately; never gets too old, leaving everyone to seek his own path of realisation.</p>
+<p>The policy of breaking away from society and that of allowing it to grow of itself have, both of them; their uses and are equally welcome.</p>
+<p>But it is our firm conviction, that any real social advancement towards the ideal can only be effected by the example and teachings of men, who are intimately acquainted with the foundations of our society, or for that matter, any society whatsoever, who, by means of their own perfection, can understand the successive stages of human evolution as fully and as naturally, as the old man understands the child, the boy and the adult, who know that, whether we will or no, the progress of the society as well as of the individual is always Godward, and know also that the means has always consistently subordinated to the end. Society is no toy and its architects cannot be ordinary men.</p>
+<p>The truest social reform has, at all times, come only from men, who strove to be good, rather than to do good, men from whose personal goodness sprang social advancement as naturally, as noiselessly and as beautifully as the smell! from the full blown rose.</p>
+<p>Having thus far stated, at some length, the objects ‘and methods of the present Journal, we leave it to Our readers to judge for themselves. how far they are right and deserve encouragement.</p>
+<p>The movement would not have sprung into existence but for the active support of some really great men.</p>
+<p>“To work we haVe the right’”’ and the fruits are cheerfully resigned to Him who guides all and Himself wants no guide.</p>
+<p>RETROSPECT present number concludes the first volume of the Prabuddha Bharata, and itis now time enough to ask what we have learnt from it.</p>
+<p>Thus questioning ourselves, we find we have learnt many things.</p>
+<p>Indeed, even its short history is remarkably full of lessons, and one of the most important which we, 7.e., those who are connected with it, have learnt and which we shall do well to carry with us to the very end of our lives is this—~ sincerity of purpose and purity of heart work wonders even in this “ iron age”. We had no grand ambitions when we started the journal such as bettering the world and so</p>
+<p>All that we wanted was to improve ourselves, and we had a conviction that what is good for us may at the same time be useful to some others.</p>
+<p>Nor had we any such motives as fame, position, money, etc.</p>
+<p>The idea of starting the journal struck us providentially, as it were, and whatever may be its fate in the future, we. should be eternally grateful to God for having allowed us to enter into the work with singularly pure hearts.</p>
+<p>We were at the time perfectly free from both r&amp;jasic self-confidence and témasic ambition.</p>
+<p>In such a happy state which we shall ever remember with pleasure, we sought and obtained permission from where such permission skould be obtained and “ commenced operations”. What success has attended us is due entirely to the blessings we received and the purity of our hearts.</p>
+<p>And that success has been of no small measure. On every side we were “crammed,” as it were, with sympathy, and everywhere, men—for whom cannot be sufficiently thankful—identified themselves with the cause quite unsolicitedly and worked for its success.</p>
+<p>So that at the very starting we had 1,500 subscribers and every month the number has been steadily increasing and now it stands at about 4,500.</p>
+<p>Our journal thus happens to be the most widely circulated monthly in all India.</p>
+<p>Besides such patronage from the public at large we were unsolicitedly favoured with expressions of encouragement and appreciation by several eminent personages whose words are always entitled to our respect.</p>
+<p>All that we can say is, that we shall work with zeal and sincerity, no matter what the result might be. work alone we have the right but not to the fruit thereof.” To work without motives and uithout caring for resultsthis is our ideal, and may He who is both inside and outside us, who without eyes sees everything, and without ears hears everything and whom the Vedas proclaim to be our Self, enable us to work without self-conceit and false ambitions ; may He allow us the privilege of being pure in heart and good in all we do and say ; and may we work —so long as we have to work—without forgetting that all work in this world is subjective more than objective and helps ourselves rather than others;</p>
+<p>eeecemmaemnanritenrscay</p>
+<p>B.R. RAJAM IYER: A SKETCH ., MR. RAJAM IYER was born in 1872 at Batlagundai, a village in the Madura</p>
+<p>District.</p>
+<p>Nothing that is of interest is known of his early life, except that he was a shy boy and never. used to join in the ordinary boyish games and:amusements. After passing his F.A. Examination at Madura, he came to Madras in 1887 and joined the. Christian College, from which he graduated in 1889. During the next three years, when he was attending the Law College at Madras, he devoted considerable attention to English poets and novelists, and in course of time he acquired a marvellous insight into the genius and art of English poetry, which is undoubtedly the grandest and most elevating portion of English literature. Endowed by nature with an imagination which was at once lofty, subtle and wild, and a keen sensibility, he revelled by turns in Shakespeare, Byron, Keats, Shelley, Wordsworth.and George Elliot.</p>
+<p>-He seemed to have been most profoundly influenced by these masters, especially Shelley and Wordeworth, and to have permanenjly imbibed a genuine passion for truth, power .and beauty, of which their.poetry contains a purest and truest expression in such a vast variety--a passion which very soon develop. ed into the philosophic yearning for realising the Truth, the Atman itself.</p>
+<p>He did not confine himself to the</p>
+<p>B.R. RAJAM TYER: A SKETCH xxxiii English poets.. He acquired a like. insight into the beauties of the poetry of ThayumAanavar, the great Tamil saint, and</p>
+<p>.of..the'</p>
+<p>great. Tamil'poet Kamban, whom Mr. Rajam Iyer considered as the greatest poet of the world. Some idea: of.Mr: Rajam Iyer’s appreciation of the: leading. Engtish poets may be formed from the following pithy, summing up by him of.their respective merits— “Byron: is an! ocean spirit so:grand and powerful, Keats is “a: moon-spirit</p>
+<p>‘so’ ‘sweet and sensuous, Shelley.</p>
+<p>is an azhgel fluttering in the midair between Earth and Heaven,. Wordsworth</p>
+<p>'a' spirit’ of the lonely star standing aloof, self-luminous: and. witnessing all things with unruffled peace and ease, Tennyson is a sweét bard.”</p>
+<p>Mr. Rajan Iyer’s abilities. first:attracted the attention of the public in. 1892,‘when he published in the pages of. The Christian College Magazine his excellent criticism on Kachikalam.-. bakam, a'Tamil poem by the late-professor. Ranganadha’ Mudaliyar, which is but an imjtation of a species medisval and most. artificial poetry.</p>
+<p>About the same time, he began to‘publish as: a ‘serial in the pages Viveka Chintdmani, his famous Tami} novel Kamaléme bal, which the late-P; Sundaram Pillai considered “ would do.'great credit to-any first-class Magazine in Europe” In the author's own words, the novel records “ the inner. most. experience of a restless:soul which struggled much, and, afteriia long course of:suffering, has. at last found: &amp; fountain.all undefiled and pure to slake.its thirst of ages’, The ‘novel ialso ‘aims at popularising Kamban, the great Tamil post, by bringing into currency the rich expres. sions ‘with. which: he has gifted the- Tamil language, This being the main object of the novel, it is also a faith. ful: portrait of Hindt life and manners, and is replete with sentiments breathing. the subtle and imaginative poetry of Shelley and Wordsworth.</p>
+<p>Already, Mr. Rajamh Iyer, had apparently come under the influence of Vedanta philosophy. of which: the conclusions are largely, adopted in -his novel.</p>
+<p>Even :English poetry was no. longer, sufficient for his growing imagination. - For,.in his own words, “ Poetry gives both pleasure.and pain; it has to record both the greatness ofthe universe and the littleness of man.</p>
+<p>Then again‘it cannot.fall in lave with the sultry day, the dirty tank, the barren desert.</p>
+<p>and things of that kind of which;there.is no lack on earth. At the best therefore poetry is but.a resting place.on the wayside, a mantapa on the road, to thé Temple. A higher happiness than what poetry can give is the birthright of man. It is his prerogative to be eternally and changelessly happy, to rejoice as much at a sultry weather as at a moonlit night, to regard: with equal composure the ‘wanton: wickedness of men and:-their benevolent self-sacrifice, not merely to: weep with joy at a Cumbrian sunset and fly into space with a singing sky-lark’s flight but to ‘mingle in the universe and feeling what he can never express, but cannot all conceal,’ become himself the sun, the setting, the splendour, the: sky-lark, the singing and the sky and all the: rest in the glorious. universe.</p>
+<p>Man is destined to conquer the heavens, the stars, the mountains, and the rivers, aleng with his. body, his mind, and his senses, and even in this life, to dissolve himself. into boundless space, ‘and feel ail within himself the roaring sea, the high mountain, the shining stars, and the noisy cataract.. In this sense, he is the Lord of the’ oréation—its exultant and all-pérvading Lord, the Parabrahman of the Vedas, and at this stage he is above all anger, all meanness and all wickedness.</p>
+<p>The rage of the intellect, and the storm of the senses are all overt, and in the mind of the highest emancipated man, there is an eternal moony splendour, boundless beatitude that is above all expression.”</p>
+<p>In 1894 he seriously set his heart upon realising this Infinite happiness to which the whole creation is moving consciously or unconsciously.</p>
+<p>For two years he went about from place to place in the hope of finding some ohe who could cure the fever of his héart, otherwise preferring to remain alone and obscure and seeking the privacy of his own' glorious light.</p>
+<p>About the close of 1895 in Madras,</p>
+<p>‘where he always preferred to live because, as he said, he could lose himself in that wildernéss of houses and be obscure, and in the busiest part of the town, Hé found some one who could put him in the way of acquiring that peace and happiness for which his soul was panting for sometime past.</p>
+<p>From this time up to his death, he addressed ‘himself to his supréine duty with a bsingle-mindedness, devotion and self-sacrifice which may be called’truly heroic.</p>
+<p>Nothing could ruffte the sweet serenity and the éven temper of his mind, and in the moment of the greatest physical agony, whith hé experienced during thé attack’</p>
+<p>of Intestinal obstruction in 1896; and when face to face with Death now, he néver fretted, falterdd, ‘or feared.</p>
+<p>He sougtit’ the company of XXXvi no one except that of his Guru, and preferred to hide himself in the light of his own thought or rather Exiséence, for even thought and speech he felt as a burden. He was either meditating, reading devotional or philosophical works, or writing for the Prabuddha Bharata; and towards the close of his short life he devoted nearly the whole of his time ‘to meditation, so much so that he found the editing of the journal a burden.</p>
+<p>To all who went to him, he was exceedingly kind and courteous, and to the few who knew him intimately, he was a source of great strength, illumination and blessedness.</p>
+<p>Generally, he was sparing in speech, and it may be said he uttered a single speech and a thousand silences. was, most remarkable for his absolutely unoffending nature and cheerful calmness under trials.</p>
+<p>During. the two years the Awakened India was in existence, Mr. Rajam Iyer was its sole editor.</p>
+<p>It is not for us to speak of the merits of the journal under, his editorship.</p>
+<p>But we may say that he brought to his work a real and intimate knowledge of the subject. had himself realised, in no small measure, the Truth he was expounding and always spoke from the innermost experience of his soul, and herein consisted the rare value of ,his writings.</p>
+<p>His one aint was throughout. to present the, Vedanta in its purest and simplest form without losing sight of its essentially human and poetic, jnterest, and to remove so, far as it lay in his Rower, the several misconceptions and mysticisms which have: gathered round it. To this end he assiduausly, studjed the Upanishads, the Git@, and works of Sankara. During these two years, he was not merely writing all the leaders, but, under several nom-de-plumes, almost all the articles appearing in each issue, of which his stirring account of Nanda the pariah saint is the most typical.</p>
+<p>In our view Mr. Rajam Iyer was'a most beautiful and genuine flower of English education considered in its moral and spiritual’aspect; not the less so because it bloomed‘and blushed unseen.</p>
+<p>A poetic soul, nursed and fed by the greatest masters of English poetry, he gradually outgrew their influence, only to come under the influence of the highest poetry of the Upanishads and of the Atman itself.</p>
+<p>As must have been observed, the transition from Poetry to Philosophy was so gradual and imperceptible.</p>
+<p>Mr. Rajam Tyer used to remark that true Poetry and true Philosophy are identical and the end of both is the same. Surely-God must be the reward of a whole-hearted devotion to whet) is grand and beautiful.</p>
+<p>While Mr. Rajam Iyer’s life thus illustrates on the one hand the possible power of Poetry as a means for salvation, it illustrates on the other that God is His own law and reveals Himself under any conditions and that he certainly refuses to be bowhd by the orthodox conditions.</p>
+<p>A young man, yet in his twenties, without actual experience of life; becoming an aspirant after salvation is what would’ not appeal.</p>
+<p>to’ an. orthodox imagination.’.A real Vedéntin and yet:a devoted husband, an’ untiring though a silent’ worker, with a sympathy; in its: universality, ‘with ‘antipathy itself, Mr: Rajam Iyer was a most practical and convincing protest against all the superstitiqgn and idle apprehensions currently entertained of Vedanta, whose end, he was always holding, is the highest culture.</p>
+<p>All men are bound, and: are working, and that with a view to be happy.</p>
+<p>They differ only in the sort of happiness which they obtain and in the manner of obtaining it.</p>
+<p>The happiness we generally obtain is more or less impermanent: while ourselves trying to be happy, we inflict harm on others. Now the Vedantin, too, works for happiness, but works with the immediate object of realising an absolutely permanent happiness without causing the least injury to others,</p>
+<p>Now the chief value and peculiarity of Mr. Rajam Iyer’s life consist in that he so early felt and recognised the value. of such happiness.and of an ideal so purely transcendental and impersonal, under conditions apparently. out of the way of and hostile to such recognition and, succeeded in realising his own nee the One without a second.</p>
+<p>G.S8. K. .. Before closing we may remove a misapprehension which saems to have crept. into some quarters. It was.remarked that “Mr. Rajam Iyer died a martyr to. his. philosophy”.</p>
+<p>If this.-means an insinuation that any. Yoga. practice followed by him, led to his ill-health and untimely death,.</p>
+<p>we hasten.,to assure Mr. Rajam Jyer’s friends and, admirers: that the Wishta or contem: plation “by which he realised.tha Atman was none of the common pbreath-stopping on: .tip,of-the-nose .watching</p>
+<p>B.R. RAJAM TYER: A SKETCH xxxix kind.</p>
+<p>He lived a glorious and happy life, and died a natural and peaceful death.</p>
+<p>We who were with him till his last moments were struck with his serene and calm bearing to the last; and we could not wish to live more wisely or die more calmly.</p>
+<p>P28.</p>
+<p>IN MEMORIAM</p>
+<p>B.R. RAJAM AIYER DEAR departed soul! Can sincere love From here below add to thy bliss above ? ©an all my tears repay those happy hours Spent with thy charming book in shady bowers ? Can praise from lips untaught in flattery’s lore Enchant thee just to live a little more ? Vain hope! Yet as grief demands, for thee shal} fly, Wherever thou art, this tribute small—a sigh.</p>
+<p>While yet a boy I met thy book;</p>
+<p>it soon Took me to fields of bliss till then unknown. Though many a realm of fiction I had seen, Nowhere so quite at home as here I'd been. For those were sweets by foreign flavour marred, But this was by a mother’s hand prepared. Thy genius has a fragrance over it shed Which will in ever increasing circle spread. I loved it once to love it evermore, For of natural charms it has an ever-fresh store. The Tamil Muse that slept so long spell,;bound, Now by thy magic touch awoke and found Her voice, and learnt her sweet dreams forth to pour— * Alas! ere she had done thou wert no more! Thy. trumpet first awakened India’s soul To her new surroundings and her final goal. When ail the world was growing loud and red, Over words and books and forms of faith long dead; - When men were doubting. what their creed should be, Thy religion was love and charity, Innate in thee as sweetness in the rose, Both preached and practised to thy friends and foes.</p>
+<p>Far from the circle of friends couldst thou have guessed: There was a hand desirous to be pressed Against thine own ? .Or of a boyish heart Hoping some day in thy love to earn a part ? With thee how soon this vain world I should learn To forget, its petty hopes and fears to spurn, To shut conversation’s door against noise and care, In all thy harmless funs to have a share; Or talk of things that claim our best concern, Eternal Truth that.does all things govern, Infinite Love too great to be scrutinised. Dreams that must melt away .in mere. verse And leave'me all alone my griefs to nurse!</p>
+<p>Too. early snatched away !.Hadst thou a glimpse Of thy own fate, when:thou didst write :*:“ It seems Ah, these were dreams too good: to.be realised ! The world was not for aur pleasure made; For why should dry leaves live and blossoms fade ?” Yes ;. why, when: all thy work was ‘not yet dong, _ Shouldst thou leave life, its joys but:just begun ?<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">1</a></sup> How much more should thy country be in debt To thee, hadst.thou but lived a short time yet; To thee: that thy short life couldst make so fine And use so well! How many hearts like mine Would be reclaimed from gloom and bless thy art That shows in serious cares a humorous part ! Ah, gentle soul! Thy heart it much did grieve To see the misery thou couldst never relieve ! It sought and led the way to its native Light Where there’s no sin to weep, no wrong to right.</p>
+<p>But men like thee come not here every day, Their visits are rare as those that angels pay; And while they stay and work the world sleeps on, And only wakes long after they are gone. And from their footsteps vainly tries to trace - How much they did and suffered in life’s race. Men eat the fruit and then ask how it came— Who put the seed being: gone, they honour his name.</p>
+<p>But ah! Of what avail my wailing now ? Mysterious Providence would have it so. A free gift, thou wert.sent us here unasked A free gift, thou must elsewhere too be ‘tasked: Thou art recalled from here to a bettér place Only to serve thy Lord in -worthier ways. There’s justice even in chance, there’s not a dust Blown by the wind but to a ‘purpose just; ‘While we like little children cry:and gasp To catch the thing too big for our Httle grasp. rae rae though the flower be nese oe pearance oc }Dves ‘What though thy form be gone thy spirit survives In thy immortal book, to charm and lure Our souls to worlds of exalted thoughts and pure. Thine are the charms that mind to mind endear, Thine are the happiest hours we have had here.’ Remembrance still thy name in its sacred pages Shall hold embalmed with love ; and coming ages Shall shed a pious tear ere closing thy book And cast on it one longing, lingering look !</p>
+<p>A Dreamer</p>
+<p>FAREWELL WE regret very much to intimate to our subscribers that we are forced to stop the journal with this issue, as we find the loss sustained in the premature death of our Editor, Mr. B. R. Rajam Iyer, irreparable.</p>
+<p>Except the few “ Contributions ” and the “ Extracts,”</p>
+<p>all the articles were written’ by him, some under the following pseudonyms: T.C. Natarajan,</p>
+<p>M.Ranganadha</p>
+<p>Sastri, A Recluse, and Nobody-knows-who.</p>
+<p>And if the articles were pleasing and edifying in a high degree, it was because the writer had himself some realisation of the Truth, and his views were developed under the teaching of a great sage, the “Mauni” whose</p>
+<p>“ Meditation ” appeared in the journa!.’</p>
+<p>Even before he came in contact with the sage, the writer had a most marked religious bent, as shown by the leader® of this issue, which was the article which first attracted our attention to him.</p>
+<p>On reading the article in the Brahmavéddin in 1895 we felt the hand of a great man and longed to find him. And when we sought him out, we found him an unpolished diamond.</p>
+<p>See page 883.<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">2</a></sup> had himself ‘been in search of a master for over two years, and: we most.opportunely. fell.in with him and took him to the. sage, whom he accepted as his Guru after some, preliminary discussion.</p>
+<p>He soon received the necessary. polish and..his..thoughts found vent in the Prabuddha: Bharata.</p>
+<p>. To praise ‘his articles would look like self-praise, but those who have enjoyed and profited by them need no such words from us.</p>
+<p>Suffice it to say that the sage above referred to, remarked of the articles that they were “ arulvdkku” inspired words.</p>
+<p>To those who would read between the lines, it must have been evident that the Prabuddha Bhérata'presented a peculiar interpretation of the Ved&amp;nta, and in this sense the journal had a marked individuality or personality, that of its editor, or of the sage, his Guru.</p>
+<p>It is our belief that the extraordinary popularity of the journal all over the length and breadth of India and even abroad was due not so much to the Vedanta merely as such promulgated by the journal as to the peculiarly beautiful and non-mystical interpretation which the journal presented.</p>
+<p>And as there is none to our knowledge who can rightly fill the place of the saint-editor whom we have lost, we are unable to continue the journal as other journals or magazines might under similar circumstances have been continued.</p>
+<p>The journal was not started with the object of making money, but that of preaching the Truth, Truth broad and open as day-light and free from the hundred superstitions, mysticisms and misconceptions which adhere to it.</p>
+<p>Although, through the kindness of our xvi subscribers, the journal was a thorough success 48 a business conoern, yet in the interests of Truth it is our most painful duty to' bring the journal to &amp; close, in spite of the sore. disappointment which we are aware this message will bause to our many subscribers, to whom we take this opportunity of bidding a sad farewell,</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0019.jpg" alt="Page 19 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 19.</strong> Page 19 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0020.jpg" alt="Page 20 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 20.</strong> Page 20 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 19–46 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p41-1">
+<p>Said in his novel ‘‘ Kamalambal or The Fatal: Rumour,”&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>See ‘Man His Littleness and Greatness ’, page 139.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="ideals-of-vedanta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. IDEALS OF VEDANTA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

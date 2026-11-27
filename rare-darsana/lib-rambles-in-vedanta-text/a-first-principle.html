@@ -1,0 +1,700 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/a-first-principle.html">
+<link rel="prev" href="what-is-vedanta.html">
+<link rel="next" href="hinduism-and-religious-evolution.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. A FIRST PRINCIPLE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-a-first-principle" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="a-first-principle.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-a-first-principle" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-a-first-principle" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-a-first-principle">Chapter 3: A FIRST PRINCIPLE<a class="headerlink" href="#chapter-3-a-first-principle" title="Permanent link">&para;</a></h1>
+<h2 id="31-a-first-principle">3.1 A FIRST PRINCIPLE<a class="headerlink" href="#31-a-first-principle" title="Permanent link">&para;</a></h2>
+<p>FROM MARUTHAIVIRAN' TO MAHAVISHNU IN the previous article, we had occasion to determine the province of the philosophy of the Vedanta.</p>
+<p>In its practical application, it consists in the purging out of the grosser elements in man, in the complete subjugation and voluntary surrender of the lower human nature, “in working out the brute and working in the God,” in the attainment of that ‘“ peace which passeth all understanding.”</p>
+<p>To enjoy that peace for the space of even a second is equal to the benefit, says Yoga VAsishta, of a Rajastya sacrifice ; to live ten minutes in the enjoyment of that beatitude of the nuptials with God confers the benefit, says the same enlightened authority, of an asvamédha sacrifice.</p>
+<p>The difficulty of attaining that state of peace—“ Om Santi Santi Santi,” all peace, peace, peace—is so great that Thaiyum4navar’</p>
+<p>says, “It would be easier to fly in the air, to wander unseen, to walk on fire, to play with</p>
+<p>‘A terrible deity worshipped by the low classes, especially at Madura.<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">1</a></sup> the lion and the cobra, and to do ever so many other wonderful things”; the ascent on flying machines and balloons is nothing when compared to the difficulty of entering into the inner bower of the human mind, which is an abode of bliss and peace sweetly combined like sugar with honey—retreating there into that bower and standing four-square to all the storms that might blow around, and to the battery that might go on pulling down the rampart walls of the body, the social organism and the state, and utterly unmindful of the war that might be going on in the outer world.</p>
+<p>Toso retreat like the snail, to draw one’s out-going energies within ‘like the tortoise that draws its limbs within in times of danger ’"—Gita, II, 58—is a rare privilege attained by the grace of God, by the blessings of the Guru, and by constant practice.</p>
+<p>The Tuscan artist that viewed at evening from the top of Fesolé or in Waldarno ‘the spotted globe of the Moon’</p>
+<p>is nothing before the man who is able to draw himself within himself.</p>
+<p>Indeed, the toil and turmoil of the modern-day life, the noise and din of the work-a-day world, which seems to progress terribly with the progress of the suns, as indicated by that melancholy and fortunately false expression, “struggle for existence,” is pitiable and ‘terrible to think of.</p>
+<p>There is really no struggle for existence:</p>
+<p>all this apparent elbowing and pushing is a result of the false idea we have about ourselves, of the end in view we have set before ourselves, viz., to struggle and survive.</p>
+<p>We are struggling not for existence ; for, as a great poetess has said, “We are bound to live as far as the impetus that sent us here lasts, for the God that made us is not dead.” We are all of us struggling, not to survive, but to live freely and happily, steering consciously or unconsciously towards that peace of mind “ which. passeth all understanding,”</p>
+<p>and which is the crown of the constant practice of knowledge and virtue.</p>
+<p>Alas! how difficult it is for the man the world, the man of the Gujili,, to enjoy peace of mind for even one minute! How that long desired repose eludes our grasp like fairy gold! while wealth comes and goes, while youth leaves us stranded on the shore, while old age threatens us with its fallen jaw and a fearful prospect when that peace is most needed.</p>
+<p>You cannot see people in London, and you should not see, for, says Washington Irving, they are literally in the market, and with them time is money. poor men have time to gather the fallen leaves, but hardly time to burn them in winter and have a little fireside. “‘T had been for six months in Italy,’ says Ruskin, “never for single moment quit of liability interruption of thought by day or night whenever I was awake.</p>
+<p>In the streets of every city there are entirely monstrous and inhuman noises in perpetual recurrence —the violent rattle of carriages driven habitually in brutal and senseless haste, creaking and thundering under loads too great for their cattle, urged on by perpetual roars and shouts ; the bellowing and howling of obscene wretches far into the night, clashing with the Church-bells in the morning dashed into wreckless<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">2</a></sup> discord from twenty towers at once, as if naughty devils to defy and destroy the quiet of God’s sky and mock the loss of His harmony ; filthy, stridulous shrieks and squeaks reaching for miles around into the quiet air from the rail-road stations at every gate; and the vociferation and legs and frantic noise of a passing populace whose every word was in mean passion or in unclean jest.”</p>
+<p>How pathetic in the same strain is the complaint of Schopenhauer against the dust in the road and the reckless noise in the streets under the friction of elbowing! The thoughtful man wants repose; and many a time and oft has retired into the forest or hid himself in the cave, to have a single hour under the calm sky, to roam “ retired like noon-tide dew "— leaving the noisy world to itself—near the running brooks “murmuring a music sweeter than their own,” and to try with all a Guru’s grace to retreat more within himself without either eyes or ears, himself his world and his own God.. How many a Bharata has descended from his throne in the midst of regal enjoyment for the quiet air of heaven and the quieter retreat into the inner world! To conquer this kingdom behind the curtain, to gain this dominion of the Self is the final aim, the summum bonum of life.</p>
+<p>This, however, being very difficult of attainment, it is necessary that there should be steps leading to this sanctum sanctorum.</p>
+<p>I cannot. ask my innocent old grand-mother or my busy domestic wife to retreat all at once into her internal Self; that requires a warrior’s strength and more than a warrior’s courage.</p>
+<p>‘What do you. think stands between them and their empire, reader? Remember Nanda’s tale elsewhere told, and its moral.</p>
+<p>There are</p>
+<p>Viran,</p>
+<p>Irulan,</p>
+<p>Kdatteri, Verian, Nondi, Chamundi and a whole host of aboriginal] deities with big bellies and difficult appetites.</p>
+<p>Nay, not merely they.</p>
+<p>to the same story again; we are slaves; Nanda, Ananda, this sportive -Atman playing within its prison like a calf leaping to the length of its tether, is a Pariah slave.</p>
+<p>He has his master to obey and kinsmen to fear: and how many masters have we ? How may passions mocking us at every turn, opening loose our coat, though we are trying to button and close it up to the chin, and robbing us every moment of our master’s cap! Our belly is a great monitor, the agricultural god that we have to feed.</p>
+<p>We make all sorts of. noise and keep up this world of strife; and ourselves die in the midst of the fray, sweating and bleeding desperately-—our place taken by another whose way exactly similar: such being the case, how difficult it is for us to attain without a ladder to the peace of Heaven!</p>
+<p>Have you ‘ever contemplated, serious reader, upon the diversity that exists around you, the infinity that confronts you every ‘side, the multitude of lives visible and invisible that live in the water, that float in the air, that enter into your nostrils, that flow in your veins, that people the starry heavens—what an infinite multitude, what a desperate diversity, so that Sri Krishna himself said,</p>
+<p>‘“ Nanthosti mama divyanam vibhatinam Paerantapa” there is no end to my wealth phenomenal, O my friend Arjuna! You or I cannot describe it, Why ! comparing that multitude to an ocean, the ocean is a speck in that infinity, but we are obliged talk by our own play-things: take that infinity an ocean, take a wave, take its crowning froth, take the top thereof, nay, take therein a particular atom;</p>
+<p>in that atom is folded up this whole mass of humanity.</p>
+<p>Consider that mass at present and look into the vast variety that exists there.</p>
+<p>We do not know if the bear differs from the man, more than one man from another.</p>
+<p>From an Iago, who could not endure the happiness or virtue of others, to a Buddha, whose heart was melting with abundant flow of love to all mankind and whose only object was the advancement of human virtue; from Dame Darkmans, the cynieal philosopher who wished everything to be turned to dust and ashes, to Francis de Assissi, to whom the nightingale was a sister and the lark a brother;</p>
+<p>from the raging. pestilential witch that wanted every marriage to be turned intoa funeral and regarded more the funeral cakes than the marriage bhiri (gift), to a Sankara, whose love to the world was spontaneous like the light of the moon, who could approach the leper cast off by the village and, finding in him the qualities for discipleship, confer upon him the highest: good, the blessing of divine instruction; from a daring and intriguing Lady Macbeth to a gentle philanthropic</p>
+<p>Miss</p>
+<p>Florence</p>
+<p>Nightingale;</p>
+<p>from the cunning courtfool with motley gear pandering to his belly like a pig to Sri Krishna, who could change a hero's melancholy into: philosophical solace and purge the illusion of self by the vision of the Brahmin going round the fire—what an infinite variety of characters, which Shakespeares,</p>
+<p>Scotts, Kalidasas and Kambans cannot sufficiently do justice to; what permutation and combination of a few apparently simple qualities rendered complex for the artist and philosopher.</p>
+<p>Oh God! how rich is Thy wealth; how abundant the variety of Thy manifestation ; what a field for working out past Karma (the result of past action);</p>
+<p>and with all that, what singular unity! So ‘that if any religion were possible for all, a common underlying net work of principles becomes also possible, and a vast complex religion may safely be built upon the rock of that foundation impregnable for all time.</p>
+<p>Religion is an essential factor of human progress, a necessary element in society.</p>
+<p>“Man has structural relation,” says Kant, “ with three things, God, world and soul.”</p>
+<p>He cannot escape these.</p>
+<p>They hunt him wherever he may be.</p>
+<p>He may hide himself in soft pillowed leather cushions, he may shelter himself under the’ laughing lips of women, or he may ascend mountain-like peacock thrones;</p>
+<p>but wherever he may be, as the sky always is above him and envelops him, so does this problem of life and death.</p>
+<p>It haunts him like a nightmare and presses for solution.</p>
+<p>A solution he must give even from the lap of his lady-love, even from the Sandwich islands, even from the solitudes of the forest, even oh mountain-like peacock thrones.</p>
+<p>Agnosticism is only a passage in human progress. It marks the transition stage where superstitious early faith is about to be changed to philosophical religion. Nature gives sound -blows;</p>
+<p>and the child diet of a Mellin’s Food of an unscientific belief ceases to satisfy. But progress is not destruction but building up. through this process of Agnosticism which is nothing but the destruction of unquestioning faith, religion will get scientifically erected up into philosophy.</p>
+<p>Doubt is the interval between the morning breakfast and the late dinner.</p>
+<p>The newly built High Court’ tower has to be tested by artificial battery or natura] storm, and then alone may the Judges safely hold their sittings there, Similarly, when the dear child is dying before one’s face and prayers avail not, when the beautiful wife is suddenly transformed into an ugly leper, when the. Huzur Sheristadar finds himself suddenly dismissed for no apparent cause, when the world appears inimical, sinful and unjust, when a Kuchela struggles for livelihood with a battalion of naked children and a half-clad wife and while</p>
+<p>Ravana enjoys mountain-like golden palace and controls the spheres—and physical science seems to account for creation and destruction by its laws of matter and energy—doubt arises.</p>
+<p>It might often culminate in despair and suicide.</p>
+<p>But killing ending.</p>
+<p>Only the curtain falls, the scene changes, and the hero appears dressed up in a new fashion—that is all.</p>
+<p>You may doubt the existence of God and live in it forsome time.</p>
+<p>But you, who cannot long doubt whether your young Amy returns your love in spring time or not, can you long doubt if you have a</p>
+<p>1 At Madras.</p>
+<p>soul to save ? No! Huxley did not dieasceptic.</p>
+<p>Indeed, scepticism cannot be a religion ; and though “honest doubt is better than half the creeds,”</p>
+<p>it is not itself one. Young Amy’s hair is turned to grey in spite of the doctor’s drugs.</p>
+<p>Youthful Locksley’s blood is down once again.</p>
+<p>God again comes for a share in his heart. Young Amy, young no more, is too shrivelled to occupy that cavity.</p>
+<p>Nature administers good whipping ; many an evil comes and goes; there is a knock against the knavish pate, a curse against the day that brought him down, when Amy takes to a gilded fool.</p>
+<p>Adversity is yet a toad having a precious gem in its head, and that gem is philosophy.</p>
+<p>Social science was studied in youth and other sciences in manhood, but these are not enough. Some day the warrant comes and the knock is heard at the door.</p>
+<p>“ Duk kring karane” (Grammar) does not save.</p>
+<p>Another science has to be sought after.</p>
+<p>God is its teacher and God is its reward.</p>
+<p>Is not religion necessary now? Thank God there is a belly here, the God Ganesh, that nature has a whip and death comes for a share of your heart.</p>
+<p>“Blessed are they that mourn, for they shall be comforted.”</p>
+<p>‘“ Blessed are the poor in spirit for theirs is the Kingdom of Heaven.”</p>
+<p>Religion thus being a necessity, and shades of human character being too infinite for even a Shakespeare or a Raphael, it necessarily follows that there must be different grades for different men, crutches of different lengths for men of different heights, different rungs in the ladder of spiritual progress all connected and held together by a firm philosophy which stands as their common basis and supports them for all eternity. When young, we thought that as the propositions of Euclid are one and the same for all mankind--though some knock their heads in vain against the deductionsso, if there should be a religion, it should be common to all mankind.</p>
+<p>The difference is that geometry is not a matter of human aptitudes, there are no tendencies in it, it is all exact like the laws of astronomy or physical “science.</p>
+<p>The law of gravitation is the same for the Yogi and the ordinary man.</p>
+<p>Moonlight is innocent of the distinction of rich and poor.</p>
+<p>But one kind of wife will not suit all the world: one man wants her to be black, another wants her to be noisy and quarrelsome, a third desires her to be effeminate and modest, a fourth requires her to wear stockings all day long and talk nothing but English.</p>
+<p>A mother does not suit the fancy of all her children.</p>
+<p>Likewise, religion is a matter of mind; there is no exactness in it except in its final philosophy. Even in the roads there is considerable difference, and that is why a Guru is so seriously insisted upon.</p>
+<p>Some over-wise men think that their intellect is their Guru, or that the impersonal God is their Guru. But when they enter into the awful solitude. of the narrow way, when they climb the steep ascent swimming against the gravitation of the earth, when the loneliness of the path, its pitfalls and dangers and snares and sphinx-questions begin to be suspected, then the necessity. for. a Guru will be apparent... The warrior requires a charioteer.</p>
+<p>Until then the over wise man is half a fool wishing to ‘rush in where angels fear to tread,”</p>
+<p>So then, different grades of religion, or rather different religions cemented together by ome common philosophy and recognising their bond of unity being necessary, it becomes next clear that these various grades differ in their tendencies, each however leading to its next higher.</p>
+<p>It may be asked, how is this possible ? How can one religion be connected with another and where is the possibility of a common philosophy ? And if:such a philosophy be possible, what are its fundamentals? To take a simile—we are not to travel far, our. India rich enough in illustrations—-the Northern Hindi-speaking Bengali is in some respects a different man from the Malayalam-talking Nambidri; but between these races</p>
+<p>North and</p>
+<p>South, the rich</p>
+<p>Parsis of the western coast and the poor fishermen of the Coromandel, there still a common: bond through political ‘affinity, “homage to the same philosophy and homage to a common sacred literature ; the Ganges is the common property of the whole race, the Himalayas are the pride of all the country ; Rameswaram has its devotees from the snowy hills to the Southern cape. Thaéyumfnavar chants the</p>
+<p>Upanishads</p>
+<p>Tamil, Sankara preaches them in Sanskrit:</p>
+<p>Buddha takes his transmigration theory from the Vedas; and even the Fire-worship of the</p>
+<p>Parsis is nothing. unknown to ancient Rishis.</p>
+<p>The fisherman who suddenly loses his child comforts himself with the same doctrine 6f karma as the Sanydsin of Benares.</p>
+<p>The Congress is a common institution of modern days.</p>
+<p>The Muhammadan Akbar rendered the Srutis into Arabic ; and the Indian Mastan is not far different from the retired Yogi.</p>
+<p>So then, India, peopled as it is with a vast variety of races, has yet a nation with common sympathies and common interests.</p>
+<p>Similarly, the dread Maruthaiviran, who killed with his legendary axe one thousand persons in the course of a single night (the English soldier is requested to laugh in his sleeve), has a close kinship with the Jesus of Nazareth, the Alla of the Koran, the Krishna of the Gita and the Vishnu of the milky sea.</p>
+<p>1. They are all of them Gods.</p>
+<p>2. They are all worshipped.</p>
+<p>3. Man has hopes in the possibility of being saved by them.</p>
+<p>All the worshippers want to be saved from the misery of the world.</p>
+<p>Only, one thinks that he alone will be saved, and that even for that he will have to wait till the Judgment Day; another thinks that he could be saved only by a multitude of black-eyed girls; a third thinks that without the honour of moustaches, sharp steel axes and high-heeled shoes, there can be no God; another thinks that unless a virgin could bring forth a child, there would be no salvation for any one on earth; another thinks that unless his God could love ten thousand and three women and be in all their houses at the same time, there could be no moksha; another yet thinks that unless his God sleeps, the world could not get on for one moment.</p>
+<p>By the way the true Vedantin has an odd humour in him like the man in the story who cried Bebbebe to everyone that came to him. ¢€an enjoy as a spectator the big drama of the world, he not being the stage king or an imitation fool.</p>
+<p>To every thing in common he has a nod of assent.</p>
+<p>Maruthaiviran must have high-heeled shoes, he says, for yatha pasyati chakshubhydm tat tadatméti bhavayét. The high-heeled shoes, the whigkered figure that walks upon them are both God;tie says.</p>
+<p>And if Mah&amp;vishnu sleeps on the milky sea, he says, it has a.splendid inner meaning (for which see part ii).</p>
+<p>Krishna, he adds is bound to be imprisoned in all lovers’ hearts alike, and SO ON.</p>
+<p>But it is difficult to be so impartial.</p>
+<p>The Muhammadan wants his</p>
+<p>Houris and Houris alone.</p>
+<p>The Vaishnavite wants his god to wear Pulvis Alba alone. It is all the story of the blind men that saw the elephant. A child thinks that sugar is the sweetest thing in the world, another the mango, a third a silk cloth, a fourth the car festival, andsoon.</p>
+<p>All want something sweet. They are all agreed on that one thing.</p>
+<p>It is the same with these men.</p>
+<p>They all want to be saved but each wants his own Heaven.</p>
+<p>All want somehow to leave this wicked world soon.</p>
+<p>Some say that Satan came and disturbed Others say we reap what we sowed.</p>
+<p>6. All believe in their own immortality.</p>
+<p>All the world may die, but John Bull and Virds4mi have faith in their own eternity.<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">3</a></sup></p>
+<p>All agree in thinking, though our fishermen are not distinctly conscious of it, that the evils of the world are due to selfishness, and that, if the self be destroyed, the root of the misery is cut down.</p>
+<p>All, superstitiously or otherwise, fall at the feat of men who have cast off their little selves and risen as pillars to Heaven.</p>
+<p>No man finds it possible to live long without a religion, though he represents his God with a big turban, or with a silvery beard, or as laughing on the peacock, or dancing with a flute, or sleeping on the milky sea, or contemplating on the silver mountains, or mourning on the cross, or lisping in His virgin mother’s arms.</p>
+<p>All these are true to the Vedantin to whom nothing in this God-ruled world is out of place.</p>
+<p>Only, some men are looking. at the sun from the wells that they have sunk, others from the pits in which they are hiding themselves, others with yellow-coloured eyes, others yet from upstair houses, ‘others through -windows and glass panes, others from balloons and flying machines, a few with telescopes on Fesolé heights, and a few others with flowers mixed with water at the birthplace of the Ganges on the neverdying Himalayas, uttering there the mantra of nan aS, the Gayatri (the Indian prayer).</p>
+<p>How there are different stages and how through all of them there runs a unity of Godhead as a string in a pearl garland, to use Sri Krishna’s phrase, is a subject which we reserve for a future occasion.</p>
+<p><em>Scan pages 78–91 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p78-1">
+<p>Reader, be not tired of this name</p>
+<p>as that poor peasant was of the name of Aristides in Grecian History, for he is the man who has made philosophy most poetical] in the South.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>‘The Madras market where stolen and other miscellaneous articles find a sale.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>All believe that sin is bad and that virtue alone is good, though it is difficult for most men to do as they feel.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="what-is-vedanta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. “WHAT IS VEDANTA?”">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</div>
+</div>
+</a>
+<a href="hinduism-and-religious-evolution.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. HINDUISM AND RELIGIOUS EVOLUTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

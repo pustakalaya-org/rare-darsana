@@ -1,0 +1,717 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/ideals-of-vedanta.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="what-is-vedanta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. IDEALS OF VEDANTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-ideals-of-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ideals-of-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-ideals-of-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhakti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-ideals-of-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-ideals-of-vedanta">Chapter 1: IDEALS OF VEDANTA<a class="headerlink" href="#chapter-1-ideals-of-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="11-ideals-of-vedanta">1.1 IDEALS OF VEDANTA<a class="headerlink" href="#11-ideals-of-vedanta" title="Permanent link">&para;</a></h2>
+<p>IDEALS OF VEDANTA</p>
+<p>VEDANTA A CERTAIN country gentleman living in one of the re-.: mote, out-of-the-way villages of the South, once happened: to pay a visit to Madras and there, in a bad hour, purchased a time-piece and took it home.</p>
+<p>His old grandmother, aged 90 winters, had never heard of such a thing. before, and therefore, from the very first viewed it with suspicion, which its constant tick-tick did not very much tend to set at rest.</p>
+<p>A-few days after the introduction of. this novelty, a child died in the house and the old woman got exceedingly angry with the time-piece, for she attributed the misfortune to it.</p>
+<p>If anybody fell ill in the house, it was on account of that wicked ‘ tick-ticking ’ time-piece ; if any sorrowful news was heard, it was on account of that wicked ‘tick-ticking’ time-piece. .She worried her grandson, day and night, to remove it out of. the house or give it away to some enemy, but he unfortunately liked it as much as she feared it, and wouldnot. part with it. The result was that on a certain dark night, the blind old woman broke open her grandson’s room, took out the time-piece and striking it several times, threw it into the house of her neighbour, an enemy, who was only too glad to find it there, the next morning.</p>
+<p>Such was the strength of her superstition.</p>
+<p>Superstitions, however, do not seem peculiar to age or sex, and a new superstition is now getting into vogue, that just as the time-piece in the story killed the child and brought misfortunes into the family, the study of the Vedanta and the spreading of Vedantic ideas would destroy all civilisation and material advancement and render life not worth living.</p>
+<p>The Vedanta, however, is incapable of any such crime; it has too strong a faith in the’ providential government of the world, to think that anything there, be it science, arts, industry or religion came: into it by mistake.</p>
+<p>Its only aim is to better, as far as it can, the individual and the society.</p>
+<p>To enter into the subject, there are two important faculties in man, viz., the heart and the intellect.</p>
+<p>Each of these, the Vedanta says, must be developed but not the one at the expense of the other.</p>
+<p>They are placed together that each may help and guide the other, like a pair of horses drawing a carriage.</p>
+<p>The business of the heart is to feel and to love, but it often makes mistakes; then reason comes to its help and corrects</p>
+<p>For example, the old man in his death-bed weeps for the children: born and' yet unborn he is leaving behind, but reason tells him, that he is trusting to broken reeds ; that. children, friends, relatives, wealth and lands follow him not beyond his grave, and that he’ has to make his journey all alone.</p>
+<p>Similarly, it is the business of reason to discriminate, to argue and to judge, and left to itself, it algo makes mistakes, which the heart corrects. “Stay,”</p>
+<p>says the alchemist to his weeping wife, in Balzaac’s novel, “stay, I have decomposed tears, tears contain a little phosphate of lime, some chloride of soda, some mucus and some water.”</p>
+<p>To him weeping meant only that much.</p>
+<p>This is reason left to itself, and here the heart says “ Learned idiot, look behind, it is the heart that weeps.”</p>
+<p>So then, the heart and the intellect are capable of correcting each other, and they can, not only correct, but also develop each other.</p>
+<p>The perfect man is a beautiful combination of the head and the heart, and he has no quarrel with either, for, he knows the place and sphere of each. Individuals make up the Society and, roughly speaking, it is their heart-portion that reveals itself in religion and the head-portion that takes shape as civilisation. Asin the individual the heart and the head mutually correct and develop each other, so in society also, religion and material advancement, faith and science, ought to be the companion and guide of each other. will be a mistake to cry down civilisation and hold up blind irrational religion, as the be-all and end-all of existence; and it will be equally absurd to extol the latter’ and cry down the former.</p>
+<p>The end of existence is not blind irratignal religion; nor is it barren intellectual science; it is: the harmonious blending of the head: and the heart, of love'and light, ‘of faith an@ knowledge ; it is religion culminating in philosophy, and ‘geience developed into wisdom.</p>
+<p>Perfect knowledge is all love ; perfect love is all knowledge.</p>
+<p>The Ved4ntin, therefore, has no quarrel with science and civilisation, any more than he has with faith and religion.</p>
+<p>What he says is, that science should get spiritualised and religion get rationalised, and that each should know its place, and that there should be no conflict between the two, any more than between the eyes and ears, of a man.</p>
+<p>They should mutually help each other and develop each other.</p>
+<p>This happy union has, however, seldom been arrived at.</p>
+<p>Many an ancient civilisation has fallen down, owing to its one-sided development-—as often happens in the individual.</p>
+<p>How many emamples do we see of men developing into fanatics, just. because reason does not come in time to aid the emotion and lead it onward and how many, of men, who are intellectual giants, but are incapable of love or sympathy. Similarly, with regard to Society, we see great political empires falling down, side by side with spiritual movements, and the same history that records the downfall of Egyptian, Alexandrian, Grecian and Roman civilisations, mournfully records the extinction of Paganism, the collapse of the Papal Empire, the cessation of, religious epidemics, like that of the holy dance. of the middle ages, the failure of the Franciscan reform, and, the futility of Protestantism and a multitude of. other movements.</p>
+<p>The secret of the failure in. both eases. is. that the head,and heart of the society did not properly. complement each other in time, as was required.</p>
+<p>The great modern civilisation is not more infallible than the ancient ones, for it is even more materialistic than its predecessors.</p>
+<p>It glories ovet fis fancied conquest of nature, is proud of its few real victories, and has a little too much of self-assertion.</p>
+<p>It forgets too often, that it has not even pierced through the outer veil of Nature and that Nature has been blessed like Draupadi, the excellent wife of the Pandavas, with an inexhaustible number of vestures, one beneath another and more wonderful.</p>
+<p>To disrobe her is an impossible affair.</p>
+<p>The deeper you go the more dazzled you become; sheath after sheath might be plucked away but sheath after sheath yet remains.</p>
+<p>Modern civilisation is somewhat too conceited to think of this, and it must become a failure, unless it listens to the cry of the unsatisfied heart which fortunately is making itself heard.</p>
+<p>Luckily for the modern world and perhaps for the first time in modern human history, ‘the still small voice’ of the heart is heard just at the right hour and there is a prospect,—nay, a near probability—of the intellect and the heart meeting together and aiding and developing each other.</p>
+<p>Science is getting gradually spiritualised and religion is beginning to be established rational scientific basis; the old and prdlonged conflict between them is slowly dying away ; they are now mutually correcting and developing each other, and out of their union may possibly spring up the ideal society of the Ved&amp;nta.</p>
+<p>To leave the future to itself and return to the point, the Vedanta has no quarrel with science or civilisation.’ It says ‘Indulge as much as you can in the revelries of ‘stience, conquer worlds, build empires, ‘rift the earth, flash the lightnings, roll the waters, weigh the sun,’ nay, even make new planets and launch them into space, but always remember, that these are not the end of existence, but that the heart must be satisfied as well as the intellect.</p>
+<p>The voice of the heart should be listened to, and the instincts of love, mercy, charity and religion should not be disregarded.”</p>
+<p>The danger in modern civilisation is, that man has a tendency to externalise himself more and more and to fancy, that eating, drinking and going after creature-comforts are the sole aim of life. _ He creates for himself artificial wants and unnatural hunger, and sickens himself with unhealthy selfishness pestilential discontent.</p>
+<p>As Swami Vivekananda when addressing an American audience said.</p>
+<p>“It is one of the evils of your Western civilisation, that you are after intellectual education alone and there is no safeguard with it.</p>
+<p>There is one mistake made; you give this education but you take no care of the heart. It only makes men ten times more selfish and that will be your destruction.”</p>
+<p>That modern civilisation is lacking in some of the noble elements of humanity has been pointed out by many of the leading writers of the age: . “Your average Englishman,” says Carlyle, “does not greatly care whether there be a God or not, provided the price of stock does not fall.</p>
+<p>If you want to awaken his: real beliefs, you must. descend ‘into his stomach, purse, and the adjacent regions.”</p>
+<p>“The ruling goddess of England,” mournfully observes</p>
+<p>Ruskin,</p>
+<p>“may well described as the “Goddess of Getting on’ or ‘ Britannia of the market’. It is long since you built a great cathedral, but your railroad mounds are vaster than the walls of Babylon, your railroad stations vaster than the temple of Ephesus and innumerable; your chimneys are more mighty and costly than cathedral spires; your harbour piers, your warehouses, your exchanges all these are built to your great ‘Goddess of Getting on’.</p>
+<p>She formed and will continue to form your whole nature as long as you worship her.”</p>
+<p>Swami Vivekananda says in his usual vigorous style “Intellect has been cultured ; result, hundreds of sciences have been discovered, and their effect has been that the few have made slaves of the many—that is all the good that has been:done.</p>
+<p>Artificial wants have been created; and every poor man whether he has money or not, desires’ to have those wants. satisfied and when he cannot, he struggles and dies in the struggle.</p>
+<p>This is the result.</p>
+<p>Through the intellect is not the way to solve the problem of misery, but through the heart.</p>
+<p>If*all this vast amount of effort had been spent in. making men purer, gentler, more forbearing, this world would have a thousand-fold more happiness than it has to-day.”</p>
+<p>The following lines pat Tennyson aptly sa</p>
+<p>Said the effects of modern civilisation,</p>
+<p>Science moves, but slowly slowly, creeping on from’ point to point,</p>
+<p>Slowly comes a hungry people, as lion creeping nigher,</p>
+<p>Glares at one that nods and winks behind a slowly dying fire uowiodee comes but wisdom lingers and I linger on the shore,</p>
+<p>And the individual withers, and the world is more and more;</p>
+<p>Yes knowledge comes but wisdom lingers.</p>
+<p>There was an emperor whose name was Mahabali.</p>
+<p>He had conquered the whole world, all the Devas, Asuras and men, and yet was not satisfied in his heart.</p>
+<p>He asked his minister, if there were no more kingdoms to conquer and was told, that there was one other kingdom and that was his own self.</p>
+<p>‘“ What shall it profit a man, if he shall gain the whole world and lose his own soul” said the Blessed Lord Jesus.</p>
+<p>And this conquest of the self is the most difficult thing.</p>
+<p>It requires a perfect harmony between the head and the heart, perfect knowledge and universal love. Lord! that art all knowledge, light and bliss and that dwellest in my heart, it is easier to tame the wild elephant and make it obey our bidding, to bind the mouths of the tiger and the bear, to ride on the back of the lord of beasts—the lion, to play with the poisonqus cobra, to convert the different metals into gold and live thereby, to roam in the world unseen, to make the gods our slaves, to enjoy eternal youth, to pass into another body, to walk on water, to stand on fire and develop powers incomparable—all these easier far than to subdue the mind and remain in blissful rest,” sang a great Tamil sage.</p>
+<p>It is this conquest of the mind, this realisation of the great Self or God—the little man losing himself in universal love and wisdom, and becoming himeelf * the Lord of the universe, the Brahman who is greater than the universe, the Great One, the Infinite, who is concealed within all beings according to their bodies,the only pervader of the universe, —-which is the highest ideal of humanity, the noblest and the truest civilisation.</p>
+<p>The education of the heart, the cultivation of love, and the total annihilation of selfishness, are the necessary means to the attainment of this high and blissful civilisation, and without the cultivation of the heart, without the help of rational religion completing itself in philosophy, without knowledge or science developing into wisdom through the sacred and saving influence of the heart, all the railways in the world, all the manufactories and steam ships that have been built or are to be built, can never make man a trifle better in himself than he is.</p>
+<p>The attitude of the Vedanta towards modern civilisation is exactly the same as that towards marriage. Those to whom marriage is a necessity let them marry by all. means;</p>
+<p>but the object should not be sensual enjoyment, but the increase of good and the propagation of the race (this is the meaning of the mantra pronounced in the Hindu marriage ceremony).</p>
+<p>Marriage must be looked upon simply as a preparation for a higher life, in order that real renunciation might become possible. Some do not feel marriage a necessity, and they need not marry.</p>
+<p>Renunciation,</p>
+<p>2.e., mental renunciation, is the common ideal for both of them.</p>
+<p>Similarly, to those that feel curious to know about the outer world, the ' Vedanta says</p>
+<p>‘ Better fifty years of Europe than a cycle of Cathay,’ for, to such, the modern civilisation is an invaluable help as it destroys Tamas, (laziness and ignorance) and readily makes them ‘the heirs of ages’. Some, howevey are free from the above curiosity and are all the more: eager to know themselves. The ideal for both is the same, the knowledge of the Self or wisdom.</p>
+<p>Our lower civilisation is but a preparation forthe higher.</p>
+<p>Besides, just as it is the same for the sage, whether he is with his family or alone, married or unmarried, it is the same for him, whether he is in the midst of society oralone. might live in the forest like Suka or rule kingdoms like Janaka.</p>
+<p>The latter fought battles, improved commerce, agriculture and industry and is reported to have been one of the justest kings of the world, and withal one of the gréatest of Indian Ved4ntists.</p>
+<p>To conclude, modern civilisation is rather one-sided, but has in it the possibilities of growing perfect.</p>
+<p>Its chief defects are its present materialistic tendency of regarding the enjoyment of creature-comforts of life as an end in itself; and the want of a proper ideal.</p>
+<p>This civilisation is simply a preparation for the higher and the truer one and the aim of the Vedanta is, not:to destroy, but to improve and elevate it, by correcting its tendency and furnishing it with an ideal.</p>
+<p>THE WORLD’S PROGRESS LET us fancy, and fancying has been our work ever since the world began, that the great rishi Suka cOmes back to our midst to have a look at the nineteenth century civilisation.</p>
+<p>Doubtless, there would be much which he could not make out, much which he, in his good old days, would not have even dreamt of.</p>
+<p>Especially, if he go to England or America, he will see things which, if he were an ordinary man, might boundlessly excite his curiosity and interest.</p>
+<p>The busy steamships ploughing the main, the busier traffic of nations, the huge workshops and manufactories which form a leading feature of the modern day world, electric trains, telegraphs, telephones, talking ‘machines and other vast'and wonderful inventions and contrivances of the age—What will Suka think of these ? Supposing he is led to one of the great industrial exhibitions of the day, will he not get stupified with wonder? The answer is, ‘ Not likely’.</p>
+<p>All the machines and manufactories of the world and all the wonderful inventions of the age will hardly succeed in eliciting from. him a word of surprise, and if an enthusiastic Locksley speak to him of the fairy tales of Science, and. spread before him the vision of the wonders that would be—‘heavens filling with commerce, argosies of magic sails—pilots of the purple twilight dropping down with costly bales ’ and ‘the parliament of man and the federation of the world,’ he might smile and say, ‘ What if these be? These are no wonders ; you are but children.’ Even if all the stars in heaven were made by the sheer might of man to shine in the day, and he were enabled to cross from Mars to Venus and from Venus to Mercury as easily *as from one room of a house to another—nay, even if he were enabled to make a million new stars and launch them all into space, it is not likely that the philosophic calmness of our Suka would be disturbed with curiosity or wonder.</p>
+<p>Ask him if the world has not become better than it was in old days, and he would laugh and say, ‘ What do you take the world to be? It is the Supreme Self, the Atman, changeless and eternal, shining through a vast variety of conditions (Upddhis) created byt Maya (energy).</p>
+<p>MA&amp;ya is constant and so your world neither grows nor decays.</p>
+<p>But this Maya, these Upddhis, and this world are only the dreams of the ignorant.</p>
+<p>To the wise all that is is God:</p>
+<p>all that is is God.’</p>
+<p>What could Suka mean? The Upanishads say:</p>
+<p>He who dwelling in the earth is within the earth, whom the éarth does not know, whose bedy is the earth, who within rules the earth is thy soul, the Inner Ruler, immortal,</p>
+<p>He who dwelling in the waters is within the waters, whom the waters do not know, whose body are the waters, who within rules the waters is thy soul, the Inner Ruler, immortal.</p>
+<p>He who dwelling in the fire is within the fire, whom the fire Anes nat know, whose body ia the fire, who within rules the fire is thy goul, the Inner Ruler, immortal.</p>
+<p>It is one and the same Self that is in the earth, in: the waters, in the fire, in the man, in the stone and in: the animal, but it is in therm under extremely different conditions.</p>
+<p>Man is different from the animal as such, the animal is different from the stone as such, the wind is different from fire as such, but as pure A xistence man, animal, stone, wind, fire are all one.</p>
+<p>All things that are, have zpso facto this element of Existence, and this Existence is not a mere dead one, for the whole world is instinct and bristling with life.</p>
+<p>The stone that lies as dead is not really so; it has a life and a consciousness peculiar to itself.</p>
+<p>It is this underlying. existence, this ultimate, inner life .and consciousness pervading all through the universe which is called the Self.</p>
+<p>Under certain conditions, (Upddihts as they are called in Sanskrit) it appears as a man, under others as a stone, under others as a beast, under others as a star, and soon.</p>
+<p>As Swami Vivekananda says, ‘As a man you are separate from the woman, as a human being you are one with the woman.</p>
+<p>As a man.you are saparate from the animal, but as.a living being, the man, the woman, the animal, the plant are all one:.and as existence, you are.one with the whole universe. That existence is God, the ultimate unity in this universe; in Him we are allone.’</p>
+<p>This commomunity manifests itself in an infinite variety of: conditions, and forms what is called the universe.</p>
+<p>Ajj] the endless differences which we. see are differences only of conditions, of cireumetences.</p>
+<p>Indeed, tha world is nothing but a mass of conditions superimposed upon the Self; and creation means nothing more than the superimposition of these conditions, or, to speak from a different standpoint, the manifestation of these conditions.</p>
+<p>Now, as the totality of these conditions makes up what is seen as the world, the energy or power (Sakti or Maya) through which they become manifest is the sum-total of the energy in the universe.</p>
+<p>This sum-total, science assures us, is a constant quantity.</p>
+<p>Western science has conclusively established that the quantity of energy in the world is constant, z.e., it cannot be less one day, and greater another, less in B.C., and greater in</p>
+<p>As our philosophers put it in their usual poetic way, the wife of the Lord—Parvati, Lakshmi, Sakti or K4li as she is called, is, though she has given birth to children innumerable and worlds innumerable, yet a blooming girl.</p>
+<p>What follows?</p>
+<p>The Self or God is beyond growth and decay; so also is Sree, 7.e., the energy which creates the diverse conditions through which that</p>
+<p>Self shines.</p>
+<p>It is obvious therefore that the world, which is the combination of the Self and Sree— Prakriti and</p>
+<p>Purusha—is incapable of progress and decay.</p>
+<p>It cannot be better one day and worse another. All that is possible is only change.</p>
+<p>The energy in it may be latent at one time and manifest at another.</p>
+<p>The energyp in the seed, for instance, is latent, that of the tree is manifest ;-and when the tree springs forth from the seed and grows, the energy in the’ world does not increase, no new thing is brought into it: there is simply a change of conditions.</p>
+<p>The werld as a-whole neither improves nor declines;</p>
+<p>What were’ once seed, earth, water, and air, now combine together and form a tree; and similarly when the tree is pulled down and cut up into chairs and tables, what really happens is simply a change of conditions.</p>
+<p>What was before of the form of a tree and called such, is now changed in form and is called a table or achair as the case may be.</p>
+<p>There is change only in name and form.</p>
+<p>Or, to put, the same thing in another way, the new thing is in essence the same as the old, but posterior in time, is different in size and shape, 7.¢e., in space, and has a few more links in the chain of causation—in other words, is different from the former in space, time and causality.</p>
+<p>So again in the building of a pyramid, in the construction of a steam engine, in the demolition of an ancient castle, in the falling down of an ancient empire, all that really happens is but a change of conditions, a change in name and form, a change in time, space and causality—sneither _improvement nor decay so far as the totality of the world is concerned.</p>
+<p>That there is nothing new under the spn is a piece of profound philosophy.</p>
+<p>Only it does not go far enough. There is nothing new under the sun and beyond the sun. Continents became oceans, oceans became continents, mountains became seas, and seas became mountains, mammoths died and man sprang—did the world imprave or decline? It did neither.. All that really happened was only a change of conditions, a change in name and form, a change in time, space and causality. again in.the organisation of large joint stock.companies, in the building of huge manufactories, in the vast and wonderful mechanical contrivances of the age, ‘in the ateamship, the railway and the thoughts that shake mankind ’—in short, in all that goes by the name of modern civilisation, there has been only change and not improvement, so far as the totality of the world is concerned: the world as a whole has neither got better nor worse.</p>
+<p>All our civilisation is nothing, really speaking, but a change in name and form, a change in time, space and causality. But is this change at least absolutely real? There might not have been any improvement, but has there been at least a real change? ‘No’ is the reply from the east and the west alike.</p>
+<p>Time, space and:causality, says Kant, are merely forms of the mind</p>
+<p>‘The name and form of the pot are not in the clay but in your mind, says Sankara.</p>
+<p>They are not where the mind is not manifest. The mind then, is a kind of spectacles: when you look through them, the world appears bound down and diversified with the conditions of time, space and causality —these innumerable names and forms, just as to the jaundiced eye everything appears yellow.</p>
+<p>It is given to man, and here is his highest privilege, to leave behind this differentiating mind—to remove at will the spectacles-like mechanism, so to speak, which creates this world of names and forms, and soar into the regions of pure unconditioned consciousness.</p>
+<p>In that blissful state of halcyon rest and calmness, the waves of names and forms die, and there is.neither caste nor creed neither steamship nor railway, neither animal nor man, neither mountain nor sea, neither male nor female, neither death nor life, neither heaven nor hell.</p>
+<p>‘All these immense worlds, all our glorious civilisation and all the innumerable differences that attract and repel us by turns, all vanish; and what remains is the pure unconditioned, eternal and blissful Self, the Atman or God.</p>
+<p>It is said that there is a kind of magic oil known in Malabar and that when a lamp is fed with it, the whole area illumined by its light at once appears covered with a multitude of ugly snakes crawling and creeping over one another.</p>
+<p>The dreadful vision continues until pl the oil is consumed, and no one that sees it can, unless he knows the secret, ever take it fora vision.</p>
+<p>The mind may be likened to that magic oil.</p>
+<p>It has been steadily presenting to us a vision which we, not knowing the secret, have been mistaking for an eternal reality and got hopelessly terrified</p>
+<p>To him that knows the secret, there is no fear.</p>
+<p>All this world, this infinitely differentiated world together with the improvements, as they are called, which have been introduced into it, is found to bea phantasmagoria presented by the magic lantern of the mind, a mere hallucination, and flies away like a dream after waking, when the great, profound and blissful secret of the Self is known and realised.</p>
+<p>A certain Brahmin performed a great sacrifice in honour of Indra, and the latter, pleased with him, asked ‘him what he wanted.</p>
+<p>The avaricious Brahmin at once asked for the Kalpaka tree—the most favouriteftreasure of Indra, and the request was granted.</p>
+<p>The tree had one most remarkable property, and that was, that whatever its possessor thought in his mind actually came to pass. The Brahmin thought that it would be well for him to “have wealth, and at once there came an abundance of gold and silver: he was greatly pleased and then thought it would be well to have kingdoms, and at once there came more kingdoms than he could rule: then he thought of women, and at once there was a brilliant host of them. All these things happened so rapidly that the poor Brahmin thought they might all of them, including the tree, he a mere dream and pass away, and so it was at once: the tree, the wealth, the kingdoms and the women, all of them vanished as suddenly as they came.</p>
+<p>The mind is such a Kalpaka tree.</p>
+<p>It presents to us just such a vision as we want (or wanted before); the world is beautiful and pleasant, or ugly and miserable, and we are happy or unhappy just as the mind chooses.</p>
+<p>It is a very wonderful Kalpaka tree, this mind, and when we question its reality, and the reality of the things it gives us, the whole vision passes away and we find we have been dreaming.</p>
+<p>Absolutely speaking, then, all our civilisation, the triumphs of science, politics and philosophy, the glories of agriculture, industry and commerce, are all dreams from which.</p>
+<p>we are all of us bound to awake some time or other,—a conclusion not perhaps palatable to some, but truth is truth ‘for all that.’</p>
+<p>“WHAT IS VEDANTA ?” A CHRISTIAN Missionary remarks, “ What is Vedanta ?’’ One man gives one answer and another a different one. It seems to me to be a name to conjure with and no more. Vedanta is usually regarded as pure pantheism ; but the modern use of the term is different.</p>
+<p>‘‘ What do the</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0047.jpg" alt="Page 47 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 47.</strong> Page 47 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0048.jpg" alt="Page 48 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="741">
+<figcaption><strong>Scan page 48.</strong> Page 48 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 47–66 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="what-is-vedanta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. “WHAT IS VEDANTA?”">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

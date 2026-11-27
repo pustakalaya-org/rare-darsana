@@ -1,0 +1,651 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-rambles-in-vedanta-text/bhakti.html">
+<link rel="prev" href="karma-yoga.html">
+<link rel="next" href="para-bhakti-or-wisdom.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. BHAKTI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-bhakti" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Rambles in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rambles-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAMBLES IN VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ideals-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. IDEALS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. “WHAT IS VEDANTA?”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-first-principle.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A FIRST PRINCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism-and-religious-evolution.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. HINDUISM AND RELIGIOUS EVOLUTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-universality-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE UNIVERSALITY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-great-superstition.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A GREAT SUPERSTITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. KARMA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="bhakti.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. BHAKTI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-bhakti" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 BHAKTI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="para-bhakti-or-wisdom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="free-will-versus-fatalism.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. FREE WILL versus FATALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karma-and-freedom.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KARMA AND FREEDOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-his-littleness-and-his-greatness.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MAN HIS LITTLENESS AND HIS GREATNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="work-and-saintship.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. WORK AND SAINTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sages-and-their-real-usefulness.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. SAGES AND THEIR REAL USEFULNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-the-world-real-or-false.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IS THE WORLD REAL OR FALSE ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE WAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-emperor-of-emperors.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE VEDANTA AND THE EMPEROR OF EMPERORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-glory-of-suicide.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE GLORY OF SUICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="elements-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. ELEMENTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thoughts-on-the-bhagavad-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THOUGHTS ON THE BHAGAVAD-GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="symbology.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. SYMBOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-imitation-of-vyasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE IMITATION OF VYASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pitfalls-in-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. PITFALLS IN THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seekers-after-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. SEEKERS AFTER GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-greatness-or-vasudeva-sastri.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. TRUE GREATNESS OR VASUDEVA SASTRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-bhakti" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 BHAKTI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-bhakti">Chapter 8: BHAKTI<a class="headerlink" href="#chapter-8-bhakti" title="Permanent link">&para;</a></h1>
+<h2 id="81-bhakti">8.1 BHAKTI<a class="headerlink" href="#81-bhakti" title="Permanent link">&para;</a></h2>
+<p>In the whole course of a soul’s journey, beginning.from the very beginning of time and never resting until it fully knows and realises itself as the one thing existing in all the universe—Hkamevddwittyam Brahma—the one God without a second—few events are more momentous and epoch-making in their nature than the springing up of strong and genuine bhakti: or love and devotion towards God.</p>
+<p>This bhakti transforms the whole human nature; when one obtains it, verily one is “born again’—born not from the mother’s womb into the “false life” of sin and sorrow, but born into the truer and larger life which all of us are destined to enter into some day or other.</p>
+<p>Sincere love towards God makes man a Dwija or twiceborn much more really than any ceremony can do.</p>
+<p>Once a man obtains, by his punya or the virtue of his good actions during a long course of lives, this blessing of true devotion to the Supreme, life obtains for him a larger meaning and the world gets transfigured by his love into Heaven.</p>
+<p>He is no longer the man he was before ; communion with the Source of all love, purifies his nature and elevates him to the rank of a God-man.</p>
+<p>Everything that he sees, everything that he hears and feels, becomes filled with a new and ethereal poetry, all for his enjoyment, and he is rocked gently, and sweetly in the cradle of love by a motherly Providence -till he loses himself in a blissful union with the Divine, the ineffable glory which the most: poetic Upanishads vainly struggle to render in the Janguage of words.</p>
+<p>The real bhakta is one in several thousands of men. Even in so spiritual a country as ours, the number bhaktas, excluding of course the sot-disant, the fanatical, the superstitious, and the sectarian, may be counted on one’s fingers.</p>
+<p>When we see what bhakti really means, the cause for its being so rare a thing will become apparent.</p>
+<p>Bhakti is love which the wise have for God, and: which is as intense and unremitting as the love which the non-discriminating- have for the fleeting objects of the senses.</p>
+<p>Its nature is extreme devotion (premartipa.)</p>
+<p>“ Love is immortal,” says Narada, “ obtaining which man becomes perfect, becomes immortal, becomes satisfied; obtaining which he desires nothing, grieves not, hates not, does not delight in sensuous objects, makes no efforts for selfish ends ; knowing which, he becomes intoxicated:</p>
+<p>with joy, transfixed and rejoices in the Self.</p>
+<p>It cannot be made to fulfil desires, for its nature is renunciation.”</p>
+<p>The bhakta is happy only in unremitting communion with God, and finds the greatest misery in forgetting Him.</p>
+<p>‘ The days on which I failed to sing of Him are days on which I did not really live;”, says a great sage.</p>
+<p>“The only: blessing I crave from Thee,” said: Prahlada, the ideal lover, “is not to forget Thee, even if I be born as a. worm or reptile.” The longing for God which the real bhakta has, is well illustrated in the Upanishads,</p>
+<p>“Chgose sons and grandsons,” said Yama to Nachiketas, “who may live a hundred years, choose herds of cattle, choose elephants and gold and horses, choose the wide-expanded earth, and live thyself as many years as thou listest. I will make thee enjoyer of all desires, all those desires that: are difficult to gain in the world of mortals, all those desires "ask thou according to thy pleasure—these fair ones of heaven with their: cars, with their musical instruments and the like, as they are not to be gained by men.</p>
+<p>Be attended by them, I will give them to thee.”.</p>
+<p>Unlike. most of us whom infinitely lesser and vainer things are enough to intoxicate and madden, Nachiketas had only.one reply— The boon which I have to choose, is what I said, viz., the knowledge of the Atman” (Kath.</p>
+<p>Upa., I, 23-27).</p>
+<p>Here is an example of the real bhakta.</p>
+<p>The glory of such rare flowers of humanity may be realised when we remember what Sri Krishna says again and again concerning them—“I am in my lover and he isin Me.”</p>
+<p>(Gta, IX, 29) “I bear all the burden’ of my lovers’ concerns” (Jbid., IX, 22.) “Those who preferring only Me leave all works for Me, and, free from the worship of others (Cupid, Mammon, Mars, and others of the brotherhood), contemplate and serve Me alone,—I presently naise up from the ocean of this region of mortality.”</p>
+<p>(Zbid., XII, 6, 17) “ Place thy heart on Me, 0 Arjuna, and discover Me by thy understanding, and. thou shalt withgut none hereafter enter intb Me.” (fbid., XIT, 8)..</p>
+<p>Bhakti is the most natural and at least in the earlier stages.the best means for drawing the mind away from sensuous objects and enabling it to realise God. Weare miiserably steeped in ignorance, and suffer every moment ta.be led astray by those ‘ traitors in the camp,’ our passion-filled senses and our mad monkey-like mind, which roves about in a silly and purposeless fashion, without any rest either at day ornight.</p>
+<p>It is really melancholy to reflect upon the villainous and nomadic ramblings’</p>
+<p>of the human mind, and more especially, upon our miserable inability to check its wicked and truant disposition.</p>
+<p>Says Sankara,.“ The five creatures, the deer, the elephant, the butterfly, the fish and the bee come ‘to grief in gratifying a single sense, wz., sound, touch, sight, taste and smell,.respectively.</p>
+<p>Then what to say of man who has all the five senses to please ‘Man is a pendulum betwixt a tear and a smile; said Byron, but this but feebly expresses our situation., The motions of a pendulum are measured, and what a poor simile is that for the reckless and unruly adventurer within us.</p>
+<p>The same mind, however, which is our worst enemy when left to itself, is our most precious helpmate when tutored and regulated.</p>
+<p>‘The mind is the cause for both. the bondage and emancipation of man’ (Amir. Bin. Upd. also Gita, VI, 5,6).</p>
+<p>“O Mind! Why wanderest thgn 80 wickedly ?” said Thayumfnavar, addressing his mind, ‘a thousand times have I advised thee to cease rambling and seek Him whom no amount of disputation, no amount of hatayoga practices, nor even a knowledge of the Vedas could. discover; check ‘thy rambles or I shall. kill thee,” Again, when by the proper subjugation iof the mind and the’ blessings of the Guru he had realised the truth, he exclaimed, “My mind. who hast made me know thy real nature and realise my real divinity, thou hast proved my best friend, my real teacher, and my life’s best saviour.” ‘The use of dhaktt consists in. bribing the mind to give up its low and blind attachment to the objects of the senses for ‘the sake of the Father of love and the Source of all things.</p>
+<p>It is the easiest, the most natural and, at the same time, the best means for inducing the mind ‘to turn away from appearances and find its final refuge and abiding place in the Fountain of all wisdom, in the ineffable glory of the great boundless Satchiddnanda, the ©reator, the Preserver and the Destroyer of this real-seeming ‘world, the one ‘Supreme Being, who yet is unchanged, unchangeable, and eternal.</p>
+<p>Man runs headlong in his pursuit after pleasure, and when, ‘in the course of his pandering to the senses, nature administers some sound blows, he finds, in the language of the Upanishads, that what is good is different from what is pleasant, and cries for help from the Father that is in Heaven. Here are the earliest germs of bhakti. The feeling of dependence slowly matures into love; and, in the words of Sri Krishna, “after many lives, man lgarns that.all that exists is Vasudeva and worships Me; ‘very rare is such a good man.” (itd, VII, 19:)} To see "God, and Him alone, if# all the diverse phenomena of the ‘universe, to rejoice in the wealth of His infinite manifes- ‘tation and revel in the realisation of the.truth that, “pehindi:the: illusion of the universe, the Brahmibn’ alone really is and that “It is not of a gross body, ft is not subtile, not Jong, not wide, not red, not viscid, not shadow,' ‘not darkness, not air, not ether, not adhesive, not taste,‘ not ‘smell, not eye, not ear, not speech, not mind, not light, not life, not entrance, not measure, not within, not without”.</p>
+<p>(Brih. Aran. Upa., VII, iii, 8.) What a privilege this realisation, and how blessed the love which deserves it! Truly says Narada, “ Inexpressible is the nature of love, like the taste of a dumb man, devoid*of the three qualities, without desires, ever increasing, continuous, having the nature of subtle perception.</p>
+<p>Having obtained love, the bhakta.sees that'alone, hears that alone, speaks that alone, and thinks that alone.</p>
+<p>Worshippers who have this one object in life are the greatest.</p>
+<p>With choking voice and hairs standing on end, and with tears talking to each other of love, they purify their families in the world.</p>
+<p>They are the source of holiness in holy places.</p>
+<p>They make any work good ‘work, and scriptures Holy Scriptures.</p>
+<p>They are full of divinity.</p>
+<p>Their forefathers rejoice.</p>
+<p>The Gods dance with joy.</p>
+<p>This earth finds protectors.</p>
+<p>Among them no distinction is to be made of caste, learning, beauty, birth, wealth, occupation, etc., because they are His.” “In their hearts,” to quote the’ words of a great Muslim mystic, “there is the great ocean of divine love, the world present and the world to come are but as figures reflected in it-; and as it rises and falls, how can they remain ? He who plunges in that sea and is lost in it, finds perfect peace:”</p>
+<p>“The: vast majority of men,” says Swami Vivekénanda, ‘are atheists:</p>
+<p>Iam glad that, in modern times, another set of atheists has come up in the Western world, the materialists, because they are sincere atheists ; they are better than these religious atheists, who are insincere, talk about religion, and fight about it, and yet never want it, never try to realise it, never try to understand it. Remember those words of Christ ‘Ask and ye shall receive, seek and ye shall find, knock and it shall be opened unto you.’ . .. A disciple went to his master and said to him, ‘Sir, I want religion.’</p>
+<p>The master looked at the young man, and did not speak ; only smiled.</p>
+<p>The young man came every day, and insisted that he wanted religion.</p>
+<p>But the old man knew better than the young man. One day, when it was very hot, he asked the young man to go to the river with him, and take a plunge.</p>
+<p>The young man plunged in, and the old man after him, and held the young man down. under the water by his force. When the young man had struggled for a good while, he let him go, and, when the young man came up, asked him what he wanted mosé while. he was under the water. ‘A .breath of air,’ the disciple answered:</p>
+<p>“Do you want God that way ? If you do you will get Him in a moment.’ Until you have that thirst, that desire, you cannot get religion, however you struggle with your intellect, or your books, or’your forms. Until that thirst is awakened in you, you are no better than any atheist, only that the atheist is sincere, and you are not.”</p>
+<p>This ‘thirst for God’ is what is peli bhaktt.</p>
+<p>It is not, however, always accompanied by. gndéna or wisdom, which alone can bring about salvation. «All gndnis, 7.e., wise men who have realised God are. bhakias, but all bhaktas are not necessarily gna@nis.</p>
+<p>The reason is, it is possible to love God without fully knowing His real swaripa or form.</p>
+<p>Indeed it is impossible to climb up all at once to the absolute Brahman.</p>
+<p>Just as a man has to sit before lying down, so the natural way to the Abstract God lies through the worship of outward and mental images formed of Him.</p>
+<p>“In whatever form a man worships Me, even sol appear unto him,” said Sri Krishna (Gita, IV, 11).</p>
+<p>The real bhakta, though he might begin with idol worship, gradually finds in the image before him the symbol of omnipresence, divine grace, boundless power and eternal life.</p>
+<p>‘“O God Siva” sings a Saivite saint addressing the Sivalingam in a particular shrine, “who hast Thy dwelling in Tiruperundurai, Thou who hast blest me, and Whom, forgetful of all else, I contemplate as the Sun of Wisdom, shining in my mind after dispelling the darkness therein, I examine atom after atom, and there is not one particle of matter which is outside Thee but Thou art not aught that is visible, and yet naught exist, without Thee.</p>
+<p>Ah! how could one know Thee as Thou art.”</p>
+<p>To the real bhakta the images in the temple are all so many different forms of God; and when in due course he attains wisdom, those images obtain for him a fuller meaning and speak to him of the indescribable abstract God whom he has realised.</p>
+<p>Thus sings Pattanattu Pillai, the great Dravidian sage, “O God Siva, Thy wearing the moon on Thy head is to show that Thou are the Lord of Wisdom; Thy holding the Trisla is to show that Thou art Thyself the Trinity; Thy riding on the bull is to show that Thou art the God of goodness; ... though boundless be Thy glory, Thou art:as small as my heart could hold ; though formless be Thy form, all the universe is Thy manifestation ; though Thou canst not be made by the hand of man, Thou willingly takest any form:Thy lover gives Thee; though Thou art:in truth alone without a second, Thou art the Lord of so many souls; though Thou art everywhere. Thou livest not with the wicked.”</p>
+<p>Worshipping God through images and symbols, or as Iswara,’the Lord of the Universe (saguna), instead of as the: absolute, changeless and unmanifest Brahman (nirguna), is, of course, not the highest form of worship, but even of this the majority of men in the world are not really capable.</p>
+<p>Nirguna worship is much more difficult than Saguna.</p>
+<p>‘' Those ‘whose minds are attached to My inyVisible nature -have the greater labour to encounter,.’ said Krishna (Gitd, XII, 5). Saguna worship is therefore called aparé-bhakti or the lower form of devotion.</p>
+<p>It is of: course an illusion, because it mistakes physical or mental images for the formless God.</p>
+<p>There are, however, two kinds of illusions known in the Vedénta as samvidi-bhrama and visamvddi-bhrama.</p>
+<p>The' following is an example of the latter.</p>
+<p>Suppose a light is kept ina closed room and casts its rays through the key-hole, and:‘a man mistaking the rays for a gem, runs up to the key-hole, the gem is not. to be found either in the key-hole in the room;</p>
+<p>the illusion in this case is: called esamvddi-bhrama, because it did not lead the man to the thing ‘sought for.</p>
+<p>If, instead of: the light, there: had: been. a real gem casting its rays through the. key-hole, the’ man attracted by them might have easily discovered the gem, though not in the key-hole yet inside the room;</p>
+<p>the illusion’ in this case is called samvddé-bhrama, as it somehow leads to the wished-for-object.</p>
+<p>The saguna worship or apard-bhakti is in its nature samvdadi-bhrama, because it finally leads to.the realisation of the nirguna Brahman.</p>
+<p>On the other hand our .endless pursuit after sense objects is visamvddi-bhrama, as it leads us more and more away from the happiness and peace of mind which we seek. One illusion. cures another. and in this homceopathie treatment, the. mind which is attracted and repulsed by turns by the illusory, fleeting things of the world is gradually induced to seek refuge and consolation in the highest of illusions, Iswara, the Lord of the world, the reflection, so to speak..in the mirror of mdy@ of pure, Chaitanya,’ the absolute, aera oss Brahman, who alone really is.</p>
+<p>This bhakti. is of three kinds—bdhya or external, ananya or the exceptionless, and ekdnta or the solitary. The passionate adoration. of the Deity.when the dhakta flies to him for refuge from the miseries of existence, voiced forth in language like the following—-‘ My father fsa’s feet are cool. like the music of a faultléss Vina, or the gentle light of the evening moon, or like zephyr which sweetly blows from the south ’—and indeed, all wership of God..as. a being outside us and worthy of adoration, is. bdhya-bhakti.</p>
+<p>Ananya-bhakti is generally defined 4s the worship of one particular Deity in preference to all athers..In a truer sense, however, it means the worship of all deities, without exception, as so many forms of a particular Deity chosen for worship ¢(Ishta Devata), as when NammAlwéAr, the great Vaishnavite saint, sings, “Him who is himself all, Him who is the ‘source of all animate and inanimate existences, Him the ancient one who is Himself (z.e., Vishnu) and Siva and Brahma in manifestation, Him who is sweeter than honey, milk and suger-cane and nectar, the One who dwells in my body. mind and life, Him I felt and realised.”</p>
+<p>In the same way, Appar, the Saivite Saint, sings, “ He who is like honey and milk and who is the living Light, He, the great one, who is Himself Vishnu and Brahma, and pervades the roaring sea and mountain chains. has his dwelling in Chidambaram ; and the days on which I failed to sing of Him are days on which I really: had no life.”</p>
+<p>Seeing all other deities in one’s Ishta Devata is ananya-bhakti.</p>
+<p>Whatever the ‘chosen deity, the bhaktas really worship only the same God, To quote: from</p>
+<p>Namma&amp;lw4r,</p>
+<p>“ Worship, O ye men, Brahma,</p>
+<p>Vishnu, or Siva.</p>
+<p>Study them, know them, and sing of them again and again.</p>
+<p>Whatever ye worship, ye worship the same Being.”</p>
+<p>“ As all rain falling from the skies finds its way into the ocean, the prayers addressed to all deities go to the one Adorable Being ” is.a part of the Brahmin’s daily prayer.</p>
+<p>‘’ Even those who :worship other gods through ignorance, worship. only Me, though in the wrong way,” says Sri Krishna.</p>
+<p>(Gita, IX).</p>
+<p>Hkdénta-bhakti consists in being abserbed in the contemplation of the manifold qualities of God. (Anantagunakalydna), His infinite mercy, His omnipotence, His mother-like tenderness to bhakias, His omniscience, His purity, and His faultless glory.</p>
+<p>“The endless one who has mized with me,” says Namméalwar, “no words can express. Say ye then how could I express the unspeakable.”</p>
+<p>. Again, “He who is of the colour of the clouds, who wears a bright crown and has four arms, who holds the bright Chakra, the Sanka and the Gada, He lives within me.” Such mixing, such indwelling, such ineffably blissful absorption is /kanta bhakti, the highest form of saguna worship.</p>
+<p>. How aparé or the lower bhakti leads to pard or supreme bhakti, and how the saguna God develops in the mind of the Bhakta into the nirguna Brahman, will be considered on a future occasion.</p>
+<p><em>Scan pages 142–153 of the <a href="https://archive.org/details/rambles-in-vedanta">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="karma-yoga.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. KARMA YOGA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. KARMA YOGA
+</div>
+</div>
+</a>
+<a href="para-bhakti-or-wisdom.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. PARA BHAKTI OR WISDOM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. PARA BHAKTI OR WISDOM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
