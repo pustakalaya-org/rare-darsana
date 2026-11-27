@@ -1,0 +1,955 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-in-ernet-dli-2015-43849-text/are-difference-and-identify-relations.html">
+<link rel="prev" href="what-is-relation.html">
+<link rel="next" href="philosophical-explanation.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>18. Are Difference and Identify relations ? - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#181-are-difference-and-identify-relations" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+18. Are Difference and Identify relations ?
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Of 7th Indian Philosophical Congress (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opening-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Opening Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Presidential Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Address IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Address VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Address VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Address VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Address IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Address X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Address XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-session-of-the-indian-philosophical-congress.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Seventh Session of the Indian Philosophical Congress
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="h-langleys-presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. H. Langleys Presidential Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ego-centric-paradox.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Ego-Centric Paradox
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-of-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Spirit of Indian Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Dharma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fact-and-fiction.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Fact and Fiction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schopenhauer-as-a-forerunner-of-pragmatism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Schopenhauer as a Forerunner of Pragmatism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-relation.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. What is Relation ?
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+18. Are Difference and Identify relations ?
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="are-difference-and-identify-relations.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+18. Are Difference and Identify relations ?
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-are-difference-and-identify-relations" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 Are Difference and Identify relations ?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="philosophical-explanation.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Philosophical Explanation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-negation.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. On Negation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rewards-and-punishments.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Rewards and Punishments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mills-objection-against-syllogism.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Mill’s Objection against Syllogism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appearance-and-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Appearance and Reality
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-vedantism-mysticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Is Vedantism Mysticism ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="change.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Change
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-forgotten-chapter-in-the-history-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. A Forgotten Chapter in the History of
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="empirical-basis-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Empirical Basis of Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moral-deliberation.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Moral Deliberation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-sabdapramana-in-vatsyayana-s-nyayabhasya.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Nature of Sabdapramana in Vatsyayana's Nyayabhasya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-prama.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. The Nature of Prama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-words-as-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. The Doctrine of words as the
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sridharas-presentation-of-the-vaisesika-theistic-argument.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Sridhara’s Presentation of the Vaisesika Theistic Argument
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-gestalt-approach-to-the-concept-of-the-unconscious.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. A Gestalt approach to the concept of the Unconscious
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-evil-in-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. The Problem of Evil in Indian Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-self-in-relation-to-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. The Self in relation to knowledge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aham-pratiti-in-advaita.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. The Aham-Pratiti in Advaita
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-psychology-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Presidential Address (Psychology Section)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-are-difference-and-identify-relations" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 Are Difference and Identify relations ?
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-18-are-difference-and-identify-relations">Chapter 18: Are Difference and Identify relations ?<a class="headerlink" href="#chapter-18-are-difference-and-identify-relations" title="Permanent link">&para;</a></h1>
+<h2 id="181-are-difference-and-identify-relations">18.1 Are Difference and Identify relations ?<a class="headerlink" href="#181-are-difference-and-identify-relations" title="Permanent link">&para;</a></h2>
+<p>T. R. V. Murti.</p>
+<p>(The Indian Institute of Philosophy, Amalner).</p>
+<p>though</p>
+<p>Relations is consideration of called for, clearly out the question in a paper, inquiry full-fledged whether and which proposes merely consider</p>
+<p>Difference is forced upon us</p>
+<p>This preliminary task Identity are relations.</p>
+<p>seem to be anything unanimity does not with as there like regard to the conception of</p>
+<p>Re’ationa in the objecrelations.</p>
+<p>have been reduced tive have been denied or they altogether is the of adjectives.</p>
+<p>either case result to the status same— the disappearance of relations.</p>
+<p>Against all this we have to maintain that relations are as much</p>
+<p>; whether the terms they are are not objective terms alone and constituted fu i the r different</p>
+<p>Perhaps maintain question.</p>
+<p>possible either of the any case the objectivity not be theses.</p>
+<p>relations will affected.</p>
+<p>Another set of objections against relations is bas« d either of housing relations or on on the impossibility their essential similarity with stated as the view of adjectives.</p>
+<p>first</p>
+<p>McToggnrt and some length Lolase criticised his “ Nature of Existence".</p>
+<p>the argument .against nerve of relations consists in the alleged impossibility of finding a place, a</p>
+<p>“ They are not locus for them to be, is clear in either of the</p>
+<p>Nor terms without being they in each of the other.</p>
+<p>are them taken separately.</p>
+<p>They are is said between the terms, and</p>
+<p>Then not in them.</p>
+<p>anything asked, there</p>
+<p>And when which they can answered this negative, concluded they that are impossible*.<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">1</a></sup> Dr. McTaggart thinks that this is invalid because it assumes is impossible unless some one thing that a relation is found in which is, or inheres like a quality.</p>
+<p>It takes as the test of the possibility of relations, the question whether they can behave exactly like qualities, and when is admitted that they cannot it concludes that they are impossible and that in a true view of reality judgments of relation by judgments would be replaced of quality.</p>
+<p>takes the conception of between as ultimate us that of in.</p>
+<p>second view advocated some and logicians</p>
+<p>He thinks that there Johnson as an example.</p>
+<p>can taken is no between adjectives and relations intrinsic difference the latter being but a former.</p>
+<p>species</p>
+<p>Relations are opposed the intransitive such as ‘transitive’</p>
+<p>adjectives good instead qualifying one etc substantive red, cold,</p>
+<p>“There they substantive-couple.</p>
+<p>qualify says, are*’, “two view from which the treatment of a points distinct same may nature relation as of the adjective logical complete defended.</p>
+<p>predicate in first place, proposition view, relatively relational proposition, equivalent to an adjective in the such subject example, ordinary</p>
+<p>For proposition sense.</p>
+<p>component is expressed by ghosts, afraid relational</p>
+<p>; but the complete predicate ‘afraid of phrase</p>
+<p>'afraid</p>
+<p>(which has ghosts’</p>
+<p>includes relation)</p>
+<p>this logical all properties of an ordinary objective, so that for logical purposes is no fundamental distinction between such there relational and an the com-</p>
+<p>Secondly, predicate irrational predicate,”</p>
+<p>as an adjective predicated ponent can treated</p>
+<p>‘afraid and other words of the substantive couple, ‘he*</p>
+<p>‘gliosis’.</p>
+<p>with of couples but relation cannot cliss identified must to characterise coupl -s, i. e. be conceived understood inlensionallv.</p>
+<p>Logic- Vol</p>
+<p>11. Introduction.</p>
+<p>Granting but it is clear that relation adjective, that it docs not, like any other adjective, qualify a substantive;</p>
+<p>Nor both the terms at for, here it admittedly qualifies once.</p>
+<p>Redness may be said to universal does. does may</p>
+<p>; the book burnt characterise a book as well as a rose and redness but the redness rose with will</p>
+<p>Even case of symmetrical not suffer even by a shade.</p>
+<p>transitive adjective similarity or difference relations terms characterise cannot said identical</p>
+<p>For, A will be characterised way.</p>
+<p>similarity its</p>
+<p>Nor and two similarity are they its adjectives entirely different and disconnected as red and green.</p>
+<p>component also note that relational</p>
+<p>'similar of A when repeated character well as of B.</p>
+<p>posit There is also the further difficulty relating this transitive</p>
+<p>Johnson relation a substantive. adjective calls this may agree to call that, a relation by ‘characterising tie’. which can from substantive pass adjective, versa, and by which we .assort that and t hoy only are in vice some specific way together and not any</p>
+<p>The confusion others. between relation and adjective because arises is posable, in to have, what Me Taggart calls, a derivative almost cases, all generated admires character relation.</p>
+<p>between A and B. statement</p>
+<p>But its t.iuth relation statement is an admirer of implies tru*h object of admin tion</p>
+<p>A’. And and further that quality of admirer of B and related to the so on.</p>
+<p>The essential character of exhausted relations their tiansitiveness, in the passage from one term another. regard that itself as a testing place, give content the best way of inviting infinite regress, desired desired.</p>
+<p>therefore, seen that genuine relation, cannot bo piedicile tie, substantive, without losing its relational character.</p>
+<p>Is difference a relation in the sense of a characterising</p>
+<p>? Prima facie it is evident some between tie that difference the relata</p>
+<p>Take away required constitute relation.</p>
+<p>even difference, numerical all difference, relation question would</p>
+<p>McTaggarb have thinks vanished that too. is possible to have a relation with but one and term, cites as examples</p>
+<p>‘Every substance has identity relation with</p>
+<p>Bub statement itself’</p>
+<p>derives significance etc.</p>
+<p>this only as a change denial of a previous statement about its</p>
+<p>Far to* any or difference.</p>
+<p>from leading relation, refutes relation.</p>
+<p>‘Self- identity* are either all</p>
+<p>‘Self-related* etc. expressions which need further analysis bring out their dual character or but modes of indicating non relation.</p>
+<p>Disparity or contrast cannot taken also difference it is not primary enough.</p>
+<p>Contrast have implies that two complex objects one characteristics compare with those of the other, and exactly note degree presupposes already difference.</p>
+<p>relation</p>
+<p>Two and and character characterised their difference. substances can bo distinguished on the ground of the qualities and and which tin* one other does posses ies vice</p>
+<p>What is the ground between ve/sa.</p>
+<p>distinction and substantive adjective were this distinction line based on difference, cm we further try to conceive it as either a quality or a relation or of the nature of things themselves ?</p>
+<p>take alternatives order.</p>
+<p>otherness difference wore a quality, must is clear that present and but mere substantive adjective bulb, make them otherness cannot serve different, for identical in both. Taking A and B as substantive and adjective, that A we shall have to say possesses ‘otherness quality, and B ‘otherness</p>
+<p>Reduced thus that see and<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">2</a></sup></p>
+<p>conceive thus reduced</p>
+<p>Second.</p>
+<p>futile itself Difference as a term.</p>
+<p>Nor are we much conceived helped difference worddocs use intelligible relation for presuppose combination already distinction</p>
+<p>‘other than* relation we must between the order assert relata.</p>
+<p>and from one of the other relata be able to traverse successively and minds biing before our vice versa,</p>
+<p>And this presupposes a distinction simultaneously the relata within the field of presentation between the relata.</p>
+<p>To escape all this say that otherness just shall name for the</p>
+<p>Each uniqueness each existent ?</p>
+<p>entity, a9 is different and not possesses some because quality such, some other or stands relation entities.</p>
+<p>entities</p>
+<p>It is evident that any one are inherently different.</p>
+<p>asserting depend upon unique and cannot such universal difference must but have arguments, empirical data recoin se know certain a priori two arguments.</p>
+<p>only far made have been and attempts independent original</p>
+<p>One famous such formula establish position. Leibniz—the Identity of Indiscerniblcs ami other •Kshanika Vada* of the</p>
+<p>Buddhists.</p>
+<p>The first asserts that “ there are not in nature two indiscertwo absolute beings”</p>
+<p>that substances are nible real solo numero”.</p>
+<p>More completely unambisimilar differ guously, impossible without plurality existents the mean</p>
+<p>This diversity predicates each.</p>
+<p>does difference in space and time, that places and for Leibniz holds times arc distinguished by means of things and not vice versa. Hence must there be an and internal inherent principle of</p>
+<p>Monads formula distinction.</p>
+<p>applies only substances, but not between the substance and its predicates. u The is by substance its very nature, destitute of meaning, since it is only the predicates that give a meaning.</p>
+<p>Even to say “ this is to indicate some part or time, or some of space in any way which substance we distinctive quality</p>
+<p>; to explain mean, is to give our substance some predicate.</p>
+<p>But unless we know already which speaking substance our are judgment has no is a different judgment definiteness, since to assert the same</p>
+<p>Thus we predicate of another substance.</p>
+<p>incur must necessarily substance vicious circle. numerically determinate before predication, but only predicate gives numerical determination.*’</p>
+<p>Buddhistic more than position far-reaching</p>
+<p>The former demands Leibnizian.</p>
+<p>not only diversity of substance but content as maintains three a diversity of well.</p>
+<p>momentariness, and distinct theses unitariness, viz. uniqueness things general.</p>
+<p>these first all militates against permanence, the second against compexity and and parts against substances wholes in which qualities inhere, and the third against identity or repeatability. main nerve of the argument in each is that</p>
+<p>‘that is nob case more which with two opposed one is invested characters vimddha more dharma adhyasavSn nasavekah), positively, diversity of content implies diversity of entity.</p>
+<p>For permanent implies instance, the acceptance of the that is at and inefficient cannot bo the of any cause once efficient j it</p>
+<p>The conception substance involves its difference change.</p>
+<p>and parts.</p>
+<p>Without from attributes and non-difference its we can arguments take note the merits of entering into momontarism and uniqism which universal that such</p>
+<p>Nothing nothing guarantees guarantees difference else.</p>
+<p>now what changes change nob can said for what was unchanging this would involve present</p>
+<p>On this view, of two mutually opposed characters. position change is not a change of something, but contiguity</p>
+<p>Russell—“Hie Philosophy of Leibniz”—p.p. 60.</p>
+<p>cn.ii be said to be in</p>
+<p>Likewise, nothing two discrete entities.</p>
+<p>1 hough can be predicated of something. something</p>
+<p>; nothing each entity’s position in a series of moments is fixed, it cannot, however, be said to possess the characters—‘between</p>
+<p>'before nothing but particular and ‘after* disposition these are</p>
+<p>There also no whole of which themselves.</p>
+<p>entities such a because that theory, clear there are parts.</p>
+<p>is denied, there cannot be any predication. the subject (Pliarml)</p>
+<p>with bath unique This is to pour the otherness child and any negates fiom relation repels all of leading far</p>
+<p>But we just wanted ‘otherness* as a basis them.</p>
+<p>for relations g. between the substantive and the attribute.</p>
+<p>they found</p>
+<p>All the alternatives, stand, are defective, for they essay to base the distinction between the substantive determined and the previously adjective difference, thrown upon</p>
+<p>In both cases are quality or relation. either an regress or a vicious infinite circle.</p>
+<p>solution between that can be suggested is to take difference substantive and the which presupposed by attribute any between two determinate substances difference nothing elho than the dilfcience between the indefinite and the definite, difference between determinant and i.e. the the* deter-</p>
+<p>This difference rnimirulnm.</p>
+<p>arrived through itself any mediation, but lies at the very basis our attempts all something, formulate judgments.</p>
+<p>characterise pi imarv difference shall accept that this itself relation, but with this proviso that is not one many, relation beside i.e. one specific relation which excludes but which others, all makes all ot* ers</p>
+<p>Whatever possible.</p>
+<p>nature specific of any relation, say the causal relation, is essential that there should between difference relata</p>
+<p>Otherness piimitive can difference best couceivt d category, being relational, pervasive, necessary and formal.</p>
+<p>Otherness by itself will not give us any specific relation, but always will compel us to seek for cannot it, just the category causality in any given situation inform about cause specific the effect but impels us to seek one.</p>
+<p>The foregoing about</p>
+<p>Difference apply considerations mualaiis mutandis to Identity.</p>
+<p>is meaningless to consider it as either a quality or of the nature of things.</p>
+<p>It is also clear relation—and that</p>
+<p>Identity were cannot anything else— it has to put up with some difference, as this</p>
+<p>1 self-have already required of all relations.</p>
+<p>seen,</p>
+<p>1 self-related</p>
+<p>* cannot meaning identity the proper Identity, for we are loft with only one term.</p>
+<p>Similarity too is not identity, for it is a relation holding between two entities into some which have been analysed determinate characters. Two entities are compared, are compared, characters if their and each with presupposes identity entity this its accepted that similarity characters.</p>
+<p>Further, it is universally is not the same as identity.</p>
+<p>in some way or</p>
+<p>It has been long held that th? proposition is not one other asserts the relation of identity.</p>
+<p>This relation of complete identity but involves also a relation of difference. A recent writer formula on Logic lias suggested the that is P”</p>
+<p>is the identity of denotation every proposition there</p>
+<p>Johnson criticises this view at with difference in connotation.</p>
+<p>1 Logic some length view, says in his this is mortal’</p>
+<p>first, to be turned into Socratproposition ‘Socrates article has to ba es is a mortal being’</p>
+<p>; secondly, t lie indefinite introduced, since is clear that</p>
+<p>Socrates is not identical with every mortal</p>
+<p>; thirdly, the indefinite article has to be carefully defined as meaning One or oth:r the relation of the</p>
+<p>; fourthly,<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">3</a></sup><sup id="fnref:p132-2"><a class="footnote-ref" href="#fn:p132-2">4</a></sup><sup id="fnref:p132-3"><a class="footnote-ref" href="#fn:p132-3">5</a></sup><sup id="fnref:p132-4"><a class="footnote-ref" href="#fn:p132-4">6</a></sup></p>
+<p>4 is identical</p>
+<p>The proposition compound phrase with finally</p>
+<p>1 Socrates one or other being that becomes identical with</p>
+<p>* and</p>
+<p>4 identical</p>
+<p>‘ mortal</p>
+<p>Here the two adjectives is mortar.</p>
+<p>1 are</p>
+<p>Now</p>
+<p>1 if identical with with each introduced after in each case, then we shall arrive at is to be substituted for is an iufinito regress.”</p>
+<p>11 when A i9</p>
+<p>Johnson’s own account of</p>
+<p>Identity that sense, then A different from B identical with</p>
+<p>II in a certain</p>
+<p>Even when we say, in some other respect’’.</p>
+<p>is identical with to what is meant by the word and other- X’, identity applies</p>
+<p>; identity applies to what constiness to its several occurrences tutes the object of thinking and otherness to the sovend acta of may apply to thought.</p>
+<p>things or their identity qualities,</p>
+<p>But anything both shape case colour, say, etc.</p>
+<p>identity comes to mean identical and different.</p>
+<p>this view, of the thing or its quality repit.il i vo occurrences different</p>
+<p>; in any is either linguistic or psychical collocations</p>
+<p>; dilferenco epistemic while case the difference identity constitutive. No relation between the is involved occurrence of an entity at and time and some other certain place repitition its not two mean to situation, for they are entities, tinless situations somehow changes assert that occurrence in different</p>
+<p>But then, the entity in question is not really one the entity. the two are different and the relation of identity is false.</p>
+<p>substance and take the prior occurrence as its later ones acciis but to restate the problem. dents</p>
+<p>Can we take</p>
+<p>Identity cquipollencc f is a latter</p>
+<p>• we can say notion which applies properly to two propositions that two when are equal only properties which entities them</p>
+<p>And belong are presupposes this that each entity with identical properties equipollence its itself based upon more primitive relation identity</p>
+<p>I. Chap, on “ The Relation of Idea tity.'*</p>
+<p>Ibid. Vol. between and the substantive the a ljective.</p>
+<p>Besides, if it</p>
+<p>* are that two and defined propositions equipollent if what is true or false of the one is also true or false of the other and vice he difficult for any two versa, propositions it will</p>
+<p>1 other</p>
+<p>’ hut is true of* p satisfy this condition.</p>
+<p>For, than q example, the sum of</p>
+<p>To take a concrete</p>
+<p>2 and 3 not of</p>
+<p>1 the sum of 2 and 3</p>
+<p>’ contains as its constituents the equals 5 2nd and 3id prime integers, but this is not true of the sum 5.</p>
+<p>relation,—it</p>
+<p>Thus attempts to conceive identity as a all cannot ho conceived anything have proved abortive, else, because they are not primitive enough, or ask us to perform the determinate and impossible of holding feat distinctions them</p>
+<p>Difference, we are abolish at once.</p>
+<p>case of again have recourse forced indefinite</p>
+<p>Any we assign detenninundum.</p>
+<p>character that is asserted of and owns</p>
+<p>The subject which appropriates the subject it up.</p>
+<p>and every proposition which is not itself an of each incipient determinundum, and proposition indefinite, the</p>
+<p>When we say determination. predicate table is its brown’, stands either table fir qualities all any prominent determinations taken together, or quality that may strike first sight, siy rectilinear shape, or the its brown different from something totally itself, or all these.</p>
+<p>becomes a wrong the predicate either these alternatives all</p>
+<p>To escape such a predicaascription, or is absolutely useless. ment we have to conceive the subject as sufficiently indeterminate.</p>
+<p>Predication itself requires subject of any and thus, indefinite logically, can bo while psychologically identified every proposition, will) the presentational continuum, which becomes definite and upon</p>
+<p>There can be a turned attention articulate relation of identity between the audits determinaindefinite stand any because the does for indefinite tions, itself presentation at warring content, but for the general field of 112 each</p>
+<p>Nevertheless, predicate particular time, knowledge would remain useless, for without it our indefinite. 'Jhusa movement of thought, and a distinction of terms in a proposition are ensured on this view.</p>
+<p>but the converse</p>
+<p>Identity requires difference to make should necessary;</p>
+<p>possible therefore, for statements which do not involve</p>
+<p>Arithidentity. significant example of a metic which is a good pure science of series when such relation of identity case.</p>
+<p>applicable something is predicated of a subject.</p>
+<p>It seems curious that both primary difference and identity should rest upon the both are but indefinite, as different modes of the relation of the indefinite</p>
+<p>This is to the definite.</p>
+<p>and to say that relation of the definite indefinite is i. e. it is equally identity as well as difference. itself indefinite, The relation between an imaginary and a real object is itself</p>
+<p>To subsume imaginary, synthesise both these relations under a third will result either in an absolute negation of these as in the Vedanta or in a mere restatement of the problem,</p>
+<p>[ July</p>
+<p>1932 ]</p>
+<p>PHILOSOPHICAL QUARTERLY</p>
+<p>Philosophical</p>
+<p>Explanation.</p>
+<p>Malkani.</p>
+<p>Whenever wo seek to have explained a certain situation, imply known, that there are reasons which being becomes situation nob otherwise.</p>
+<p>Different intelligible and</p>
+<p>Bub kinds of reasons will satisfy us in different those cases.</p>
+<p>They reasons are held to be quite themselves.</p>
+<p>intelligible in which propositions are consist certain self-evident, propositions which we are bound ti assert about the nature of reality in conformity with our experience.</p>
+<p>in mathematics</p>
+<p>Explanation setting out of certain self evident which being propositions granted, the conclusion automatically empirical the only thing follows.</p>
+<p>sciences, self-evident are the ficts of cxpuience that the problem of set</p>
+<p>Explanation may take either of the two forms Explanation.</p>
+<p>lb may be in the nature of a which generalisation is not</p>
+<p>Bub in itself completely verifiable.</p>
+<p>it brings together different facts under a general</p>
+<p>Such generalisa*ion rule.</p>
+<p>is satisfactory an explm ition ofihoficts long as no facts are found</p>
+<p>Whore certain ficls of experience which challenge its validity.</p>
+<p>with general square</p>
+<p>Micro principle, s«‘oin</p>
+<p>», and a demand conaciouunss of t he inad upi icy of th? principl for a more comprehensive generalisation which will completely</p>
+<p>This may b&gt; called explanation bv cover all the known cises.</p>
+<p>again may take the firm of oxpl nation hypnth !sis.</p>
+<p>experiment a law is based on experiment.</p>
+<p>that actual</p>
+<p>&gt; and the law as no incaloucan be repealed is valid in so f ir</p>
+<p>In both lable element enters to vitiate tlic inferential process.</p>
+<p>our cases, the explanation strictly limited capacity for formulating a problem and supplying the interpretative ideas. The explanation does nob explain why things happen as they</p>
+<p>We have to</p>
+<p>All we can start with facts as they happen.</p>
+<p>99 intelligible by subsuming render them do is to</p>
+<p>“ practically them under thought.</p>
+<p>explanation unities certain immediate purposes of the understanding, notwithserves the standing that ultimate explanation of things is fact never forthcoming.</p>
+<p>In philosophy, we seek an ultimate explanation of things, and which explications with empirical provisional</p>
+<p>Two different kinds of questions may concerned. sciences are</p>
+<p>\: (a) What be distinguished here things are in themselves or</p>
+<p>( b) How tilings come to be in their tine nature</p>
+<p>The first between question implies a distinction the real thing and apparent thing.</p>
+<p>second, a final cause of secondary and empirically determinable things as against the</p>
+<p>Let us suppose that the latter question is answerable. causes. In that case, it is evident</p>
+<p>( I) that the cause will not be homowere, we geneous with should have the effect ask, if it</p>
+<p>It must what caused therefore be uncaused</p>
+<p>(2) Secondly/ time, wo it cannot be a cause operating in time.</p>
+<p>If it is in there must be an cannot stop with antecedent cause.</p>
+<p>cause must he distinct from the effect, hut Thiidly, the</p>
+<p>If (because any way it do identical with distinct, becomes inexplicable not explain the connection effect.</p>
+<p>In actual experience we do find such connection. and artificial. Hut evidence there there have no least for empirical evidence of any connection between the world course and an ultimate nolo ly cause.</p>
+<p>Besides, presumes that the empirical cause really explains the occurrence of the effect.</p>
+<p>Wc may substitute idea of an ultimate ground for</p>
+<p>The ground does not bring that of the cause.</p>
+<p>anything forth are contained in time. is timeless.</p>
+<p>so-called cifecbs</p>
+<p><em>Scan pages 125–137 of the <a href="https://archive.org/details/in.ernet.dli.2015.43849">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p125-1">
+<p>The Nature of Existence ”—Vol.</p>
+<p>1. p. p. So.&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>lio quality asserted</p>
+<p>derivative</p>
+<p>quality</p>
+<p>really</p>
+<p>pre-</p>
+<p>The supposes</p>
+<p>the</p>
+<p>relation</p>
+<p>‘otherness</p>
+<p>alternative</p>
+<p>has</p>
+<p>first&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>which&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-2">
+<p>mortal&#160;<a class="footnote-backref" href="#fnref:p132-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-3">
+<p>to the substantive&#160;<a class="footnote-backref" href="#fnref:p132-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-4">
+<p>being adjective</p>
+<p>it characterises still remains to bo elucidated ; fifthly,</p>
+<p>another adjective</p>
+<p>adjective) namely (a relational</p>
+<p>identical</p>
+<p>introduced</p>
+<p>in the</p>
+<p>Jhonson—Logic</p>
+<p>Vol.</p>
+<p>I. p. p.&#160;<a class="footnote-backref" href="#fnref:p132-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="what-is-relation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 17. What is Relation ?">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+17. What is Relation ?
+</div>
+</div>
+</a>
+<a href="philosophical-explanation.html" class="md-footer__link md-footer__link--next" aria-label="Next: 19. Philosophical Explanation">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+19. Philosophical Explanation
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

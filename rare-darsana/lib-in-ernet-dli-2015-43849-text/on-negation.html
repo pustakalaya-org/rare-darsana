@@ -1,0 +1,849 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-in-ernet-dli-2015-43849-text/on-negation.html">
+<link rel="prev" href="philosophical-explanation.html">
+<link rel="next" href="rewards-and-punishments.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>20. On Negation - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#201-on-negation" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+20. On Negation
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Of 7th Indian Philosophical Congress (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opening-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Opening Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Presidential Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Address IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Address VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Address VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Address VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Address IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Address X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Address XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-session-of-the-indian-philosophical-congress.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Seventh Session of the Indian Philosophical Congress
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="h-langleys-presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. H. Langleys Presidential Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ego-centric-paradox.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Ego-Centric Paradox
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-of-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Spirit of Indian Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Dharma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fact-and-fiction.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Fact and Fiction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schopenhauer-as-a-forerunner-of-pragmatism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Schopenhauer as a Forerunner of Pragmatism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-relation.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. What is Relation ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="are-difference-and-identify-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Are Difference and Identify relations ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophical-explanation.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Philosophical Explanation
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+20. On Negation
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-negation.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+20. On Negation
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#201-on-negation" class="md-nav__link">
+<span class="md-ellipsis">
+20.1 On Negation
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="rewards-and-punishments.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Rewards and Punishments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mills-objection-against-syllogism.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Mill’s Objection against Syllogism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appearance-and-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Appearance and Reality
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-vedantism-mysticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Is Vedantism Mysticism ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="change.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Change
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-forgotten-chapter-in-the-history-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. A Forgotten Chapter in the History of
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="empirical-basis-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Empirical Basis of Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moral-deliberation.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Moral Deliberation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-sabdapramana-in-vatsyayana-s-nyayabhasya.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Nature of Sabdapramana in Vatsyayana's Nyayabhasya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-prama.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. The Nature of Prama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-words-as-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. The Doctrine of words as the
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sridharas-presentation-of-the-vaisesika-theistic-argument.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Sridhara’s Presentation of the Vaisesika Theistic Argument
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-gestalt-approach-to-the-concept-of-the-unconscious.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. A Gestalt approach to the concept of the Unconscious
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-evil-in-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. The Problem of Evil in Indian Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-self-in-relation-to-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. The Self in relation to knowledge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aham-pratiti-in-advaita.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. The Aham-Pratiti in Advaita
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-psychology-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Presidential Address (Psychology Section)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#201-on-negation" class="md-nav__link">
+<span class="md-ellipsis">
+20.1 On Negation
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-20-on-negation">Chapter 20: On Negation<a class="headerlink" href="#chapter-20-on-negation" title="Permanent link">&para;</a></h1>
+<h2 id="201-on-negation">20.1 On Negation<a class="headerlink" href="#201-on-negation" title="Permanent link">&para;</a></h2>
+<p>not a square not a circle, and in or that a square circle is we posit of which each case a subject certain predicate denied.</p>
+<p>But the positive character of the subject docs not bring out negative judgment. the exact significance of a subject present also</p>
+<p>So the a positive judgment.</p>
+<p>peculiar signifi-</p>
+<p>What cance of negation cannot explained that we mean in terms positive knowledge exactly, then, when that John say that horse ass not wise</p>
+<p>Let whether negation see possible act first above judgments knowledge.</p>
+<p>supposed are</p>
+<p>Now, deny something.</p>
+<p>not an ass negate or horse what is it that, is negated y such ass as negated, we do not mean to becuu e no asses.</p>
+<p>say that there are</p>
+<p>1 a hoi so deny the might, be said that in ass proposition 'a horse is an</p>
+<p>But this would truth of the ass</p>
+<p>‘ a hoi^c not be a correct interpretation of the proposition</p>
+<p>*, in which wo are horse and not an ass speaking of a not of a</p>
+<p>From</p>
+<p>* a horse proposition or its truth.</p>
+<p>proposition may follow ifot an ass proposition true that a</p>
+<p>; but the latter is an ass horse proposition not identical in meaning with the former.</p>
+<p>Moreover this interpretation would</p>
+<p>What can we mean not help to solve the problem of negation. when we negative judgment that in truth of the say positive judgment concsponding denied y</p>
+<p>Is the denial</p>
+<p>* a horse</p>
+<p>' true</p>
+<p>Is the judgment is an ass</p>
+<p>If it possible is the truth which we can deny not true, where then<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">1</a></sup> of a horse with an ass.</p>
+<p>But is any identity there of a horse with an ass</p>
+<p>If not, then nothing is denied.</p>
+<p>It will be readily granted that a horse has no real identity</p>
+<p>What with an ass.</p>
+<p>would denied.</p>
+<p>it had, denied, it may be argued, supposed identity of a horse</p>
+<p>‘ supposed with an ass.</p>
+<p>meant an identity probably identity which is merely an</p>
+<p>But object of thought.</p>
+<p>can we really think of the with an</p>
+<p>Even if iientiby of a horse ass t (confusedly) think of such an identity, is it</p>
+<p>(as thought) really</p>
+<p>Do we mean to say in the judgment in question that denied there is supposed identity between and an ass horse If there is the supposed identity between thorn, cannot bo denied</p>
+<p>; if there is no such identity, then nothing to there bo denied.</p>
+<p>The matter is probably more simply conceived in this way. Whon we say</p>
+<p>‘ John what is denied of John is not wise is not winlom which wisdom has which who possessed those had any are really wise. wisdom and wisdom could denied other people is not of course object our denial here. So we suppose that the idea wisdom, which have,</p>
+<p>There is the idea of wisdom in our mind denied of John.</p>
+<p>and we deny it of John.</p>
+<p>When</p>
+<p>But this does not carry us very have far.</p>
+<p>? We do not mean idea of wisdom, how can we deny say that we have no idea of wisdom.</p>
+<p>may said that idea of wisdom is denied in respect of</p>
+<p>John.</p>
+<p>But, surely, is not wise* we cannot mean saying 'John</p>
+<p>John that has</p>
+<p>What is meant at idea of wisdom.</p>
+<p>best that quality of wisdom, of which we have an idea, is not possessed by</p>
+<p>John. The quality of wisdom as such or existing wise people</p>
+<p>What is not denied.</p>
+<p>denied</p>
+<p>John's possession of this</p>
+<p>But there is no possession qualify.</p>
+<p>John quality of wisdom, lienee we find that cur denial has no real object and without an object denial term true sense is not possible.</p>
+<p>If an object is real, cannot denied. it is unreal, there is nothing denied.</p>
+<p>either case denial is not found possible.</p>
+<p>It may be objected that we are going about wrong</p>
+<p>We are trying to find a real object way.</p>
+<p>Bub denial. reality of an object is inconsistent with the fact denial.</p>
+<p>its Hence wc should suppose that, there are many concepts which can bo applied to certain things and only cannot applied toothers.</p>
+<p>In saying 'James apply concept wise’ ‘wise’ to James and in saying ‘John wc withhold wise* the same concept from being applied t,o John.</p>
+<p>But if to affirm ail) thing of a thing is to apply a particular it and to deny concept to something withhold certain concept, from being applied then negative judgments we do anything</p>
+<p>For say merely all. withhold a concept from being applied thing really to give any character to concept itself denied denied only negative subject</p>
+<p>But what meaning of judgment).</p>
+<p>certainly ^ands for some connection between and the subject con-</p>
+<p>If the connexion can there cept.</p>
+<p>is there, denial.</p>
+<p>is nothing to be denied. it. is not there, there</p>
+<p>From dear that these considerations, denial or all negation is not a possible mode of knowledge.</p>
+<p>is not enough presupposes ami not a say that negation affirmation co-ordinate mode of knowledge with Affirmation.</p>
+<p>have to and mere form say negation further that meaning knowledge at all, and the supposed negation gets its only when it can be viewed form as a affirmation.</p>
+<p>is to determine and characfundamental function of knowledge can refuse to do so (deny) only by terise (affirm) things and rendering itself meaningless.</p>
+<p>But to say that mere a form of knowledge negation is not .is not to negative judgments are untrue say that the so-called</p>
+<p>We Bhall now try to or meaningless.</p>
+<p>meaning of find out the such judgments.</p>
+<p>The things of the world are many, and there are qualitative numerical between, them. differences well as differences They stand in and come to with one another various relations many relational</p>
+<p>One most fundapossess of the properties. mental relations of</p>
+<p>There things is that of could difference. not be a plurality things world they were not</p>
+<p>When we say that A is not B, wo different from one another.</p>
+<p>which A and only recognise assert the relation difference</p>
+<p>To say maintains in that a horse respect of B.</p>
+<p>is not an uss is merely to say that a horse from</p>
+<p>This different is as objective</p>
+<p>(and so positive in a sense) as any other relation may relation.</p>
+<p>Difference conceived also relational generated by the relation of property difference, just as fatherhood may he conceived ns a property of the person who stain’s to some relation lx ing a father other person or persons.</p>
+<p>rl!iis interpretation is not B of the pioposition from B different fundamentally from different intei pit fcation which makes</p>
+<p>13* equal to ‘A is not B In the latter case we do not learn anything about A.</p>
+<p>definite and by including A in this Not-B is an infinite class class we not at all know what it really</p>
+<p>But in our interpretation we know A relation to B which a determinate is definitely known. It will not be convenient to introduce the notion of difference in all negative propositions.</p>
+<p>cannot interpret<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">2</a></sup><sup id="fnref:p147-2"><a class="footnote-ref" href="#fn:p147-2">3</a></sup><sup id="fnref:p147-3"><a class="footnote-ref" href="#fn:p147-3">4</a></sup><sup id="fnref:p147-4"><a class="footnote-ref" href="#fn:p147-4">5</a></sup> would not bo wise.</p>
+<p>If we take</p>
+<p>‘ wise</p>
+<p>* in the sense of all wise mon taken</p>
+<p>LI, C</p>
+<p>‘ John severally as then is not wise</p>
+<p>‘ John would mean</p>
+<p>A, B, C from</p>
+<p>But the different number of wise men cannot be exhaustively enumerated and so the relation of difference hero asserted would not be really determined.</p>
+<p>Moreover in the interpretation of an apparently number simple proposition a vast of entities would be introduced, which goes against of Occam’s razor.</p>
+<p>the principle we take</p>
+<p>* wise the sense wisdom, then the quality even of a wise man wo should say that he is not wise, because a wise man from is ceitainly different wisdom.</p>
+<p>quality We can more conveniently suppose</p>
+<p>* John that in is not wis3 we assert the absence of wisdom</p>
+<p>John.</p>
+<p>Absence is also an</p>
+<p>From the prop ;rty which objective relational things possess. fact that there are qualitative in things differences it follows</p>
+<p>Some cannot that qualities present everywhere.</p>
+<p>all qualities are p esonfc in some places only and absent in</p>
+<p>..‘jliors. Jut as an affirmative proposition asserts th» presence ofsoiri"</p>
+<p>in the subject, so does a negative proposition assert the quality of some quality</p>
+<p>That absence the subject.</p>
+<p>absence is an objective properly can very well be from experience.</p>
+<p>verified many places and in fin’d the absence of various things in many cases the bare of a thing does come t j us as a posilook</p>
+<p>It may be su'd that when we do tive character of the thing.</p>
+<p>we say that not, find a thing in a particular place, is absent that absence is not something that is nv't with as a then*, so name for our not finding positive character but is only another</p>
+<p>But when we the thing in any do not find a particular place.</p>
+<p>no finding at all. thing in a place, is not that there there were there would be knowledge and lack of finding, make not find the should assertion at all.</p>
+<p>* we find the absence of the thing</p>
+<p>’ really means thing that, by making</p>
+<p>It may be objected difference and absence number of objective, we are endowing tilings with an infinite</p>
+<p>^V«8W«INSr/^</p>
+<p>LIBRARY attributes, and if all differences and absences are objective, if, is, they exist in the thing to which they are referred, how that it, it may be further asked, that we no not know them when</p>
+<p>And know how, is one thing f again, difference or absence to be distinguished from all the rest ?</p>
+<p>Our knowledge</p>
+<p>This is not a very serious difficulty.</p>
+<p>When we know a thing we do not things is never exhaustive. necessarily know</p>
+<p>But properties belonging all not mean because we do not know them, that they do it docs</p>
+<p>Both absence and difference are relational properties not exist.</p>
+<p>known unless the and so they terms of cannot be correlative the relation are brought to our knowledge.</p>
+<p>Various differences and absences present to be distinguished from in a thing are another by from which one reference things different or which are absent in two sons,</p>
+<p>If a person has A and B, he is said to be the father of both A and B.</p>
+<p>Now to be the father of A is not the same thing as to be the father of B, if B is born person has two question later. fatherhoods which can he distinguished only by reference to his two children.</p>
+<p>Similarly caBe absences and differences. What we have spoken of here as absence and difference may</p>
+<p>Non-being be conceived as varieties non-being.</p>
+<p>pure and simple, in the sense of absolute negation of being, is not some, thing that can even be conceived. Bub the non-being of X may to which X conceived as that stands in not-relation. may take not-relation to be a fundamental relation of thought. It holds between two terms which cannot be referred to the same locus and of which the absence of the one implies the</p>
+<p>* White and</p>
+<p>‘ black presence other.</p>
+<p>cannot</p>
+<p>‘ white referred to the same place but the absence of</p>
+<p>' does not</p>
+<p>* black imply the presence</p>
+<p>, for a thing, which is not ‘white</p>
+<p>1 black may very well be</p>
+<p>‘ red</p>
+<p>* instead of being</p>
+<p>So they do</p>
+<p>Bub X non-being ofX and not stand not-relation.</p>
+<p>RELATION</p>
+<p>127 cannot be referred to the same and the absence of one tiling implies the presence</p>
+<p>They, stand of the other.</p>
+<p>therefore, rot-relation to each other.</p>
+<p>symmetrical but</p>
+<p>This relation is neither leflexive nor transitive.</p>
+<p>Absence of anything is simply the non-being of that thing.</p>
+<p>c A is</p>
+<p>The proposition Difference is the non-being of identity.</p>
+<p>1 means not B in A the non boing</p>
+<p>‘ there i* of the identity of identity of B with and wo</p>
+<p>There find its itself non-being in A.</p>
+<p>These non-beings are all particulars determined by the correlative terms which stand in not-relation to</p>
+<p>They are them.</p>
+<p>and also positive objective in the sense that they are our thought.</p>
+<p>all negative definite contents for judgments wc refer not-relational positive contents to these their respective subjects. Rewards and Punishments</p>
+<p>JJY</p>
+<p>F. Markham</p>
+<p><em>Scan pages 144–150 of the <a href="https://archive.org/details/in.ernet.dli.2015.43849">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p144-1">
+<p>what</p>
+<p>It may</p>
+<p>be said</p>
+<p>that</p>
+<p>horse</p>
+<p>not</p>
+<p>ass denied is</p>
+<p>of a</p>
+<p>But on this</p>
+<p>the identity</p>
+<p>horse</p>
+<p>with</p>
+<p>ass. hypothesis, too,</p>
+<p>is easy to see, identity as such</p>
+<p>is not denied. The identity of a horse with</p>
+<p>itself or of</p>
+<p>with</p>
+<p>itself</p>
+<p>What not the object of our</p>
+<p>is denied</p>
+<p>denial.</p>
+<p>the</p>
+<p>identity&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>John</p>
+<p>proposition</p>
+<p>not wise</p>
+<p>the</p>
+<p>that John</p>
+<p>6ense&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-2">
+<p>wise&#160;<a class="footnote-backref" href="#fnref:p147-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-3">
+<p>wise&#160;<a class="footnote-backref" href="#fnref:p147-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-4">
+<p>means</p>
+<p>from</p>
+<p>For</p>
+<p>different</p>
+<p>the</p>
+<p>c f wise</p>
+<p>class</p>
+<p>any member of</p>
+<p>men, then</p>
+<p>the</p>
+<p>being different</p>
+<p>class</p>
+<p>from the</p>
+<p>class (because</p>
+<p>an individual</p>
+<p>not a</p>
+<p>wise man</p>
+<p>class),</p>
+<p>even a&#160;<a class="footnote-backref" href="#fnref:p147-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="philosophical-explanation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 19. Philosophical Explanation">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+19. Philosophical Explanation
+</div>
+</div>
+</a>
+<a href="rewards-and-punishments.html" class="md-footer__link md-footer__link--next" aria-label="Next: 21. Rewards and Punishments">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+21. Rewards and Punishments
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

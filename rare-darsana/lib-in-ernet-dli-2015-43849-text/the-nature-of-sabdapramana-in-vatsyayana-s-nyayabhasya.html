@@ -1,0 +1,844 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-in-ernet-dli-2015-43849-text/the-nature-of-sabdapramana-in-vatsyayana-s-nyayabhasya.html">
+<link rel="prev" href="moral-deliberation.html">
+<link rel="next" href="the-nature-of-prama.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>29. The Nature of Sabdapramana in Vatsyayana's Nyayabhasya - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#291-the-nature-of-sabdapramana-in-vatsyayanas-nyayabhasya" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+29. The Nature of Sabdapramana in Vatsyayana's Nyayabhasya
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Proceedings Of 7th Indian Philosophical Congress (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opening-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Opening Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Presidential Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Address IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Address VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Address VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Address VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Address IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Address X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="address-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Address XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-session-of-the-indian-philosophical-congress.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Seventh Session of the Indian Philosophical Congress
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="h-langleys-presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. H. Langleys Presidential Address
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ego-centric-paradox.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Ego-Centric Paradox
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spirit-of-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Spirit of Indian Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dharma.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Dharma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fact-and-fiction.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Fact and Fiction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="schopenhauer-as-a-forerunner-of-pragmatism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Schopenhauer as a Forerunner of Pragmatism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-relation.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. What is Relation ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="are-difference-and-identify-relations.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Are Difference and Identify relations ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="philosophical-explanation.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Philosophical Explanation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-negation.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. On Negation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rewards-and-punishments.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Rewards and Punishments
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mills-objection-against-syllogism.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Mill’s Objection against Syllogism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appearance-and-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Appearance and Reality
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-vedantism-mysticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Is Vedantism Mysticism ?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="change.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Change
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-forgotten-chapter-in-the-history-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. A Forgotten Chapter in the History of
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="empirical-basis-of-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. Empirical Basis of Religion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="moral-deliberation.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Moral Deliberation
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+29. The Nature of Sabdapramana in Vatsyayana's Nyayabhasya
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-nature-of-sabdapramana-in-vatsyayana-s-nyayabhasya.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+29. The Nature of Sabdapramana in Vatsyayana's Nyayabhasya
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#291-the-nature-of-sabdapramana-in-vatsyayanas-nyayabhasya" class="md-nav__link">
+<span class="md-ellipsis">
+29.1 The Nature of Sabdapramana in Vatsyayana's Nyayabhasya
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-of-prama.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. The Nature of Prama
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-doctrine-of-words-as-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. The Doctrine of words as the
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sridharas-presentation-of-the-vaisesika-theistic-argument.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. Sridhara’s Presentation of the Vaisesika Theistic Argument
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-gestalt-approach-to-the-concept-of-the-unconscious.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. A Gestalt approach to the concept of the Unconscious
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-problem-of-evil-in-indian-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. The Problem of Evil in Indian Philosophy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-self-in-relation-to-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. The Self in relation to knowledge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-aham-pratiti-in-advaita.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. The Aham-Pratiti in Advaita
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presidential-address-psychology-section.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Presidential Address (Psychology Section)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#291-the-nature-of-sabdapramana-in-vatsyayanas-nyayabhasya" class="md-nav__link">
+<span class="md-ellipsis">
+29.1 The Nature of Sabdapramana in Vatsyayana's Nyayabhasya
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-29-the-nature-of-sabdapramana-in-vatsyayanas-nyayabhasya">Chapter 29: The Nature of Sabdapramana in Vatsyayana's Nyayabhasya<a class="headerlink" href="#chapter-29-the-nature-of-sabdapramana-in-vatsyayanas-nyayabhasya" title="Permanent link">&para;</a></h1>
+<h2 id="291-the-nature-of-sabdapramana-in-vatsyayanas-nyayabhasya">29.1 The Nature of Sabdapramana in Vatsyayana's Nyayabhasya<a class="headerlink" href="#291-the-nature-of-sabdapramana-in-vatsyayanas-nyayabhasya" title="Permanent link">&para;</a></h2>
+<p>In Vatsyayana's then* occurs following passage regarding the nature and function of nyaya . 1</p>
+<p>Kah panar ay im nyayah</p>
+<p>Pramanair arthaparik - annum nyayah.</p>
+<p>Praiyakmjamaaritam anumanam, saanvikm pratyak8afiamabhyam iknitasyanvikaanam anviksa. Taya pravartata ityanvikaiki nyayavidya nyayavistram.</p>
+<p>“ But what is this nyaya</p>
+<p>Nyaya knowing an object the pramana s. thoroughly with the aid of all</p>
+<p>It is reasoning. Reasoning and servant scriptural</p>
+<p>]&gt;ercoption testimony.</p>
+<p>is reviewing post-spection.</p>
+<p>Posfc-spootion</p>
+<p>For an explanation of how all the prumanas converge in a reasoning or proof, vide Bhnsya on N. S.</p>
+<p>This passage when read with the one occurring at a later point in the Bhnsya on the same Sutra, where the p vinv iv.ivavnkya is called the paramanyaya s indicates that nyaya by the</p>
+<p>Bhisyaka^a distinguished one's own certainty and projf of an into proof certainty for for</p>
+<p>The former consists in one’s own mind thd reasoning out in opponent. truth of an object that has been knowi from perception, verbal testimony, it, anumim or, though the Bhnsyakara does not mention</p>
+<p>(understanding sense of a mode the term in the discovery'..</p>
+<p>latter consists in and expressing the reasoning in the prescrib’d five-msmbered sentence is called the ptratnmvaya , beciuse, by bein' so expressed, proof attains convincing a 7npr.itip mm purusa its perfection which consists in</p>
+<p>\: vide Nyavavarttiha,</p>
+<p>It should also be note 1 that</p>
+<p>Bib. Ind.,</p>
+<p>11.10-12. this is one of the few instances in the Bhasy.i where an*nn vi r is used in the sense of proof as distinguishe from in which tint of discovery it is used in</p>
+<p>For a detailed invariably discussion topic, vide of this paper on “ The Sen's</p>
+<p>Historical</p>
+<p>Origin of the</p>
+<p>Distinction between Svarthanumana and Pnr.irtliinumani " in the Journal of In li.111 History Vol. X, Parts</p>
+<p>183 what has boon and viewed from perception scriptural testimony.</p>
+<p>nyayavidya</p>
+<p>This</p>
+<p>Science called an.vil-siki, nyayamstra, because* e. with anviksa, it functions with that anumana or nyaya).</p>
+<p>From the above that knowing an object passage it follows merely from or from testimony perception scriptural knowing it thoroughly from nyayaview the point of the sastra or logic which demands that what is known from percepmust aninnita tion from testimony scriptural i. o„ proved by reasoning. anviknita,</p>
+<p>It also follows that sahda, out of consideration,—is —we leave pratyakm n pramana in the sense that is a source, not of knowledge, but of judgments* that are capable of becoming knowledge by being proved 1)0 true.</p>
+<p>sequel, may</p>
+<p>Sabda , as evident from the be either will scriptural or nun -scriptural.</p>
+<p>mention</p>
+<p>In the above passage made only of ayama t because nyaya which is meant to he used t he mmmum honam for the attainment of preference to other ends, concerned with demonstration of primarily non-scriptural vakyas are not scriptural truths.</p>
+<p>Nevertheless, unworthy of being used by nyaya, provided the about objects which they convey information an* not imaginary objects.</p>
+<p>Tntparyntika from which question discussed following passage may he quoted.</p>
+<p>AtmadiprameyapiutUpadanoddewana sa*tram e.tal nyayam</p>
+<p>TaivnantariyahiMya vyutpadayat. pravrttani. Tam eva vyutpadayod ya* raimadth praiwyaiya sa'sunni* tatpratipa lakaqamapramanyani tcaya ka in rayaka*, nyayamat ravarli.nl Taxmad yadyapi pratijnayama</p>
+<p>Tatha prahrtanytiyahhipraynim drasta^yam. tafhapi is meant the mind’s awakening to the meaning of a</p>
+<p>My judgment possess knowledge when our judgments are said to presentation.</p>
+<p>Waus-Cunningham’s Problems of are proved to be vide true or false Philosofih r,</p>
+<ol>
+<li>cagamanusandhanena pratrfnayah kalpitavUayatvam api nirakrtam veditavyam.</li>
+</ol>
+<p>“ This the purpose of establishing the sastra functions for Atman and kindred pramcyas.</p>
+<p>It treats of nyaya, because it</p>
+<p>It should treat of only that for that purjiosc. is indispensable the Atman and kindred prameya% which directly establishes which trustworthiness of scriptural establishes the that prameyas</p>
+<p>Hence testimony which again those establishes nyaya though every proposition scriptural</p>
+<p>Bhasyakara's statement that the nevertheless the testimony, testimony regarded as true proposition is scriptural</p>
+<p>And also, of view of a genuine nyaya. from the |H&gt;int it is that by testimony, be understood reference scriptural of a proposition being about an imaginary object possibility excluded”.</p>
+<p>To the question whether all sahda* are sources of judgments capable of being proved are true, following that the Bhatyt on N.</p>
+<p>\: Aplopade^ah answer is given in sabdah saksafkrtadka rma</p>
+<p>Aptah khalu yathadr.itartha*ya cikmpay imya pray alia</p>
+<p>Saksatkaranum upadesta.</p>
+<p>artha-</p>
+<p>R*yarya nlecrJtanam taya pravarttata ifyaptak. syaptifi, aamanam lakmnam. Eva nfi ehki/t pramaaair deva inanityatimicam vyavaharak prakalpanfi, nattf nyalhrii</p>
+<p>“ An apfa who has seen an is, indeed, one object with his own eyes and who, actuated by the desire to convey information with his own eyes, about the object as he has seen conveys</p>
+<p>Set! ng ones own eyes is with such information.</p>
+<p>object saksatkrtadharma</p>
+<p>Tat - expression interpreted</p>
+<p>Sudrdhapramanenaavadharitah paryatihi saksalkrtah dh irmah thus apta nny derive</p>
+<p>That padarthnh is, an his knowledge about yena.</p>
+<p>other pram in i % but in all cases from any the object from perception or his knowledge must drdhikrta, proved to being true before communicated to others.</p>
+<p>apta is because culled its apti.</p>
+<p>acts with so-called, that with the apti or direct apprehension of an object). The same definition holds good of all aptas whether ms, aryas, or mleccha</p>
+<p>In this manner with these pramanas the aid of action of gods, men and runs the ordinary course of the lower animals, and in no other manner than this.”</p>
+<p>Not all of judgments sabdas can therefore serve as sources that are capable of being proved to bo but only those true, uttered,—as compulsion may lead sabdas which are voluntarily who suppression or distortion,- -by have directly jjorsoiy apprehended the objects described by the sabdas.</p>
+<p>In reference above the last sentence of passage it may be noted that the* mention of the lower animals along with gods and men make those who pramanas for use purposes of their ordinary behaviour the ordinary implies that behaviour of gods and men is more or less of the same nature as that of the lower animals, so that judgments that are directly the pramanas more aroused appeal to the animal instinctive attitude than to the logical</p>
+<p>This does not, however,</p>
+<p>It may he possible for a lower animal to awaken to the meaning<sup id="fnref:p210-1"><a class="footnote-ref" href="#fn:p210-1">1</a></sup> commit, that judgments of our assertion ordinary behaviour contain posse truth-value for logical</p>
+<p>Home of them, attitude.</p>
+<p>contrary, are capable mind by being true, and satisfying proved to be logical from the pramana*. these are said derived</p>
+<p>In other words, what we directly pramanas derive from, the true knowledge, but judgments that render such knowledge possible. In this connection we would refer to the following passage from the Sutra under consideration, which contains the Vartiha on who a dispute with a purva.pakmn</p>
+<p>Dignaga in is identified the Tatparyat iha.</p>
+<p>Aptopadem iti him aptanam av isamvad it cam va pralipadyate tathnhham iti.</p>
+<p>Yadyaptanam akosvid arthasya a visamvaditva ni pmpadyati ta lannmanat.</p>
+<p>Atha rthaupi hyayam</p>
+<p>Yu hi so'pi artham tathabhava k prafyahicna, pratyahsanopalabhate lidhahhavam tain artluisya prnti -</p>
+<p>Naifam antra pudyata</p>
+<p>Tanna. Sutra rtha.ptirijrian at.</p>
+<p>iti.</p>
+<p>Api</p>
+<p>Aptopaiesah sahda tvindriyasamhaddha thah.</p>
+<p>iti. samhaddhesvarthem va sabdollMu/na pratipattih sayumart/uih. Tasmad asambaddho' yam viladpah.</p>
+<p>[Purvapahsiu)</p>
+<p>Does mean t he expression aptnpade&amp;a that aptas trustworthy, about which are or that object them is conveyed by it means information trustworthy. that aptas are trustworthy, can from that ascertained</p>
+<p>Xow, if it means that the object inference.</p>
+<p>is trustworthy, that, when can ascertained from perception, because too, is apprehended through perception, particular object then that object’s trustworthiness is ascertained.</p>
+<p>{Uttarapnhsin)</p>
+<p>This is not relevant, because meaning t he Sutra objection not. been understood by you.</p>
+<p>meaning of the Sutra has</p>
+<p>Tin* such you have</p>
+<p>Sutra understood.</p>
+<p>says</p>
+<p>Tim function of Aptopadesah sabdalt.</p>
+<p>testimony script urn I knowledge to produce such in respect, of objects lia ing or not from verbal derived having with senses, contact,</p>
+<p>Therefore this objection is irrelevant.” description, view that support</p>
+<p>Uddyotakara’s thus lends reply of awakening means is one verbal testimony various truth- value.</p>
+<p>types of judgments by verbal</p>
+<p>With regard aroused to the testimony we would briefly refer to the fourfold classification of</p>
+<p>(1) perceptual, e. g., This room judgments in modern logic, viz., com^und warm</p>
+<p>All noise empirical,</p>
+<p>; (3) symbolic, e.g., Rome was occupied by</p>
+<p>Caesar (where tones</p>
+<p>; and the evidence is a text-book account)</p>
+<p>(4) transcendent, e, g.,</p>
+<p>Judgments and 2 Cod is a substance of attributes.</p>
+<p>infinite more complex and experience, but both appeal to actual experiences than appeal past ideational that l in l and than in L</p>
+<p>Judgment 3 differs from both greater in 2 experience, but to possible 2 in that it appeals, not lo actual, involves is more of the nature so that tin* ideational activity symbolic, of production than of reproduction.</p>
+<p>is called flesh and experience without exhibits only the skeleton of its</p>
+<p>Judgment 4 differs from it attempts tile cithers in that blood.</p>
+<p>but possible transcend only actual, also ideational activity experience of ordinary mortals, so that</p>
+<p>‘ loosed from almost completely experiential involves analysis we would now consider</p>
+<p>In the light of this moorings’.</p>
+<p>8a dvividho drdadvstarthatvaL the Mliasya on X. S.</p>
+<p>yasyamutra d rsyate rfluth d nstarlhaf</p>
+<p>Yattyeha pratiyate wnlrstarlluth. Emm</p>
+<p>]:yav &lt; im viblmya ilaidy ittva ti.rl lni'H punar idam ucyat* &lt;</p>
+<p>mu-vyala</p>
+<p>Kim drdarlha vvaptnymtonah pm mn mini a rtha*ya radii a mntid it i. Adrstartho'pi prama nam a rtbayaniima nad iti</p>
+<p>“ A tlrdartlm word is experienced is one of which t he object</p>
+<p>An adrstarthn word is one of which the object in this world.</p>
+<p>Vide l.odge's Jmroiiuciioii to Motlira l-Ojpc, pp. 12—1;,.</p>
+<p>worlds and experienced world.</p>
+<p>next, rsis admit manner. ordinary mortals classification this (Pwrvapahin)</p>
+<p>But what purpose said for this</p>
+<p>\: The aptopadem which (Uttarapaksin)</p>
+<p>Lest ho should think object only what experienced is a world lias for its in this pramana, because of the ascertainment of trustworthiness itp 9opndtm which has for of the object perception.</p>
+<p>what world its object exjierienood this also piamana , because of the inference of t he object.”.</p>
+<p>Thus t in* verbal testimony he a drstaiiha, the judgment produced thereby would ho of the nature symbolic judgi.e. judgment about object experience, ment.</p>
+<p>possible which again may he either of the following species</p>
+<p>Judgment about an object, which, though actually can experienced experienced in the past, possibly experienced in tin* past, e.g. the future could possibly judgment about the existence1 of lire mountain</p>
+<p>(when oil derived only from second hand information), judgment</p>
+<p>Putrahnmn from testimony (derived yajef)</p>
+<p>scriptural</p>
+<p>I lie birth of a son to a person who performs the pntrexthi about sacrifice.</p>
+<p>Judgment which can not experienced jmssiblv the future, but could possibly be experienced past, e.g. the judgment (derived from the opening</p>
+<p>Ivatluka line</p>
+<p>\: Umn ha vai</p>
+<p>V'ajti'tram unit Hai'nawdamti dadau) Upanisad about. Yajasravasa having given away all his possessions sacrifice.</p>
+<p>If the verbal testimony judgment artrxhirtfai. produced thereby would he nature transcendent the judgment judgment,, from</p>
+<p>(derived scriptural test imony</p>
+<p>A(jn ikotram svarrjaLamah)</p>
+<p>jiihuffat about, tin* attainment- of hiwvn by a persen win p»rforms the (Ufiiihntra sacrifice.</p>
+<p>is not clear from tin* Bhasya, whether verbal testimony can both drstartha ami persons other than rsi* sakmtadrstartha.</p>
+<p>If so, then interpretation</p>
+<p>Vacaspati’s krtadharma must accepted ffhat correct.</p>
+<p>scriptural is evident from the examples testimony can be drstartha mentioned above. The Nature of Prama.</p>
+<p><em>Scan pages 207–214 of the <a href="https://archive.org/details/in.ernet.dli.2015.43849">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p210-1">
+<p>of a visible</p>
+<p>the approach of</p>
+<p>master with</p>
+<p>a basket</p>
+<p>sign, e</p>
+<p>in his</p>
+<p>its</p>
+<p>or to the meaning of its</p>
+<p>masters words hands</p>
+<p>(sabdi)</p>
+<p>; but</p>
+<p>an animal can mike</p>
+<p>use of the upam ina - is difficult to believe that such prumana</p>
+<p>as we</p>
+<p>6., is a</p>
+<p>which,</p>
+<p>from</p>
+<p>learn</p>
+<p>the</p>
+<p>lih rsy,i</p>
+<p>yathi Riur evay&lt;ivavah [Skt.] on the statement expressive of comparison, e.g.</p>
+<p>name</p>
+<p>of which</p>
+<p>enabled</p>
+<p>connect</p>
+<p>the strength</p>
+<p>the</p>
+<p>listener</p>
+<p>it on</p>
+<p>when</p>
+<p>subsequent</p>
+<p>such</p>
+<p>animal</p>
+<p>perceives gavtiya</p>
+<p>with</p>
+<p>Bha^y.ikar.r mean</p>
+<p>The question</p>
+<p>Did</p>
+<p>therefore</p>
+<p>arises</p>
+<p>the occasion that all the pnrmnms (including</p>
+<p>be made</p>
+<p>use of even</p>
+<p>ufiauun &lt;) could</p>
+<p>\: Evnm</p>
+<p>when he by the</p>
+<p>cbhih</p>
+<p>nato'</p>
+<p>nyatheti.</p>
+<p>lower</p>
+<p>animals,</p>
+<p>said</p>
+<p>nor</p>
+<p>Vacaspati</p>
+<p>help</p>
+<p>arriving at a defi life Neither</p>
+<p>IJddyotakara</p>
+<p>term upamrna</p>
+<p>The</p>
+<p>however</p>
+<p>used</p>
+<p>different</p>
+<p>senses answer.</p>
+<p>of which vide</p>
+<p>for a</p>
+<p>discussion different places</p>
+<p>of the</p>
+<p>B/uisva,</p>
+<p>detailed</p>
+<p>Upainana</p>
+<p>read at S. Sen's paper on</p>
+<p>in Ancient Nyayu''</p>
+<p>Fifth</p>
+<p>Indian Philosophical Congress.&#160;<a class="footnote-backref" href="#fnref:p210-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="moral-deliberation.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 28. Moral Deliberation">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+28. Moral Deliberation
+</div>
+</div>
+</a>
+<a href="the-nature-of-prama.html" class="md-footer__link md-footer__link--next" aria-label="Next: 30. The Nature of Prama">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+30. The Nature of Prama
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
