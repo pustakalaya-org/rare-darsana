@@ -1,0 +1,751 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-dli-csl-4671-text/on-analogy.html">
+<link rel="prev" href="on-words.html">
+<link rel="next" href="on-apparent-inconsistency.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. ON ANALOGY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-on-analogy" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. ON ANALOGY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bibliotheca Indica: a collection of oriental works (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="naishkamikya-sutra.html" class="md-nav__link">
+<span class="md-ellipsis">
+NAISHKAMIKYA-SUTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-duty-is-a-purpose-having-injunction-for-its-sole.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. II. DUTY IS A PURPOSE HAVING INJUNCTION FOR ITS SOLE AUTHORITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="naishkamikya-sutra-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. NAISHKAMIKYA-SUTRA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. APHORISM III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. APHORISM IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. APHORISM II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. APHORISM V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-v-niralambana-sutra.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. APHORISM V: NIRALAMBANA-SUTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorism-v-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. APHORISM V (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="difference.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. DIFFERENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ON WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. ON ANALOGY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="on-analogy.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. ON ANALOGY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-on-analogy" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ON ANALOGY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="on-apparent-inconsistency.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ON APPARENT INCONSISTENCY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="factuality.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. FACTUALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atma-vada.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. ATMA-VADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-vi-to-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. APHORISMS VI TO XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-vi-to-xxiiieternity-of-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. APHORISMS VI TO XXIII—ETERNITY OF WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eternity-of-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. ETERNITY OF WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxiv-to-xxvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. APHORISMS XXIV TO XXVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sentence.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. SENTENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aphorisms-xxvii-to-xxxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. APHORISMS XXVII TO XXXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-on-analogy" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 ON ANALOGY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-on-analogy">Chapter 11: ON ANALOGY<a class="headerlink" href="#chapter-11-on-analogy" title="Permanent link">&para;</a></h1>
+<h2 id="111-on-analogy">11.1 ON ANALOGY<a class="headerlink" href="#111-on-analogy" title="Permanent link">&para;</a></h2>
+<p>OK ANALOGY,</p>
+<p>2.27</p>
+<p>In the earth, -&amp;c, all theae (colour, odour, Ac.), naturally exist (always) ; but one or other of these is perceived according as they become manifested in the various manifestations of it,</p>
+<p>Nothing, that is a non-entity even in potency, can ever be brought into existence.</p>
+<p>Properties are not different from their sub­ strates ; nor are they identical with them ; they occupy a middle posi­ tion.</p>
+<p>84s,</p>
+<p>Thus then, Similarity having been’proral to be a positive entity, ■whenever it happens to be in contact with the Sens© of. sight,— bo it par­ cel red in one or both of the members (between whom Similarity is cog­ nised)— , the fact of its being an object of Sense-perception is not dis­ puted,</p>
+<p>Like a Class, Similarity too exists wholly in each of the two members ; therefore even when the corresponding member Is not seen at the time, a notion of Similarity is possible.</p>
+<p>Hence though (in accordance with the Naiyayika explanation) in the case in question, the recognition of Similarity follows upon the remoraberance of the cow,— yet since Sense-contact at the time lies in the ‘ gavaya* (seen at the time), therefore the</p>
+<p>Similarity must be an object of Sense-perception.</p>
+<p>For this reason, it is the member remembered, recognised as qualified by similarity, that forms the object of Analogy ; or it may be the Similarity as qualified by that member.</p>
+<p>Though Similarity is recognised by. Sense-perception, and the ‘ cow ■ is remembered,, yet the * cww as qualified by similarity,’ not being re­ cognised by any other means, Analogy comes to be recognised as a dis­ tinct means of right knowledge.</p>
+<p>JEl.gr., the place (mountain) is seen by the eye, and the 4 fire ’ is remembered (as being concomitant with smoke) ; and yet since the object to be cognised is a qualified one (the mountain as containing the fire), therefore the character of a distinct means of right knowledge is not denied to Inference.</p>
+<p>In a case where a notion of similarity is brought about by means of objects that are not really similar, we have only a (false) semblance of similarity.<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">1</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">2</a></sup><sup id="fnref:p292-3"><a class="footnote-ref" href="#fn:p292-3">3</a></sup><sup id="fnref:p292-4"><a class="footnote-ref" href="#fn:p292-4">4</a></sup></p>
+<p>(} LO'K A VI fiT IK'A, H2S</p>
+<p>41-42,</p>
+<p>This is said to be a, false semblance of similarity, becaose it is snbsequMtly set aside by an idea to the contrary, e.g,, the similarity of an elephant in a stack of hay f in which ease when one is sufficiently near the stack, he realises.! that there is no real similarity between the stack and the elephant.</p>
+<p>That notion of similarity, which is not Set aside ovt': cm close proximity to the object, is.a case of real Similarity.</p>
+<p>This (Analogy) is not Inference ; because in it we have no assertion of any relation of the Middle Term (he., we have no premises) t Prior to there cognition of Similarity (by means of Analogy), the similarity is not known as a property (and as such cannot be asserted to qualify any terms) } since that which is perceived in the * gavaya ' cannot hr og about an Inference (of its existence) in the cow.</p>
+<p>That (similarity) which resides in the cow, cannot be the Middle Term ; because it (the similarity of the cow) forms part of what</p>
+<p>The ‘ gavaya ’ too (as qualified by similarity) cannot be is to be proved. the Middle Term, because it is not in any way related (to the Minor Term, the ‘ cow,’— and so there can be no minor premiss).</p>
+<p>Even the similarity (of the gavaya in the cow) has not been perceived by all men, as being invariably concomitant with it (the cow).</p>
+<p>In a case wherever only one object (cow) has been seen (by the person), whenever the other ( the ‘ gavaya ’ ) happens to he seen in the forest, the cognition of this latter is produced simultaneously with that of similarity (between that object and the one seen before).</p>
+<p>If the e cow ’ be asserted to have the character of the Middle Term, because of the concomitance of the class ‘ horn, &amp;c.,’ (in the 4 gavaya ’ which is seen); -even that wo deny; because the action of recognition of the</p>
+<p>&amp;c.,r ends with the mere recognition of the ‘ gavaya * (as class ‘ horn, similar to the cow).</p>
+<p>liven if there were any idea (of the cow) produced by these</p>
+<p>**•*6 It la the similarity, in the cow, of the gavaya, that is the true object of Analogy; whereas that which is p cceived by the oye is tho similarity as located in the gavaya•, and the latter could not give rise to any Inference that would bring about any idea of the similarity in the coiv.</p>
+<p>46.48 “ JSwn similarity, Sfc.”—This anticipates the objection that there is a rela­ tion between the cow and the gavaya, namely, that of similarity, and the assertion of this relation would constitute the Minor Premiss of the inferential argument.</p>
+<p>The sense of the reply is that the cow has not been recognised by all men to be invariably concomitant with the gavaya.</p>
+<p>Hence though there is a relation, there cm be no each concomitance as is necessary for an Inference.<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">5</a></sup><sup id="fnref:p293-2"><a class="footnote-ref" href="#fn:p293-2">6</a></sup></p>
+<p>ON A'NAtOGT. (horns, &amp;c.), i(. would bo devoid of an j action of similarity; because the * cow ’ ie s irnilar, not to horns, &amp;c., but to the gavaya.</p>
+<p>Having got at the notion of similarity (of the cow in the gavaya), following upon, the recognition of horns, &amp; c,— the idea of the ‘ cow ’ (as being similar to the gavaya) is brought about by that of the gavaya.</p>
+<p>If the fact of the similarity of the parts (horns of the cow with those of the gavaya) be brought forward,— then (we say that) we would have an Analogy of these farts) j and certainly the existence of the cow is not inferred in all cases where horn, &lt;fec., are seen to exist.</p>
+<p>For, one who would infer thus, would only be landing upon mistaken notions ; and the idea of the cow as existing in the villa go is nothing more than rcmemberance.</p>
+<p>Analogy being thus proved to he distinct from Inference,— there being no concomitance (of the factors of procedure, fire, fie.), with the passages enjoining the “ Saurya,” &amp;c.,— how could mere similarity bring about the association of fire, 8fcs., (with the “ Saurya ”) ?— In this lies the use of Analogy.</p>
+<p>In the case of the corn 41 Vrlhi” kept for the sacrifice, being spoilt (or stolen), we have the use of the “ Nivgra,” &amp;o., which latter are the recognised substitutes of Vrlhi, simply because they are similar to it. This too forms .an i nstance where Analogy has its use.</p>
+<p>53-54.</p>
+<p>In a case where a substitute is denoted by the subsidiaries, if by means of others (not subsidiaries) wo get at something which is influence in the recognition of the similarity of the gavaya, in the cow, which is the real object of Analogy.<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">7</a></sup><sup id="fnref:p294-2"><a class="footnote-ref" href="#fn:p294-2">8</a></sup><sup id="fnref:p294-3"><a class="footnote-ref" href="#fn:p294-3">9</a></sup><sup id="fnref:p294-4"><a class="footnote-ref" href="#fn:p294-4">10</a></sup> 230</p>
+<p>^lokavartika., more like the original ( than the one denoted by the subsidiaries),— then the former, which has only a slight similarity becomes false, on the ground of its greater dissimilarity.</p>
+<p>And further, we hare a quicker recog­ nition of the second (».&lt;?.,’ that which has greater similarity), even in the absence of any idea of the former (i.e., that which has only a slight similarity) ; ami it is for this reason also that it is set aside (in favout oi. the one which has greeter similarity).</p>
+<p>Thus ends the Chapter on Analogy.</p>
+<p>( Section 8.)</p>
+<p>On Apparent Inconsistency.</p>
+<p>A case.— where, in order to avoid the contradiction (or irrelevancy) of-any object ascertained by means of any of the six means of right notion, an unseen object (or fact) is assumed,—is known to be one of “ Arthapatti ” (Apparent Inconsistency).</p>
+<p>“ Unseon” means ‘ not cognised by any of the/toe means of right notion ’ ; because that produced by “ Verbal Authority ” has been declared to be apart from the “ seen” (perceived)'; inasmuch as this latter (Verbal Authority) comprehends also the means of cognition (pabda) [whereas the other five comprehend only the object of cognition.], and in this lies its difference from the other five.</p>
+<p>(1) The assumption, of the burning power of fire, based upon the facts of its burning a certain object ascertained by means of Sense-perception (constitutes au example of the first kind o f ;i Apparent Inconsistency and (2 ) the assumption of the mobility of the sun. based upon the fact of his movement from place to place, which is ascertained by means of Inference (is an instance of the second kind of Apparent Inconsistency based upon Inference).</p>
+<p>(3) Apparent Inconsistency based upon “ Verbal Authority ” Will be explained hereafter.</p>
+<p>(4) The assumption of the fact of the compre­ hensibility of the.* cow’ (as similar to the gavaya), based upon the fact of the ‘ co w ’ having been perceived by ‘ A nalogy’ to be s i m i l a r to the gavaya (is an instance of Apparent Inconsistency based upon A nalogy).</p>
+<p>The assumption (5) of the eternality of words is based upon the fact of the expressive power of words, which is ascertained by moans of “ Apparent Inconsistency” (resorted to) for the purpo se of the definition of the denotation of words. ■&lt; Sanrya ” there u the similarity of having a common Deity.</p>
+<p>Therefore the proper­ ties aial appurtenances of the “ AgnSya” can be said to apply themselves to the<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">11</a></sup></p>
+<p>0?r API’AHEMT 1N CO NS IS 3 KN C Y.</p>
+<p>281</p>
+<p>That is to say, inasmuch as the denotation of a word cannothe otherwise defined, we assume (by Apparent Inconsistency) a expres­ sive power (in words) j anrl- as the latter is not otherwise possible, there­ fore we arrive, by means of another "Apparent Inconsistency, at the notion of the eternality of words.</p>
+<p>A11 this will be explained andei the aphorism “ 'JDarganaaya pararthafcwat ” £ I —i—-18j.</p>
+<p>The absence of Uaitra from the house having been cognised by means of “ Negation,” We arrive at the notion of his presence outside the house ; and this latter has been cited (by the Bhashya) as an instance of another (sixth) kind of " Apparent Inconsistency ” based upon" Negation A The instances of other forms of “ Apparent Inconsistency ” have been de­ tailed under the treatment of the discrepancies of the Minor Term (chap, on Inference, K. 68 el seq.).</p>
+<p>From the perception (by means of ‘ negation’) of the absence of Caitra (in the house) we get at the notion of his presence outside the house,-—and this is different from the process of Inference, inasmuch as in Ibis case we have none of the appurtenances of Inference,— such as the assertion of the premises, Ac., Ac.</p>
+<p>Because, whether the object to be cognised be (I ) the object (Caitra) as qualified by existence outside, or (2) an outside as qualified by the existence of Caitra,— any wav, how can ‘ non-existence in the house ’ (which is brought forward as the Middle Term) be a property of the Minor Term ?</p>
+<p>“ The house, as qualified by Caitra’s absence ” cannot be the property of any (of the two alternatives pointed out in the last Karika); because at the time the object {Caitra or outside) is not recognised as quali­ fied by absence in the house ; for it- is only the ‘ house ’ that is recogni sed and not Caitra.</p>
+<p>Nor can non-visibility (of Caitra in the house) be a .Middle Term, as will be explained in the chapter on “ Negation.”</p>
+<p>Therefore “ because he is not found in the house” cannot be accepted as the Inferen­ tial Reason.</p>
+<p>The non-visibility having led to the ascertainment of the negation of the object of cognition (Caitra), there follows the notion</p>
+<p>'u No Denotation is possible without, expressiveness ; and this latter could not be possible, if the words wore not eternal.<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">12</a></sup> 232</p>
+<p>9L0KAVAHT1KA. of his existence outside the house ; and hence this notion cannot be Said to be caused by ‘ non-visibility.” And (even if) the character of the Middle Terra belong to the absence of Oaitra, this resides in the house (and not in the Minor Term, Oaitra; and as such no premiss would be possible).</p>
+<p>Nor can such an object, (Minor Terra) as has not been perceived before, can ever' be the object of cognition (by Inference); and in the' present case, neither * outside,’ nor</p>
+<p>Oaitra ’ has been perceived before (as concomitant with the Middle Term ; hence no premiss is possible).</p>
+<p>Obi;</p>
+<p>“ In a case, where from rise in the river-surface you infer that there has been rain in the higher regions, how do you recognise the relation of the Middle Term (rise in the river) with the unseen higher regions (Minor Term) ? ”</p>
+<p>In this case we cognise the fact of the falling of rain over the higher regions with reference to the region where the river 'has risen. this too may he explained as only an instance of “ Apparent Inconsistency;’</p>
+<p>In the former case in 'question the “ absence in the house of one who is living ” is made the Middle Term ; but the cognition of this is not possible until “ his existence outside " has been ascertained.</p>
+<p>(In the case of the Inference of fire) the existence of smoke is cog­ nised independently of the existence of fire ; because at the time of the per­ ception of the existence of smoke, there is nothing that depends upon fire ( for its exisfcence).</p>
+<p>H A bsen ce in She house,” pure and simple,— apart .from devoid of any idea of the person being alive,— is also found to apply to dead per ­ sons; and as such it cannot be the means of getting at the notion of bis existence outside.</p>
+<p>Whenever the notion of his absence in the house is accompanied by the notion of his being alive, Oaitra, being precluded from the house, is con­ ceived to exist outside (without having any recourse to process oi In­ ference).</p>
+<p>The notion of a general “ absence in the house,” by itself (with­ out any reference to any particular individual), cannot bring about any notion of Caitra’s existence outside.<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">13</a></sup><sup id="fnref:p297-2"><a class="footnote-ref" href="#fn:p297-2">14</a></sup></p>
+<p>ON APPARENT IN CONSIST Rif 0 *.</p>
+<p>It is only when the fact of his being’</p>
+<p>alive has been established, that the notion of his absence in the house can point to his existence being outside, having precluded it from within the house.</p>
+<p>Tims then we. find that absence in the house, independently of any idea of his being alive, is (also common to dead persons, and as such) con­ trary (to the conclusion) ; and it is only the character of being not con­ tradicted that is held to belong to the conclusion of your Inference.</p>
+<p>Therefore the house being cognised by “ Seiiso-perception, ami the absence in the home by means of “ NV.."ttioa,” — the idea, of his existence ( being alive) [which is all that is left of the Middle Term, after the first two factors, have been cognised by means of “ Sense-perception ' and “ Negation” ]■ is the same that is recognised as being outside.</p>
+<p>27-28.</p>
+<p>It is only for the accomplishment of -.the Minor Premiss, that '’ existence outside” has been introduced ; in ns much as it is only as qualified by this that the person can be the object of Inference, by means of the concomitance or the Middle Term and the Minor Term,- &amp;e.</p>
+<p>Thus then, if the 'cognition of the Minor Premiss, &amp;o, be prod need by the cog­ nition of “ outside existence,” and that of iT outside existence,*'' by the Minor (andMajor) premisses,— then we have an unavoidable mutual inter­ dependence.</p>
+<p>In the case of “ Apparent Inconsistency” on the other hand, this fact of being contained in the object to be proved, does not constitute a. fallacy, because it is actually meant- to be recognised as such.<sup id="fnref:p298-1"><a class="footnote-ref" href="#fn:p298-1">15</a></sup> 234</p>
+<p>^LOKAYliiTlKA,</p>
+<p>In variable concomitance too, in the case, could be recognised only when his existence outside lifts been ascertained.</p>
+<p>And inasmuch as it has not been recognised before, it cannot be the means of the cognition (of outside existence)* even though it exist (subsequently); because “ ab­ sence in the house and “ existence outside ” have never been perceived to be invariably concomitant,</p>
+<p>In the matter of such concomitance, there is no other mean of knowledge, save “ Apparent Inconsistency,” by means of which toe notion of one (absence in the house of one who is alive) brings about that of another (existence outside).</p>
+<p>If there be no such assumption (of the one by means of another), then we cannot get at their concomitance.</p>
+<p>Therefore fit the time of the cognition of this relation, one of the two members related must be held to be recognised by means “ Apparent Inconsistency ” ; and after this-the Inference might follow.</p>
+<p>34-3 ;,</p>
+<p>If one, sitting at the door of the house, were to assume Cailra s existence outside,....(thinking that) 4 when he exists in one place (i.e., the garden where he is seen) he does not exist in another placa, , the house); even then, 1 he fact of his non-existence everywhere cannot be recognised (by means of Inference); because there could be no invariable concomitance between the Middle Term and * non-existence in one definite place!</p>
+<p>( Oby ). “ W ell, non-existence in a place before us is cognised by<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">16</a></sup><sup id="fnref:p299-2"><a class="footnote-ref" href="#fn:p299-2">17</a></sup><sup id="fnref:p299-3"><a class="footnote-ref" href="#fn:p299-3">18</a></sup><sup id="fnref:p299-4"><a class="footnote-ref" href="#fn:p299-4">19</a></sup><sup id="fnref:p299-5"><a class="footnote-ref" href="#fn:p299-5">20</a></sup></p>
+<p>ON APPARENT mCONSISTKNCr.</p>
+<p>235 means of Negation; and, in the same manner, this means of knowledge (Negation) requiring no special effort {on the part of the cogniser), we would get at the notion of absence, from everywhere else, of one who if found to exist in one place.”</p>
+<p>But Negation too cannot lead us to any correct idea of “ non-existence everywhere else” ; because such negation would also apply to the case of objects that fire positive entities, but are at a distance,— so long as we have not gone to that particular place.</p>
+<p>It is only when we have visited different places, and found cer­ tain objects not existing there, that, in the absence of any bit i ter means of knowledge (of the objects), we conclude that they do not exist (in those places).</p>
+<p>“ (If such be the fact) then we could have no concomitance between the absence of five, and the absence of smok‘d because we have not visited every place (where there is negation of fire). ’</p>
+<p>He, for whom the object of Inference is “ absence m another sub­ strate” (i.e., of the Middle Term in a substrate wluve the absence of the Major Term is ascertained, i.e., the “ Vipaksha’ ), will be liable to the above objection.</p>
+<p>As for ourselves, the mere fact of our not seeing (the smoke, in two or three cases of the absence of lire) is enough to bring about an idea of the absence of its concomitant (fire).</p>
+<p>“ Well, in the same manner, in the case in question also, the relation (of concomitance) between the absence of Caitra- ( in the house), and his existence (oak-ride),— being recognised by means of Negation, becomes quite possible.” the non-existence of something in a place near us, so coaid we also do with regard to its absence from all other places.</p>
+<p>And the concomitance of absence from the house with existence outside being thus arrived at by the man at the door, the course of Inferenoe would bo clear; and there would be no need of any distinct means of knowledge in the shape of Apparent Inconsistency.</p>
+<p>M Mere Negation we have also got with regard to such real existing objects as tire at a distance -due to the mere fact of our not.having gone to that place.</p>
+<p>So more Negation cannot be held to be a sufficient proof of jtpn-existence,</p>
+<p>S3 The Objector urges : “ Yon have a Negative premiss in the case of your stock example of Inference where fire is not, smoke is not.’</p>
+<p>Now, this would become impossible ; because so long as you have not visited every place where fire is not, you cannot assert any concomitance between the absence of fire and the absence of smoke.”<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">21</a></sup><sup id="fnref:p300-2"><a class="footnote-ref" href="#fn:p300-2">22</a></sup></p>
+<p>Bufc'Uu:: fact is film; in the case of Pi.re and Smoke, the Gxtimsi’om of these teing limited, their ooiKsomifcanee ip, .well-known, and even in the absence of any idea of concomitance between their negations, the exis­ tence of smoke is -enough for the recognition of the existence of fife. the case in. question on the other hand, one of the concomitants (abacus© every where else) having an endless extension, even an idea of cotfcor.nitft.nce .if not'possible-</p>
+<p>“ Brit the. recognition of another place without Gaits a, is in this w ise:</p>
+<p>‘ Another place is -finch as Chaika is absent; from there,-— because that place is other than the one where he is found to exist,—-like another place before as (where be is found not to exist).5 ”</p>
+<p>This argument is such as is also applicable to a contradictory conclusion,— the process of reasoning being ‘ another place is such as Oaifera is present there,— because it is a place other than the place before as (where Caitra, does not exist),....like the place (before ns) where Oaitra- '■h scon to exist.’</p>
+<p>When the person, as a whole, is found to exist in one place,-..</p>
+<p>46-47. this not bring otherwise explicable, wo naturalh conclude that h e cannot biit be absent'from every where else,</p>
+<p>Therefore even the recognition of your invariable concomitance can only be arrived at by means of “ Appa­ rent Inconsistency.”</p>
+<p>So also in the case whore a sight of the effect leads to the notion of a potency, in the cause, of bringing about the effect.</p>
+<p>48-49.</p>
+<p>If it be urged that “ the effect may be made the Middle Tern- (and thus the case may be proved to be one of Inference),”— (we reply), n o ; because (the arriving at the.notion of the peculiar potency does not stand in need of any relation (of invariable concomitance), The Potency could be recognised-(by means of Inference) only when, the fact of its being related (by concomitance) had been ascertained, and not otherwise.</p>
+<p>Butin the recognition erf this Potency, ary application of Sense-perception,</p>
+<p>(Inference, Word, Analogy and Negation)</p>
+<p>impossible; house with existence in the garden having Been ascertained,--•--the more inch of the non-recognition of any fact to the. contrary would lead us to the invariable concomitant:# o f presence in ono place vyith absence from another; and thus tire road of Inference would be clear.</p>
+<p>42.45 « Extension h -ing Umi-ed” —because the class “ Fire ” and the class “ Smoke ” inhere, in their entirety, in every individual lire ami smoke, and thus their scope being limited, the recognition of their concomitance if easily arrived a t; and hence it is well known not to stand in any ip-gent need of the idea of I he concomitance of their ttega* tives.</p>
+<p>49, 47 Thus then Anpnjrent Inconsistency has a distinct and" independent 'object of its own.</p>
+<p>Tn the ease of Cause And"Effect the .existence of the effect would not be.other­ wise explicable ; hence it is by means of Apparent Inconsistency, that wo arc enabled to assume the existence of a&gt; peculiar potency in the cause of bringing about the parti­ cular effect..</p>
+<p>*9-4? “ Potency ” in not amenable to Sense-perception,</p>
+<p>ON APPARENT INC'ONSrSTFi.VCY.</p>
+<p>237 ii-enco this can he cognised only by means of “ Apparent Inconsistency</p>
+<p><em>Scan pages 292–301 of the <a href="https://archive.org/details/dli.csl.4671">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p292-1">
+<p>As a matter of fact, oclonr, &amp;o, also exist in the picture, but are not manifested.&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>That is, that which does not exist in the cause, can never be brought about, c.f. Sinkliya KarikI 9&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-3">
+<p>Properties.”—This is.in reply to the question,—“ Is similarity different from, or identical with, its substrates " ?</p>
+<p>Whether the cow and the gavaya. be both seen at the same time, or only one of them be seen at the time of the cognition of similarity,&#160;<a class="footnote-backref" href="#fnref:p292-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-4">
+<p>The Nyaya theory having been set aside, it must be admitted that the defini­ tion given in the Bhashya is the only true one.</p>
+<p>It is not the similarity of the ganaya that is the object of Analogy, which pertains to the cow , as remembered at the time, and recognised as similar to the gnvaya that is directly perceived by the eye.&#160;<a class="footnote-backref" href="#fnref:p292-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>Analogy cannot bo said to be a form of Inference, because it. is found to function even in a case where none of the two members have been perceived by the eye. JKvon one, who has never seen the gavaya before, when he sees it for the first time, ho »fc once recognises its similarity with the cow, even though this latter is not before him at that time.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-2">
+<p>“ Mere recognition, &#36;’e.”—The presence of horns leads to the recognition of tho fact of the gavaya being similar to the cow ; and there it ends,</p>
+<p>So it can have no&#160;<a class="footnote-backref" href="#fnref:p293-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>The horns might recall the coir, but they cannot in any way bring about the idea that the cow is similar to the gavaya, which is only possible when the similarity of the cow has been perceived in the gavaya.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-2">
+<p>(1) First of all, we have the perception of the horn ; then (2) follows the recog. nition of the similarity of the Cow, in the gavaya ; and then (3) lastly, appears the notion of the similarity of gavaya (seen now) in the cow, that had been seen before.</p>
+<p>Thu a then, there being an interval between (1) and (3), the former cannot be said to be the direct cause of the latter.&#160;<a class="footnote-backref" href="#fnref:p294-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-3">
+<p>Oases ”—of the perception of the gavaya, for instance.&#160;<a class="footnote-backref" href="#fnref:p294-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-4">
+<p>That would give rise to a notion of the similarity of the horns, Ac., and not to that of the cow.</p>
+<p>If the horn alone is perceived, amt the similarity of the gavaya to the cow is not recognised, then alone could the former be the Middle Term for the Minor Premiss of your Inference.</p>
+<p>But in that case, there being no recognition of the similarity of the gavaya to the cow, we could have no notion of the similarity of the gavaya, in the cow,</p>
+<p>All that wo could have would be a notion of the cow as we knew it in the village; and his would be a case of remomberance only.</p>
+<p>Thus ebon, the notion of the similarity of the gavaya, in the cow remains untouched by your Inference.</p>
+<p>And as it is this similarity that we hold to be the object of Analogy, this cannot but be accepted as a dis. tinct means of right cognition.</p>
+<p>SS No such concomitance being recognised, we could have no Inference.</p>
+<p>No other means of cognition is applicable In</p>
+<p>the case. Between the " Agneya ” and the&#160;<a class="footnote-backref" href="#fnref:p294-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>Sanrya” only through Analogy.</p>
+<p>a i* Five ” —leaving out Yerbal Authority.</p>
+<p>h This is Arthapatti baaed upon another Arthapatti 5 tfc is explained m the follow­ ing Karikfi.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>“ Object to he cognised ’’—which will be the Minor Term of your syllogism. Those who assert Apparent Inconsistency to bo a form of Inference, put forth the following syllogism</p>
+<p>!&lt; The living Caitra exists outside the house,—because he is living and is not found within the house,—like myself ’’ : where “ living Caitra” is the Minor Term, “ exists outside ” the Major Term, and “ non-existence in the house ” the Middle Term.</p>
+<p>liUB “ At the lime</p>
+<p>e„ when we goto bis house and find that Caitra is not there.</p>
+<p>_ t8’ tf because</p>
+<p>non-visibility’ is one step further removed, being intervened by the notion of the absence of Ohaitra from bin house,&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>This case is admitted, by the Mlmitnsaka also, to be one o f Inference,</p>
+<p>Hence the objector brings it forward as equally open to the arguments urged by the K d r i M against the theory of Apparent Inconsistency being only a special case of Inferential reasoning.&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-2">
+<p>The syllogism being-—“ The</p>
+<p>has risen (Minor Term) is</p>
+<p>region 1 (there</p>
+<p>the</p>
+<p>r iv e r</p>
+<p>h igh er region s (Major Term), because of th e rise in th e su ch as</p>
+<p>had</p>
+<p>rainfall</p>
+<p>over its river (Middle Term).”</p>
+<p>Finding</p>
+<p>this</p>
+<p>explanation not</p>
+<p>suitable he relegates this instance to Apparent Inconsistency,</p>
+<p>If “ Absence in the house, of one who ia living ” cannot be accepted as true, so long as we have not become cognisant of his</p>
+<p>e x is t e n c e o u t s i d e ; till then, the former proposition has all the appearance of absurdity.</p>
+<p>Therefore the Middle Term becomes dependent upon the conclusion, which vitiates the validity of the Inference. **• In that ease, your conclusion becomes only an implication of the premisses, and not ai, independent proposition. In your inferential argument, if mere a b s e n c e in th e house bo made the Middle Term, then it applies to dead persona also, and as such, contradicts yo»r own .conclusion. It is only when the idea of absence ia the house is qualified by that o£ the person being alive, that you. can have the conclusion of his being outside. This has been shown in K . 22 , to bo only an implication of. the premisses, an&lt;l not ati independent proposition. Thus then you Must admit i hat in fact your conclusion is nothing but the pro misses themselves stated differently.&#160;<a class="footnote-backref" href="#fnref:p297-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-1">
+<p>The conclusion--existence outride—becomes only a part of the Minor Premiss', The Middle Term consists- of throe' factors ; (1.)</p>
+<p>n o n e x i s t e n c e (perceived by means of Negation) (2) iu the Ha-use (eeeu by the eye) (3) o f on e w h o is</p>
+<p>o liv e.</p>
+<p>l’he first two arc cognised by of her meins.--’ of cognition, and the third implies bio existence outside,, find ns such the conclusion i.s no advance upon the Premisses,</p>
+<p>'»7-28 “ Thus thou, ty’n.” —The fact. of his being alive cannot bo recognised, until h&#36;» existence else who re (other than the. House, front where ho is found to be absent) lias boon ascertained 5 and as this, is a neuessary factor in the Middle Term (and hence iii the Minor Premiss), therefore' it seems that the premiss itself depends upon (the. recog­ nition of) o u t s i d e existence ,• ar.d as this m what is sought, to be proved by means of the premisses,.there is ni; absurd mutual inter-depondewoe.</p>
+<p>Xn the case of Apparent Inconsistency, the inclusion .of the object to be cognised in the notion of '* absence from the house,” accompanied by .that of his being alive) does not affuet its validity adversely; because it is a peculiarity of this particular moan*</p>
+<p>cognition that it. leads to the assumption of something else, in order to avoid the</p>
+<p>M RM 1 i [Skt.] t.</p>
+<p>, ' v m j apparent irrelevancy of two well-recognised facts,—in fche: present ft*absence from the house, &gt;:• nel being alive, th.e inconsistency whereof could be avoided only by the assum­ ing of the fact of his being outside,&#160;<a class="footnote-backref" href="#fnref:p298-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>The existence of the. Minor Premiss has been refated in the above Karikhs. Now begins the refutation of Invariable concomitance (embodied in fcho Major Premiss), us applied to cases of Apparent Inconsistency.</p>
+<p>H.88&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-2">
+<p>Their ”— i,e,., of “ existence outside,” and “ absence from fcho house.”&#160;<a class="footnote-backref" href="#fnref:p299-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-3">
+<p>Inference, Sfcf'-—bhit by that time Apparent Inconsistency will have cl "tie its special work, and thus justified its distinct existence.</p>
+<p>3*-86</p>
+<p>Some people might urge that one who is sitting at the door is cognisant of the Concomitance of Caitra’i-, absence from the home with his existence outside somewhere in the garden (where be is seen by the man at the door) &#36; and henoe this man seeing him thus, could conclude that inasmuch as lie is in one place (in the garden) he cannot be elsewhere (in bbo house) [Skt.] and thus he could recognise the concomitance of absence from the house With existence outside.</p>
+<p>In reply to this, it is urged that though tms may be possible, yet the fact of one who exists in one place not existing . elsewhere, cannot form the subject of Inference; because even the man at the gate cannot be cognisant of any concomitance with regard to such universal absence. ^ The Qbjefttet urges&#160;<a class="footnote-backref" href="#fnref:p299-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-4">
+<p>Wo recognise the fact that one who is present in one place is not present m another place (both placet! being before our eyes) : and upon this fact we can base the Inference of his absence from every other place in the world except the one in which he is seen.”</p>
+<p>The reply to this also is the same as before.</p>
+<p>The concomitance that is cognised is with, reference to the absence from one definite place ; and this cannot form the basis of any Inference with regard to absence from all other places.&#160;<a class="footnote-backref" href="#fnref:p299-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-5">
+<p>In Inference, yon urge the iaapplioafcion of invariable concomitance, &amp;c., but Negation does not hbund in need of such' accessories.</p>
+<p>Therefore just as we recognise&#160;<a class="footnote-backref" href="#fnref:p299-5" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-1">
+<p>We do not stand in need of any idea of the absence of smoke, in all cases of t he absence of fire,—only two or three instances are sufficient for our purpose, just as we do not stand in need of ascertaining the existence of fire in every case of the existence of smoke,&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-2">
+<p>When affirmative concomitance has been ascertained (betw.een the Fire and the</p>
+<p>Smoke), if only a few instances of Liis concomitance of their contraries be necessary</p>
+<p>as yon urge, for a successful issue of the Inference,—then the existence of Caitra in</p>
+<p>one place (the garden) being found to be concomitant with his aosence from another</p>
+<p>place (the house),—and thus oven in one place, the conooinitaiict of absence from the&#160;<a class="footnote-backref" href="#fnref:p300-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="on-words.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. ON WORDS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. ON WORDS
+</div>
+</div>
+</a>
+<a href="on-apparent-inconsistency.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. ON APPARENT INCONSISTENCY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. ON APPARENT INCONSISTENCY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

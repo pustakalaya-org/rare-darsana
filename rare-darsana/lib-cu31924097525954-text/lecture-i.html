@@ -1,0 +1,758 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-cu31924097525954-text/lecture-i.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="lecture-ii-an-examination-of-patanjal-yoga-philosophy.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. LECTURE-I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-lecture-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. LECTURE-I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Lectures on Hindu religion, philosophy and yoga (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lectures-on-hindu-religion-philosophy-and-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+LECTURES ON HINDU RELIGION, PHILOSOPHY AND YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. LECTURE-I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. LECTURE-I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE-I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-an-examination-of-patanjal-yoga-philosophy.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE-II. AN EXAMINATION OF PATANJAL YOGA PHILOSOPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE-III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE-IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-vi-beauties-of-chandi-a-sacred-book-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE-VI. BEAUTIES OF CHANDI-A SACRED BOOK OF THE HINDUS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE-I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-lecture-i">Chapter 1: LECTURE-I<a class="headerlink" href="#chapter-1-lecture-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-lecture-i">1.1 LECTURE-I<a class="headerlink" href="#11-lecture-i" title="Permanent link">&para;</a></h2>
+<p>SPIRIT-WORSHIP OF ANCIENT INDIA FROM THE EARLI-</p>
+<p>EST VEDIC AGE TO THE AGE OF THE TANTRAS. (Read at</p>
+<p>Calcutta Psycho-Religious general meeting</p>
+<p>Society on the 29th March 1889).</p>
+<p>has devolved</p>
+<p>Secretary of the "Calcutta Psycho-Religious one</p>
+<p>Society,"</p>
+<p>deliver lecture their general meetings during the current year on any subject may tend to advance the cause of the society generally, that</p>
+<p>To choose such a subject is and be useful to it in particular. by no means an easy matter. I have thought of divers themes, to me one but appears suitable th3 present stage institution, and an attempt to trace the various that from earliest Vedic phases</p>
+<p>Spirit-worship</p>
+<p>India age age which age-</p>
+<p>Tantras, was almost understood present, seduspiritualism, cultivated—an age in which the lamp of Hindoo intellously</p>
+<p>The task, though self-- burnt with supernatural lect lustre. imposed, is by no means a light one, especially as no competent writer took it up before me</p>
+<p>; and as the materials to be worked upon, lie so wildly scattered all about, that the idea of raising superstructure out of them is fraught with misgivings. position appears to me like that of a solitary traveller, standing in moonlight in the midst of a vast ruin, and wishing to build a hamlet out of the grand and dilapidated edifices around him.</p>
+<p>books of the Hindus are the four earliest religious Vedas. Thea are considered by them to be the words uttered the Creator Himself, and are in their estimation as sacred the Koran or the Bible is in the estimation and infallible of the Mahomedans</p>
+<p>The Vedas are also or the Christians. called Srutis, because long before they were collected, arranged and written down into books, they had passed through memory to generation like the Iliad of Homer. from generation enjoined in the Vedas, comprise the worship of one worships, Supreme and the worship of the presiding deities or</p>
+<p>Being, most prominent five elements, Fire being of the spirits of heaven, and Jdmd, the spirit of Indrd, ruler all,</p>
+<p>The Brdhmd of the</p>
+<p>Vedas of destruction.</p>
+<p>described</p>
+<p>"Satyam bijnanandam Btdhmd"</p>
+<p>e., He who truth, who intelligence and purest words happiness.</p>
+<p>three satyam, btj'nanaM,</p>
+<p>I translate and anandam intelligence, and happiness purest truth, they, by no means adequately convey the meaning of the but for instance, the word satyam, though three terms in question literally means truth, yet it carries the idea of everlastingness. Similarly the word bijnanam means not merely purest intellibut intelligence as distinguished from matter, conveygence, the same time the idea of chaitanye^, or animation in ing and anandam is unalloyed happiness, based on abstract all that is of love—holy, grand, and beautiful.</p>
+<p>Thus be seen, that the idea of the existence of sewill</p>
+<p>Highest and the Purest, was not parate besides spirits, only entertained, but worshipped, which used to be done aniong</p>
+<p>Very many of the y«^j were used to be ways other va yags.</p>
+<p>from selfish motives—such as the Ashdmaidhd for performed</p>
+<p>Syana dominions securing heaven, for conquering alluded to, we find above</p>
+<p>Besides enemies, spirits</p>
+<p>Hindu</p>
+<p>Ayurvedd system of ancient later which</p>
+<p>-g^xX. oi ^(t Athdrvavedd, allusions to medicine), were ascribed to the influence of good or evil which diseases</p>
+<p>These diseases, although included undej^the heading spirits.</p>
+<p>have been of "insanity,"</p>
+<p>nevertheless treated separately as "Bhouhk Unmad" or spiritual insanity.</p>
+<p>While the most curable forms of insanity have their remedies, these have been</p>
+<p>A deleft to prayers and incense as the only curative agents. tailed list of these disordeirs with their specific symptoms will, interesting to many at this distant time.</p>
+<p>doubt, 3S follows (i) Asuravasa or possession by ^j«r3J</p>
+<p>... Constant sweating, indomitable courage, dislike for every thing holy, and insatiable appetite, inclination for doing evil. (2) Gandkarvabasa',</p>
+<p>Gunpossession dkurvas music, swe5t</p>
+<p>Cheerful heart, love for and and walking smell garlands,</p>
+<p>Love river banks.</p>
+<p>cleanly for and laughing habits occasional and dancing. (3) Jakskavasa, or ^ssessionhy/aks&amp;as ...</p>
+<p>Intensely red eyes, inclination for wearing gravity red clothes, manner, walking, hurried little and disposed ever readitalk, ness times give blessall ings. (4) Pitravasa' or possession by/*//; /^rwj^ax... Fondness for walking river going with side rivers cakes object offering funeral diseased ancesspirits tors. (5) Devavasa', or possession by Devatas</p>
+<p>... Fondness and clean gar» for habits lands of flowers, gladness heart, chaste and conversation classic language, full of devotion, and ways disposed to bless. (6) Rahshasvasha, possession by /?&lt;?^jA«j.., Inordinate fondness for flesh, blood;</p>
+<p>and intoxicating liquors, desti^^ powerof shame, unusually tute passionate, disposed very ful, be unclean, and to walk night. (7) Pisdchvasa' or ^osappearance,</p>
+<p>Slender body, stern scssionhy PisAacks...</p>
+<p>secluded fond places, greedy, and body emitting offensive odour, disposed to cry at times.</p>
+<p>From the above it is also evident, that the existence of spirits, whether they were of dead men or they belonged to other orders, at present only known to us by names, was seriously believed by the scientific men of the time</p>
+<p>; and it was believed' also that under peculiar circumstances, the character and the general mode of life ofan individual could be materially altered for good or evil by a spirit.</p>
+<p>Of God Himself as immaterial spirit*—an abstract Being, the Hindus had, and till have, the clearest conception. ancients, while acknowledging Him to be such, distinctly state that it is necessary for the purpose of devotion and worship, to contemplate Him in some shape or other, who is the source of life, who is without an and equal, indivisible, immaterial. Thus:—</p>
+<p>Chinmayasyd-dityasyd niskalasyd skaririnS, l^asakanam karyrthaw Brahmanairupa halpanam.</p>
+<p>in what shape a devotee</p>
+<p>It was immaterial to the ancients</p>
+<p>He may is to conceive the Creator in his mind.</p>
+<p>contemplate Him as a ray of light, or ascribe to him a human shape with</p>
+<p>; in a word, in the way in which he himultra-human qualities</p>
+<p>I think our self ii best satisfied.</p>
+<p>ancestors were judiciously</p>
+<p>True it is, that the human mind alone is right in this respect.</p>
+<p>such as (a+b)* = a*+- capable of realising an abstract truth, aab-hb^, but to contemplate an abstract being—an abstract</p>
+<p>Every spirit except the highest is oonsidered by the Hindoos to be material certain ciitnit. existence, is infinitely more difficult than contemplate abstract quantity or quality, of which some shadow of analogy we have here for the 'basis of our contemplation.</p>
+<p>difficulty does not stop here. For a man who requires to commune with his Maker, who wishes to pour out his full heart to Him, who wants</p>
+<p>His protecting power in various ways and under circumstances, an imagipary corporeality in place of a various pure negation—a vacuum —a name, is necessary to fix his mind, to call the best feelings of his heart into nlpy, to raise his soul from</p>
+<p>Moreover, the that is earthy to all that is etherial.</p>
+<p>all human mind, privileged though it is to soar so high as the foot ofthe Throne of the Almighty, is nevertheless, by its very nature,</p>
+<p>\: and when of grasping the awful depths of infinity incapble we hear men and nations worship God as an immaterial spirit, some that they believe with idea really corporeality.</p>
+<p>The way in which the Hindus ofthe Vedic times used to invoke God or an inferior spirit, is both unique and admirable, for we of profound thought, clear see distinct traces wise discovery of means, and understanding of the subject, of methods to attain the wished for arrangement systematic object. The whole is known by one happy term, called Yogd or from the Sanskrit verb j/^a, to unite.</p>
+<p>It is the ardent union, desire of one mind to be united to another either temporarily, of union itself —an union self-permanently sake for the surrendering and absolute, known by the term Ntivana'. Various are the forms of Yogas, inculcated to suit various dispositions and to attain various objects, but they all have to pass through six stages, called Asan, Pranayam, Pratyhar, Dharana, Dkyan, i. e., (i) a certain method of sitting; (2) a certain and Samadhi, method of drawing breath and letting it out; (3) a control over the senses to produce abstraction; (4) acquirement of the power to hold one idea in the mind for the purposes of contemplation;</p>
+<p>meditation profound and abstract which brings its object fully and undisturbedly before the mind; (6) absolute forgetfulof self and siirroilndirigs to produce complete absorption iicss of one mind in another, f</p>
+<p>According to some authorities, the stages to be passed are two additional stages, named number, but eight Varna' and Niyama, refer nnore to the rules of living than</p>
+<p>I have thought it best to leave them out' actual processes;</p>
+<p>The time of the year chosqp for the first commencement of e., the months of»Febiuary, March Yoga' is the spring season, i. and April, after whiqji the Fi^^a' is to be postponed till autumn,.</p>
+<p>recommenced the next spring, the young then £fnd till devotee is able to hold breath for a.Jamardka', or such a length as about an hour and a half.</p>
+<p>treatises on of time</p>
+<p>Yoga'., the rules of living, as also the articles of food to be taken and abandoned, are cautiously and judiciously laid down; and the so beautifully arranged that one cannot help whole thing thinking that the ancients not only understood well their sub-but relations of externalnatureiwith ourselves also the ject, and the vital principle of life.</p>
+<p>In the narration of the virtues of some of the</p>
+<p>. Yogas, Maha-. mudra for instance, asserted that find distinctly to overcome fever, spleen, dysr. person practising able and and even one</p>
+<p>Tataka' pepsia, phthisis, practising get immunity from diseases of the eye, and is able to sure preserve a clear eye^sight stated in praise of for life. Kapalavati Yoga, of which there are three that those sorts, t (1) A devotee first to learn how he should sit for Yoga, This entails some sort is required of physical exercise, which gives him at the outset a oonrtol over his body and all its parts.</p>
+<p>^aa be slowly drawn by the left nostril, and kept in the lungs tor a certain breath length of time and then to be let out gradually by the right nostriL process, when (3^ The second will enable the devotee exercise a strong fairly learnt, restraint over his senses, which will help him to realize more vividly the object he has in mind. (4) By the 'fourth process he is able to acquire' the power of holding the object of his worship in his mind for contemplation. ^5) 'When the mind is able to hold its object for some length of time, the devotee is able by this process to realize it undisturbed by self and surroundings. (K) When the mind Is brought to the staeje, it remains to be united to the Deity or a fifth spirit—a stage known to be the finite mind, namely absor^OB, highest effort of pure 'and complete in its object. who 'practise need scarcely suffer fro;n diseases arising; from cold, and can arrest old age.</p>
+<p>From the time of the Vedas</p>
+<p>I now come down to another was period, namely, the age of Durshana' or philosophy. the age of contention, fierce and between six different fiery, schools of philosophers, known by the names of Sankhya', Paand</p>
+<p>Mimamsa'.</p>
+<p>Vedanta', Byskashika, tanjal,</p>
+<p>Ifyaya', these the first andtthe last* do not acknowledge creative of God and power controlling intermediates foiv The venerable Kapili, the author of the Sankhya philosophy;</p>
+<p>of opinion—an was opinion shared the subsequent all schools of philosophers— that the highest aim of man should be to free himself from which, according pains, to him, are our own of three descriptions, namely, (i) those arising from . infirmities and unwisdom, such as diseases</p>
+<p>; (2) those arising from our relations with other such animals, as a thief or a</p>
+<p>(3) those arising from our relation with external nature, tiger an earthquake or an evil such as a cyclone, free spirit. one's self from all these three sorts of pains entirely and absolutely, one is required to cultivate knowledge, practise yoga and and to cut himself thoroughly from all wishes for well</p>
+<p>According combination enjoyments.</p>
+<p>theory, his Prakriti and</p>
+<p>Purushd, e. of</p>
+<p>Nature or the</p>
+<p>.passive material cause with cause is active the creation.</p>
+<p>spiritual The Patanjal school agree in the main with doctrine the Sankhyd school, with this difTerence that they acknowledge</p>
+<p>The Nyayd the creative and controlling power of the</p>
+<p>Deity, and theByshasikd school while they join issue with the</p>
+<p>Patanjal school, in regard to the existence afld power of the</p>
+<p>Deity, number of differ from the Pa^^M/a/ school regard Podarthos or categories which they put down and sixteen seven respectively, such substance, idenquality, action, and</p>
+<p>Byskasiks relation, annihilation.</p>
+<p>variety, tity, farther hold thatevery organic or inorganic object is composed of its own special atoms.</p>
+<p>ThsVedantd school attribute every</p>
+<p>God, who is only real, and all hear, that see, thing</p>
+<p>The word feel or perceive are Maya or illusion is illusion. hardly'a significant term to convey the exact sense ofsocomplex</p>
+<p>Maya is illusion so far as it leads a mind to a term as Maya.</p>
+<p>own. conceive an object to be its own, which is not really its earth, nay things of this It is in this sense they hold that all transitory, and God alone is everlasting. of thi&amp;universe, are The Mimamsa school ascribe the creation to the combination of elements, and when the combination falls away, destruction</p>
+<p>They ascribe intelligence and life also to the combitnsues. nation of elements, as alcohol is theresult of sugar-water when exposed to a certain ex'tent to the sun.</p>
+<p>Of the six schools of philosophers and their doctrines, very briefly enumerated above, the Shankhyd school requires special was the only seer who attention; for Maharshi Kapild spoke with some definiteness about nature and soul. He says</p>
+<p>Totsannidhana dadhishtatritam Monibat. e., as the loadstone does not by any action of its will attract the iron, the Prakriti or the passive material cause</p>
+<p>( matter ) is attracted to the spiritual or the intelligent, and the result is the creation.</p>
+<p>He further states</p>
+<p>Sabhaba-chestita monivishandhanat Vritabat.</p>
+<p>i. e. as the besj servant does not from any motive of self-enjoyment engage himself in his master's work, so the Prakriti without any motive of its own, anxious i. e., naturally, for creation.</p>
+<p>With regard to soul, he says</p>
+<p>Mata Pitrijam Sthulam Prayashaitaranna totka.</p>
+<p>cause ( the soul e., the active</p>
+<p>) "sprang spiritual before</p>
+<p>It is not born of mother and father. the creation.</p>
+<p>Purbath potastath Karjatham Vogadaikosya Naitaraihya</p>
+<p>It is the soul, he says, that suffers pain pleasure, and not the heavy body, for we see the corpse does nqt.</p>
+<p>According to him, the soul requires a subtle body ( which of the grosser body architype receptacle. This</p>
+<p>) as a subtle body cannot be like Anu it would</p>
+<p>{ atomic</p>
+<p>), for then have been almost immaterial, which is not the case.</p>
+<p>It is small, but at the sa&lt;ne time parichannd (detached), for it has action.</p>
+<p>While the idea of God, he says, cannot be logically arrived at, he believes when he says as in the line below</p>
+<p>Doibadi Frovedd.</p>
+<p>Such orders of spirits as Brahma, Prajapattyd, Gondharbyd,. Jakshd, Rakskd,</p>
+<p>Pishachd mentioned in the spirits Vedas. According to him</p>
+<p>(2) Sahi sarbabit Sarbakartd.</p>
+<p>of one creation becomes the e. the</p>
+<p>Prakritilina spirit creator of another.</p>
+<p>In his opinion,</p>
+<p>Satbam</p>
+<p>Bhabonopachoya</p>
+<p>Chudhyasa</p>
+<p>Ptaktitibat. a Purusa can be sinless by</p>
+<p>(I) Bhabana {meditation), and then he acquires wealth</p>
+<p>Prahiti, e., acquires all creative, preservative, and destructive powers of Prakriti.</p>
+<p>Of the way to Mukti or absorption, he says,</p>
+<p>Jnanatmvkti.</p>
+<p>knowledge mukti or absolute freedom from e., true pains.</p>
+<p>A clear resumi of what above, would be that, stated although the idea of God, as creator, cannot be logically arrived at, for he says, Abhiman, vanity, which pre-supposses creation cannot be logically ascribableto a perfect God, he believes that both matter and spirit</p>
+<p>; and as the former is are eternal always anxious for creation, an union with the latter is creation. He, therefore, acknowledges Brahma, Hari and Hari of and</p>
+<p>Vedas, such as Gandkarbyd, Jakskd, other spirits, Pishachd, &amp;c. Man, embodied is an opinion, his spirit, a sukshma or subtle'body exactly like the which has gosser dimension. The grosser body is born but very small in one, of woman, but the spirit existing before eternal, creation.</p>
+<p>is mixed up The spirit suffers and enjoys so long as with matter is, the heavier</p>
+<p>; and matter grosser Prakriti are the sufferings of the former. To free one's self from pains world to come, one should world in this well cultivate true knowledge, fnanat mukti. Yet he says elsewhere, clearly, and indeed, the first man who and was, said thing as pain or there had been no such learnedly that would never Dukshd in this world, all questions of science</p>
+<p>Shastmbishva nd by man</p>
+<p>"Abam hi have been asked jigashyata Jadi DuksJiamnama Jogotinashyaf . The pains lead the way to knowledge, and knowledge pains destroys for in so far as a man understands his own self, e., his own spirit, and frees himself from the bondage of prakriti tries instead of being controlled by nature, be then matter.</p>
+<p>i. e., he aquires the creative, preservative, and controls nature, of one powers</p>
+<p>; and opinion destructive spirit his creation can be the creative and controlling spirit of another, to this last statement of Mabarshi Kapild in a revert shall it supports a theory of mine which cannot separate paper, be discussed in an off-hand way.</p>
+<p>From</p>
+<p>I now come to the age of Durshana, age of age i'?/&gt;^««j—an age resembling the geological of our earth, known by the name of Tertiery epcKh— an of somewhat age after a period contentions and peaceful settlement and heavals on all theology, domestic questions polity,</p>
+<p>It was an age from which the existing rules and laws.</p>
+<p>orders of the Hindoo society could be primarily traced.</p>
+<p>It was dawn and of the religious history polite literature the glories and successes of this age are Hindus.</p>
+<p>All almost,, due to one mighty- one gigantic mind, the mind of Maharshi renowned author of the</p>
+<p>Mahabliaratd, the Gitd Vyasi, number, and</p>
+<p>Purans and</p>
+<p>Purans.</p>
+<p>eighteen are individually and collectively treat of five topics, namely, they (I) the creation, (2) the destruction of worlds, (3) the renovation gods and geneoldgy worlds, heroes, of the Manus and reigns their descendants, and all matters ritual and spiritual.</p>
+<p>Maharshi Vyasa appears to have found that (a) the vague and propounded indefinite idea</p>
+<p>Deity, men, something school frontier" of th« like</p>
+<p>"scientific though present day, by bright cognizable, as presumed, was of men mass and intellect, utterly unsuited ttie women composing society ;— that {b) man finite and erring, yet a spiritual aid of some spirt being, requires of high</p>
+<p>;—that heaven to lead him up to God</p>
+<p>(c) the worship of such a spirit in form (Akar) as one's protecting spirit was necessary to deter him from and dispose him to be good and vice pious. He accordingly introduced spirit-worship for the mass. The Devatas, or the high spirits of the</p>
+<p>Purans, are clssified into three principal groups, namely, the Adi-devatas,theKurmadevatas, and X^^ePryafana-devatas, three primary e., ist emanations of the Deity (the</p>
+<p>Trinity of the Hindn religion) representing- the three powers, creative, preservative and desof men who by their Karma or</p>
+<p>2nd tructive spirits work world have attained such this celestial powers, and or those who have</p>
+<p>Indrd,</p>
+<p>Pryajana-devatas^ srdly to carry out some special purposes or rather to been created meet emergencies, such as Kali, Chandi, &amp;c.</p>
+<p>certain urgent The term Devata must not be confounded with Pard Bramhd</p>
+<p>Ps. Devata oi }ci&amp; Hindoos or the Deity.</p>
+<p>resembles</p>
+<p>Archof a Farista of the Mahomedans, and angel of the Christians .literally means one who leads us to the abode of bliss. question now is, are the worshippers of Devatas losers by such</p>
+<p>By no means. The narrow-minded religious bigots worship ? would tell you that they are, but such is not the case. A Ram Prosad could see his Kali, and talk to her in the same way as</p>
+<p>He drew all his inspirations from one would talk to a friend.</p>
+<p>He wrote songs—such and wrote as an inspired writer. her, tendejr, sublime, and celestial songs that they would last as long the Bengali language and literature would last</p>
+<p>I remember once to have read in Fenelon that when a man of so-called virtue derides a brother man for his errors, he does it not from sense v.irtue, but from the imperfections of that virtue</p>
+<p>When similarly a tries to show so conspicuously. which man intelligence and faith sees another concentrating all on an idol whom and love his heart's his illimitable faith of our immense to be creator earnestly believes and of millions more, "would he dare think that system solar his soul would go to purgatory or hell for his ignorant worship or the worship he has been brought up to observe ?</p>
+<p>Certainly not an atom of our goodness, our so-called sorrows, our not, for is ever lost or goes unrequitted ; for our God our love, faith, illimitable love and is the God of our heart, and not of our intellect. The ignorant worshipper even by his blind faith can powers and in this earth, which the godly attributes attain pampered priests and pr,eacherB cannot conceive.</p>
+<p>Irrespective of the ineffable delight which permanently dwells in the heart of a faithful worshipper, he sees things which many cannot see he hears words which many cannot hear</p>
+<p>; he alleviates human pains which are deemed to be beyond all powers of alleviation he sheds a bright, happy, and peaceful influence over all with whom</p>
+<p>If these attributes and powers he comes in contact. which he acquires, be all shadows, we cannot conceive what else could there be godly for finite man in this world</p>
+<p>! Imagine for poor man has to fight on earth. a moment what battle There inherent temptations of flesh, the temptations are riches and the temptations of society and friends, power, of which is a formidable enemy in its own way, and the each the power as each has a sophistry and a of each greater mask by which to delude its victim</p>
+<p>; and imagine at the same to fix his faith on a Being who time the difficulties on his part and transcends reason imagination amidst anomalies of all earthly circumstances, occurring constantly to mislead him into paths of tangled meshes. Is it not necessary, under the circumto yield one's self- to the protection of some good and stance, high spirit, to be upborne by his kindly help ? and</p>
+<p>Suppose a man has to mount a very high place by a ladder.</p>
+<p>Is it not more cheering for him to find one holding and safe it at the bottom, and another with a kindly face descending from above with an outstretched arm to take him up</p>
+<p>? Your ladder of faith is held firmly by your Guru (teacher) on earth, encouraging you to go up and on, and the angel from above with a sweet assuring face buoying up your spirit.</p>
+<p>True it is that the life-histoinstances of men ries of certain individuals furnish us with who, without initiation or instruction of any kind, and simply by the dint of their own strong unbounded and heart faith, unhampered and unchecked by the deterring rose voices of friends and relations, like one in who, solitary wilderness, driven by inordinate thirst and climbs a lofty appetite, tree for fruits which in ordinary circumstances of life he could never have dreamt to do. But such instances are rare—very few and</p>
+<p>Maharshi far between, to serve as a guide for ordinary men. Vyasa must have had such reasons, and more cogent ones than mind, when he I can presume to conceive, in his introduced</p>
+<p>He was also the first who spirit-worship in India.</p>
+<p>definitely gave the idea of heaven and former classified hell.</p>
+<p>lokas or regions, and the latter into seven twenty-eight. into According to him, the lokas are as follows</p>
+<p>"The Bhur-lokayh!t earth / Bhuvar-loka, the space between the earth and the sun, the</p>
+<p>Munis, &amp;c.</p>
+<p>Sara-loka, region and the heaven of Indra, between sun the polar star</p>
+<p>; the Jana-loka, the abode Mahar-loka, the abode of Saints</p>
+<p>; Tapa-loka where the</p>
+<p>Vairagis Bramhia's sons deities called</p>
+<p>; lastly, the Satyaloka, the loka of truth,—the abode reside Bramha.</p>
+<p>The Purans furnish us also with the presiding deities of the seven lokas which are as follow</p>
+<p>Bhur-loka</p>
+<p>Fire.</p>
+<p>Bhurvar-loka</p>
+<p>Air.</p>
+<p>Sara-loka</p>
+<p>Sun.</p>
+<p>Additya Basu, Ashinf, &amp;c.</p>
+<p>Mahar-loka</p>
+<p>Jana-loka</p>
+<p>Prajapati.</p>
+<p>Manu, Sanat Kumar.</p>
+<p>Tapa-loka</p>
+<p>Bramhd</p>
+<p>Satya-Ioka above, it is asserted mentioned</p>
+<p>Besides seven lokas that the fixed stars beyond the sun are also lokas, where dwell the spirits of those who are qualified by their works to fill those happy for the moral necessary regions.</p>
+<p>qualification sojourn in these spheres are</p>
+<p>Truthfulness.</p>
+<p>Candour.</p>
+<p>Kindness.</p>
+<p>Largeness of heart.</p>
+<p>Forgiving spirit.</p>
+<p>Subjugation of anger.</p>
+<p>Patience in sufferings.</p>
+<p>Purity of character.</p>
+<p>Brightness from taipa or meditation worship, &amp;c.</p>
+<p>the American edition of Surja Shidhantd—an astronomical work of great repute</p>
+<p>I find a star named by</p>
+<p>India, him as Bramhd Hridya (the heart of Bramha).</p>
+<p>Its position, as put down in the work, is</p>
+<p>53 min. N</p>
+<p>60 deg</p>
+<p>29 min.</p>
+<p>27 deg.</p>
+<p>The american editor has indentified it with Capella.</p>
+<p>The question which a Hindoo is tempted ask is, is it the abode of Bramhi, the centre of the universe ?</p>
+<p>I now come to the last head of my discourse, namely, the</p>
+<p>Tantras. The age of the Fe^oj was the age of divine age revelations. The Vedas were supposed by some to be co-exist-</p>
+<p>The age of DarsJiana was the age of Tatya ent with Bramha. or the age of enquiry as to the "real nature of the human soul," which was considered to be "as one and the same with divine spirit, animating the universe the philosophical etymology of the word signifying as much, namely, tada, that divine Being e., "the very God art thou." and tang, thou,</p>
+<p>In the</p>
+<p>Pouraspirit worship were sown broadcast all age nik seeds over the land, which bore fruits in the age</p>
+<p>Tantras.</p>
+<p>spiritualism—a last was the age word to be understood almost in the sense in which it is known at present in the West for the elements comprising modern Spiritualism were not only understood and investigated, but were carried to a degree success. We find in the Tantras directions for forming circles, and for invoking high and low spirits, for automatic writings, showing spirit-forms, &amp;c., in and mirror, also directions for fascinating and hypnotising individuals. These all used to be done in a manner peculiar to India. The great object of knowledge followers of Tantras was to simplify kinds all acquired in the preceding whether belonged to the ages, dominion of speculative philosophy, religion, science, polity, domestic rules or occultism.</p>
+<p>From the description of subjects given above, it will appear</p>
+<p>Tantras. The that Spiritualism was only a part of the entire authors of Tantras were opinion that the customs, laws, and even religious rites of a country should be modified to suit different times, and they of society different states accordingly, without rejecting all those of the preceding ages, built a system of their own calling it Tantras from a Sanakrit.</p>
+<p>No doubt, the warps literally means which to weave. word wcofs woven by the Tanttiks are even in decay, such as and would command admiration for originality, boldness, and ingenuity, and had it not been for the idleness, ignorance, and followers, much scrupulousness of the generality of that is of use, for instance, in chemistry and medicine, would have</p>
+<p>I n a land where early marriage burdens a man been preserved. with a family in youth, where the climate is so enervating that mere tranquility is a labour, where religious knowledge and its confined to some classes of men, an easy road are cultivation earn a livelihood. Accordingly we find men is oftein sought to who, under the cloak of Tanttik rites, swindle people right and practise such abominable deeds as a man of honour and left, would shudder to think.</p>
+<p>The number of original Tantras is sixty-four.</p>
+<p>principal object of Tantrik worship is the attainment of superhuman power through the medium of the spirits, and also the attainment of all wished-for objects through their help. The higher aspect of the Tantras is identically the same as that</p>
+<p>Purans, namely, the union with a spirit by of the Vedas and difference, that the Yoga and Yagas of with meditation, this preceeding ages were considered unsuited and almost beyond the capacity of the men of their timfes, and that the necesscey attained by the easier process oijapa and could be objects meditation.</p>
+<p>features of the Tantrik worship are the same as</p>
+<p>The main the Pouranik worship, namely, to sit according to a prescribed method, isolating one's self within a circle to be drawn by water cut himself from all impurities and influences of and thereby if any, and then to invoke and offer surrounding evil spirits,</p>
+<p>Devta, or to do the incense &amp;c., fresh-blown flowers, his same in mind without the necessity of holy water, fire, flowers inqense, and to absorb one's self hyjapa and meditation. The is said to he superior to the first, which is for second process the beginners, and the third the best of all.</p>
+<p>much value on</p>
+<p>Tantriks place</p>
+<p>Satachakrd, or six body. He human to be circles said best worshipper who has succeeded cutting six circles union, cannot, take for real said, place until rises gradually above the influences of the five man's soul circles to reach the sixth. The six circles have been mentioned detail in the Mahanirvand Tantra, but the dfBculty, as the to understand the hidden meaning of opinion general</p>
+<p>My interpretation of them, after having carefully gone them.</p>
+<p>descriptions, was called ingenious by a learned through their Sanskrit scholar, but not the true interpretation. He promised to give me the true interpretation some day, but as the promisinterpretation never came.</p>
+<p>I think, in the absence of anything satisfactory, I may venture to put before you, that which</p>
+<p>The six circles described are been to be plausible. has said said to situate in the parts of the body mentioned below, beginning from the lowest</p>
+<p>Hypogastric region.</p>
+<p>Umbellical</p>
+<p>Sternal</p>
+<p>Inter Clavicular</p>
+<p>Frontal</p>
+<p>Interparietal worshipper required to conceive in each of the six places a certain number of dominant good and evil propensities together with a resident Devata to be worshipped. The number of good propensities predominate over evil ones, as the higher</p>
+<p>The worshipper circle reached.</p>
+<p>worship with the metaphorical flowers and incense of good propensities, and to</p>
+<p>The evil propenslay the evil ones at the altar of the Devata. sities or passions are symbolised, such as anger is represented a buffalo, covetousness by a sheep, another by a goat, &amp;c., but instead of slaying these passions, we now kill innocent live goats, buffaloes and sheep for nothing. The real meaning of the 5^aj^?"«j has been perverted, as</p>
+<p>I_ venture to _think, in this way. However, as the devotee goes progressing on, rising one circle another, his heart is filled with all that is good and holy, after the sixth, where Bramhd is said to reside—an reaches till union with Him is the ultimate aim of human existence.</p>
+<p>Let us now turn our attention to the method of spirit-invocation and spirit-worship generally. A spirit-invocation presupand orthodox belief in the existence of spirits, poses firm to Hindoo which according</p>
+<p>Skastras, are of various orders,</p>
+<p>Gundhurbas,</p>
+<p>Naikas,</p>
+<p>Jakshas, namely,</p>
+<p>Pevatas,</p>
+<p>Jaginis, were and Aphsaras,</p>
+<p>Rakkasas, that are spirits invoked and worshipped, are the Devatas, Jaginis, generally and Naikas, and Pishachas sometimes.</p>
+<p>system of invocation in all cases is pretty nearly the</p>
+<p>When person with the object of attaining a certain same.</p>
+<p>to invoke a spirit, he is to conceive a picture of object led his mind from description of her given in the her also required to draw such a picture as best Tantras.</p>
+<p>he can, and put it before, what De Quincey calls, his fleshyauspicious day, at an auspicious hour, on</p>
+<p>Then on an eyes. river-bank, in a shady grove, underneath a tree or in a temof two rivers, he should sit down confluence ple, meditate upon ideal, and then begin Yix^japa form and according to the orthodox method of worship laid down. Some</p>
+<p>He should go on re-be burning before Rim. incense should meditation for a fortnight or a month, his japa and peating last day make a term, and on the according prescribed the Devi, and wait in expectation of her offering suitable</p>
+<p>. first night after the prescribed time, he may arrival.</p>
+<p>she may pass before his eyes her see second, light like a phantom as an worobject hallucination.</p>
+<p>call her as usual, it is said that he is shipper persists presence—^not still gradually rewarded with her a 'fleeting phantom meet but form tangible eyes.</p>
+<p>real his states his object to her, and asks which then her blessings</p>
+<p>Each order of spirit has,^and even each spirit has, a he gets.</p>
+<p>own, such as sandal-water, white or separate of her offering curd of milk, rice, fish or flesh &amp;c., and each has red flowers, special mudrd, r ethod fingers during intertwining</p>
+<p>These mudras, are inexplicable now, and are classed worship.</p>
+<p>They require the labour and under head of mysticism.</p>
+<p>to make them understbod at</p>
+<p>Reichenbach of a researches</p>
+<p>As the Tantras lay great stress on the use and value present.</p>
+<p>I will attempt to describe some that are of a of these mudras, special nature I. Akarskani ot</p>
+<p>3L..iXdiCtv&amp; mudra.</p>
+<p>Close all the fingers of the left hand finger, and excepting little</p>
+<p>This pray.</p>
+<p>will attract the spirit quickly. Fascinating ;«a£/ra</p>
+<p>Stretch fingers all left and hand, then twine little thumb.</p>
+<p>This with finger mudra will fascinate the spirit; Mudra to avoid dangers at the times of worship.</p>
+<p>Close fingers left all and keep hand, third finger</p>
+<p>' stretched. Mudra to attract any... Close the fingers of the left and all spirit wherever she and twinei the two right hands, may be.</p>
+<p>little fingers together.</p>
+<p>The Mudras form a part of the worship</p>
+<p>; and, as stated are considered to be essentially necessary. The utility .before, and of a with males</p>
+<p>?&gt;., with the necessary circle females, adjustment positive and negative elements according to the Bamacharis, was not understood till lately, and was called</p>
+<p>An orthodox the Mudras as at present. a mystic like rite present day will tell you that a</p>
+<p>Tantras of the follower</p>
+<p>;—that the female elemerit necessary for invocation circle it is also necessary, but he will not be able to give any exconcerning them any more than what planation whatever, case of^liutomatic writing, when he about, the palm of his hand on loose earth, and places a partiputs flower, Java— ( of the between malvacese his order) cular it and reciting Mantras from and keeps looking fingers, feels his arm heavy, and his time</p>
+<p>Tantras.</p>
+<p>After moves slowly over the loose body ftfervous and then his hand earth, and 'his forefinger writes, as the pencil of a planchette, questions asked by others. answers</p>
+<p>The Homd forms a part of the worship in invocation and performing Hema one should be careful to purification.</p>
+<p>earth on which performed. choose landed property, whitish reddish earth gives success, blessings. The and black earth other greenish riches should be entirely avoided.</p>
+<p>principal orders of following brief list spirits, mentioned in ^tVedas, Purans, and Tantras:— fairest specimens of I. The Gandkarvas</p>
+<p>These are sf)irits known, and are in request and Apsaras.</p>
+<p>courts of devatas for dancing, singing and dramatic performances.</p>
+<p>buried the masters 2. Thejakshas</p>
+<p>These are and very black, are treasures</p>
+<p>They and unsightly shape.</p>
+<p>have long necks, large bellies, and in white red are clad dress.</p>
+<p>of strong make 3. The Danubs and and</p>
+<p>These are and are useful to very</p>
+<p>Asuras.</p>
+<p>powerful, man at the time of fighting, and in such services as require great bodily strength.</p>
+<p>The Joginis and</p>
+<p>These are the celestial female spirits beautiful, who</p>
+<p>Naikas most bright and in power almost equal the princi-</p>
+<p>• pal Devatas.</p>
+<p>The Piskachas</p>
+<p>This class as well as third proves great class earthly who those seek benefit for help but contact their their man debases efttreme.</p>
+<p>These can tell what -happens one a hundred miles off, and many incidents of a man's life, but past they have no power to forecast future events.</p>
+<p>Of hypnotism, and fascination, as practised by the ancients, I have but an imperfect knowledge</p>
+<p>; but one thing clear, that they rest, as all others hitherto described, on two cardinal qualities of man, namely, concentration of mind and will-power. These two powers in order to be abiding should have the help of a good moral conduct. The spirit-help varies according to the nature of objects aimed at as^r instance, it would be impious even to think, that any heavenly spirit would further the cause of an unscrupulous man, who aims at the ruin of his neighbour, or who wishes to sow discord in a happy family. Yet there are spirits, as there are men in our society, who would do all these and demand the price ot their labour, namely, surrender of the souls of their employers to their vanity, unscrupulousn ness and debasing appetities while on earth—a price that shall cost if not an eternity, yet in comparison with the short term of human life on earth, a time equal to as much of fellowship with them after death.</p>
+<p>"Yet man, fool man, here buries all his thoughts,</p>
+<p>Inters celestial hopes without a sigh."</p>
+<p>the subject of "spirt-mirror,"</p>
+<p>I have only to say that it is to me the most interesting of all spiritual phenomena. reflects many incidents, past and and future, in a man's life, requires great psychic power to bring it to success.</p>
+<p>refrain is under my from saying any thing on the subject, as it special investigation.</p>
+<p>The substance of the lecture, gentlemen, doubt, will, now convince you that 'Spiritualism' is no new thing in India.</p>
+<p>There is Yet it had, as</p>
+<p>I have said before, a type of its own. not a subject now known in Europe and America in connection with; Spiritualism which was not known before in India.</p>
+<p>She and</p>
+<p>China gave to Egypt, Greece, Arabia, spiritual all</p>
+<p>She had men of gigantic intellect, who wealth they wanted. drew their impressions and inspirations from</p>
+<p>Nature, direct have now from courses of events which probably ceased operate like many a phase of diseases, which have present completely died out,, and new ones have sprung up'in their</p>
+<p>; and it would be very weak logic to hold that they places all wallowed in darkness, and at the same time built a system intelligent worship to cheat themselves—a system that outlived many a social and political</p>
+<p>There is a comrevolution. mon sa)'ing amongst us "If you want my help, would assist</p>
+<p>I would let you aktoe."</p>
+<p>such you.</p>
+<p>Well</p>
+<p>If not, gentlemen, may be the state of things at present.</p>
+<p>There might have been a time in the age of this old world, when men talked to spirits, and asked their help, as we do now talk friends, and to our request them to assist us. Yet India of to-day now wants men of commerce, science, and arts to elevate her materially, the West men of spirituality now, tlTat they have attained a pre-eminence in material prosperity.</p>
+<p>(jjentlemen, I now beg leave to conclude the subject with which</p>
+<p>I have endeavoured to engage your attention this even-</p>
+<p>; but before I do so, a few words by way of explanation of ing my views on it, appears to me to be necessary.</p>
+<p>Most of you, read and heard much of modern gentlemen, have doubt of the phenomena constituting Spiritualism, and</p>
+<p>It is a of the 19th century—a century of enlightenment and growth most yet civilisation, derided all subjects, being another name</p>
+<p>But amidst public denouncings for villainy. and upbraidings, amidst the general contempt of the private press and the scienfists, the magic car moves on.</p>
+<p>Men in the first rank of literature, science and philosophy mightly stood yet men against of equal and position found calibre</p>
+<p>The Churchmen glimpses of truth to push their enquiries on.</p>
+<p>as "humbug" denounced and and</p>
+<p>"satanism,"</p>
+<p>yet Churchmen admired the new-born infant, and engaged them-</p>
+<p>The medical men, selves in right earnest to foster its growth. who more than all others, hurled their dire anathemas over its were the foremost to elucidate many points of devoted head, interest unknown to the public. Thus amidst severe opposition and some approbation, amidst contumely and regard, amidst fury and forgiveness, the magic car moves on. The Spiritualists merciful hand of Providence in the movement, which see the has gained followers not by hundreds or thousands, but by millions, and the day is not distant when a spiritual Columbus will explore the hitherto unexplored land,and amidst tearsand Tedeurns of joy, land his trusty, weak and vveathsr-beaten comrades to'proclaim the glories of the fa^off region, now dimly seen by few, and hoped for and trusted by many.</p>
+<p><em>Scan pages 13–34 of the <a href="https://archive.org/details/cu31924097525954">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="lecture-ii-an-examination-of-patanjal-yoga-philosophy.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. LECTURE-II. AN EXAMINATION OF PATANJAL YOGA PHILOSOPHY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. LECTURE-II. AN EXAMINATION OF PATANJAL YOGA PHILOSOPHY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
