@@ -1,0 +1,566 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-dli-ernet-13878-text/equality.html">
+<link rel="prev" href="the-divine-worker.html">
+<link rel="next" href="equality-and-knowledge.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>18. EQUALITY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#181-equality" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+18. EQUALITY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Essays On The Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="essays-on-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+ESSAYS ON THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-teacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE DIVINE TEACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-human-disciple.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE HUMAN DISCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-core-of-the-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CORE OF THE TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kurukshetra.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. KURUKSHETRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-and-the-battle-of-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MAN AND THE BATTLE OF LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creed-of-the-aryan-fighter.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE CREED OF THE ARYAN FIGHTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhya-and-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SANKHYA AND YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhya-yoga-and-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SANKHYA YOGA AND VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yoga-of-the-intelligent-will.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE YOGA OF THE INTELLIGENT WILL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="works-and-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. WORKS AND SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-significance-of-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE SIGNIFICANCE OF SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lord-of-the-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE LORD OF THE SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-principle-of-divine-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE PRINCIPLE OF DIVINE WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-possibility-and-purpose-of-avatarhood.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE POSSIBILITY AND PURPOSE OF AVATARHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-process-of-avatarhood.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE PROCESS OF AVATARHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-birth-and-divine-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE DIVINE BIRTH AND DIVINE WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-worker.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE DIVINE WORKER
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+18. EQUALITY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="equality.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+18. EQUALITY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-equality" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 EQUALITY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="equality-and-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. EQUALITY AND KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-determinism-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE DETERMINISM OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beyond-the-modes-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. BEYOND THE MODES OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana-and-works-in-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. NIRVANA AND WORKS IN THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gist-of-the-karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE GIST OF THE KARMA YOGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-equality" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 EQUALITY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-18-equality">Chapter 18: EQUALITY<a class="headerlink" href="#chapter-18-equality" title="Permanent link">&para;</a></h1>
+<h2 id="181-equality">18.1 EQUALITY<a class="headerlink" href="#181-equality" title="Permanent link">&para;</a></h2>
+<p>freedom from or at least superiority to the tangled interlocking of the three modes of Nature are the signs of the liberated soul, they must accompany it in all its activities. They are the condition of that unalterable calm which this soul preserves in all the movement, all the shock, all the clash of forces which surround it in the world. That calm reflects the equable immutability of the Brahman in the midst of all mutations, and it belongs to the indivi¬ sible and impartial Oneness which is for ever im¬ manent in all the multiplicities of the universe. For an equal and all-equalising spirit is that Oneness in the midst of the million differences and inequalities of the world; and equality of the spirit is the sole real equality. For in all else in existence there can only be similarity, adjustment and balance; but even in the greatest similarities of the world we find differ¬ ence of inequality and difference of unlikeness and the adjusted balancings of the world can only come about by a poising of combined unequal weights.</p>
+<p>Hence the immense importance attached by the Gita in its elements of Karmayoga to equality; it is the iKxius of the free spirit’s free relations with the</p>
+<p>273 world. Self-knowledge, desirelessness, impersonal¬ ity, bliss, freedom from the modes of Nature, when withdrawn into themselves, self-absorbed, inactive, have no need of equality; for they take no cognizance of the things in which the opposition of equality and inequality arises. But the moment the spirit takes cognizance of and deals with the multiplicities, personalities, differences, inequalities of the action of Nature, it has to effectuate these other signs of its free status by this one manifesting sign of equa¬ lity. Knowledge is the consciousness of unity with the One; and in relation with the many different beings and existences of the universe it must show itself by an equal oneness with all. Impersonality is the one immutable spirit’s superiority to the varia¬ tions of its multiple personality in the world; in its dealings with the personalities of the universe it must show itself in the equal and impartial spirit of its.^ action with regard to all, however various that action may be made by the variety of relations into which it is moulded or of the conditions under which it has to take place. So Krishna in the Gita says that none is dear to him, none hated, to all he is equal in spirit; yet is the God-lover the special receiver of his grace, because the relation he has created is different and the one impartial Lord of all yet meets each soul according to its way of approach to him.<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">1</a></sup> those objects, it must show it either by an equal and impartial indifference in their jxjssession or by an equal and impartial unattached delight in all and love for all which, because it is self-existent, does not depend upon possession f)r non-possession, but is in its essence unperturbed and immutable. For the spirit’s bliss is in itself, and if this bli.ss is to enter into relations with tilings and creatures, it is only in this way that it can manifest its free spirituality. Traigunaiitya, transcendence of the gunas, is the unperturbed spirit’s superiority to that flux of action of the modes of Nature which is in its constant character perturbed and unequal; if it has to enter into relations with the conflicting and unequal activi¬ ties of Nature, if the free soul is to allow its nature any action at all, it must show its superiority by an impartial equality towards ail activities, results or happenings-</p>
+<p>Elquaiity is the sign and also for the aspirant the, test. Where there is inequality in the soul, there there is in evidence some unequal play of the modes of Nature, motion of desire, play of personal will, feeling and action, activity of joy and grief or that disturbed and disturbing delight which is not true spiritual bliss but a mental satisfaction bringing in its train inevitably a counterpart or recoil of mental dissatisfaction. Where there is inequality of soul, there there is deviation from knowledge, loss of steadfast abiding in the all-embracing and all-recon¬ ciling oneness of the Brahman and unity of things.</p>
+<p>275 By his equality the Karmayogin knows in the midst of his action that he is free.</p>
+<p>It is the spiritual nature of the equality enjoined, high and universal in its character and comprehen¬ sion, which gives its distinctive note to the teaching of the Gita in thb matter. For otherwise the mere teaching of equality in itself as the most desirable status of the mind, feelings and temperament in which we rise superior to human weakness, is by no means peculiar to the Gita. Equality has always been held up to admiration as the philosophic ideal and the characteristic temperament of the sages. The Gita takes up indeed this philosophic ideal, but carries it far beyond into a higher region where we find ourselves breathing a larger and purer air. The Stoic poise, the philo¬ sophic poise of the soul are only its first and second steps of ascension out of the whirl of the passions and the tossings of desire to a serenity and bliss, not of the Gods, but of the Divine himself in his supreme self-mastery. The Stoic equality, making character its pivot, founds itself upon self-mastery by austere endurance; the happier and serener philosophic equality prefers self-mastery by knowledge, by detachment, by a high intellectual indifference seated above the disturbances to which our nature is prone, udh&#36;navad 6snah, as the Gita expresses it; there is also the religious or Christian equality which is a perpetual kneeling or a prostrate resignation and submission to the will of God. These</p>
+<p>276 are the three steps and means towards divine peace, heroic endurance, s^'?e indifference, pious resignatbn, titiksM, ud6shict&amp;, nama&#36; or nati. The Gita takes them all in its large synthetic manner and weaves them into its upward soul-movement, but it gives to each a profounder root, a larger outlook, a more universal and transcendent significance. For to each it gives the values of the spirit, its power of spiritual being beyond the strain of character, beyond the difficult poise of the understanding, beyond the stress of the emotions.</p>
+<p>The ordinary human soul takes a pleasure in the customary disturbances of its nature-life; it is because it has this pleasure and because, having it, it gives a sanction to the troubled play of the lower nature that the play continues perpetually; for the Prakriti does nothing except for the pleasure and with the sanction of its lover and enjoyer, the Purusha. We do not recognize this truth because under the actual stroke of the adverse disturbance, smitten by grief, pain, discomfort, misfortune, failure, defeat, blame, dishonour, the mind shrinks back from the blow, while it leaps eagerly to the embrace of the opposite and pleasurable disturbances, joy, pleasure, satisfactions of all kinds, prosperity, success, victory, glcwy, praise; but this does not alter the truth of ffre soul’s pleasure in life which remains constant behind the dualities of the mind. The warrior does ivst fed physical pleasure in his wminds or find mental satis¬ faction in his defeats; but he has a complete delight</p>
+<p>277 in the godhead of battle which brings to him defeat and wounds as well as the joy of victory, and he accepts the chances of the former and the hope of the latter as part of the mingled weft of war, the thing which the delight in him pursues. Even, wounds bring him a joy and pride in memory, complete when the pain of them has passed, but often enough present even while it is there and actually fed by the pwiin. Defeat keeps for him the joy and pride of indomitable resistance to a superior adversary, or, if he is of a baser kind, the passions of hatred and revenge which also have their darker and crueller pleasures. So it is with the pleasure of the soul in the normal play of our life.</p>
+<p>The mind recoils by pain and dislike from the adverse strokes of life; that is Nature’s device for enforcing a principle of self-protection, jugupsd, so that the vulnerable nervous and bodily parts of us may not unduly rush upon self-destruction to embrace it: it takes joy in the favourable touches of life; that is Nature’s lure of rajasic pleasure, so that the force in the creature may overcome the tamasic tendencies of inertia and inactivity and be impelled fully towards action, desire, struggle, success, and by its attachment to these things her ends may be worked out. Our secret soul takes a pleasure in this strife and effort, and even a pleasure in adversity and suffering, which can be complete enough in memory and retrospect, but is present too btdiind at the time and often even rises to the</p>
+<p>278 surface of the afflicted mind to support it in its passion ; but what really attracts the soul is the whole mingled weft of the thing we call life with all its disturbance of struggle and seeking, its attractions and repulsions, its offer and its menace, its varieties of every kind. To the raiasic desire-soul in us a monotonous pleasure, success without struggle, joy without a shadow must after a time become fatiguing, insipid, cloying; it needs a background of darkness to give full value to its enjoyment of light; for the happiness it seeks and enjoys is of that very nature, it is in its very essence relative and depen¬ dent on the perception and experience of its opposite. TTie joy of the soul in the dualities is the secret of the mind’s pleasure in living.</p>
+<p>Ask it to rise out of all this disturbance to the unmingled joy of the pure bliss-soul which all the time secretly supports its strength in the struggle and makes its own continued existence possible,— it will draw back at once from the call. It does not believe in such an existence; or it believes that it would not be life, that it would not be at all the varied existence in the world around it in which it is accustomed to take pleasure; it would be some¬ thing tasteless and without savour. Or it feels that the effort would be too difficult for if; it recoils from the struggle of the ascent, although in reality the spiritual change is not at all more difficult than the readisation of the dreams the desire-soul pursues, nor entails more struggle and labour in the attain-</p>
+<p>279 ment than the tremendoua eflFort which the desire^ soul expends in its passionate chase after its own transient objects of pleasure and desire. The true cause of its unwillingness is that it is asked to rise above its own atmosphere and breathe a rarer and purer air of life, whose bliss and p&gt;ower it cannot realise and hardly even conceives as real, while the joy of this lower turbid nature is to it the one thing familiar and palpable. Nor is this lower satisfac¬ tion in itself a thing evil and unprofitable; it is rather the condition for the upward evolution of our human nature out of the tamasic ignorance and inertia to which its material being is most subject; it is the rajasic stage of the graded ascent of man towards the supreme self-knowledge, power and bliss. But if we rest eternally on this plane, the madhyamii gaiih of the Gita, our ascent i^nains unfinished, the evolution of the soul incomplete. Through the sattwic being and nature to that which is beyond the three gunas lies the way of the soul to its perfection.</p>
+<p>The movement which will lead us out of the y disturbances of the lower nature must be necessarily a movement towards equality in the mind, in the emotional temperament, in the soul. But it is to be noted that, although in the end we must arrive at a superiority to all the three gunas of the lower nature, it is yet in its incipience by a resort to one or other of the three that the movement must begin. The beginning of equality may be sattwic.</p>
+<p>280 rajftsic or tamasic; for there is a possibility in the human nature of a tamasic equality. It may be purely tamasic, the heavy equability of a vital temperament renJered inertly irresponsive to the shocks of existence by a sort of dull insensibility undesirous of the joy of lilc Or it may result from a weariness of thv emotkms and desires accumulated by a surfeit and satiety of the pleasure or else, on the contrary, a disappointment and a disgust and shrinking from the pain of life, a lassitude, a fear and horror and dislike of the world: it is then in its nature a mixed movement, rajaso-tamasic, but the lower quality predominates. Or, approaching the sattwic principle, it may aid itself by the in¬ tellectual perception that the desires of life cannot be satisfied, that the soul is too weak to master life, that the whole thing is nothing but sorrow and transient effort and nowhere in it is there any real truth or sanity or light or happiness; this is the sattwo-tamasic principle of equality and is not so much equality, though it may lead to that, as in¬ difference or equal refusal. Elssentially, the move¬ ment of tanrasic equality is a generalisation of Nature’s principle of jugupst or self-protecting recoil extended from the shunning of particular painful effects to a shutming of the whole life of Nature it¬ self as in siun leading to pain and self-tormenting and not to the delight which the soul demands.</p>
+<p>In tamasic equality by itself there is no real liberation; but it can be made a powerful starting-</p>
+<p>281 point, if, 85 in Indian asceticism, it is turned into the sattwic by the perception of the greater existence, the truer power, the higher delight of the immut¬ able Self above Nature- TTie natural turn of such A movement, however, is towards Sannyasa, the re¬ nunciation of life and works, rather than to that union of inner renunciation of desire with continued activity in the world of Nature which the Gita advocates. The Gita, however, admits and makes room for this movement; it allows as a recoiling starting-point the perception of the defects of the world-existence, birth and disease and death and old age and sorrow, the historic starting-point of the Buddha, janma-mrityu-jara-vyadhi-duhksha~ doshdnu-darshanam, and it accepts the effort of those whose self-discipline is motived by a desire for release, even in this spirit, from the curse of age and death, jara-marana-mol^shaya m&amp;m 6friiya yatanii ye. But that, to be of any profit, must be accompanied by the sattwic perception of a higher state and the taking delight and refuge in the existence of the Divine, mdm h^ritya. Then the soul by its recoil comes to a greater condition of being, lifted beyond the three gunas and free from birth and death and age and grief, and enjoys the immortality of its self¬ existence, janma-mrityu-jard-duhkhair lAmukto ‘mritam agnute. The tamasic unwillingness to accept the pain and effort of life is indeed by itself a weakening and degrading thing, and in ffib lies the danger of preaching to all alike the gospel of</p>
+<p>282 asceticism and world-disgust, that it puts the stamp of a tamasic weakness and shrinking on unfit souls, confuses their understanding, buddhi-bhedam janayet, diminishes the sustained aspiration, the confidence in living, the ph&lt;wer ot effort which the soul of man needs for its salutary, its necessary rajasic struggle to master its environment, without really opening to it—for it is yet incapable of that —a higher goal, a greater endeavour, a mightier victory. But in souls that are fit this tamasic recoil may serve a useful spiritual purpose by slaying their rajasic attraction, their eager preoccupation with the lower life which prevents the sattwic awakening to a higher possibility. Seeking then for a refuge in the void they have created, they are able to hear the divine call, “O soul that findest thyself in this transient and unhappy world, turn and put thy delight in Me," anityam amkham lokam imam prapya bhajaswa mam.</p>
+<p>Still, in this movement, the equality consists only in an equal recoil from all that constitutes the world: and it arrives at indifference and aloofness, but does not include that power to accept equally all the touches of the world pleasurable or painful without attachment or disturbance which is a necessary element in the discipline of the Gita, Therefore, even if we begin with the tamasic recoil, —which is not at all necessary,—it can only be as a first incitement to a greater endeavour, not as a permanent pessimism. Tfie real discipline begins</p>
+<p>283 with the movement to mastery over these things from which we are first inclined merely to flee. It is here that the possibility of a kind of rajasic equality comes in, which is at its lowest the strong nature’s pride in self-mastery, self-control, superior¬ ity to passion and weakness; but the Stoic ideal seizes upon this point of departure and makes it^ the key to an entire liberation of the soul from sub¬ jection to all weakness of its lower nature. As the tamasic inward recoil is a generalisation of Nature’s principle of jugupsa or self-protection from suffering, so the rajasic upward movement is a generalisation of Nature’s other principle of the acceptance of struggle and effort and the innate impulse of life towards mastery and victory; but it transfers the battle to the field where alone complete victory is possible, instead of a struggle for scattered outword aims and transient successes, it proposes no¬ thing less than the conquest of Nature and the world itself by a spiritual struggle cind an inner victory. Tlie tamasic recoil turns from both the peiins and pleasures of the world to flee from them; the rajasic movement turns up^r. them to bear, master and rise superior to them. The Stoic self-discipline calls desire and passion into its embrace of the wrestler and crushes them between its arms, as did old Dhritarastra in the epic the iron image of Bhima. It endures the shock of things painful and pleasur¬<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">2</a></sup> complete when the soul can bear all touches without being pained or attracted, excited or troubled. It seeks to make man the conqueror and king of his nature.</p>
+<p>The Gita, making its ‘ all &lt; n the warrior nature of Arjuna, starts with this heroic movement. It calls on him to ttjrn on the great enemy desire and slay it. Its first de.scription of equality is that of the Stoic philosopher. “He whose mind is undisturbed in the midst of sorrows and amid pleasures is free from desire, from whom liking and fear and wrath have passed away, is the sage of settled under¬ standing. Who in all things is without affection though visited by this good or that evil and neither hates nor rejoices, his intelligence sits firmly founded in wisdom.” If one abstains from food, it says, giving a physical example, the object of sense ceases to affect, but the affection itself of the sense, the rasa, remains; it is only when, even in the exercise of the sense, it can keep back from seeking its sensuous aim in the reject, artha, and abandon the affection, the desire for the pleasure of taste, that the highest level of the soul is reached. It is by using the mental organs on the objects, “ranging over them with the senses,” oishayStn indriyai^ char an, but with senses subject to the self, freed from liking and disliking, that one gets into a large and sweet clearness of soul and temperament in which ptassion and grief find no place. All desires have to enter into the soul, as waters into the sea, and yet it has</p>
+<p>285 to remain immovable, filled but not disturbed ; so in the end all desires can be abandoned. To be freed from wrath and passion and fear and attraction is repeatedly stressed as a necessary condition of the liberated status, and for this we must learn to bear their shocks, which cannot be done without exposing ourselves to their causes. “He who can bear here in the body the velocity of wrath and desire, is the Yogin, the happy man.” Titiksha, the will and power to endure, is the means. “The material touches which cause heat and cold, happiness and pain, things transient which come and go, these learn to endure. For the man whom these do not trouble nor pain, the firm and vdse who is equal in pleasure and suffering, makes himself apt for immortality.” The equal-souled has to bear suffer¬ ing and not hate, to receive pleasure and not rejoice. Even the physical affections are to be mastered by endurance and this too is part of the Stoic discipline. Age, death, suffering, pain are not fled from, but accepted and vanquished by a high indifference.* Not to flee appalled from Nature in her lower masks, but to meet and conquer her is the true instinct of the atrong nature, purusharshabha, the leonine soul among men. Thus compelled, she throws aside her mask and reveals to him his true nature as the free<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">3</a></sup> soul, not her subject but her Icing and lord, swardt, samrdt.</p>
+<p>But the Gita accepts this Stoic discipline, this heroic philosophy, on the same condition that it accepts the tamiisic recoil, -it must have above it the sattwic vision of knov-^ ledge, at its r(x&gt;t the aim at self-realisation ana in its steps the ascent to the divine nature. A Stoic discipline which merely crushed down the common affections of our human nature,—although less dangerous than a tamasic weariness of life, unfruitful pessimism and sterile inertia, because it would at least increase the f&gt;owcr and self-mastery of the soul,—would still be no un¬ mixed good, since it might lead to insensibility and an inhuman isolation without giving the true spiritual release. The Stoic equality is justified as an element in the discipline of the Gita because it can be asso¬ ciated with and can help to the realisation of the free immutable self in the mobile human being, param drishtwd, and to status in that new self-conscious¬ ness, esha brahml sthitih. “Awakening by the understanding to the Highest which is beyond even the discerning mind, put force on the self by the self to make it firm and still, and slay this enemy who is 80 hard to assail. Desire.” Both the tamasic recoil of escape and the rajasic movement of struggle and victory are only justified when they look beyond themselves through the sattwic principle to the self-knowledge which legitimises both the recoil and the struggle-</p>
+<p>287</p>
+<p>The pure philosopher, the thinker, the born sage not only relies upon the sattwic principle in him as his ultimate justification, but uses it from the beginning as his instrument of self-mastery. He starts from the sattwic equality. He too observes the transitoriness of the material and external world and its failure to satisfy the desires or to give the true delight, but this causes in him no grief, fear or dis¬ appointment. He observes all with an eye of tranquil discernment and makes his choice without repulsion or perplexity. "TThe enjoyments bom of the touches of things are causes of sorrow, they have a beginning and an end; therefore the sage, the man of awakened understanding, budhah, does not place his delight in these.” “Tbe self in him is un¬ attached to the touches of external things; he finds his happiness in himself.” He sees, as the Gita puts it, that he is himself his own enemy and his own friend, and therefore he takes care not to de¬ throne himself by casting his being into the hands of desire and passion, natmdnam avasddayet, but delivers himself out of that imprisonment by his own inner power, uddhared Mmanatm(inam; for whoever has conquered his lower self, finds in his higher seFf his best friend and ally. He becomes satisfied with knowledge, master of his senses, a Yogin by sattwic equality,—for equality is Yoga, samatuHun yoga uchyale,—regarding alike clod and stone and gold, tranquil and self-poised in heat and cold, suffering and happiness, honour and disgrace. He is equal</p>
+<p>288 in soul to friend and enemy and to neutral and in¬ different, because he sees that tKesc- are transitory relations born of the changing conditions of life. Even by the pretensions of learning and purity and virtue and the claims to superiority which men base upon these things, he is not led away. He is equal-souled to all men, to the sinner and the saint, to the virtuous, learned and cultured Brahmin and the fallen outcaste. All these are the Gita’s descriptions of the sattwic equality, and they sum up well enough what is familiar to the world as the calm philosophic equality of the sage.</p>
+<p>Where then is the difference between this and the larger equality taught by the Gita? It lies in the difference between the intellectual and philosophic discernment and the spiritual, the Vedantic know¬ ledge of unity on which the Gita founds its teaching. The philosopher maintains his equality by the px&gt;wer of the buddhi, the discerning mind; but even that by itself is a doubtful foundation. For, though master of himself on the whole by a constant atten¬ tion or an acquired habit of mind, in reality he is not free from his lower nature, and it does actually assert itself in many ways and may at any moment take a violent revenge for its rejection and suppression. For, always, the play of the lower nature is a triple play, and the rajasic and tamasic qualities are ever lying in wait for the sattwic man. “Even the mind of the wise man who labours for perfection is carried</p>
+<p>S 289 away by the vehement insirtence of the senses." Perfect security can only be had by resorting to something higher them the sattwic quality, something higher than the discerning mind, to the Self,—not the philosopher’s intelligent self, but the divine sage's spiritual self which is beyond the three gunas. All must be consummated by a divine birth into the higher spiritual nature-</p>
+<p>And the philosopher’s equality is like the Stoic’s, like the world-fleeing ascetic’s, inwardly a lonely freedom, remote and aloof from men; but the'' man born to the divine birth has found the Divine not only in himself, but in all beings. He has realised his unity with all and his equality is therefore full of sympathy and oneness. He sees all as himself and is not intent on his lonely salvation; he even takes upon himself the burden of their happiness and sorrow by which he is not himself affected or sub¬ jected. The perfect sage, the Gita more than once repeats, is ever engaged with a large equality in doing good to all creatures and makes that his occupation and delight, saroabhuta-hite ratah. The perfect Yogin is no solitary musing on the Self in his ivory tower of spiritual isolation, but, yui^tah krishnakarma-krit, a many-sided universal worker for the good of the world, for God in the world. For he is a bhakta, a lover and devotee of the Divine, as well as a sage and a Yogin, a lover who loves God wherever he finds Him and who finds Him every¬ where; and what he loves, he does not disdain to serve, nor does action carry him away from the bliss</p>
+<p>290 of union, since all his acts proceed from the One in him and to the One in all they are directeti. The equality of the Gita is a large synthetic equality in which all is lifted up into the integrality of the divine being and the divine nature.</p>
+<p>291</p>
+<p>Yoga and knowledge are, in this early part of the Gita’s teaching, the two wings of the soul’s ascent. By Yoga is meant union through divine works done without desire, with equality of soul to all things and all men, as a sacrifice to the Supreme, while knowledge is that on which this desirelessness, this equality, this power of sacrifice is founded.</p>
+<p><em>Scan pages 280–298 of the <a href="https://archive.org/details/dli.ernet.13878">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p281-1">
+<p>Desirelessness is the illimitable spirit’s superiority to the limiting attraction of the separate objects of desire in the world; when it has to enter into relatiwis with</p>
+<p>274&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-1">
+<p>able, the causes of the physical and mental affections of the nature, and breaks their effects to pieces; it is</p>
+<p>284&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>Dhlras Mra rut mtthitaii, says tha Cita; ttroog and wiae •aul i» not perpicaod» troubled or moved by them* But etill they are accepted only to be conquered. [Skt.] ifaUmti.</p>
+<p>266&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-divine-worker.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 17. THE DIVINE WORKER">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+17. THE DIVINE WORKER
+</div>
+</div>
+</a>
+<a href="equality-and-knowledge.html" class="md-footer__link md-footer__link--next" aria-label="Next: 19. EQUALITY AND KNOWLEDGE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+19. EQUALITY AND KNOWLEDGE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

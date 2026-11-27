@@ -1,0 +1,554 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-dli-ernet-13878-text/equality-and-knowledge.html">
+<link rel="prev" href="equality.html">
+<link rel="next" href="the-determinism-of-nature.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>19. EQUALITY AND KNOWLEDGE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#191-equality-and-knowledge" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+19. EQUALITY AND KNOWLEDGE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Essays On The Gita (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="essays-on-the-gita.html" class="md-nav__link">
+<span class="md-ellipsis">
+ESSAYS ON THE GITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-teacher.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE DIVINE TEACHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-human-disciple.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE HUMAN DISCIPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-core-of-the-teaching.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CORE OF THE TEACHING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kurukshetra.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. KURUKSHETRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="man-and-the-battle-of-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MAN AND THE BATTLE OF LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creed-of-the-aryan-fighter.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE CREED OF THE ARYAN FIGHTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhya-and-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. SANKHYA AND YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhya-yoga-and-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. SANKHYA YOGA AND VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-yoga-of-the-intelligent-will.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE YOGA OF THE INTELLIGENT WILL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="works-and-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. WORKS AND SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-significance-of-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE SIGNIFICANCE OF SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lord-of-the-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE LORD OF THE SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-principle-of-divine-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE PRINCIPLE OF DIVINE WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-possibility-and-purpose-of-avatarhood.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE POSSIBILITY AND PURPOSE OF AVATARHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-process-of-avatarhood.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE PROCESS OF AVATARHOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-birth-and-divine-works.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE DIVINE BIRTH AND DIVINE WORKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-divine-worker.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE DIVINE WORKER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="equality.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. EQUALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+19. EQUALITY AND KNOWLEDGE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="equality-and-knowledge.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+19. EQUALITY AND KNOWLEDGE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-equality-and-knowledge" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 EQUALITY AND KNOWLEDGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-determinism-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE DETERMINISM OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beyond-the-modes-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. BEYOND THE MODES OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nirvana-and-works-in-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. NIRVANA AND WORKS IN THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gist-of-the-karma-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE GIST OF THE KARMA YOGA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-equality-and-knowledge" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 EQUALITY AND KNOWLEDGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-19-equality-and-knowledge">Chapter 19: EQUALITY AND KNOWLEDGE<a class="headerlink" href="#chapter-19-equality-and-knowledge" title="Permanent link">&para;</a></h1>
+<h2 id="191-equality-and-knowledge">19.1 EQUALITY AND KNOWLEDGE<a class="headerlink" href="#191-equality-and-knowledge" title="Permanent link">&para;</a></h2>
+<p>The two wings indeed assist each other’s flight; acting together, yet with a subtle alternation of mutual aid, like the two eyes in a man which see together because they see alternately, they increase one another mutually by interchange of substance. As the works grow more and more desireless, equal-minded, sacrificial in spirit, the knowledge increases; with the increase of the knowledge the soul becomes firmer in the desireless, sacrificial equality of its works. TTie sacrifice of knowledge, says the Gita therefore, is greater than any material sacrifice. “Even if thou art the greatest doer of sin beyond all sinners, thou shalt cross over all the crookedness of evil in the ship of knowledge. . . *rhere is nothing in the world equal in purity to knowledge.” By knowledge desire and its first-bom child, sin, are destroyed. TKe liberated man is able to do works as a sacrifice because he is freed from attachment through Kis mind, heart and spirit being firmly founded in self-knowledge, gtUasangasya jn6n6~</p>
+<p>292 vaathita-chetasah. All his work disappears com¬ pletely as soon as done, suffers laya, as one might say, in the being of the Brahman, praviliyate; it has no reactionary consequence on the soul of the apparent doer- The work is dore by the Lord through his Nature, it is no longer personal to the human instrument. The wcwk itself becomes but power of the nature and substance of the being of the Brethman.</p>
+<p>It is in this sense that the Gita is speaking when it says that all the totality of work finds its comple¬ tion, culmination, end in knowledge, aarvam k^rmSkhilam jnane parisam6pyate. “As a fire kindled turns to ashes its fuel, so the fire of knowledge turns all works to ashes.” By this it is not at all meant that when knowledge is complete, there is cessation from works. What is meant is made clear by the Gita when it says that he who has destroyed all doubt by knowledge and has by Yoga given up all works and is in possession of the Self is not bound by his works, yoga-aannyaata-harm&amp;nam atma~ vantam na karm^ni nihadhnanti, and that he whose self has become the self of all existences, acts and yet is not affected by his works, is not caught in them, receives from them no soul-ensnaring reaction. kuroann apt na Upyate. Therefore, it says, the Yoga of works is better than the physical renuncia¬ tion of works, because, while Sannyasa b difficult for embodied beings who must do works so long as they are in the body. Yoga works b entirely suffi-</p>
+<p>293 cient and it rapidly and easily brings the soul to Brahman. That Yoga of works is, we have seen, the offering of all action to the Lord, which induces as its culmination an inner and not an outer, a spiritual, not a physical giving up of works into the Brahman, into the being of the Lord, brahmani SdhSya ^armdni, mayi sannyasya. When works are thus “reposed on the Brahman,” the personality of the instrumental doer ceases; though he acts, he does nothing; for he has given up not only the fruits of his works, but the works themselves and the doing of them to the Lord. The Divine then takes the burden of works from him; the Supreme becomes the doer and the act and the result.</p>
+<p>This knowledge of which the Gita speaks, is not an intellectual activity of the mind; it is a lumi¬ nous growth into the highest state of being by the outshining of the light of the divine sun of Truth, “that Truth, the Sun lying concealed in the dark¬ ness” of our ignorance of which the Rigveda speaks, tat satyam auryam tamaai k^hiyantam. The im¬ mutable Brahman is there in the spirit’s skies above this troubled lower nature of the dualities, untouched either by its virtue or by its sin, accepting neither our sense of sin nor our self-righteousness, untouched by its joy and its sorrow, indifferecnt to our joy in success and our grief in failure, master of all, supreme, all-pervading, prahhu vibhu, calm, strong, pure, equal in all things, the source of Nature, not the direct doer of our works, but the witness of</p>
+<p>294 Nature and her works, not imposing on us either the illusion of being the doer, for that illusion is the result of the ignorance of this lower Nature. But this freedom, mastery, purity we cannot see; we are bewildered by the natural ignorance which hides from us the eternal self-knowledge the Brahman secret within our being. But knowledge comes to its persistent saekor and removes the natural self¬ ignorance; it shines out like a long-hidden sun and lights up to our vision that self-being supreme beyond the dualities of this lower existence, adityavat prakogayati tat par am. By a long whole-hearted endeavour, by directing our whole conscious being to that, by making that our whole aim, by turning it into the whole object of our discerning mind and so seeing it not only in ourselves btit everywhere, we become one thought and self with that, ladhuddhayo tad-almanah, we are washed clean of all the darkness and suffering of the lower man by the waters of knowledge,* jnana-nirdhiita-lialmash&amp;h,</p>
+<p>The result is, says the Gita, a perfect equality to all things and all persons; and then only can we repose our works completely in the Brahman. For the Brahman is equal, samam Brahma, and it is only when we have this perfect equality, samye slhitam manah, ‘^seeing with an equal eye the<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">1</a></sup> learned and cultured Brahman, the cow, the elephant, the dog, the outcaste" and knowing all as one Brahman, that we can, living in that oneness, see like the Brahman our works proceeding from the nature freely without any fear of attachment, sin or bondage. Sin and stain then cannot be; for we have overcome that creation full of desire and its works and reactions which belongs to the ignorance, tair fUah sargah, and living in the supreme and divine nature there is no longer fault or defect in our works; for these are created by the inequalities of the ignorance. The equal Brahman is faultless, nirdoaham hi aamam brahma, beyond the confusion of good and evil, and living in the Brediman we too rise beyond good and evil; we act in that purity, stainlessly, with an equal and single purpose of fulfilling the welfare of all existences, l^ahinakolmashdh saroabhiita^hiie ratSh. The Lord in our hearts is in the ignorance also the cause of our actions, but through his Maya, through the egoism of our lower nature which creates the tangled web of our actions and brings back upon our egoism the recoil of their tangled reactions affecting us inwardly as sin and virtue, affecting us outwardly as suffer¬ ing and pleasure, evil fortune and good fortune, the great chain of Karma. When we are freed by knowledge, the Lord, no longer hidden in our hearts, but manifest as our supreme self, takes up our works and uses us as faultless instruments, nimiita-mdtram, for the helping of the world. Such » the intimate union between knowledge and equality; knowledge here in the buddhi reflected a« equality in the tempenunent; above, on a higher plane of consciousness, knowledge as the light of the being, equality as the sttiff of the nature.</p>
+<p>Always in this sense o* a supreme self-knowledge is this word jn^na used in Indian philoso¬ phy and Yoga; it is the light by which we grow into our true being, not the knowledge by which we increase our information and our intellectual riches; it is not scientific or psychological or philosophic or ethical or aesthetic or worldly and practical know¬ ledge. These too no doubt help us to grow, but only in the becoming, not in the being; they enter into the definition of Yogic knowledge only when we use them as aids to know the Supreme, the Self, the Divine,—scientific knowledge, when we can get through the veil of processes and phenomena and see the one Reality behind which explains them all; psychological knowledge, when we use it to know ourselves and to distinguish the lower from the higher, so that this we may renounce and into that we may grow; philosophical knowledge, when we turn it as a light upon the essential principles of existence so as to discover and live in that which is eternal; ethical knowledge, when by it having dis¬ tinguished sin from virtue we put away the one and rise above the other into the pure innocence of the divine nature; aesthetic knowledge, when we dis¬ cover by it the beauty of die Divine ; knowledge of the world, when we see through it the way of the Lord with his creatures and use it for the service of the Divine in man. Even then they are only aids; the real knowledge is that which is a secret to the mind, of which the mind only gets reflections, but which lives in the spirit.</p>
+<p>The Gita in describing how we come by this knowledge, says that we get first initiation into it from the men of knowledge who have seen, not those who know merely by the intellect, its essen¬ tial truths; but the actuality of it comes from within ourselves : "the man who is perfected by Yoga, finds it of himself in the self by the course of Time,” it grows within him, that is to say, and he grows into it as he goes on increasing in desirelessness. in equality, in devotion to the Divine. It is only of the supreme knowledge that this can altogether be said; the knowledge which the intellect of man amasses, is gathered laboriously by the senses and the reason from outside. To get this other know¬ ledge, self-existent, intuitive, self-experiencing, self-revealing, we must have conquered and controlled our mind and senses, sanyatendriyah, so that we are no longer subject to their delusions, but rather the mind and senses become its pure mirror; we must have fixed our whole conscious being on the truth of that supreme reality in which all exists, tat-pardh, so that it may display in us its luminous self-existence.</p>
+<p>Finally, we must have a faith which no intellectual doubt can be allowed to disturb, graddhdvan labhate jnanam. “The ignorant who bus not faith, the soul of doubt goeth to j)erditi&gt;jii; neither this world, nor the supreme world, nor any happiness is for the soul full of doubts. " in fact, it is true that without faith noflvmg do isiv'- can be achieved either in this worhi or ror ix&gt;ssf S3ion of the world above, and that it is only by laying hold of some sure basis and positive support that man can attain any measure of terrestrial or celestial success and satisfaction and happiness; the merely sceptical mind loses itself in the void. But still in the lower knowledge doubt and scepticism have their tem¬ porary uses; in the higher they are stumbling blocks: for there the whole secret is not the balanc¬ ing of truth and error, but a constantly progressing realisation of revealed truth. In intellectual know¬ ledge there is always a mixture of falsehood or in¬ completeness which has to be got rid of by sub¬ jecting the truth itself to sceptical inquiry; but in the higher knowledge falsehood cannot enter and that which intellect contributes by attaching itself to this or that opinion, cannot be got rid of by mere questioning, but will fall away of itself by persis¬ tence in realisation. Whatever incompleteness there is in the knowledge attained, it must be got rid of, not by questioning in its roots what has already been realised, but by proceeding to further and more complete realisation through a deeper, higher and wider living in the Spirit. And what is not</p>
+<p>299 yet reeiised must be prepare for by faith, not by sceptical questioning, because this truth is one which the intellect cannot give and which is indeed often quite opposed to the ideas in which the reasoning and logical mind gets entangled: it is not a truth which has to be proved, but a truth which has to be lived inwardly, a greater reality into which we have to grow. Finally, it is in itself a self-existent truth and would be self-evident if it were not for the sorceries of the ignorance in which we live; the doubts, the perplexities which prevent us from accepting and following it, arise from that ignorance, from the sense-bewildered, opinion-perplexed heart and mind, living as they do in a lower and pheno¬ menal truth and therefore questioning the higher realities, ajn6na8ambh6tam hrUistham sanfayam. TT»ey have to be cut away by the sword of know¬ ledge. says the Gita, by the knowledge that realises, by resorting constantly to Yoga, that is, by living out the union with the Supreme whose truth being known all is known, yasmin oijndte sarvam oijndtam.</p>
+<p>The higher knowledge we there gel is that which is to the knower of Brahman his constant vision of things when he lives uninterruptedly in the Brahman, brahmaoid brahmani sthitah. That is not a vision or knowledge or consciousness of Brahman to the exclusion of all else, but a seeing of all in Brahman and as the self. For, it is said, the knowledge by which we rise beyond cdl relapse</p>
+<p>300 back into the bewilderment of our mental nature, is “that by which thou sfealt see all existences with¬ out exception in the Self, then in Me,“ Elsewhere the Gita puts it more largely, “Exjual-visioned everywhere, he sees the Self in all existences and all existences in the Self. He who sees Me every¬ where and all and each in Me, is never lost to Me nor I to him. He who has reached oneness and loves Me in all beings, that Yogin, howsoever he lives and acts, is living and acting in Me. O Arjuna, he who sees all equally everywhere as him¬ self, whether it be happiness or suffering, I hold him to be the supreme Yogin.” That is the old Vedantic knowledge of the Upanishads which the Gita holds up constantly before us; but it is its superiority to other later formulations of it that it turns persistently this knowledge into a great practical philosophy of divine living. Always it insists on. the relation between this knowledge of oneness and Karmayoga, and therefore on the knowledge of oneness as the basis of a liberated action in the world. Whenever it speaks of know¬ ledge, it turns at once to speak of equality which is its result; whenever it speaks of equality, it turns to speak too of the knowledge which is its basis. The equality it enjoins does not begin and end in a static condition of the soul useful only for self¬ liberation ; it is always a basis of wiMrks. The peace of the Brahiruun in the liberated soul is the founda¬ tion ; the large, free, equal, wcnrldwide action of the</p>
+<p>301 Lord in the liberated nature radiates the power which proceeds from that peace; these two made one synthesise divine works and God-knowledge.</p>
+<p>We see at once what a profound extension we get here for the ideas which otherwise the Gita has in common with other systems of philosophic, ethical or religious living. Endurance, philosophic indifference, resignation are, we have said, the foundation of three kinds of equality; but the Gita’s truth of knowledge not only gathers them all up together, but gives them an infinitely profound, a magnificently ample significance. The Stoic know¬ ledge is that of the soul's power of self-mastery by fortitude, an equality attained by a struggle with one’s nature, maintained by a constant vigilance and control against its natural rebellions : it gives a n&lt;Ale peace, an austere happiness, but not the supreme joy of the liberated self living not by a rule, but in the pure, easy, spontaneous perfection of its divine being, so that “however it may act and live, it acts and lives in the Divine,’’ because here {jerfection is not only attained but possessed in its own right and heis no longer to be maintained by effort, for it has become the very nature of the soul’s being- The Gita accepts the endurance and fortitude of our struggle with the lower nature aa a preliminary movement; but if a certain mastery comes by our individual strength, the freedom of mastery only comes by our union with God, by a merging or dwelling of the personality in the one</p>
+<p>302 divine Person and the loss of the persorjil will in the divine Will. There is a divine Master of Nature and her works, alx've her though inhabiting her, who is our highest being aad our universal self; to be one with him is to m&lt;ike ourselves divine. By union with God we ':nter into a supreme free¬ dom and a supreme mastery. The ideal of the Stoic, the sage who is king because by self-rule he becomes master also of outward conditions, re¬ sembles superficially the Vedantic idea of the self¬ ruler and all-ruler, swarat samrdt; but it is on a lower plane. The Stoic kingship is maintained by a force put upon self and environment; the entirely liberated kingship of the Yogin exists naturally by the eternal royalty of the divine nature, a union with its unfettered universality, a finally unforced dwelling in its superiority to the instrumental nature through which it acts. His mastery over things is because he has become one soul with all things. To take an image from Roman institutions, the Stoic freedom is that of the Ubertus, the freedman, who is still really a dependent on the power that once held him enslaved; his is a freedom allowed by Nature because he has merited it. The freedom of the Gita is that of the freeman, the true freedom of the birth into the higher nature, self-existent in its divinity. Whatever he does and however he lives, the free soul lives in the Divine; he is the privileged child of the mansion, bdlavat, who cannot err or fadl because all he is and does is full of the Perfect,</p>
+<p>303 the All-blissful, the All-loving, the All-beautiful. Tlie kingdom which he enjoys, r^yam samr‘ iddham, is a sweet and happy dominion of which it may be said, in the pregnant phrase of the Greek thinker. "The kingdom is of the child.”</p>
+<p>The knowledge of the philosopher is that of the true nature of mundane existence, the transience of outward things, the vanity of the world’s differences and distinctions, the superiority of the inner calm, peace, light, self-dependence. It is an equality of philosophic indifference; it brings a high calm, but not the greater spiritual joy; it is an isolated freedom, a wisdom like that of the Lucretian sage high in his superiority upon the cliff-top whence he looks down on men tossed still upon the tempestuous waters from which he has escaped,—in the end something after all aloof and ineffective. The Gita admits the philosophic motive of indiffer¬ ence as a preliminary movement; but the indiffer¬ ence to which it finally arrives, if indeed that in¬ adequate word can be at all applied, has nothing in it of the philosophic aloofness. It is indeed a posi¬ tion as of one seated, above, udasinaoai, but as the Divine is seated above, having no need at all in the world, yet he does works always and is present ' everywhere supporting, helping, guiding the labour of creatures. This equality is founded upon one¬ ness with all beings. It brings in what is wanting to the philosoi^ic equality; for its soul is (he soul of peace, but also it is die soul oi love. It sees</p>
+<p>304 all beings without exception in the Divine, it is one self with the self of all e-dstences and therefore it is in supreme sympathy with all of them. With¬ out exception, a^cshena, not only with all that is good and fair and pleases; nc.thinj:^ and no one, however vile, fallen, criminal, repelltnt in appear¬ ance, can he excluded from this universal, this whole-souled sympathy and spiritual oneness. Here there is no room, not merely for hatred or anger or uncharitableness, but for aloofness, dis¬ dain or any petty pride of superiority- A divine compassion for the ignorance of the struggling mind, a divine will to pour forth on it all light and power and happiness there will be, indeed, for the apparent man; but for the divine soul within him there will be more, there will be adoration and love. For from all, from the thief and the harlot and the outcaste as from the saint and the sage, the Beloved looks forth and cries to us, “TTiis is 1.” "He who loves Me in all beings,”—what greater word of power for the utmost intensities and profundities of divine and universal love, has been uttered by any philosophy or any religion?</p>
+<p>Resignation is the basis of a kind of religious equality, submission to the divine will, a patient bearing of the cross, a submissive forbearance. In the Gita this element takes the more ample form of an entire siurrender of the whole being to God. It » not merely a passive submission, but an active self-giving; not only a seeing and an accepting of</p>
+<p>305 the divine will in all things, but a giving up of one’s own will to be the instrument of the Master of works, and this not with the lesser idea of being a servant of God, but, eventually at least, of such a complete renunciation both of the consciousness and the works to him that our being becomes one with his being and the imp&gt;er8onalised nature only an instrument and nothing else. All result good or bad, pleasing or unpleasing, fortunate or un¬ fortunate, is accepted as belonging to the Master of our actions, so that finally not only are grief and Buffering borne, but they are banished ; a perfect equality of the emotional mind is established. There is no assumption of personal will in the ins¬ trument ; it is seen that all is already worked out in the omniscient prescience and omnipotent effective power of the universal Divine and that the egoism of men cannot alter the workings of that Will. Therefore, the final attitude is that enjoined on Arjuna in a later chapter, “All has been already done by Me in my divine will and foresight; be¬ come only the occasion, O Arjuna,” nimitta-mdtram bhaoa saoyasdchin. This attitude must lead finally to an absolute union of the personal with the Divine Will and, with the growth of know¬ ledge, bring about a faultless rraponse of the ins¬ trument to the divine Power and Knowledge. A perfect, an absolute equality of self-surrender, the mentality a passive channel of the divine Light and Power, the active being a mightily effective instru-</p>
+<p>306 ment for its work in the world, will be the poise of this supreme union of the Tnmsccndent, the uni¬ versal and the individijnl.</p>
+<p>Equality too then- will be with regard to the action of others up«&gt;n us. Nothing that they can do, will alter the inner oneness, love, sympathy which arises from the perception of the one self in all, the Divine in all Ix^ings. But a resigned for¬ bearance and submission to them and their deeds, a passive non-resistance, will be no necessary part of the action; it cannot be, since a constant instru¬ mental obedience to the divine and universal Will must mean in the shock of opposite forces that fill the world a conflict with prersonal wills which seek rather their own egoistic satisfaction. Therefore Arjuna is bidden to resist, to fight, to conquer; but, to fight without hatred or personal desire or personal enmity or antagonism, since to the liberated soul these feelings are impossible. To act for the /oJ^flsangraha, impersonally, for the keeping and lead¬ ing of the peoples on the path to the divine goal, is a rule which rises necessarily from the oneness of the soul with the Divine, the universal Being, since that is the whtJe sense and drift of the universal action. Nor does it conflict with our oneness with all beings, even those who present themselves here as opponents and enemies. For the divine god is their goal also, since it is the secret aim of all, even of those whose outward minds, misled by ignorance and egoism, would wander from the path and re-</p>
+<p>307 sist the impulsion. Resistance and defeat are the best outward service that can be done to them. By this perception the Gita avoids the limiting conclu¬ sion which might have been drawn from a doctrine of equality impracticably overriding all relations and of a weakening love without knowledge, while it keeps the one thing essential unimpaired. For the soul oneness with all, for the heart calm universal love, sympathy, compassion, but for the hands freedom to work out impersonally the good, not of this or that person only without regard to or to the detriment of the divine plan, but the purpose of the creation, the progressing welfare and salva¬ tion of men, the total good of all existences.</p>
+<p>Oneness with God, oneness with all beings, the realisation of the eternal divine unity every¬ where and the drawing onwards of men towards that oneness are the law of life which arises from the teachings of the Gita. There can be none greater, wider, more profound. Liberated oneself, to live in this oneness, to help mankind on the path that leads towards it and meanwhile to do all works for God and help man also to do with joy and accep¬ tance all the works to which he is called, ^jr’itsnakarma-kr'it, sarvakarmdni joshayan, no greater or more liberal rule of divine works can be given. This fireedom and this oneness are die secret goal of our human nahrre and the ultimate will in the existence of the race. It is that to which it must turn for the happiness all mankind is now vainly</p>
+<p>306 seeking, when once men left their eyes and their hearts to sec the Divine in them and ground, in all and everywhere, satvahu, sarvatra, and learn that it is in him they live, while this k#wer nature of division is only a prison-wa?! which they must break down or at best an infant school which they must outgrow, so that they may become adult in nature and free in spirit. T o be made one self with God above and God in man and God in the world is the sense of liberation and the secret of perfection. '</p>
+<p>309</p>
+<p>When we can live in the higher self by the unity of works and self-knowledge, we become superior to the method of the lower workings of Prakriti. We are no longer enslaved to Nature and her gunas, but, one with the Ishwara, the master of our nature, we are able to use her with¬ out subjection to the chain of Karma, for the pur¬</p>
+<p><em>Scan pages 299–316 of the <a href="https://archive.org/details/dli.ernet.13878">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p302-1">
+<p>The Rigveda m «peak» of the streAim of the Truth, the water* that have perfect knowledge, the water* that arc full of the divine sunlight, riia»ya dhMh, 6po QichelA&#36;ah. 9u?arvattf apah. What are here metaphor*, are there roncrcte tymbola.</p>
+<p>295&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="equality.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. EQUALITY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. EQUALITY
+</div>
+</div>
+</a>
+<a href="the-determinism-of-nature.html" class="md-footer__link md-footer__link--next" aria-label="Next: 20. THE DETERMINISM OF NATURE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+20. THE DETERMINISM OF NATURE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
