@@ -1,0 +1,927 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-241124-text/aspects-of-the-vedanta.html">
+<link rel="prev" href="vedanta-some-reasons-for-study.html">
+<link rel="next" href="the-ethics-of-the-vedanta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>ASPECTS OF THE VEDANTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#aspects-of-the-vedanta_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aspects of the Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-some-reasons-for-study.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDANTA— SOME REASONS FOR STUDY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="aspects-of-the-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#aspects-of-the-vedanta_1" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-ethics-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ETHICS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ethics-of-the-vedanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE ETHICS OF THE VEDANTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE PHILOSOPHY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-the-vedanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PHILOSOPHY OF THE VEDANTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-future-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE VEDANTA AND THE FUTURE LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-future-life-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE VEDANTA AND THE FUTURE LIFE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-its-theory-and-practice.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VEDANTA— ITS THEORY AND PRACTICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-for-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE VEDANTA FOR THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-in-daily-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. VEDANTA IN DAILY LIFE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#aspects-of-the-vedanta_1" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="aspects-of-the-vedanta">ASPECTS OF THE VEDANTA<a class="headerlink" href="#aspects-of-the-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="aspects-of-the-vedanta_1">ASPECTS OF THE VEDANTA<a class="headerlink" href="#aspects-of-the-vedanta_1" title="Permanent link">&para;</a></h2>
+<p>certainly not a man given to admiring the thoughts of others— says of the Vedanta, and more particularly' of the TJpanishads.</p>
+<p>Schopenhauer writes</p>
+<p>‘ In the whole world there is no study so beneficial and so elevating as that of the Upanishads.</p>
+<p>It has been the solace of my life— it will be the solace of my death.’ *</p>
+<p>I have, thus, tried, so far as it. was possible in one course of lectures, to give you some idea of ancient India, of its ancient literature, and, more particularly, of its ancient religion. My object was, not merely to place names and facts before yTon, these you can find in many published books, but, if possible, to make you see and feel the general human interests that are involved in that ancient chapter of the history of the human race.</p>
+<p>I wished that the Veda and its religion and philosophy should not only seem to you curious or strange, but that you should feel that there was in them something that concerns ourselves, something of our own intellectual growth, some recollections, as it were, of our own childhood, or at least of the childhood of our own race.</p>
+<p>I feel convinced that, placed as we are .ere in this life, we have lessons to learn from the Veda, quite as important as the lessons we learn at school from Homer and Virgil, and lessons from the Vedanta quite as instructive as the systems of Plato or Spinoza.</p>
+<p>I do not mean to say that everybody who wishes to know how the human race came to be what it is, bow lan-</p>
+<p>Sacred Books ot the East, vol. i.</p>
+<p>The Upanishads, trim stated by Max Muller; Introduction, p. Ixi.</p>
+<p>VEDA AND THE VEDANTA x^v? .vs^y -S«age came to be what it is, how religion came to be what it is, how manners, customs, laws, and forms of government came to be what they are, how we ourselves came to be what we are, must learn Sanskrit, and must study Vedic Sanskrit.</p>
+<p>But 1 do believe that not to know what a study of Sanskrit, and particularly a study of the Yeda, has al­ ready done for illuminating the darkest passage in the his­ tory of the human mind, of that mind on which we our­ selves are feeding and living, is a misfortune, or, at all •events, a loss, justas I should count it a loss to have passed through life without knowing something, however little, of the earth and its geological formation, of the movements of the sun, tile moon, and the stars,—and of the thought, -01 .lie will, or the law, that governs these movements.</p>
+<p>V E D A N T A</p>
+<p>T O W A R D</p>
+<p>A L L</p>
+<p>R E L I G I O N S *</p>
+<p>B y SW AMI ABHEDANANDA.</p>
+<p>UNDREDS of educated men and women of this.</p>
+<p>country have found in the Vedanta the true founda­ tion of absolutely unscctarian universal religion which has neither dogma nor creed of any kind, which embraces all the special religions, such as Christianityr Buddhism, Zoroastrianism, Maliomedanism,</p>
+<p>Brahminism, and, like a thread, strings them together into a garland of flowers variegated in their colour and size.</p>
+<p>Like an im­ partial judge, the religion of the Vedauta gives the proper place to each of these sectarian religions in the grand evo­ lution of the spiritual thoughts and systems of the world. Having no particular founder, it stands upon the eternal, spiritual laws that have been discovered by various sages and seers of truth of all countries and of all ages and which have been described in the different Scriptures of the world.</p>
+<p>Those who have studied the religion of the Vedanta in its various aspects have found the spiritual laws which are given in all the different Scriptures.</p>
+<p>For them it is not necessary to study the Vedas of the Hindus, the Tripitakas of the Buddhists, the Zend Avcsta of the Parsees, the Old Testament of the Jews, the Bible, of the Christians and the Koran of the Mahomedans in order to understand those spiritual laws, because they can find the essential points, the moral and spiritual laws that govern our lives, through the study</p>
+<p>Vedanta.</p>
+<p>It is not<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">1</a></sup></p>
+<p>/ VEDANTA TOWARD ALE RELIGIONS necessary if they call only understand this central pointy that truth is universal.</p>
+<p>If there be any spiritual law, that must be universal and must pervade all the Scriptures of the world.</p>
+<p>Then there is no difficulty— everything will appear to us as simple.</p>
+<p>Furthermore, the students of the Vedanta find in this religion the ultimate conclusions of the greatest scientific thinkers of the world.</p>
+<p>It includes all the scienti­ fic truths. The religion of the Vedanta therefore is extemely comforting for those who have outgrown the doctrines and dogmas of special religions, and I can assure you that it has brought the greatest comfort and consolation into the lives of those who are earnest and sincere seekers after truth.</p>
+<p>The religion of the Vedanta is like a huge structure, the foundation of which is laid, not upon the quicksand of the authority of any particular book or personality, but upon the solid rock of logical and scientific reasoning, and the walls of which are not made up of the clay of superstitious dogmas, but are built with the stones of spiri: "al experie nces, placed one upon another by the artistic hands of the great seers of truth of ancient and modern times.</p>
+<p>The roof of this superb structure is not confined within the celestial domain of the anthropomorphic God of a personal religion, but it extends beyond all the heavens of different religions, and, rising above all the various planes of rela­ tivity, reaches that infinite and eternal abode of being, intelligence, love and everlasting bliss.</p>
+<p>The gates of this magnificent palace ave guarded, not by zealots and fanatics who carry destructive weapons in their hands to prevent the entrance of other sectarian: but by sincerity and ear­ nestness standing like sentinels to welcome with opea aims all those who are sincere and earnest seekers after truth, spiritual life av.d God-consciousnes3, irrespective ot</p>
+<p>O - I - J their creed, nationality or religious conviction.</p>
+<p>There are many itoreys in that palatial building, three of which are of great importance.</p>
+<p>The first floor is for the monotheists, or those who believe in the existence of one personal God whom they worship under a particular name and a parti­ cular form.</p>
+<p>Here is the place for all the monotheistic believers and worshippers in Judaism, Christianity, Jlahomedanism,</p>
+<p>Zoroastrianism, Lamaism, Brahminism and Theistic Buddhism, with their various sects and denomina­ tions.</p>
+<p>Here are to be found all the doctrines, dogmas, rituals, ceremonials and symbols that are described in these particular religions.</p>
+<p>The second storey is for those who have outgrown all ritualism, ceremonialism, symbolism and the worship of a God with a particular name and a particular form.</p>
+<p>It is for those who have understood that G-od is not far from ns, dwelling in a heaven somewhere above the clouds, but that God dwells in nature; He is immamont and resident in nature.</p>
+<p>He is not faraway, but He is here, He is the soul f our souls, He is the life of our life; “ in Him we live, move and have our being.” Those who feel this arid those who realise that we are children of God, that our souls are parts ot that one stupendous whole, the</p>
+<p>Infinite Being, worship on the second floor of this superb structure of the religion of Vedanta.</p>
+<p>The God of the Vedanta is personal, yet He is not confined to any particular personality. He is impersonal, also, he is above personal and impersonal, beyond both. You cannot confine God by giving Him any particular personality. you think that he is sitting on a throne somewhere, with two hands,— that will limit Him.</p>
+<p>That, is a phase, but i there are other phases. The God of the Vedanta has many names and many aspects, and these aspects and these names</p>
+<p>VEDANTA TOWARD ALL RELIGIONS</p>
+<p>L i * . 1 ■ are recognised by the different religions of the world. is the same Being, but has many names.</p>
+<p>He has no parti­ cular form, yet He assumes many forms in order to satisfy the desires of earnest and sincere devotees ; and to fulfil the prayers of the devotee, He manifests Himself in that particular form to which the heart and the soul of the de­ votee are devoted.</p>
+<p>His personal aspect is worshipped under different names by different religions. The Christians worship Him as the Father iD Heaven, the Mahomedans as Allah, the Zoroastrians call Him Ahura Mazda, the Brail mins give Him various names, the Buddhists call Him Buddha, the worshippers ot the Divine Mother call Him the Mother of the Universe.</p>
+<p>God is sexless and the moment we become sexless, we have become divine.</p>
+<p>He- has no sex.</p>
+<p>Why should you call Him Father and give Him the masculine sex</p>
+<p>Call Him mother, masculine or feminine, there is no distinction of sex: therefore, He may he called Mother, Father, neuter, it does not make any difference. When yon understand this central truth, there is no differ­ ence in the expression.</p>
+<p>But the personal God of the dualistic religions of Semitic origin is masculine, :s Jeho­ vah ; the same Jehovah again is the Father in Heaven, is Allah, is Ahura Mazda.</p>
+<p>The third storey of this structure is for those who have gone beyond all reality, who have transcended phenomenal existence, and who have reached that state of divine com­ munion which manifests the eternal, absolute oneness of 'the Supreme Spirit.</p>
+<p>It is for those who realize the indivi­ sible oneness of that Being. . That Being cannot be divided into parts, but He is ono stupendous whole, indivisible, liner than space ; as space cannot be divided, so God cannot be divided into parts.</p>
+<p>This is the Absolute Spirit, the in­ finite Being; It is callel by various n.i nas.</p>
+<p>In Vedam.. it . ffi&gt; y is called Brahman, Paramahamsa or Over-Soul ; but it isthe same as the God of Plato, the Substantia of Spinoza,, tin- transcendental thing-in-itself (Ding in Sieli) of Kant, the Will of Schopenhauer, the Unknown and l nknowableof Herbert Spencer, the Substance of Ernest Haeckel, the- Science of Matter of the Materialists, the Ileal Entity or Spirit of the Spiritualists;</p>
+<p>It is also the same as Christ Christ I; this being, this Universal Spirit Who is called by by other names, and He is also Buddha.</p>
+<p>Buddha means that Eternal Wisdom, that Truth.</p>
+<p>These different names are given by different philo­ sophers, as also by different worshippers.</p>
+<p>These three phases of the Vedanta,—the dualistic, the qualified non-dualistic an! the non-dualistic or monistic,—iiicluda all the sectarian religions of the world and impart the highest ideals given in all the Scriptures.</p>
+<p>What is the highest ideal given in the Scripture of the Christ, or of the Maliomedans, or of the Parsees ?</p>
+<p>The worship of one God ; that is the highest ideal.</p>
+<p>God is personal; He may have some form, He may have a particular name but still He is one. That is the highest ideal.</p>
+<p>This you find in the dualisticphase of Vedanta.</p>
+<p>The Vedanta accepts that ideal, and therefore it embraces all the religions that T have just men­ tioned.</p>
+<p>As, on the one hand, the religions of the Vedanta embrace (he special religions of the world, and the highest ideals of all the scriptures 01 the world, so, on the other hand, the philosophy of the Vedanta embraces the highest ideals add ultimate conclusions of the greatest scientists, thedeepest philosophers, the'profoumlest thinkers and the best metaphysicians of the w orld ; therefore, this religion is truly universal.</p>
+<p>Its scope is unlimited and there is no other religion in the w orld which can he compared to it in its uni- ■vcrsality aim its’infinite scope,</p>
+<p>Tlie religion of the Vedanta is inseparable from true ■science and from true philosophy. Why ? Because all sciences and all philosophies are nothing but so many attempts of human minds to grasp some particular phase of the Eternal Truth, the Infinite Reality.</p>
+<p>As truth is the ••goal of all science and all philosophy, the same truth is the goal of the Vedanta : and, as Vedanta attempts to lead all human minds to the realization of that absolute truth of the oneness, so it embraces all the philosophies of the Aynrl.j.</p>
+<p>1 n particular doctrines, in particular arguments and discussions and particular points, there may be diversity, but the ideal is one, and hence Professor Max Muller said that ‘ the Vedanta is the most sublime of all philosophies and the most comforting of all religious.”</p>
+<p>Why is this'? Because it embraces the highest truths given in the philosophy of Plato, of Schopenhauer, of Hegel, Kant, Berkeley, Hume, and others.</p>
+<p>For this reason we should call the religion and philosophy of the Vedanta absolutely unsec- •tarian and universal.</p>
+<p>The follower of the Vedanta religion ’is a true Christian.</p>
+<p>He is a true Christian, but in spirit he is broader than a Christian.</p>
+<p>He is a true Mahomedan; also he is a true Buddhist, a true Brahman, a true Hindu: he is a worshipper of truth.</p>
+<p>He honours and reveres all the great prophets and seers of truth of all •countries, accepts their teachings and never fails to separate the essentials of religion from the non-essentials or the crystallized dogmas and doctrines of special religions. does not belong to any sect or creed of any particular religion, yet in spirit he belongs to all sects ami all creeds' of all religions because he knows the spirit of all creeds, he understands the meaning of all sectarian doctrines and dogmas, lie does not belong to any particular church or aoj particular temple, but all churches, all places of worship, all temples and mosques, are equally 3acred,. equally holy.</p>
+<p>To liis all-embracing soul they are all-equally great, and so lie is able to worship his ideal in a Catholic church or in a Mahomedan mosque.</p>
+<p>He is nob limited.</p>
+<p>When he sits under a tree, he worships. may not go to Church on Sunday, he may stay in thepark under a tree and worship God in spirit.</p>
+<p>He feels that each individual soul is the temple wherein dwells the Eternal Being and He must be worshipped in spirit.</p>
+<p>That" is a grand ideal.</p>
+<p>The Vedanta accepts the teachings of the great pro­ phets, like Moses, like Zoroaster, Jesus the Christ, Buddhar Confucius, Laotze and other great prophets and seers o£&gt; truth who have arisen in other parts of the world, as welB m those of India,—such as Krishna, Rama and others ; it recognises Jesus the Christ as the Son of God, as the- Inearnation of Divinity, but not as the only one.</p>
+<p>Therehave been many other incarnations and will be many in­ future.</p>
+<p>God is not limited to any particular tribe or parti­ cular nationality, or time, or place.</p>
+<p>Why should we limit Him V</p>
+<p>He is the Infinite Being, the Father of all nations. Wherever His manifestation is necessary, He will appear; ii loves all mankind equally.</p>
+<p>He does not think that the Jews are His best friends, while others are heathens. they are equal in His eyes.</p>
+<p>All nations are great before Him.</p>
+<p>We must not have any national prejudice on account' of colour or particular mode of living All are children of- God.</p>
+<p>The religion of the Vedanta recognizes spiritual growth and evolution in the path of realization.</p>
+<p>As in our physi-<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">2</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">3</a></sup> 7^06 leads to the other. one merges, .into the oilier, and ultimately leads to God, to Realization.</p>
+<p>Spiritual child - hood begins with the worship of ancestors or departed' spirits and ends with the conception of one extra-cosmic personal God. Who dwells outside of nature; that Is thelimit of spiritual childhood.</p>
+<p>All primitive religions began with ancestor-worship.</p>
+<p>In fact, ancestor-worship or spiiitworship was the foundation of all rejigions in primitivetimes. Modern spiritism or ancient ancestor-worship is only the beginning of spiritual childhood.</p>
+<p>In ancient times, when the people came to believe in departed spirits and lelt that they had power over certain phenomena or control over certain conditions, they were frightened and they began to revere and honour these spirits.</p>
+<p>Gradually, this gave rise to another conception,—that of still higher and more powerful spirits who had larger control over the phenomena of nature' and they called these tribal gods. They become nature Gods, and such tribal gods you will find amongst the different tribes of the ancient Jew.:, as amongst the tribes of ancient India, China, Japan and other countries.</p>
+<p>They are like chiefs who have control over certain manifestations of nature or certain powers ; and this may be called the second stage of spiritual childhood. Gradually, this leads to another step, which is a little higher; that is, that there is one governor over all these tribal gods or chiefs, and this conception is the monotheistic conception of a personal God ; that H - is the ruler of all, of the sun god, of the moon-god, of departed spirits, ofancestors and bright spirits,—that is, the, ruler of *’]. I his is the beginning of the dualistic conception, anti here is the end of spiritual childhood.</p>
+<p>All those dualistic reli­ gions which we call monotheistic religions do not go beyond his.</p>
+<p>They lead our minds and souls to the worship e‘ one</p>
+<p>-xA._A personal God who dwells outside of nature and they make us believe that this is the highest, that there can be nothing higher.</p>
+<p>There dualistic religious, therefore, like Zoroastrianism and Mahomedanism, lead to the highest stage of spiritual childhood in the spiritual life.</p>
+<p>But the spiritual youth begins when wo begin to realize that God is not outside of nature but He is in nature ; He is not outside of us, He is in us; that He is not extra-cosmic but intro-cosmic ; He is immanent and resident in nature ; He is the soul ■of the universe ; just as the soul of our body is the internal ruler of the body, so the soul of the universe is the internal ruler of the universe.</p>
+<p>He governs, not from outside, but from inside.</p>
+<p>Ife is the Creator, not in the sense that He sits somewhere and commands and creates the world out of the material which dwells outside of His own being, hut He creates by pouring His spiritual influx in nature and starting the evolution of that cosmic energy which is called Prakrit!, or nature.</p>
+<p>In fact, the cosmic energy forms the body .of the Spiritual Being.</p>
+<p>God then appears to he both of the efficient and material cause ■of the universe, and therefore He is not only the Father but the Mother of the universe, Father and Mother, both in one.</p>
+<p>The individual souls come out of His own being like sparks coining out of a huge bonfire.</p>
+<p>The huge, bonfire is Divinity and our souls arc like sparks which have sprung &lt; ut of that bonfire of Divinity.</p>
+<p>We are immortal by our birthright, because we are parts of that one stupendous whole.</p>
+<p>This state gradually loads to spiritual maturity, where we do not think of the world, we do not think of creation; but, rising above all phenomena, wo realize the indivisible enemas,— that we are not merely sparks, hut we are some</p>
+<p>VEDANTA TOWARD ALL RELIGIONS</p>
+<p>- i O - I —i iliing close to divinity- -we are one with God.</p>
+<p>Then we say, “ I and my Father are one.”</p>
+<p>Not one in the sense that an earthly child is one with its father, but it is unity, because God is all in all, and all is God, There is nothing outside of God, everything lias vanished, all phenomena have disappeared, all re lative existences have disappeared • and the whole universe appears to be like a solid mass of infinite and indivisible reality.</p>
+<p>All phenomenal existences seem to be like dreams.</p>
+<p>1 am talking, you are listening, this is like a dream ; you cannot realize it unless you rise •on a higher plane.</p>
+<p>We are all playing parts on the stage of the world.</p>
+<p>I have taken some part and you have taken some other part.</p>
+<p>There is no difference.</p>
+<p>You are playing the part of a listener; I am playing the part of a speaker, but we are all on the same stage.</p>
+<p>You may help me and 1 may help you.</p>
+<p>Your desires you are trying ;o fulfil by your thoughts and deeds, so everybody else is -doing the same.</p>
+<p>You may have certain dreams in your life; you may think that if you can accomplish these, y oil have fulfilled your purpose in life.</p>
+<p>Then, after fultillin that, you think that there is another purpose.</p>
+<p>^ou must push on and reach that, and so on and on we go until ah purposes are fulfilled, all desires are satisfied and all aims are gratified.</p>
+<p>So in reaching the maturity in spiritual life, we reach the absolutely monistic perception of spiritual oneness.</p>
+<p>It is not Pantheism.</p>
+<p>Do not for a moment dream that it is Pantheism.</p>
+<p>No, it is absolute monism; there is no other word for it.</p>
+<p>Pantheism doe - not express</p>
+<p>Pantheism means, this is God : mother is God, the. -chair is God.</p>
+<p>No, in absolute monism, the chair does not. exist; the particular phenomenon does not exist, but we reach the background. God is like the eternal canvas upon which the beautiful picture of this phenomenal world is a V S l s l t 7 7</p>
+<p>ASPECTS OF THE YEDAKTA</p>
+<p>1 1 1 J .'flV'T/ painted by the Divine Hand.</p>
+<p>Then we realise the canvas- Ac present we are fascinated and charmed by the colouringsof the external: we have forgotten the canvas, the back­ ground of the universe.</p>
+<p>Then we realize the background and we reach the highest.</p>
+<p>The religion of the Vedanta teaches that there is one God, but with many aspects.</p>
+<p>From spiritual childhood,. 1 we must rise to spiritual youth, and from spiritual youth, ! to maturity ; then we shall be one with the Infinite.</p>
+<p>The / same God is worshipped under different names.</p>
+<p>The religion of the Vedanta is truly catholic and tolerant: it does-- not dispute, it has no particular form of worship, nor doesit ask that you do this or that; but its main theme is that any form of worship which appeals to the sincerity and earnestness of the soul of the devotee is right.</p>
+<p>If youthink that by worshipping any particular ideal, in a particular way, it vill help you,—go and do it.</p>
+<p>Do not hesi­ tate.</p>
+<p>If you think that it would not help you, do not do­</p>
+<p>The. worship of Gnd depends upon the attitude of theworshipper, the attitude of the mind, the heart of the worshipper.</p>
+<p>If you wish to go and pray, go and pray ; ifyou do not believe in prayer, do not pray.</p>
+<p>What you wish, go and do, but be directed by your highest impulse,, by your highest desire.</p>
+<p>Try to understand the highest purpose of life and thenworship the ideal under any form or any name which appeals to you, do not hesitate for a moment. All rituals, all ceremonials, all forms of worship, are only the means to the highest end, to the realization of the divinity, and there­ fore the religion of the Vedanta embraces all other special' sectarian religion, all forms of worship, under the different, names that I have given you.</p>
+<p>Some do not care to worshipa personal God, but think of His impersonal nature ; they</p>
+<p>VEDANTA TOWARD ALL RELIGIONS are just as good.</p>
+<p>They are not going astray.</p>
+<p>So long as there is sincerity and earnestness and devotion and love for the spiritual ideal, there is no going astray.</p>
+<p>W e make our heaven and hell on this earth by our thoughts and deeds. There is no other external hell or eternal place of punish­ ment.</p>
+<p>Our own minds dwell in hell when we have per­ formed some wicked deeds, some wrong.</p>
+<p>Our souls rebel then.</p>
+<p>But when we are in the path of righteousness, our souls are happy, there is peace, there is the manifestation o f divinity ; because God manifests when our minds are silent, and that silence comes through peace, and when there is peace, there is happiness and bliss.</p>
+<p>T H E V E D A N T A IN OUTLINE."</p>
+<p>B y PANDIT SITANATH TATTVABHUSHAN.</p>
+<p>TWO MEANINGS OF ‘ VEDANTA.’ f I &gt;HE term 1 Vedanta ’ is a compound of 1 Veda ’ and and</p>
+<p>‘ anta ’ (end), and means, in its primary significa­ tion, the latter part of the Veda or Vedas.</p>
+<p>The Vedic literature is divided by the expounders of the Vedas into two main knndas or sections, the first or piirra portion being called the karma-Landa, that is, the section treating of karma, actions or duties ; and the second, unto, or uttara portion the jnana-kandn, the section on knowledge.</p>
+<p>The division is not clearly represented by distinct books or even chapters of the Vedas; but roughly speaking, the Mantras and the sacrificial portions of the Braltmanas represent the . karuia-kanda, and the treatises called UpunishnU, attached mainly to the Brahmanas, represent the jnona-kunda. This jnana-kanda of the Vedas is the Vedanta in the original s mse of the word,</p>
+<p>As a part of the Veda, the Vedanta is sruii or scripture.</p>
+<p>As sruti or scripture, therefore, the Vedanta is identical with the Upanishads.</p>
+<p>The iise of the form ‘ Vedanta ’ in this sense will be found in the U.panishads themselves, for instance, in the Muntlakojianirhud 111. 2.0, and the Scetasvataropanishad, VI. ‘'2.</p>
+<p>Sankaracharya, the greatest authority on the Vedanta, uses the 'word in this sense everywhere in his writings.</p>
+<p>However,<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">4</a></sup></p>
+<p>THE VEDANTA IN OUTLINE the word ‘ snta,’</p>
+<p>in ‘ Vedanta,’ from meaning ‘ end’ or latter part,’ came gradually to mean ‘ conclusion,’ ‘ gist’ or purport.’</p>
+<p>Tlie composers of the Upanishads claimed that they had discovered the gist or purport of all Vedie teaching iu the knowledge of the Absolute, of whom the t gods worshipped by the authors of the Mantra*, as well as; all objects in creation, were, they taught, names forms or I relative manifestations.</p>
+<p>The final end of all Vedie disci-f plines were, they thought, union with Brahman, the Absolute Being.</p>
+<p>In this latter sense, therefore, in the sense of the gist or purport of the Vedas, it was the I panishads, again, which were called the ‘ Vedanta’ or V edantas.</p>
+<p>But the term came gradually to mean some­ thing ijuite different from, through closely related to, the I jpanishads.</p>
+<p>As the L panishads treated of a large variety of subjects, both essential and non-essential to the spiritual life, and as the teachings of the different treatises were apparently, if not really, conflicting, it became necessary to have systematic statements of the main doctrines taught iu them,-—statements backed by reasonings where neces­ sary, and reconciling apparent discrepancies in the original ti aching.</p>
+<p>1 bus arose what is called the Vedanta Philo­ sophy, that is, the Philosophy of, or based on, the Vedanta or IJpauteliad.</p>
+<p>This philosophy, the body of aphorisms which is its chief exponent, oftener goes by the name of edanta than the Upanishads, the original Vedantas and the basis of all later edantic teaching.</p>
+<p>The distinction, however, between the Vedanta as srvt/ or scripture, and tue edanta as Darshana or Philosophy, must never be lost sight of.</p>
+<p>THE VEDANTA SBDTX.</p>
+<p>i ^ ie ^ er*anta’ HS scripture, consists, as I have said, of</p>
+<p>I’suishada.</p>
+<p>Their traditional numb® in one hundred and eight : but modern scholars have found out that there are no fewer than one hundred and fifty bearing the name. All of them, however, are not genuine parts of the Vedas nor do all truly represent the spirit of the original Vedantic teaching.</p>
+<p>Practically, twelve are recognised as forming the Vedantic canon and the basis of the Vedantic Philosophy</p>
+<p>They are the Isa, Kena, Katha, Prasna, Vundaku,</p>
+<p>Mandukya, Taittinya,</p>
+<p>Aitareya, Chhandoyyat Biihadaranyaka, Kaushitaki and Svetasvatara Upanishads. ■ Of the’se, the Aitareya and the Kaushitaki belong to the Rigoeda ; the Kena and the Chhandogya to the Samaveda; the Isa and the Brih&amp;daranyaka to the Sukla or AVhite Yajurceda; the Katha, the Taittinya and the Svetasvatara to the KtiAina or lilack Yajutveda; and the Prasna, the Ylundaka and the Mandukya to the Atharvarcda.</p>
+<p>The other Upanishads, such as the Ramatapaniya, the Gopalatiqianiyn and Nrisinhatapaniya, are mostly ‘ Sampradayika’, i.e., sectarian, and not content, like the twelve named above with teaching of the Infinite and absolute Being, -xtol historical or mythical heroes as incarnations of the Deity.</p>
+<p>THE</p>
+<p>V E D A NTA-DAR8 A X A.</p>
+<p>The moat honoured exposition of the philosophy of the Vedanta is the body of aphorisms ascribed to Vyasa or Badarayana.</p>
+<p>Badaraynna himself is named these aphorisms is one of several teachers of the Vedantic PhUosophy - so that Vedantism, as a. philosophical system, must have existed and been widely taught long before the composition of these aphorisms, however ancient they may he, and possibly there nay have been previous compendiums of tie- philosophy on which tb 1 were based.</p>
+<p>But. us a. fact, we possess none more ancient than they. Some of the n mes by which these aphorisms are called deserve to be</p>
+<p>THE VEDANTA IN OUTLINE l7 J T1 J ■mentioned and remembered by the student of the Vedanta Philosophy.</p>
+<p>They often go by the name of the Vedanta Darsana, though all expositions of the Philosophy of the l panishads may claim the name.</p>
+<p>They are called the Uttara Mimamsa, because they are a Mimamsa or reasoned ■exposition of the Uttara or latter part of the</p>
+<p>Vedas, i.e., of the Upanishads.</p>
+<p>They are so called in distinction from the Puma Mimamsa ascribed to .Taimini, which •expounds the Pnrva. or earlier parts of the Vedas, i.e., the Mantras and the sacrificial portions of the Brahnanas. They are called the, Brahma Sutras, aphorisms expounding the nature of Brahman, in distinction from the f)har,na Sutras or aphorisms expounding the nature of Dlianna or duty, the subject matter of Jaimini’s work.</p>
+<p>They are named the Sariraka Sutras or Sariraka Mimamsa, because they treat of the true nature of the Sariraka, the embodied soul.</p>
+<p>Other names are the Vyasa Sutras, the Badarayanet Sutras, the Vedanta Mimamsa and the Aupanishadi Mi­ mamsa.</p>
+<p>This great work, divided into four chapters and sixteen sections, consists of five hundred and fifty-eight pithy utterance! ninny of which contain the concentrated gist of ft great deal of meditation and re i mning.</p>
+<p>This fact makes the book almost unintelligible without a commeutaiy.</p>
+<p>arious Commentaries on it, however, are extant, commentaries which represent the vaiious schools of the Vedanta Philosophy.</p>
+<p>Of these, I shall speak later on. besides the Vedanta Sutras, there are various works expounding the Philosophy of the Upanishads. But they all belong to some particular school or other, and shall bo noticed when 1 come to speak of these schools.</p>
+<p>the three vedantic institutes.</p>
+<p>^ Besides the twelve</p>
+<p>Upanishads, and the</p>
+<p>Vedanta</p>
+<p>,('s, another work, the Bhagavaduita, is held by all</p>
+<p>K j l ^ i Vedantic schools as embodying Vedantic teaching of an: uncertain nature, and this in spite ot the apparently sectarian character of the book— in spite of the fact that Krishna, the incarnation of Vishnu, is therein represented as the Supreme Being.</p>
+<p>So it has happened that ever since the time of Sankaracharya, and perhaps since a time ante­ nor to him, the Upanishads, the Vedanta Sutra* and the Bhayavadgita have been held to compose the complete Vedantic canon.</p>
+<p>They are called the three prasthanas or institutes of Vedantic teaching, the</p>
+<p>Upanishads being called the Sruti Prasthana or scriptural institute: the Vedanta Sutras the dsyaya Prasthana or logical institute r and the Wjuigavadgita the Smriti Prasthana or institute of duty.</p>
+<p>All the great founders of the various Vedantic schools have commentaries on these three institutes, and' their mutual differences consist in the different ways in which they interpret the fundamental teaching contained in the Prasthanatrayam.</p>
+<p>UNSECTARIAN VEDANTISM.</p>
+<p>This fundamental teaching, if it could be gathered from, the canonical books without the aid of the founders of the Vedantic schools, or without being bias ed by their pecu­ liar views, would be true, uncertain Vedantism, not identi­ fied with the views of any particular Vedantic teacher of later times.</p>
+<p>But, as a fact, Vedantism, as a system, does not exist in such a pure and unsectarian form in any of its varioKS representations.</p>
+<p>As I have already said, all the various works in which the philosophy is expounded, belong to some particular school or other.</p>
+<p>If an independent exposition were now attempted, it would, no doubt, bear the stamp of the expounder’s habitual trend of thought and feeling, and would be set down as sectarian.</p>
+<p>It would perhaps even be identified with the one or the other of the</p>
+<p>THE VEDANTA IN OUTLINE existing schools.</p>
+<p>Perhaps this is inevitable from, the very nature of things.</p>
+<p>Realism,</p>
+<p>Idealism, Monism, Dualism Hedonism, Legalism, Rationalism, &amp;e., are not so much opinions identified with particular philosophers as they are phases or stages of thought which commend themselves to the mind of man according to the peculiarities of his nature and education.</p>
+<p>The teachings of the Upanishads and the two other Vedantie institutes are so various, repre­ senting so many phases arid strata of thought, that it is possible to find authority in them for all the forms of speculation named above.</p>
+<p>I am indeed far from th inkinthat the principal teachers of Vedantie doctrine were no" agreed as to a number of fundamental principles or that the highest teaching contained in the three institutes is not uniform.</p>
+<p>But I must confess that this highest and uni­ form Vedantism exists, even -in the institutes, not to speak of later works, side by side with a good deal of lower or tentative teaching representing various stages of culture in the teachers.</p>
+<p>If, however, the latter class of teaching is held by some Vedantie teacher as essential, and embodied ;n hls s‘vstem as well, his method may be blamed as defect­ ive, but the claim of his system to be called Vedantism cannot justly be denied.</p>
+<p>The difficulty of deducing from the canonical book, a system that would be recognised as Vedantism pure and simple, is, therefore, patent.</p>
+<p>But I shall nevertheless try to enumerate a few principles of a most general nature which are to be found in all Vedantie 8y?U I"*'</p>
+<p>11 ,s th« less difficult to find out some such<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">5</a></sup> dhist, the Purva Miraamsa, the Sankhya, the Yoga, the Nyaya and the Vaiseshika school.</p>
+<p>Their points of differ­ ence from these schools are points of agreement among themselves.</p>
+<p>Thus, then, to begin with, the Charvaka doc­ trine of the material and destructive character of the soul is rejected by all Vedantic schools.</p>
+<p>The Vedantic doctrine i of the soul is that it is immaterial and indestructible in nature.</p>
+<p>Then, the idealistic nr rather individualistic doc­ trine of certain Buddhist philosophers, the doctrine that there is no world independent of the ideas of individual minds, is opposed by the Vedanta.</p>
+<p>It gives to Nature an existence independent of the individual soul, however dependent that existence may be on the Universal Soul. The same opposition is offered to Buddhist. Sensationalism, the doctrine that there is nothing more real and permanent than perishing sensations, the Vedantic doctrine being that the Self, with its permanent ideas, is an unchangeable wit­ ness of the past and the present.</p>
+<p>So, in opposition to the Sankhya Dualism, the doctrine of Purttsha and Prakriti as the dual cause of the world, the Vedantic teaching is that the cause of the world is one, namely Brahman, the Supreme Intelligence, who is both the , regulating or oeca sioual (nimittaj cause and the material .(ttpadanaj cause of the universe, having made the. world out of his owu will or nature without the help oi any extraneous substance. this respect, the Vedanta is opposed to the Vaiseshika con­ ception of eternal, uncreated atoms as the material cause of the Universe.</p>
+<p>Then again, the Yoga doctrine of a God ex­ isting apart from the individual -oul is rejected by the Vedanta, the Vedantic doctrine of the relation of the indi vidual and the universal Self being that the Universal exists continually in the individual, sustaining and regu­ lating it-</p>
+<p>In the same manner, the Nyaya doctrine of N»-</p>
+<p>THE VEDANTA IK OUTLINE ;ure&gt; Rod and the individual soul as independent realities 18 refuted by the Vedanta as inconsistent with the infini­ tude of God, the Vedantic teaching being that everything ls comprehended in the Divine existence. In practical mat­ ters, the Vedanta holds, in opposition to the Puroa Nimamsa, that ceremonial observances have no absolute Value, their importance consisting only in their being dis­ ciplines teaching the mind to look beyond the immediate objects of sense and purging it of the grosser desires.</p>
+<p>The Vedanta attaches great importance to devout meditations on Brahman, of which the Upanishads contain numerous samples, and the Blwgavadgita lays special stress the culture bhalcti, the reverential love ot God Tn brief,</p>
+<p>Pam,a or duty devoutly and disinterestedly performed, and upasana devout meditation carried on with bhakti leading to jnana, the knowledge and constant consciousness of the Supreme Being, constitute the ethical scheme of the Vedanta in its essenoe.The sup­ reme end of existence is indissoluble union with Brah­ man, which may he realised in this life or another accurdmg to the quality of one’s spiritual efforts.</p>
+<p>As to the future life, the Vedanta teaches that the individual soul, ie.Ii is an i teinal, uncreated part or manifestation of the uptemt boul, goes through a countless series ot incarna- I0DS fr°m fits fetters of physical embodi- '-cut and blessed with conscious onion with God.</p>
+<p>Tin se c a He'd tliR ^</p>
+<p>'tntn teaches, five in number, and are jt- j r</p>
+<p>0l’ Sf&gt;eatbs, since they hide from the soul, in stA"es&lt;ofl!Jf 8tate 'tS tlUe slJ11't,ua' essence.</p>
+<p>In the various the^ soul ■o.&lt;” ‘lt,In'</p>
+<p>previous to the highest enlightenment, fo.i0: r . a,i;ly id.entifies itseit witi* °ue °r anoti&gt;er ^</p>
+<p>0.. ,l°e ' 116 &lt;lr3tor Hie most gross, the u„,,uma,yu</p>
+<p>- g'oss material body; the second in order of grossness, the pranamaya kosha or the vital powers: tliethird, the manomaya kosha or the sensorintn : the fourth,, the vijnanamaya kosha or the understanding; and the fifth,, the anan'lamaya kosha or the pleasurable emotions. Beyond these, but illumining all with the light of its consciousness, is the pure self, whose true nature and relation to</p>
+<p>God must be realised befor ■ mokslia or liberation can be - attained.</p>
+<p>However, having a subtler body than the visible,, namely, that consisting of the subtler sheaths, it is easy togee how the soul passes at death from one body to smotheror from one region of the Universe to a higher or lower one. As to the details of the future life, the Vedanta conceivesthree very different states for the three classes into wbiclr it divides all moral beings.</p>
+<p>For those who have led vicious or merely natural lives, without subjecting themselves to any disciplines, it anticipates no less horrible a destiny than transmigration iiHo inferior organisms, at best to the bodies of the lowest class of human beings.</p>
+<p>seems toconsider the lower animals also as moral beings and admits the possibility of their gradual elevation to human-</p>
+<p>The scientific doctrine of the evolution of the higher animals from the lower, seeing to favour this view, though no scientific evidence in the true sense is -possible in the matter.</p>
+<p>As for the pious, the Vedanta awards two differ­ ent destinations to them according to the nature of the disciplines they have passed through.</p>
+<p>The followers of the kanda, those whose worship consists in offering sacri­ fices to the Gods, are destined for'the Pitriloka, the habitat.on Of the manes, where they pass through a Way called th" Pi'rhrtu t, and figuratively described as consisting of a numEer of phenomenal objects such as mist^.dark nights, clouds &amp; -. Through this way they pass to the moon, which eitaer contains the Pitriloka or is associated with it. There-</p>
+<p>THE VEDANTA IN OUTLINE 'they dwell in enjoyment of the fruits of their good works ■until they, the fruits, are spent out, when they have to re­ trace their steps to the earth and be re-born according to their merits.</p>
+<p>On the other hand, the followers of the .jnana kanda, the spiritual worshippers of the Infinite, are destined for the Brahmaloka, the world of Brahman. They also have to follow a particular path called the Deoayana, the way of the Gods</p>
+<p>This also consists of a number of ■elements which arc altogether more auspicious than the.-e composing the Pitriyana.</p>
+<p>The most prominent are the rays of the sun, which perhaps represent spiritual enlight­ enment.</p>
+<p>Led through this path to the divine regions, painted in gorgeous colours, but in language which is •evidently figurative, the spirits of the pious are said to live in perfect beatitude, in constant eommuuion with God and in the company of the dev as, and never return to any mundane state of existence unless at their own will. "Whether this Brahmaloka is the final goal ot all rational beings, or there is a higher state of existence, is a matter •of controversy among the various schools of the Vedanta Philosophy, of which I now proceed to give a short account.</p>
+<p>THE VEDANTA OJj, THE SCHOOLS</p>
+<p>It is in the detailed interpretation of the fundamental principles enumerated above, that the Vedanta Philosophy branches out into schools.</p>
+<p>Of these, three have the largest following, those of Sankara, Itamanuja and Madina, the followers of the first, again, outnumbering by tar those of the other two.</p>
+<p>These thre* perhaps are the only schools that may he called living, and are also important as repre- ^nt.ng throe poles of thought to one or another of which nf man u su a lly turns.</p>
+<p>To these, I, as a native shall°nT^ 1,111 k,K)’v' ng more of this province than others, a d the school of Baladeva Nidyabhushana, to which.</p>
+<p>k X L i tli© followers of Chaitanya belong, and that of Raja Ram Mohan Roy, the founder of the Brahmo Samaj, who, faith­ ful to the instincts of a true Indian reformer, wrote com­ mentaries on the Prasthanatray/im, and whose school, though not sticking to traditional methods in all matters,, is ye important as representing a fusion of ancient Indianthought with the thought of the West.</p>
+<p>That there weremore or less opposed schools of^Vedantic thought even be­ fore the foundation of the earliest of the existing schools,, namely, that of Sankara, appears evident from the mention1 of Vedantic teachers in the Sutras with the points in which they differed in their interpretation of the scriptures- That there were at least two main currents of Vedantic thought before Sankara and Ramanuja, is also evident from these two teachers professing to follow two ancient tra­ ditions— traditional methods 1 mean— in their respective1 commentaries, and from the former’s anticipating, in sub­ stance, the views of the latter, several centuries before his actual advent, and refuting them in his commentaries. To indicate, however, a few line3 of difference followed by the different schools.</p>
+<p>Though agreeing in the opinion that Brahman is the sole cause of the universe, the schoolsdiffer a good deal as to the “method of creation and the nature of the. power with which God creates.</p>
+<p>Sankara holds that creation is not real in the same sense and in the same degree as the Creator.</p>
+<p>The creation of a real world, of a world really different from the Creator, would affect hla­ in fin i tude by placing a reality outside the limits of Hisexistence.</p>
+<p>Nor could creation he the Creator’s assuming a particular form, for that would militate against His perfect and unchangeable nature.</p>
+<p>Nature and the finite soul, therefore, Sankara concludes, are not real as such, but only passing appearances of the one only Reality, Brahman, and- '% V !(NM4 .1&lt;li y / the power of creation, though eternally existing in him andi containing in it the germ of all created things, is in fact a mysterious and inscrutable power, called Maya or Avidya, ? producing the passing illusions of finite intelligences and material worlds without at the same time subjecting the- Supreme Being to those illusions.</p>
+<p>Thus Saukara is a Mayavadi as to the method of creation and an Advaitavadi or Monist as to the relation of creation to the Creator. the power of creation is a power of producing illusions and not realities, and as the finite does not really exist, but only seems to do so, Sankara conceives that the Divine nature has no necessary relation to the finite, and is therefore, an absolute unqualified unity.</p>
+<p>Hie Advaitavada is therefore called visuddlia pure,, absolute or unqualified.</p>
+<p>Very different is Kamanuja’s idea of creation and its relation to the Creator.</p>
+<p>If created objects, he says, wore independent of the Creator, their real existence would indeed be inconsistent with his infinitude j but though distinct from him, they are dependent on him and are, in that sense, his Prakara or modes, and as such, real and not illusory existences.</p>
+<p>They are necessarily related to him and exist in him eternally in a subtle form before creation and in a developed form in the state of creation.</p>
+<p>The method of creation, according to Ramanuja, is therefore a panuama, change or evolution of the cosmic form of God from a subtle to a developed state, leaving the extra-cosmic or divine aspect of his nature untouched and unchanged.</p>
+<p>The necessary relation of the world to find introduces, in Ramanuja’s opinion, an element of ^ffriimce in the divine nature, which is conceived by" a-iianuja as a qualified unity - a unity not related to out8*de of it but diversified by relation within</p>
+<p>Hence Ramanuja s Monism or Advaitavada, is ■called Visishta or qualified,</p>
+<p>Madhya, otherwise called Anandatirtha or Purnaprajna, was a defender of common ■sens'■, and condemned Monism in both the unqualified and the qualified shape.</p>
+<p>Though holding matter and the in­ dividual soul to be dependent on God, he conceived the Infinite in such an abstract manner, that he could see no unity between it and the finite.</p>
+<p>He put particular em­ phasis on the expressions of duality and difference in the Upanishads and the</p>
+<p>Vedanta Sutras, and explained all utterances of an opposite drift in the light or the former. His system, therefore, is called Dvaitavada or Dualism, and is really the return of Philosophy from the heights of speculation to the uncritical conceptions of common sense hallowed with a glow of reverential faith,</p>
+<p>'['lie same remark applies to the system of Baladeva Vidyabhushnna. Raja Ram Mohan Roy follows Sankara in the main, but interprets him in a way that modifies to a certain extent some of the features of his system that are repulsive to common sense.</p>
+<p>Of the systems of Baladeva and the Raja, I shall, however, for obvious reasons, confine myself to this brief mention.</p>
+<p>Returning to Sankara and Ramanuja, we find the ethical and spiritual philosophies of these thinkers deeply affected by their differing conceptions of the world and the Divine nature.</p>
+<p>Sankara, looking upon all differences as ultimately illusory, regards all actions; even the highest, as consistent only with a passing state o f ignorance, since they all proceed upon a distinction of agentB things acted upon and the fruits of action.</p>
+<p>On the ■other hand, Ramanuja, to whom distinctions, whyn rightly seen by the light of Reason, are real, regards the higher duties of life as of permanent value.</p>
+<p>For the same reason, while the latter sees no incompatibility between the highest enl’ghtenment. and the householder s life, the former</p>
+<p>THE VEDANTA IN OUTLINE r &gt; J L j detachment and regards the anchorite’s life as an essential condition of liberation.</p>
+<p>Again, contemplating Brahman as impersonal Intelligence, Sankara conceives even the highest reverential worship as a transitional stage of culture, and regards a consciousness of absolute unity with the supreme ■as the goal of all spiritual discipline.</p>
+<p>To Ramanuja, on the other hand, Brahman is a Personal Being, and even in the highest stages of communion, the worshipper feels that he is distinct from his object of worship.</p>
+<p>As regards liberation, likewise, the two schools differ a great deal. The finite soul’s ascension to Brahmaloka, as described in the Srutis and the Sutras, is accepted by Bamanuja as its final liberation, while Sankara, finding that the description of that state of liberation leaves several points of difference between the individual and the Universal Self, teaches that it is only partial or relative liberation that is thus described, and that there is a higher state of absolute liberation indicated in certain passages of the canon, —a state involving a complete merging of the individual self in the Absolute.</p>
+<p>Madhva, the Dualist, agrees with Ramanuja 'in the main as regards ethical and spiritual matters.</p>
+<p>LATER YEDANTIC LITERATURE</p>
+<p>Besides the commentaries on the three institutes written by the great founders of the schools, a good number of handbooks expounding the philosophy have been written ^y the founders themselves and their followers.</p>
+<p>I nfortunately, it is only works belonging to the schools of Saukara that are well-known throughout the country.</p>
+<p>Madhva’s Tattoamukiavali is read in Bengal, bat Ramanuja’s 1 rdant^ nynihti and other minor works, and even his coramen-</p>
+<p>1' 0n the 1 panishads are only heard of.</p>
+<p>Of works of 111 ara « school, the Upatksa Sahasri and the Vivekiu'hudaasenhed to him are well-known and so are several . -iyy^y smaller tracts said to be written by him, but probably composed by later writers belonging, to bis school.</p>
+<p>The- Pancliadasi by Madhavacharya and the l edantasara by Yogindra-Sadananda are among the best known ot minor works on the Vedanta, and have been translated into Eng­ lish.</p>
+<p>Somewhat less known but still important is the Vedanta Paribhasha by Dharmaraja Advaeindra.</p>
+<p>One ot the most ancient books of this class, but riot strictly philo­ sophical in method, is the celebrated Yoyaoasishtlia Raina-- yana. For English readers, I may mention the translationso f the Upanishads by Professor Max Muller, by Mr. Koer and others in the Asiatic Society’s Edition, by Messrs. Chatteiji and Mead of the Theosophical Society, by Pandit Sitarama Sastri and Ganganath Jha and by the present writer.</p>
+<p>The edition done by the two Pandits last men­ tioned has the singular recommendation of containing tran­ slations of Sankara’s commentary.</p>
+<p>The 1 edunta Sutras with the commentary of Sankara have been translated by Professor Thibaut and the Bhayavad'/ita by Professor Telang and many others.</p>
+<p>THE VEDANTA AS A BASIS OF POPULAR RELIGION</p>
+<p>In this article, I have had no opportunity to say what I think, as to the philosophical basis and the, logical strength of Vedantism.</p>
+<p>My aim has been to give a most general and unbiasM id statement, untinged by sectarian predilec­ tions, of the fundamental principles of the edanta.</p>
+<p>Hut as a Vedantist, I may perhaps be allowed to say at the conclusion of the article that I believe Vedantism, in its essence, to have a very long life before it, as it has bad a long life behind it in the past, as a system of Philosophy and as a basis of popular religions.</p>
+<p>Every system of Hin duism worth mentioning has been built upon it, for it is op 'i used to none, and it lias been alike the ideal aspired alter uy the novice and the backward in religious culture, and the • solace and delight of the advanced devotee.</p>
+<p>As I under­ stand the Vedanta, I find no authority in it for imageworship as it prevails in the country at the present lime. But the early Vedantists believed in orders of beings higher than man and some of them were in favour of honouring them according to the methods laid down in the ancient rituals, though others regarded such worship to be consis1ent only with ignorance and worthy of the wise.</p>
+<p>How­ ever, the Vedantic discipline of concentrating the attention in particular objects of Nature and contemplating them as Brahman, since they are his relative manifestation, seems to have given a sort of countenance to Idolatry, and so we find Idolatry and Vedantism closely leagued together in various sects both in ancient and modern times.</p>
+<p>Be’ we also find schools, like the followers of Nanak, who shook Idolatry hut adhered to the Vedanta.</p>
+<p>The Bralimo Samaj movement of the present day was inaugurated as a purely Vedantic movement, and if some of its later leaders loosen­ ed the Vedanta connection on account of their defective scholarship and denational education, the Samaj seems to be now, in its latest developments, tracing back its way to the old affinity and feeling after the old foundations beneath its feet.</p>
+<p>The Theosophical movement is largely A odontic and the Ramkrishna or Vivekananda movement professedly so.</p>
+<p>Muhammadanism and Vedanti m meet in Sufism and other esoteric systems of Islam, and there is no reason win the enlightened Mussulman of the present day should he blind to the claims of his Hindu brother’s leviv- "d edantism.</p>
+<p>As to Christianity, appearances point to a not very distant fusion of the most liberal form of this y 1 ' ' 't*1 the most advanced and reformed forms of</p>
+<p>1 18111 a fusion far more glorious and fruitful than.</p>
+<p>i t 1 that of Neo-Platonism and Christianity in the early centu­ ries of the Ch&gt;- itian era.</p>
+<p>These appearances are not con­ fined to Europe and America, but are to be seen in this country also in the growing interest of certain Christian converts in the study of the Vedanta and in the attempt made in certain quarters to establish a newly conceived Christian Theology on the basis of the A edaiita Philoso­ phy.</p>
+<p>There is nothing to prevent the success of such an attempt.</p>
+<p>The Vedantic doctrine of incarnation, rightly • conceived, is so rational and liberal, that if the holy Jesus can be historically proved to have said and felt, as well lived in the consciousness of the truth—-11 and my Father are one,’ no true Vedantist can refuse to accept him as an incarnation of the Deity, as much as amadeva of tue •Vedic dajs and Sri Krishna of the Bhagavadgita.</p>
+<p>T H E V E D A N T A RELIGION*</p>
+<p>By Phof. M. RANGACHAR1AR, m.a.</p>
+<p>Vedanta is a m me wliioli is generally given to the ■ Vpanishads.</p>
+<p>In this connection, it is interpreted to mean the end of the Vedas, that is, the last portion of the revealed scriptural literature of the Hindus.</p>
+<p>It is also used as the name of a well-known system of Indian philosophy which is mainly based on the teachings of the Upanishads.</p>
+<p>The word may, however, be more appropriately understood as the end o f all knowledge.</p>
+<p>What, then, is really the end of all knowledge f liven the physical sciences have been said to he like the kind mother who, when asked merely to give bread, gives also the invigorating milk of ideas.</p>
+<p>So, the immediate practical utility of knowledge is certainly not the best part of it.</p>
+<p>In that transfiguration of man's mind, which is brosght about by means of grand, noble and all-comprehending ideas, consists largely the value of know­ ledge as an aid to human progress.</p>
+<p>“ The ultimate pro­ blem of all thought is,’' it ha3 been well remarked by a writer in the latest number of Mind, “ the relation of the I' inito to the Infinite, of the Universe to the Primal 'Source of Being from Whom all existence proceeds.” I here is certainly nothing hig ter for the human under­ standing to try to know than the nature of this relation.</p>
+<p>IS an ■ open secret” which t try few persons are able to</p>
+<p>■^d mtelh r(!ntly at all; and e m among the gifted few,</p>
+<p>Reprinted from the Brahma’ adin, September, 1S95.</p>
+<p>read it in one way or another, there is much room for wide differences of opinion.</p>
+<p>This relation between the Universe and its Primal Source has not been, at all times, ■ understood anywhere in the same way; nor have the differ­ ent peoples of the earth looked at it from time to time in the same light.</p>
+<p>Nevertheless, man has had, all along in the course of his history, to live out his life from day to day relying upon some sort of belief ir regard to this all-important relation between the Finite and the Infinite. Indeed, the history of man’s apprehension of this relation everywhere determines the history of his religion; for, religion is nothing other than the knowledge of this relation and the consequent adjustment human tin lights, feelings, and activities in accordance with that knowledge.</p>
+<p>While the Up.tuishads and the Bhagavad Gita form the spiritual foundations of Vedantic thought in India, the formulation of the Vedanta-philosophy is to be found in the Aphorisms (Sutras) of Badarayana : and therein it is declared that the object of the Vedanta is to know the Brahman, which is the cause of the birth, existence, and dissolution of the Universe.</p>
+<p>It is clear from this that the Vedanta does not at all question the existence of the Infinite, and also that it derives the Finite itself from the Infinite.</p>
+<p>Materialism is; beginning to be already so com­ pletely discredited even in Ihe West as almost not to deserve the name of pinks iphy; and in the history of Indian thought, it never had iny really serious and impor­ tant place assigned to it.</p>
+<p>The Indian mind has been too logical and too contempt Hive to assert that the Finite is all in it.</p>
+<p>It cannot he d. nied that a few Indian men of learning have occasionally played with materialism: but India as a whole has never been able to shake off the awe-</p>
+<p>TIIE VEDANTA RELIGION inspihng and ever-present steadying weight of the Infinite. I herefore the A edanta, while taking into consideration the relation between the Finite and the Infinite, has had only the choice between three alternative views to adopt, which •views may be characterised as (1) mechanical, (2) organic, and (3) monistic.</p>
+<p>The first view holds both the Finite and the Infiite to be real, and conceives the relation between them to be more or less akin to that between an engine and its maker who is also it.- driver.</p>
+<p>This may be said to be the view of the Dicaita Vedanta.</p>
+<p>The second view also bolds both the Finite and the Infinite to be real, but fuses •1116111 together into a single organic whole by conceiving the relation between them to be like that between an ■organism and its life or ‘ vital force..’</p>
+<p>This is the Visisht- 'odn.'aita Vedanta.</p>
+<p>The third view holds the Infinite to bo "Ihe only reality, and conceives the Finite to be merely an illusory reflection or representation thereof.</p>
+<p>And this is the Adicaita [ edanta.</p>
+<p>In none of these school- are we led t0 apprehend the Infinite merely as a distant God; in all °f them we may easily notice the belief in what has been -aptly called the inter-penetration of the spiritual and the material worlds, for the God of the</p>
+<p>Upairishads is all-peivading and is both far and near at the same time. Fur ther, the Vedanta, however understood, knows only one Wri, only one Infinite; and man is called upon to see sl at. 'be purpose of life is to help to fulfil the purpose of uni- ■cts.il creation by himself realising, and er abling others to realise, the divineness of human nature au&lt; its goal in the</p>
+<p>*'ea'b</p>
+<p>There is, however, no agreemi it between the p”' 1"1'•'’ schools of the Vedanta as to the details of the im,C DafM</p>
+<p>"f t'10 ultimate condition of the liberated •of the v &gt;'i lhere ls no exclusiveness about the religion anti&gt;; the gates of its temple are open for all tu " " enter.</p>
+<p>The enlightened Vedantin is expected to make no distinction between a Brahrnin and a Chandala, a cow and a dog, between friends and foes, as well as between the virtuous and the sinful.</p>
+<p>One of the excellent features of the Vedanta is its open recognition of the ethical and spiritual one-ness of man 3 nature.</p>
+<p>To the Monistic Vedantin, the way of knowledge is the way to Moksha—to liberation from riie trammels of ever-recurring births and deaths.</p>
+<p>According to him, God is altogether inaccessible to human thoughts and words, and all forms of worship and prayer only go to make the unconditioned appear as conditioned.</p>
+<p>Nevertheless, Upasana or worship is recognized as a necessity even to him, as he holds it to be of great value in preparing the human s 'ul to receive with calm illumination the great truth ot its one-ness with the Divine.</p>
+<p>The followers of the other two schools of the Vedanta see in God the harmonious synthesis of the most perfect ideals cf truth, goodness, and beauty.</p>
+<p>To them, religions worship is an inviolableduty, andthe way of worship is the way to Moksha. Then, what is the kind of worship that is enjoined oil all those who follow in some way or other the teachings of the Vedanta?</p>
+<p>The old Vedie way of worship consisted in offering prayers and sacrifices to the deities.</p>
+<p>‘‘ It is noexaggeration to state that no nation appears at the dawn of history so full ot prayer and praise as the Hindu Aryans,” says a Christian Missionary in a recent work of his on Vedic ret ;ion.</p>
+<p>When, however, this profusion of prayer ceases to dow from the abundance of genuine feel­ ing in the bear., and when sacrifices lose their original significance in the way of establishing the wished-for kind of aommunion between the worshipper and the deity, dien prayers get petrified into mere birmnliv, and sacrifices-</p>
+<p>9 0 1 ^ J</p>
+<p>THE VEDANTA RELIGION become altogether meaningless rituals.</p>
+<p>Worship, which is,, on the practical side, the essence of religion, becomes the shield of hypocrisy and deceit.</p>
+<p>This does not take place before the old ideal of religion and of man’s duties is felt to he more or less inadequate in the new circumstances, and a new one is slowly beginning to get itself established.. We find clear signs of such a change even in the Siitapatha- Braltmam wherein it is said :—He who sacrifices to .he Atman, or the Self, is superior.</p>
+<p>One should say, ‘ There is ho who sacrifices to the gods and also there is he. whosacrifices to the Atman.'</p>
+<p>He who understands that by such and such a means, such and such a one of his members is rectified, and that by such and such another means, such and such another of his members is restored,— be is the person who sacrifices to the Atman.</p>
+<p>He is freed from this mortal body and from sin in the same way in which the serpent is freed from its worn-out skin : and acquiring the nature of Rik, Yajus and Saman, and of the Sacrifice, he attains to heaven.</p>
+<p>On the other hand, he who understands that gods are to be worshipped with such and such an oblation, and offers it up to them, is like an inferior who pays tribute to a superior, or like a Vaimja who pays tribute to the king.</p>
+<p>This person does not conquer for hitnself so great a world as the other does.”</p>
+<p>Do we not here see that the religion of self-discipline and self-culture is already trying to assert itself as against the old religion of sacrificial rituals ?</p>
+<p>It is indeed far better for a man to fortify himself against temptations, and subdue the evil that is iu him, than perform rites and offer numberless sacrifices of various kind- to various deities.</p>
+<p>The object of nil true worship must be not so much to please G&lt; d as to make man worthy of His love.</p>
+<p>Even in the Code of anu&gt; which distinctly enforces caste, ceremonial laws a A A — m / 'ritualistic religion, we find evidence enough to indicate the ■existence of a strong partiality in favour of the Vedanta. ■“ The man,” says Mann, “ who, recognising himself in all beings and all beings in his own self, sacrifices to the Atnuin, enters into absolute freedom.”</p>
+<p>In all probability, the freedom that is referred to here is the freedom from the bondage of the Law, that is, from being subject to the ■operation of ceremonial and ritualistic regulations concern­ ing society and religion.</p>
+<p>It may mean Moksha as well.</p>
+<p>In the Upanishads, there are many passages which •clearly set forth this very change in the ideal of worship. The second Klianda of the Mundakopanishad emphatically declares that all those, who believe in the saving efficacy of sacrificial rituals and perform them, are foolish, ignorant, and self-sufficient men, going to ruin and destruction like .he blind that are led by the blind.</p>
+<p>In the place of ela­ borate rituals, it enjoins austerity, faith, peacefulness, re­ tirement into the forest, and living by the begging of food. In the very last Aiawaka of the Narayaniya portion of the Taittiriyopanishad, we have a passage in which the various elements of the sacrificial ritual are replaced by the elements required for character-building, obviously with the object of pointing out that Vedantlc Worship is far different from Vedie Worship.</p>
+<p>The same Narayaniya portion of the Taittinyopanishad. speaks of truth, austerity, temperance, peacefulness, liberality, duty, upbringing of children, worship in the way of kindling the sacred fire, &amp;c., mental contemplation, and resignation, as things of the highest importance without which no man would be able to realise for himself the glory of God. The Vedautic religion is distinctly not a religion of mere rituals but one of right­ eousness ; and in another Upanishad, self-restraint, charity, a:.d mercy are naturally regarded as being very much</p>
+<p>THE VEDANTA RELIGION hi after materials of worship than forms of rituals.</p>
+<p>In this 'iS® °f individualistic self-assertion, the Vedantic discipline of self-denial may appear too rigorous, cold, and uninvit­ ing ; but the seeds of salvation for individuals, as well as tor communities of individuals, are always to be found only in the faithful practice of difficult self-denial.</p>
+<p>Self-asser­ tion strengthens the bond of</p>
+<p>Karma, while s. lf-denial loads to the freedom of the soul—that blissful freedom from the bondage of matter which comes to man only when he. deserves it.</p>
+<p>Every soul that is bound to matter has to work out its own liberation, and nothing can show better ■than the Veda,itin’s theory of Karma, how what a man ■docs here makes or mars his hereafter.</p>
+<p>The unborn and immortal part of man, namely, Ids soul, is alone responsible lor the acquisition ofMoksh; either through the knowledge ■of truth or by deserving the grace of God.</p>
+<p>Tito soul alone is the friend of the soul, the sou! alone is the foe of the soul.</p>
+<p>Man’s sense of moral responsibility can in no w ay he made stronger.</p>
+<p>It is but. proper to point out that with t*le ^ edauta, self-denial does not necessarily mean either quietism or asceticism.</p>
+<p>According to the Gita, it implie the willing performance of the duties incumbent upon us without attachment to the result Hewing therefrom, what­ ever may be the rank in which we are placed to dght out the battles of life.</p>
+<p>All forms of worship are good, accord­ ing to the author of the Gita, so far as they go to aid us in combining, in the conduct of our lives, honest and earnest ''•orb with sincere resignation and disinterested self-sacri-</p>
+<p>"1('eed one of the best forms of worship is declar-<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">6</a></sup> S ^ l S f V ;/ worship, and thus takes it for granted that all cannot he of the same religion.</p>
+<p>“ The religion ot the many must necessarily be more incorrect than that of the refined and reflective few, not so much in its essence as in its forms,, not so much in the spiritual idea which lies latent at the bottom of it, a3 in the symbols and dogmas in which that idea is embodied.”</p>
+<p>This remark of a thoughtful English writer is so true that it needs no corroboration, and our own Vedantic Scriptures wisely refrain from all particularisation of forms, symbols, and dogmas.</p>
+<p>“ In whatever wav people come to me,” says Sri Krishna, “ in that same way do I accept them.”</p>
+<p>Forms and symbols and dogmas are not at all essential to the true Vedantic Religion.. But it does not despise them, seeing that many of us cannot do without them, even when they are not of the best kind.</p>
+<p>It is said again in 'this our Divine Lay— ‘ Those who are devoted to other gods, and offer worship with faith, even they, Arjuna, worship me in reality in a way that is not law-ordained.</p>
+<p>I am indeed the Lord and receiver of all worship : those who do not know me as I am, fall in consequence.</p>
+<p>The worshippers of the gods go to the gods, ancestor-worshippers go to the spirits, and those that worship me go to me.</p>
+<p>Whosoever with devo­ tion otters to me a leaf, or a flower, or a fruit, or water,. that I accept as an offering brought to mo with devotion by one who has a well-disciplined soul.</p>
+<p>Whatever you do, whatever von eal, whatever you otter as sacrifice in the fire,, whatever yon give, or whatever austerities you practice, O' Arjuna, purpose it for me.</p>
+<p>The Vedantic Religion, accordingly, believes in one and only one God, in His omni-penetraliveness, as it has been aptly termed, and in the spirtual oneness throughout of human nature and human destiny.</p>
+<p>I is not exclusive,. Jius y k _ / B i anrt'has no peculiar rites and symbols and dogmas.</p>
+<p>But it does not object to any form of worship, as long as such worship is in harmony with the aspiring heart of the wor­ shipper.</p>
+<p>It enforces self-discipline and self-culture, and teaches man to realise the life of righteousness as the best means of worshipping God and of obtaining deliverance and ■bliss.</p>
+<p>It is in this manner truly catholic and wisely •tolerant. T H E E T H IC S O F T H E VED ANTA*’</p>
+<p>By SWA MI SARADANANDA.</p>
+<p>E, who lias tried to penetrate the dim vistas of timein the history of India with a fair and candid heart, must have been impressed with the wonderful systems of philosophy, and ethics, and religion, which the Indian mind produced even at a period when the rest of the world was sleeping in darkness and ignorance.</p>
+<p>All along the way, lie may see signs of the tidal waves of spirituality which from time to time covered the length and breadth of the land, of mighty religious tornadoes which swept away everything that stood as an obstacle before them, and of great religious upheavals which raised the country higher and higher, till it reached the highest point of development in spirituality to which man has ever risen, and probably can ever rise, in the principles of the Vedanta,— principles wide as the heavens, and embracing all the different particular religions which have already come, or will ever come in the future.. ■Reason stands aghast at finding that all the difficult pro­ blems in religion ai d metaphysics with which it lias been grappling for a solution through all these years havealready been solved by sturdy old minds; and not only Bolved, but carried into practice in daily life.</p>
+<p>It can at first scarcely credit that Kapila propounded the Sankhya theory of cosmic evolution and involution thousands of years before the Christian era, that the doctrine of Karma<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">7</a></sup> goes further iu explaining the diversities of human life than the theory of heredity, that the Vedanta has proved beyond the least shade of a doubt the ultimate unity of all indi­ vidual souls in the One indivisible Ocean of Knowledge,. Existence, and Bliss, and that all the different religions are so many different ways leading to that One, call it (rod, or the Absolute, or the Brahman, or by any name you please.</p>
+<p>But our duty is not to deal with these high flights of Indian thought, but to me what effect it has had in developing the moral and ethical side of the Hindu mind.</p>
+<p>And, at the very outset, the ques­ tion meets us—is any high philosophy, or religion (for philosophy and religion are synonymous in India) possible without a high standard of morals ?</p>
+<p>The answer which the Vedanta gives to this question is always iu the negative.</p>
+<p>No one can rise to the highest stage of spirituality without being perfectly and absolutely pure and. high in point of morality.</p>
+<p>Look at the founders of the different religions ; were they pure, or impure V</p>
+<p>Examine the lives of the Vedic Rishis (“ the seers of thought ” ) who attained to super-consciousness; or of Buddha, or Christ, or Sankara, or Chaitanya, or even of the founders of the lesser sects in India or elsewhere, as Nanak, or Kabir, or Knox, or Calvin— were they pure or impure men ?</p>
+<p>Has God ever manifested Himself through an impure channel?</p>
+<p>Never. These founders have always been men, pure in thought, word and deed; and what did they teach, every one of them? ihat morality must be the basis, the foundation, upon, "'hick spiritual life should stand ; it must be the corner­ stone of the spiritual building.</p>
+<p>Here the Vedic Rishis, and all *lie Prophets of other religions, are at one.</p>
+<p>This lias Ken beautifully expressed in the Knfhn Up-inhht . where achiketas, the sou of a king, goes to Yama, the God of v S S . / .vx&amp;js' ' ^®Sfh and the controller of all, to know the way to perfec­ tion.</p>
+<p>Yama teaches him first how, by fulfilling all duty, and being moral, he will go to the higher spheres, and have the exalted enjoyments which those spheres afford.</p>
+<p>But Naehiketas is not satisfied until he is taught the secret of death,— which part of us is eternal and which dies. values knowledge far higher than the enjoyments even in other and higher spheres.</p>
+<p>So Yama enters upon that beautiful discourse on soul, and on the attainment of the higher spiritual life which transcends the sphere of morality and duty, which we find in our famous Katlui Upanishad.</p>
+<p>Examining into Buddhism, we find there also the same thing. The teachings of the Buddha have been divided into two main parts, one, the Hina- Yana (the lower way, or the preparatory way, to bo followed by householders, and men living in society), and the second, the Malta-Yuna (the great way, which directly leads to Nirvana, and which is to be followed by the monks, or those who, though living in society, are practically out of society).</p>
+<p>In the first way. duty and morality have been particularly expounded and insisted upon ; and in the other, it is taught that, when a man is perfectly established in them, when morality has become as natural to him as breathing itself, ho may attain to that highest stage which is beyond all morality and im­ morality, because it is beyond all relativity.</p>
+<p>Looking into Christianity, we again find the same tiling there again. When a young man came and asked of Jesus the way to perfection, He told him to live according to the laws (and what are laws but morals ?).</p>
+<p>The young man was not •satisfied, and said he had been living according to the laws from his childhood : to which the Sou of Man replied in those deeply impressive words: “ If thou wilt be perfect, go and sell all that thou hast and give it to the poor, and thou</p>
+<p>THE ETHICS OF THE VEDANTA. aft have treasure in heaven ; and th n come and follow</p>
+<p>1 mt to return to what the Vedanta says on this point. I he</p>
+<p><em>Scan pages 33–75 of the <a href="https://www.indianculture.gov.in/rare-books/title=Aspects_of_the_Vedanta/nid=241124">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p35-1">
+<p>A lecture delivered in America.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>cal body, there are different stages of growth,— like child - . hood, youth and maturity,—so in the spiritual life there is&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>spiritual childhood,</p>
+<p>spiritual youth, spiritual maturity-&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>Keprint from the Indian lierifu).&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>l ll" “</p>
+<p>he lntPrpreUtmn they respectively give national , f i</p>
+<p>system to the other schools of the J 1 °30l,by&gt; for nuance, the Clurvaka, the Bua-&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>tu be the worship of silent contemplation, the Ula Glta recognises that all are not capable of liavii -</p>
+<p>o ? s 2 g e f</p>
+<p>r d of a‘i,bmittins to the</p>
+<p>of self-dental and adopting the same manner of&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>From the Brafanavadhi.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="vedanta-some-reasons-for-study.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: VEDANTA— SOME REASONS FOR STUDY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+VEDANTA— SOME REASONS FOR STUDY
+</div>
+</div>
+</a>
+<a href="the-ethics-of-the-vedanta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE ETHICS OF THE VEDANTA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE ETHICS OF THE VEDANTA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

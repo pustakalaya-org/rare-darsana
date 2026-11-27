@@ -1,0 +1,856 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-241124-text/the-ethics-of-the-vedanta.html">
+<link rel="prev" href="aspects-of-the-vedanta.html">
+<link rel="next" href="aspects-of-the-vedanta-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE ETHICS OF THE VEDANTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-ethics-of-the-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE ETHICS OF THE VEDANTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Aspects of the Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-some-reasons-for-study.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDANTA— SOME REASONS FOR STUDY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE ETHICS OF THE VEDANTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-ethics-of-the-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE ETHICS OF THE VEDANTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-ethics-of-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE ETHICS OF THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ethics-of-the-vedanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE ETHICS OF THE VEDANTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE PHILOSOPHY OF THE VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-the-vedanta-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE PHILOSOPHY OF THE VEDANTA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-future-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE VEDANTA AND THE FUTURE LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-the-future-life-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE VEDANTA AND THE FUTURE LIFE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-its-theory-and-practice.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VEDANTA— ITS THEORY AND PRACTICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="aspects-of-the-vedanta-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+ASPECTS OF THE VEDANTA (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-for-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE VEDANTA FOR THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-in-daily-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. VEDANTA IN DAILY LIFE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-ethics-of-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE ETHICS OF THE VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-ethics-of-the-vedanta">Chapter 1: THE ETHICS OF THE VEDANTA<a class="headerlink" href="#chapter-1-the-ethics-of-the-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-ethics-of-the-vedanta">1.1 THE ETHICS OF THE VEDANTA<a class="headerlink" href="#11-the-ethics-of-the-vedanta" title="Permanent link">&para;</a></h2>
+<p>edanta insists that the one condition that is essen­ tially necessary in the man who is trying to attain to the super-conscious state by following its principles is that lie should be perfectly established in the “ fourfold ways.” lhese fourfold ways are:— 1.</p>
+<p>The conviction that abso­ lute tiufli is outside the pale of ail, phenomenal existence.</p>
+<p>I hat the enjoyments which this life, in other spheres, affoirls, aie trifling indeed, and not worthy to be aimed at.</p>
+<p>I In. possession of these six 'treasures :—(u) the contiol of mind; (b) control of body and the organs; (c) the beaiing of heat and cold, pleasure and pain, uni all the duals, to a certain extent without feeling i isturbed; (dj the gathering of the mind from external objects at will, and directing it to the internal; (e) tin. faith in the fact that there is a stage and a better stage of life beyond, of which the sages speak—and tin y speak the truth ; (f) the holding of the mind to cue chain of thought, and forgetting all others.</p>
+<p>4. An intense u.siie to gain liberation by knowing the truth.</p>
+<p>We can set horn this how highly morality i.- regarded by the Vedanta; and indeed it teaches from the beginning that t ic man who has not established himself in morality can 31 ve&gt; at.ain to high spiritual truths. Then again, according to die Hindus, a man is born with the four following kinds cutics, and he must fulfil them first, before he can pass n to any higher stage of spirituality.</p>
+<p>The duties are desel as so many debts which every man owes by the fbl’t r' l</p>
+<p>'■ °^ his birth.</p>
+<p>The first is the debt to his ln?8’ 01 humanity ; and this is to be paid by comingg0od members of society, by charity , and by — ''doing unselfish good to all.</p>
+<p>The second is the debt to all the Itishis, or seers of truth.</p>
+<p>How is this to be repaid ? By belieting in them, by studying the Vedas, of such books as contain the revealed knowledge which these Kish is dis­ covered, and by trying to realise the high spiritual truthstaught by them and by trying to live up to them. 1 he third is the debt to the forefathers. This is to be repaid by be­ coming a good and dutiful son, by keeping up the line of the family unbroken by begetting children in marriage, and by bringing them up in the path of truth and religion. The last debt is the debt to the gods or the bright ones,, and this is to be repaid by worshipping them by means of sacrifices.</p>
+<p>These fourfold debts were, in ancient days, re­ paid in the first three of the four stages into which the life of a man was then divided, namely (i) Brahmacharya thelife of a student, in which absolute continence was kept up: (2) Garhasthya or family-life, into which the student entered by marriage after finishing his studies ; (3) Vanaprasthya or. forest-life, which the man took uponhimself after fulfilling the duties of family-life by bringing up his children and doing his duties as a member of society; (4) Snnyasa monk-life, which he gave up all ceremonials and devoted all his time and energies to realising his own oneness with the one infinite ocean of knowledge and Bliss. This was the general way in which men passed from stage to stage of their lives in olden times.</p>
+<p>But there were special laws for those who were exceptionally spiritual. They passed from the studentlife at once to the life of a monk, as was the case with Sukha, the sou of Vyasa and with Vamadeva and some others. In rhodern India, the life of a Hindu man is practi­ cally made up of only two s ages : —Grahi'sthya or house­ hold-life covers the first three divisions of the. old! X. MW -W y x / arrangement, and then there is Sanyasa or monk-life. Lven now the married man cannot take upon himself the duties of monk-life unless ho has performed and fulfilled all the duties of married life.</p>
+<p>In the Malwhirvana-Tantra, said,— “ He, who forsakes devoted wife and young children and takes to monk-life, will never be able to realise God, and will incur sin;’’— and this law has not at all become a dead letter.</p>
+<p>Marriage in India has ever been regarded as a sacrament and a very holy bond ; w has never been intended to serve as a charter for unbridled display of passion.</p>
+<p>The name for wife there is SuhatUirirmci’ii, i.e., one who practises religion with hep - lu; Tuul, or a partner in religion.</p>
+<p>This word itself shows how highly the marriage-relation between man and woman is looked upon.</p>
+<p>Man and wife were regarded as forming one whole, one unit, as is expressed in the term anlhtnuji, another name for the wife, meaning the half of the body. Lite Gods could not be pleased, no prayers would heard, if worship was not. performed jointly by husband and wife in their family-life.</p>
+<p>A beautiful story illustrating ;hi&gt; is related in the 8anhufft-iHg-vijaya, or the Cm 'ii/ests o f S’tnLara, the greatest metaphysician the world has ever produced, whom the Hindus regard as a divine incarnation. It is said that, when lie was travelling all over India and convertin':</p>
+<p>the country back to Vedantisin aber the downfall of Buddhism, he met a very teamed man, a great leader of men, who was teaching the ritualistic portion of -he I edas to a large body of pupils.</p>
+<p>He was of opiukm that the one end and aim of human life was to go to 'gher spheres of enjoyment by performing meritorious ^mks here on earth, and that all the Vedas and all the . seei8 (Rishis) taught to the same effect, and that to g-in the superior enjoyments which the higher world affordx''~4,dV«'ns one end and aim of the life of man.</p>
+<p>Sankara, when he met this man, told him that he was teaching a false doctrine, which the Vedas never advocated.</p>
+<p>So they entered into a discussion, making the wife of the man the umpire between the two, and with this condition, that the man defeated would become the disciple of the other. Days and nights were passed in discussing the question, and both sides held their ground very well ; till, on the seventh day, the man was defeated by Sankara and had to admit that not enjoyment but knowledge was the end of life, not going to the heavens but becoming one with the infinite Ocean of Knowledge and Bliss was the gist of the whole teaching of the Vedas. According to the condition with which they started, the man was called upon by Sankara to enter the monk-life by becoming his disciple.</p>
+<p>But the wife, who decided impartially in favour of Sankara, interfered and said</p>
+<p>“ My dear sir, don’t be overjoyed. You have conquered only the one-half of my husband. Here is the other half; you will have to conquer this before you can make a monk of him”.</p>
+<p>xnd Sankara had to defeat the learned lady before he could make the man his disciple.</p>
+<p>Those who have read the book know that he met with very hard work in his argument with the wife. This man eventually became one of the greatest of the disciples of Sankara, the best commentator on the writings of bis teacher, and a great leader of the monks of India.</p>
+<p>The one great point of the teachings of Vedanta is that man’s spiritual evolution does not stop with the evolu­ tion of a high code of ethics alone, but there is another higher step to which be reaches, another link in this process of evolution and involution which completes ‘ lie circle.</p>
+<p>xnd this step is to be gained, not by denying, but by the fulfilling of all laws,— not by throwing overboard. a!T duties, Imt by the right performance of all duties, not by discarding society, but by being useful members of it, not by contracting the self, but by expanding it to its farthest limit, not by a man’s thinking of himself as a cutand-dried entity separate from the universe, but by feeling and realising that he is one with this universe,</p>
+<p>'lliis universe, according to Ramanuja, the great leader of the qualified Monists in India, has been produced by the con­ traction of the knowledge of the soul, by the soul’s forget­ ting that it is the store-house of all knowledge and bliss, and that it is one with the Infinite Ocean of Knowledge which forms the background of the universe, and called God, or the Absolute, or Brahman, or Atman, or by so many different names.</p>
+<p>And liberation is to be attained by the expansion of the knowledge of the soul, when it will feel its union with the Divine and with the universe which is nothing but a projection out of the Divine.</p>
+<p>Monism goes only a step further than the position of Ramanuja, and teaches that perfect liberation is to be attained when the ■ individual soul will not only feel this union and see the unity in the sum-total of all these differentiations, but will feel its identity with the Deity.</p>
+<p>This stage the Ye danta describes the state realisation, or the super-conscious.</p>
+<p>The three states of the human mind, the sub-conscious, conscious, and the super-conscious, are not three distinct minds, but the three different stages - of the one and the same mind.</p>
+<p>Modern science has discovered the process in the theory of evolution, how the sub-conscious develops into the middle plane, the con­ scious existence, and the Vedanta is one with it as far as 1‘ Soc.-,, but it says further that this leaves the evolution (&lt;n ao the edanta says the involution) incomplete; the Cot.i;clouo will Lave to develop intotbe super-conscious, and</p>
+<p>A SP E C T S OP T H E V E D A N T A • then alone will the process be complete.</p>
+<p>All our struggles individual, social and human, are for that end trying to gain that higher stage.</p>
+<p>There alone will man find the petmanent basis of ethics, of religion, of everything..</p>
+<p>llieu, if an illiterate man enters, he will come out a sage, a prophet.</p>
+<p>The founders of the different religions, tin, religious giants whom the world lias produced, and will produce in the future, have been and will be men who raise and will raise themselves to this higher stage. ' This is the stage which was described byT Buddha as Nirvana, by Christ as being one with the Father, by the Maliornedan Sufis as Analhak, union with the truth, and in the famous aphorisms of the Vedauta as “ Thou art that Infinite Ocean of Knowledge and Bliss"</p>
+<p>or “ I am that Absolute Brahman.”</p>
+<p>The universe, according to the Vedanta, is one indi­ visible whole.</p>
+<p>It is by mistake that we think ourselves separate from the rest of the world.</p>
+<p>In the external world, ■ our bodies represent so many different points in the one vast ocean of matter, in which there is no break.</p>
+<p>Behind that lies expanded the one universal ocean of mind, in which our minds but represent, so many different whirlpools, and behind that even, is the Soul, the Sell, the At.nan, the store house of ad knowledge, power anl bliss.</p>
+<p>So though there is but one soul shining above, there are so many millions of reflections outlie millions of whirlpools in the mental ocean, and these reflections are nothing but so many individual ages.</p>
+<p>So that when a man raises himself to the super-conscious, he sees the One Sun that is shining above the mental ocean, lie knows that be is not a particular reflection but die Sun himself, who haj given rise to all the reflections in the ocean of fine matter, called the mind. And where lies the basis of all ethics?</p>
+<p>In the tact that I</p>
+<p>T U B ETH ICS O F TH E V E D A N TA ;avn one with, anrl not. separate from, the universe, that in injuring you I injure myself, in loving you 1 love myself. In the fact that behind this manifold diversity there is unity, or, as the Vedantist says, behind these names and forms, there is that one eternal, unchangeable Ocean of Knowledge, and Bliss, which is our real nature.</p>
+<p>“ This universe has been projected out of that Ocean of Bliss Absolute”.</p>
+<p>That Divine is trying to manifest itself through these names and forms, and the evolution of nature into higher and higher forms is caused by this struggle ot the Itivine within, to manifest itself better and better.</p>
+<p>Or as Patanjali says in his Yoga Aphorisms,</p>
+<p>“ The change of one species into another is by the infilling of nature.</p>
+<p>Every form or organism is a conduit through which the Divine is tiying to manifest itself and all that we need to do is to remove the barriers, which obstruct this flow of the Infinite within.</p>
+<p>With every act ot love and sympathy, every performance of duty, every observance of morality, man is trying to go beyond himself by feeling himself one with the universe. is abnegating his lower self, and does not in tin sehtihnegation lie the basis all ethics ?</p>
+<p>Examine all the ethical codes which the world has ever produced and you will find this one great fact taught, to live up to the higher self by denying the lower.</p>
+<p>C onsciously unconsciously, every code ethics is leading to that.</p>
+<p>They may not give yon adequate reasons why 8 man sha’l be moral and deny himself, hut aie we Uul thinking according to the laws of logic with every act of reasoning, though we may not have read a binK'« page of logic?</p>
+<p>The Vedanta supplies the reason ■why we I,.mid be moral, why wo should d&lt; good to others why we should love all humanity as mi solve.</p>
+<p>Behind V V ^ 8 &#36; ^ y</p>
+<p>A SPECTS OF TH E VED AN TA all these varied codes of ethics lurks that one great truth that are one with the</p>
+<p>Universe. He who lives up to that one. central truth has truly renounced himself.</p>
+<p>He who does not know this truth but tries to become a perfectly moral man, in thought,, word, and deed, he too is unconsciously living up tothat truth.</p>
+<p>The word renunciation has got a very bad name now-a-days.</p>
+<p>Yet every religion has enforced it often and often.</p>
+<p>It is the corner-stone upon which all religions,, all ethics have been built.</p>
+<p>Nay we are practising it every day of our lives consciously or unconsciously.</p>
+<p>A man loves his wife, his children, his country, what is he doing all the time?</p>
+<p>Is he not. renouncing himself?</p>
+<p>True renunciation, which every religion teaches, does not consist in isolating one’s self from everything and every being, but in ex­ panding one’s self more and more widely, embracing the whole of the universe in one’s self by love.</p>
+<p>For notin isolation or contraction, but in expansion, consist life and progress; this is the teaching of the Vedanta.</p>
+<p>Examining the different standards of ethics in diffe­ rent countries and different religions, find that they vary from one another many particulars.. What is regarded as moral in one country and one religion is not regarded go in another.</p>
+<p>In short, take the most general principles and you will fin-1 them almost identical with one another, but go to the parti­ culars and you will find them to differ from one another, more and more widely.</p>
+<p>What makes thi difference ? Uoes the Vedanta give any answer to it?</p>
+<p>Yes. order to understand this, we shah have, to examine little what the</p>
+<p>Saukhya says about the, origin of the co.-i.-i.oa, and the supplement ot the Vedanta upon it, Maya, or Prakriti, or the creative principle of</p>
+<p>Iswara,.</p>
+<p>ruler, is made up of the harmonious and even flow °f the three qualities or particles [for they are synony­ mous] of Sntwa [the bright and effulgent], Rajas active], and Tanias [or dull and opaque],</p>
+<p>This even flow is disturbed at the beginning of the cycle, when creation starts afresh, and the three begin to act upon one another.</p>
+<p>They produce first the</p>
+<p>Prana</p>
+<p>[the cosmic or primal energy] and the Akasa [the primal matter]. Then the Prana begins to act upon the Akasa and produces or evolves first the mental ocean (or the universal con­ sciousness) and the individual whirlpools (which represent the individual minds.)</p>
+<p>Then out of this mental ocean is evolved the gross ocean of matter and the gross individual forms.</p>
+<p>tSo that as individual whirlpools in the ocean of mind and as gross manifestations we shall always va y. Look at the particular differentiations and you will never hud any two of them exactly alike.</p>
+<p>But there is unity behind the diversity, there is a centre to all these radii. Grasp it and you grasp the whole thing.</p>
+<p>Nothing which is true for one mind exactly fits another.</p>
+<p>What is law then ? It is the method manner which our minds grasp and connect series of mental phenomena. It is also internal and not external, and what is known as general or universal laws, such as gravitation, etc., which apply to all individual minds, are the methods by which our minds connect themselves with one another and with the whole of this mental ocean.</p>
+<p>These universal laws are also relative, and apply only to those minds which are in the same degree of vibration, or, in other words, in the same l&gt;*ane of existence.</p>
+<p>But to beings whose minds represent matter in a different degree of vibration, those laws will not</p>
+<p>. S°od.</p>
+<p>They have different laws for their plane of e*tsteacc, different methods by which [they perceive the connection between themselves and the whole mental ■ocean, feo we see that if we pay attention to particulars, we shall find that every particular differentiation has its ■own laws.</p>
+<p>If we rise a little higher in generalisation, we shall find different laws for different planes of existence, and when we rise to the highest, to the Ultimate Unity we go beyond the province of all law; for how can there be any law where there is no differentiation, no two, not even the subject and the objects.</p>
+<p>There alone the law-maker, the law, and the objects of law become one, and this is the highest point of evolution.</p>
+<p>Law is only possible in the realm of relativity.</p>
+<p>This wonderful system of ethics, and the philosophy of ethic was not built in a day.</p>
+<p>It must have taken ages for the Hindu mind to evolve it.</p>
+<p>It is very difficult to •determine the exact date when it was found out.</p>
+<p>But this at least can he said, that the Hindus were the first to ■discover it; and from the day of its foundation, it has helped and still is helping almost all the great religions of the world.</p>
+<p>It influenced Buddhism, the first missionary religion of the world, directly.</p>
+<p>Through the Gnostics and the Alexandrians, it influenced Greek philosophy.</p>
+<p>It is said that Pythagora8 went to India and the influence of Hindu ethics i ; distinctly traceable in I113 doctrines.</p>
+<p>And lastly, this system of ethics influenced directly or indirectly Zoroastrianism and Christianity.</p>
+<p>In order to trace the gradual evolution of ethics, and the philosophy of ethics, it is necessary that we should consider a little of the history of India.</p>
+<p>The one great peculiarity of India drat the student of history finds, ia that the Hindus never regarded anything as unnecessary to be thrown away; they believe that man travels from truth to tratl' anti not from error to truth.</p>
+<p>What is truth ^ Torone mind under some circumstances might not appear as truth when one arrives at a higher stage in the process of’ evolution ; yet that apparent error helped him to come up to the higher truth, and there will always be found minds which have arrived only at that point in the appre­ ciation of truths.</p>
+<p>For is not truth as we know it as much relative as any thing else, and have we arrived at any truth which will always remain unchanged, however much the environment may vary ?.</p>
+<p>So the Hindus always pre­ served the lower truth which helped them to come up to the higher ones.</p>
+<p>For instance, starting from Dualism when they discovered or evolved the higher truths ot qualified Monism and ultimately Monism, they did not throw away ■dualism, or qualified Monism, but regarded them as stages in the process of development.</p>
+<p>They had no quarrel with them, for they knew that in order to come up to Monism, man must rise through the other two stages.</p>
+<p>And so on with all other physical, social, and moral truths.</p>
+<p>For instance, they knew writing thousands of years ago, and yet committing the edas to memory and not. depending upon the books is re­ garded as sacred even now, and there are many who •do it up to the present day.</p>
+<p>The production of fire by friction with two pieces of dry wood was probably the primitive method pursued thousands of years ago, and yet it is done by the priests even now in performing .-ome of the sacrifices.</p>
+<p>These instances will’suffice to convince that if there is any country in which the greatest number of links in the process of evolution in any department can be found, it is India, for in other countries men have always considered that they are travelling from error to truth and hav, thrown away as unnecessary all the lower steps ot the ladder by which they have come up to the higher.</p>
+<p>This «NM4 4&lt;JS y extreme veneration for the past has preserved many thingsas they were thousands and thousands of years ago.</p>
+<p>The first great positive fact that comes before us in the early history of India is that Vyasa, a great sage, divided and classified the Vedas into the four great divisions,, the Kik, the Sama, the Yajus, and the Atharwau, and that lie collected all the historical narratives up to that timeand called them the Maha-Bharata, or the history of the great descendants of the king Bharata.</p>
+<p>This Vyasa was a contemporary of Sri Krishna, whom the Hindus regard asthe greatest of all divine incarnations. Vyasa divided each of the first four divisions into three parts, the Samhitas [thehymn portion), the Bralnnanas</p>
+<p>[the application of the hymns to different sacrifices and the directions how thedifferent sacrifices are to be performed], and the Upa nishads [the knowledge portion].</p>
+<p>So each of the Vedaswas divided in fact into two great portions, the sacri­ ficial or work portion, which included the Samhitas and1 the Brahmanas, and the knowledge portion, or the- Upauishads.</p>
+<p>After classifying the Vedas, Vyasa wrote also the famous Aphorisms the</p>
+<p>Vedanta, or the philosophy of the Vedas, based on the knowledge por­ tion of them.</p>
+<p>He had a great disciple, who supplemented' his master’s works by writing a philosophy of the works portion of the Vedas, known as the Purva-Mimamsa. is difficult to determine the age of Vyasa and Krishna, but Hindu scholars are one in their opinion that the age of Krishna preceded the age of the Buddha, and that Kama, file hero of the great Epic Ramayana, was born before Krishna.</p>
+<p>So the early history of India before the advent cf Buddhism may be divided into th«se three great periods</p>
+<p>The earlier Vedic period, before the Vedas were classified.</p>
+<p>THE ETHICS OF THE VEDANTA</p>
+<p>The period of Ramayana, the age of Rama aucf^^ "Vasishta.</p>
+<p>The period of Maha-Bharata, the age of Krishna and Vyasa.</p>
+<p>The first of these three periods must have covered many thousands of years, and all that know •and can know of the period is from the narratives in the</p>
+<p>Vedas ^ themselves.</p>
+<p>The facts that gather •from those narratives show that the</p>
+<p>Aryans have •already come to the rich valleys of the Indus and the Ganges, and have already settled there by conquering the aborigines.</p>
+<p>They were a nation of growing people, with young blood in their veins, highly moral, and religious. They were pushing their inquiries into every department. Truthfulness and morality were regarded very highly. The marriage system had already been introduced, and chastity un women was highly honoured.</p>
+<p>The caste system was ■already growing naturally amongst them, and they had divided themselves into the two castes, the Brahmins and the Kshatriyas (or the warriors).</p>
+<p>Those who were highly ■advanced in spirituality in society and were devoting all their energies towards that end were regarded as Brahmins, and the rest, who were devoting their energies to conquest and war and other affairs, were the Kshatriyas.</p>
+<p>We, find 'that this caste system was not regarded a3 very rigoroustlie best raeu in society were regarded as Brahmins, ami the qualities of a m m m ide him a Brahmin ai i not the circumstances of his birth.</p>
+<p>We find that men from the dower ranks were continually coming up and being regarde ’</p>
+<p>Brahmins, and that Brahmins were not only teachers of spirituality and performers of sacrifices, but. that they were mining the armies in times of necessity, and some of them *'«ve great generals and teachers of the art of war, dnwu</p>
+<p>A SPECTS OF TH E V ED AE TA to tli■■ time of the Maha-Bharata, where it was related that almost all the famous warriors of the age had learned the art of war from Brahmin teachers.</p>
+<p>Everywhere, we find the trace that the caste system arose naturally on account of social conditions, as in every other nation, and had nothing" to do with their religion.</p>
+<p>Then again, we find that they had already made considerable advances in material civili­ zation.</p>
+<p>Grammar, Astronomy, and Music, were regarded as essentially necessary for a man’s education, and for the reading of the 'edas.</p>
+<p>In reading the 1Jpanishads or the1 knowledge portion of the Vedas, which must have evolved long after the Samhitas, or the hymn portion, we find that the Hindu mind had evolved with long strides.</p>
+<p>They had already found out a great system of philosophy, the Sankhya system, for we find mention of the founder of this 8vstem [the sage Kapila] in one of the Upanishads.</p>
+<p>“ Thou who gayest birth to the great seer of truth,. Kapila, in the beginning,” etc.</p>
+<p>The Polytheism of the Samhitas has already come to Monotheism; nay, some o f the great sages have already arrived at the truths o f monism and the unity of the soul.</p>
+<p>The Devas, or the bright ones of the Samhitas, have come to be regarded asso many positions in the universe which good and righteousmen go and occupy for a certain number of years, by per­ formance of meritorious actions here, and the higher spheres or heavens were regarded as being as much sub], jt to change and destruction as this earth. The theory of the cosmology of Kapila, that nature is evolving and involviu, from all eternity, has been universally adopted. Looking at material civilization, we find descriptions of the c u-ts of good and great kings, as .Tanaka in the Chandogya, of female education, and institutions of female mo.iks, who were discussing abstruse metaphysical quest h e ETHICS OF THE VEDANTA</p>
+<p>. Witts' Dons with the men in the courts of kings, the description o f Aranyakas, or men u iio with their wives were living the latter part of their lives in beautiful forests or by the sidesot rivers, and devoting themselves entirely to religion and meditation.</p>
+<p>All along we find traces of the fact that the development of a high spiritual life, by becoming moral in thought, word, and deed, and by fulfilling all the duties in the family and in society, has become the end of the life of man.</p>
+<p>Another curious fact comes to our notice in reading the Wpanishads.</p>
+<p>The Brahman caste we have seen is highly extohed in the Samhitas, or the hymn portion, as in the hj nm to the Purusha, or the Supreme Being, in the liig ^edn Samhita, where the evolution of all nature, or all the Pattieular manifestations from the infinite being, have eeu describe*},</p>
+<p>The Brahmin caste is described as having:</p>
+<p>out of the month of the Supreme Being, thus showing; its supremacy over all others.</p>
+<p>But in reading some of the panisliads, we find the Ksliatriya, or the warrior caste,, xtolled above all.</p>
+<p>The Kdiatrivas are described as the minders and teachers of the great truths of monism.</p>
+<p>This lows plainly that the word Brahmin, applied to men origially in its literal sense of the know er ot the Brahman, or l ,e ' “ finite being, has become degenerated, and the word, rah min has come to be applied to the priests, who have lade the church and religion their profession.</p>
+<p>Coming to</p>
+<p>‘d Barney an a and the Malm Bharata, wo find that</p>
+<p>Biahnih, caste has again risen to the top.</p>
+<p>The casteotl' 1 -,live- produced some very great seers, us Vnsishta and ap. • b'</p>
+<p>noble lives helped to bring the caste forward aii.</p>
+<p>113 " ‘“"t on very well for some time, till, long gone (j* ’ ’‘fiuence of Krishna and the Bhagavad-Gila had</p>
+<p>" II’ " e fi"fi the Brahmins degenerated again Into priest-craft, trying to shut out the real religion of the Vedas from the mass of the people and preaching to them only of sacrifice, and going to heaven, as the end of man’s exist­ ence. But before we pass to the consideration of the reform and life brought back again to the people by the mighty heart of Buddha, we shall have to trace the evolution through the two ages of</p>
+<p>Ra may an a and the Maha- Bharata.</p>
+<p>The ages of Rainayana and the Maha-Bharata are interesting to the student of history inasmuch as they show the effect which the high ethics and philosophy which the Hindu mind evolved during the time of the Upanisliads, had on the daily life and progress of the people.</p>
+<p>High ideals of character in the social and religious field come before us one after another.</p>
+<p>Great men in every depart­ ment of life attract our attention, and women who were ideals of chastity and virtue.</p>
+<p>The family relations and the social relations were based on as good a ground of morality as we have now, at the present day, in any country sir society.</p>
+<p>Nay even more judging from the records of the period, we find that the people of that age ■obeyed the moral laws far more than we do at present with all our boasted talk of ethics and ethical standards.</p>
+<p>Mark the truthfulness, the self-control, the love of what is good and noble in Rama, or Yudbisthira, bow many ot us come up to that to-day ? or the noble self-sacrifice of the great hero Bhishma ; is it any way inferior to the sacrifice which the noblest of us has made to-day for love of our parents ‘f</p>
+<p>Looking to society we find that with the extension of kingdoms and the growth of a high order of civilization, the caste system has grown side by side.</p>
+<p>'J lie people have been divided into the four castes, and the caste laws have ■■[Own more rigorous than in the time of the U panishads^ t i ie e t h ic s o f t h e v e d a n t a The lower castes are fast becoming in a way hereditary trade-guilds, but between the two higher castes we find communication, and intermarriages ; and it was not until after the age of Krishna and the Maha-Bharata that we find the two upper castes absolutely separated.</p>
+<p>L'lie battle of Kurukshetra marks a great change in the social and political life of India, and not only of India but the adjacent countries of Afghanistan and Persia, and the kingdom of Bahlika or Balkh ; tor in the Maha-Bharata we find that all these countries belonged then to the Hindus; the people intermarried with one another and the kings of these •countries fought in the same field, either on one side or the other.</p>
+<p>Of course, the whole of India and the adjacent countries were divided then into little states, and the ruler ■ °f each state was called the king of that state, and the king who conquered in battle all the others was recognised as ♦he emperor of all.</p>
+<p>Almost all the kings who joined in the fight at Kurukshetra were killed.</p>
+<p>One great factor of society, the warrior caste, became thus almost annihilated. The result was that the other half, the Brahmins, suddenly rose to great power.</p>
+<p>The high spiritual teachings of Sri Krishna and the Bhagavad-Gita, went on very well for some time.</p>
+<p>But the disturbed balance *n society was never restored, and the conservation of power grew more and more on the side of the priests.</p>
+<p>Education, which was up to this time in the hands of the upper classes, foil entirely into the hands of the Brahmins.</p>
+<p>The Brahmins thus for­ getting their real aim in life became more and more selfish and tried to obtain more and more power in society. ^They ^egan to preach that pleasing the gods, the bright ones, by</p>
+<p>!ans of sacrifices and coin"1 to heaven is the end of man.<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">1</a></sup> ..jMgtlie life of a monk, and the great mass of people in society had become more ignorant and superstitions, day by day, when the great Buddha, “ the ocean of light and com­ passion", took his birth.</p>
+<p>He joined the order of monks in his thirtieth year and by means of his pure life and courageous preachings, succeeded in bringing back the true Vedanta religion to the people.</p>
+<p>He preached against the caste system, the killing of animals in sacri­ fices, and against sacrifices in general.</p>
+<p>Before the birth of the Buddha, the people of India were a great race of meat-eaters and wine drinkers.</p>
+<p>He preached against both, and drove these vices from the country; and the influence of his teaching is still there inasmuch as the Indians even at the present day' are a nation of vegetarians and teetotallers.</p>
+<p>Buddhism was in fact a great social reform.</p>
+<p>It broke down the caste 3ystem and freed society from its evils, and it brought education and religion from the forest hack again into society : for the religion which Buddha taught is nothing more nor less than the Karma- Yoga of the Vedanta, which teaches that unselfish work will lead men to the highest stage of development, the super-conscious state.</p>
+<p>Freed from the trammels of ignorance by the power­ ful touch of the Buddha, society and the people rose again to a high stage in progress.</p>
+<p>The condition of India of this period can best be seen by reading the accounts which the Greeks have left of the country' and the inscriptions of the Buddhist king, Asoka. Iu the Greek accounts, we find that the people are strong and brave and highly moral, so much so that in many places there was no use for any law-courts.</p>
+<p>Truthfulness is natural to tin m.</p>
+<p>The women are all chaste and beautiful and educated.</p>
+<p>They are a very kind people and extremely hospitable.</p>
+<p>In the. inscriptions of As ok a, we find that India is the first country which sent missionaries of religion to Persia, to China, to Antioch, to Alexandria, and to various other countries.</p>
+<p>The root of all religions, so runs the in­ scription, consists in this— “ to reverence one’s own faith and never to revile that of others.</p>
+<p>Whoever acts different­ ly injures his own religion, while he wrongs another’s, i.'uty is in respect and service.</p>
+<p>Alms and pious demons­ trations are of no worth compared with the loving-kindness of religion.</p>
+<p>The king’s purpose is to increase the mercy, charity, truth, kindness, and piety of all mankind.</p>
+<p>Good is liberality ; good it is to harm no living creature ; good is the care of one’s parents, kindness to relatives, children, friends, servants.”</p>
+<p>In time, Buddhism got mixed up with phalla's worship and other symbols and ceremonials prevalent in Tibet and other parts of Asia, and degenerated India more than elsewhere.</p>
+<p>The Buddhist preachers began to teach that total extinction or annihilation was the meaning of Nirvana and the end of life, and that there was no soul, uo after-state of existence. The result was the pe &gt;ple became degenerated day by day as is shown in the mass of writings of the period, the later Purattas and the lower Taut'as. But nowhere has been the truth of the saying of the Bhagavad-Gita, so much illustrated as in India, '‘ When viiim; becomes corrupledj and irreligimi prevails, 1 take m) . , 7 '’ au&lt;^ establish religion again.” The birth o. the great-teacher, Sankara, at this time saved the country again from the bondage of vice and corruption.</p>
+<p>He is perhaps the greatest philosopher that India has ever produced.</p>
+<p>His Pmo lit,, ami great ge„iils enabled him to guide the country •&gt;ate through the period of religious anarchy which prevailed at the downfall of Buddhism.</p>
+<p>He wrote his famous commentaries on the Vedanta aphorisms while he was only sixteen, the study of which made Schopenhauer predict that the study of Vedanta will produce as great a revolu­ tion in the West as the Renaissance did during the Middle Ages.”</p>
+<p>He joined the order of monks early in his life and spent the last sixteen years of his life— for he lived onlj’ up to his 32nd year— in converting India back to Vedantism from the corrupted form of Buddhism.</p>
+<p>The ethics and the philosophy of all ethical standards according to Sankara, we have already seen.</p>
+<p>It remains now only to see what effect the teachings of Sankara had on the life of the people.</p>
+<p>The date of Sankara is, like the chronology of most other things in India, wrapped up in mystery, i'lia Hindus place him nearly as far back as the first or the second century after the birth of Christ, while modern scholars place him between the Gth and 7th centuries of hat era.</p>
+<p>In any case, the Mahomed an con­ quest of India took place long after the birth of Sarlkara and the account which the Mahomedans give of the country and the people will suffice to show the high ethical condi­ tions in India brought about by the teaching of Sankara’s philosophy.</p>
+<p>The Mahomedans, when they first came to India, fount1, the people brave, loyal, truthful, kind, and hospitable.</p>
+<p>They would not be false to their enemies or use fuic unfair means even in the battle-field.</p>
+<p>They would not march their soldiers over their enemies’ corn-fields, or -poison the wells, which the Mahomedans did often.</p>
+<p>The women were very chaste, and the men were perfectly moral and peaceful.</p>
+<p>The women had an almost equal position in society, as the laws as regards property and inheritance show.</p>
+<p>Then again, reading the history of the Mahomedan period, we find that almost all the great generals and politicians were Hindus.</p>
+<p>Names as Alan Singh and Jay a</p>
+<p>THE ETHICS OF THE VEDANTA Singh and Todar Mull were the great supports of theempire.</p>
+<p>The immortal bravery of Rama Pratap of Chitore, and Shivaii in the south shows that the nation had not died out.</p>
+<p>The immortal names of many noble women, " ’bo shed their blood for the country confront us. heroism and wonderful military genius of Chand Bibi, the bravery of the women of Chitor and the calm and well-balanced political abilities of Ahalya Bai, strike us with admiration.</p>
+<p>But the general effect of the Mahomedan rule was deteriorating to progress. The caste system grew more end more rigid as the Mahometans tried to force their religion on India.</p>
+<p>The Zenana system was a copy of the conquerors in some places, and mothers a natural outgrowth of their persecutions.</p>
+<p>But the conquerors gained much. The study of Hindu philosophy and ethics calmed their fanaticism, produced amongst them the order ot the Suiis and brought them to a high condition of moral develop­ ment.</p>
+<p>The change which has been produced in them by coming in contact with the Hindus is well seen when we compare the Mahomedans outside of India with those who are living there.</p>
+<p>One more influence remains to be traced.</p>
+<p>It is that of Christianity.</p>
+<p>Those who believe that Christianity will supply India with a higher system of ethics or a higher religion are mistaken indeed.</p>
+<p>The student of history knows well the fact that the high system of ethics which Christianity teaches evolved in India long before the birth of Christ and not only evolved but was carried into practice in the daily life of the people.</p>
+<p>But the one fAc-it thing which Christian people have done in India is u tiai ot free thought.</p>
+<p>Before the English airived, the, mntiy V as too much tied up with the old authorities, and ibc 11y of thought was almost abolished.</p>
+<p>Western edv "cation has helped progress by bringing back again the liberty of thought.</p>
+<p>Then again, trade competition with Western nations is breaking down the trammels of the caste system every day.</p>
+<p>Comparative study of the differ­ ent religions lias brought home the conviction that the ethical standard of Vedanta, if not superior to all is inferior to none.</p>
+<p>But the one bad thing which the Christians have done and still are trying to do is to belittle and destroy the high ideals of the nation.</p>
+<p>If India knows anything and has anything to give to the world, it is her religion, and she knows only too well how to judge of a system of ethics and religion, if it is not carried out in the daily life of its preachers.</p>
+<p>Day by day, it is coming out clearly that India will accept Christ as one among her many high ideals but will never become Christian by giving up her own.</p>
+<p>The one strong fact which shows the strength of the Vedanta and its ethics is that it has survived and triumphed in its turn over all the numerous invasions of the existing great religions.</p>
+<p>It does not require a strong centralised government to push its ethics and religion which many other religions do as shown in history.</p>
+<p>Where is the old religion of Zoroaster, now that the political supremacy of the Persians has gone down ? Or of Islam ?</p>
+<p>Going down every day.</p>
+<p>But the principles of the Vedanta religion have survived and triumphed above all, though India has been in political bondage for many hundreds of years. The religions of the Huns, the Goths, the Parsis, the Mahomedans, and of the Buddha, and Christ too, have tried and are trying to assert their influence, backed by strong centralised governments.</p>
+<p>But the Vedanta has in­ corporated them all within itself and will ever do the same, because it is based on principles broad as the heavens, which underlie every particular religion, because it teaches that</p>
+<p>THE ETHICS OF THE VEDANTA the whole universe is one indivisible unit, so that by-loving you, I love myself, and by bating and doing injury to you, I am doing the same to myself, and because it teaches the grand truth that all the different religions are 'true; they are so many different ways to attain to that infinite Ocean of Knowledge, Existence, and Bliss.</p>
+<p>II. By Mr. N. VYTHINATHA AIYAR, m.a * r p H E doctrine of karma is, in all its essential features,.</p>
+<p>the same for the three systems of the Vedanta philosophy.</p>
+<p>Whatever may be the conception formed of the ultimate nature and lot of the individual Jiva, whether they regard it as the supreme soul in temporary obscura­ tion, or as a distinct entity now and for ever, and whatever view they may hold regarding its relation to the Brahman, Hindu philosphers are in entire accord on the question of the force that determines for the individual his career upon this earth.</p>
+<p>The life of each man is shaped for him in the main by karma or conduct.</p>
+<p>But what is this karma, which is so potent over our lives? A bare statement of the. theory in its extremes! outlines seems to bring it perilously near to fatalism.</p>
+<p>But the two are quite distinct and even dia­ metrically opposed.</p>
+<p>The latter is destructive of all respon­ sibility in man; it reduces him to a mere automaton ntovin"’ along grooves cut out from him by an inexorable power.</p>
+<p>The Hindu conception of the human will and human responsibility is far different from this.</p>
+<p>The question of the Liberty of the Will, originating in most part in the unfortunate application to the Will of the term Liberty, a term that has no more connection ■with it than any otb'r term like whiteness, sweetness,.</p>
+<p>this controversy seems to be unknown to Hindu Philosophy.</p>
+<p>But. the. doctrine of karma leaves to the individual will the maximum amount of freedom that<sup id="fnref:p99-1"><a class="footnote-ref" href="#fn:p99-1">2</a></sup></p>
+<p>t h e e t h i c s o f TH E VEDAKTA may be claimed for it: it makes the individual and the individual alone responsible for the whole of his career here, lie is not under the control, in his voluntary actions, °f any irresistible power external to him ; lie has not to suffer vicariously for the sins of others ; and he cannot hope for redemption through the various expiation of another. He knows that- he has to bear the whole burden of his conduct himself.</p>
+<p>Yes, all the deeds that men have done,</p>
+<p>In light of day, before the sun,</p>
+<p>Or veiled beneath the gloom of night,</p>
+<p>The good, the bad, the wrong, the right,</p>
+<p>These, though forgotten, re-appear,</p>
+<p>And travel, silent, in their rear.</p>
+<p>ibis escort of karma, which thus ushers the individual into this world, is the aggregate of his deeds, good and bad, in his past lives. This is his Sanchita karma, the aggregate of past deeds. Of this total aggregate, each particular deed works out its results on the individual in its due course. V, hen a Jiva enters upon its career of life in a particular animal frame, it does so in expiation of some one of its deeds in the past.</p>
+<p>This, of which each one of us is now experiencing the result and which has given ns this panic liar physical and mental configuration, is known as at abdlia karma the commenced deed. The deeds which " e may perform in the future form the Aqami karma. The entiie exhaustion of the aggregate '.irrma of the individual would be tautamount to final liberation from tiie bonds of iie and death, and henes would mean salvation.</p>
+<p>To this exl iiistion the individual has to work his way and destroy at cumulated karma of the past with the aid of his •il ' h' 1 ^ *'"* present mid his future.</p>
+<p>But the course,</p>
+<p>^ en .trcd upon by him under the influence of what is as ]J&gt; a* nhflha karma, must be gone through to the</p>
+<p>Our present life belongs to it : and we cannot shake it off in the middle.</p>
+<p>But while undergoing the effects of this much of our deeds in the past, we may also be working our way to the final liberation from the ■sway karma, and to salvation, by means of a virtuous life.</p>
+<p>Here, at this stage of the argument, arises the question as to the nature of virtue.</p>
+<p>To a life of virtue, the Vedantin ascribes the important result of relieving the human soul from its burden of karma.</p>
+<p>Virtue or good woiks lead to knowledge, and knowledge leads to salvation. A blind observance of the dicta of religion is useless ; and knowledge without works is still worse:</p>
+<p>All (who worship what is not real knowledge, who are engaged in works, good though they be) enter into blind darkness; those who delight in real knowledge [without the practice of virtue] enter into greater darkness.’</p>
+<p>It is only those who know “ at the same time both knowledge and non-knowledirV’t [virtuous w uksl that can overcome death and secure salvation.</p>
+<p>We should realise in the first place the fact that this body is perishable and that virtue alone can lead to “ true knowledge.” But we must also remember that attainment of true knowledge does not take away the need for a virtuous life.</p>
+<p>-Sages like Janaka did not deem it proper to abandon their duties and responsibilities even though they had ascended up to the highest steps of wisdom. “ My body ends in ashes. Oh ! Mind, remember; Remember thy deeds !''£ Such is the solemn adjuration of the Vedantin to his mind.</p>
+<p>It is not to forget himself; nor is it to forget its deeds ; and all the while, it should also remember that the “ body ends in ashes” . *</p>
+<p>*Iaa. V i . 9.</p>
+<p>t Ikiil 11.</p>
+<p>t Ibid. 17.</p>
+<p>THE ETHICS OF THE VEDANTA</p>
+<p>What are the deeds which the mind is thus abjured to 'remember, and the man to perform? The believers in a personal God have an easy answer to this question.</p>
+<p>The •commandments of the Divine Ruler of man form the basis dor the distinction of right and wrong.</p>
+<p>1 he followers of Sankara, on the other hand, to whom the Bt &lt; Julian is not a personal entity distinct from the individual soul, may be 'Supposed to be in a fix in answering this question.</p>
+<p>"W here nre they to seek for the foundation of ethical distinctions? I he world is an illusion ; the human soul is but a temporary sojourner in the physical surroundings of its own creation.</p>
+<p>But the bonds of karma must be served; •^nrl this can be done only with the help of knowledge, and ^knowledge can be attained only by good deeds.</p>
+<p>And it becomes incumbent on them to explain how this is to be accomplished.</p>
+<p>We confine our remarks in this article to the teaching on this subject in the Isarotiia Upanishcd^ which gives a dnief statement of the Vedanta doctrine of ethics.</p>
+<p>It con­ sists of but 18 slokhas : but in this short compass it gives a clear account of the ethic*, acceptable equally to all the ■three branches of the Yedantic school of thought, it is unnecessary, as we have said, to dwell upon the ultimate foundation of ethical distinctions in the case of the be lievers in a personal God.</p>
+<p>[jet us see how the Adwaitin also can secure an efficient basis for the inculcation of virtuous conduct in life.</p>
+<p>I he lancasyu ( ’p /nishii'l teaches that men should live, ■work, know and attain salvation.</p>
+<p>Life is not to be thrown novay by him.</p>
+<p>The human soul has a goal to win; that g°«! i.;, in rlio view of the Adwaitin, the recognition of its oneness with the linthnum.</p>
+<p>Though the Jiv(‘ is to all Appearance only a deluded and shackle 1 |oy of the pheno- '-irrgnal world and of karma, it is yet the all-embracingand all-pervasive spirit of the Universe.</p>
+<p>Into the logical basis of this doctrine, it is not our purpose to enter at present.</p>
+<p>Its ethical aspect alone concerns us here. T!i ere is an aspect of the Adioaita theory that places it in a position of advantage ethically.</p>
+<p>It is the eminence of towering grandeur to which it raises the human soul. is not simply a spiritual entity exalted above the Universe to the region of eternal bliss.</p>
+<p>It. stands alone and has nosecond ; it is greater than the greatest, and smaller than the smallest.</p>
+<p>We shall quote here a few of the expres­ sions in which the Hindu philosopher endeavours to express liis conception of the self:</p>
+<p>“ That one moves not; but is swifter than thought.</p>
+<p>The senses never reached it. walked before them.”</p>
+<p>Each man may say unto himself:. “ I am the generator and the destroyer of the entire Universe.</p>
+<p>Than me there is nothing higher.</p>
+<p>On me ell this Universe is woven, as gems are strung on a string. am the flavour in the water, the light in the sun and moon. By me the Universe is pervaded.</p>
+<p>I am the Supreme, the Highest, the Eternal, Unborn and All-pervading.”</p>
+<p>Man is not the mere creature of a God • he is God Himself. has not simply the image impressed upon him of his Creator; 111! is himself the Creator.</p>
+<p>He is the Lord of creation in a sense higher and nobler than that assigned to this expression by the religions of the West.</p>
+<p>Will one imbued with such a lofty conception of his soul, condescend to contaminate it with evil in thought, word or action V Will he dclile his Atmam with base deeds? Nobility of character cannot but come of necessity to a man W ith so noble an ideal of himself.</p>
+<p>But as man is constitut­ ed at p: rent, before his eyes are opened by true know­ ledge when he is not fully conscious ef the true glory of</p>
+<p>THE ETHICS OF THE VEDANTA 18 sou^ i an&lt;l when “ the door of the True is covered with a golden disc,’ how is he to get into the other side of the agates of Heaven? How is he to see the nature of the True ? Ue be.ieves in a good path which would lead him to the attainment of true knowledge; and he believes that virtue and knowledge would lead him on ultimately to Bralima- •Vt/,*hatkara.</p>
+<p>But this life into which the ■lira is thrown by its Karma is not to he despised as it furnishes us with a sphere for the practice of good works, and hence for the destruction of the aggregate of past karma.</p>
+<p>Ihe injunction to the mortal is that “ ever doing works iieie, he should “ desire to live a hundred years." ’'</p>
+<p>But he performs the works not for his own benefit.</p>
+<p>“ Works "ill not cling to a man” when he performs them in the right spirit.</p>
+<p>He secures enjoyment, not by seeking it by means of works, but only by a complete surrender of himself and ot his works.<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">3</a></sup><sup id="fnref:p104-2"><a class="footnote-ref" href="#fn:p104-2">4</a></sup><sup id="fnref:p104-3"><a class="footnote-ref" href="#fn:p104-3">5</a></sup></p>
+<p>K- jW</p>
+<p>But the main source of ethical light to the</p>
+<p>Adwaitiw is liis own inner self.</p>
+<p>In himself he has an infallible guide along the right path.</p>
+<p>“ W hosoever knows that person, whose dwelling is love, wrhose sight is the heart, whose mind is light,— the principle of every Self, he indeed is a teacher.” * The heart of every man is tuned to the prompt­ ings of righteousness ; he needs no light other than what fills his own mind, and so a teacher in virtue, othei than hisown self.</p>
+<p>Here is the. ethical basis in the innermost con­ science of the individual for the Yedantin.</p>
+<p>But human, conscience full of self-enlightenment as it is, is yet capableo f being thwarted by the bodily environment of the soul. The</p>
+<p>True abides in the heart.</p>
+<p>“ With the heart weknow what is true.......................The heart indeed is the Highest Brahman.” f</p>
+<p>But knowledge is not virtue.</p>
+<p>The Jim, self-enlightened as he is, is yet enfangled in the trammels of Avich/a.</p>
+<p>The Jiva consists of desires.</p>
+<p>And as his desire, so is the. will : and as is , will, so his deed and whatever deeds lie does, that he will reap.” %</p>
+<p>Self-abnegation, the sacrifice of what binds or individualizes the tjie undoing of desires which enter the heart, this is the road to immortality.</p>
+<p>When all desires which once entered his heart are undergone, then does the mortal become immortal, then ho. obtains Brahman.." §</p>
+<p>The subjugation of the misleading impulses in us enables us to overcome evil. Without this self-discipline, knowledge and virtue cannot. )jp possible for us, and evil is not destroyed.</p>
+<p>“ He there­ fore that knows it, after having become quiet, subdued, satisfied, patient, collected, sees Self in self, sees all as Self.’ j</p>
+<p>The perception o f the oneness of human nature, whit-1 is to the . Irrnitin the ultimate basis of universal love, ai 1 hence of et liical conduct, is impossible to the man who<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">6</a></sup></p>
+<p>subdued and collected.</p>
+<p>“ Evil does not overcome him, he overcomes all evil.</p>
+<p>Evil (loos not born him, he burns all evil.</p>
+<p>Free from evil, free from spots, free from doubt,” '5 he attains to the Brahman.</p>
+<p>The innate guidance relied upon by the Advaitin should not he taken to mean a disregard of our sacred writings.</p>
+<p>Those are the outward embodiments of the breathings of the Soul ; and, as such, serve to help the blinded .Tint to an easy realisation of its own self-contained light.</p>
+<p>The fire is there; but it is obscured by the covering of ignorance.</p>
+<p>And the contact with the light that burns eternally in the Sastras imparts an electric stimulus to the inner spirit of man, and rouses it up t&lt; the height ot its intrinsic greatness.</p>
+<p>“ As clouds of smoke proceed by themselves out of lighted fire, thus verily, 0 Maitreyi, has been breathed forth from this great Being what we have as the Vedas, &amp;c.” +</p>
+<p>The life as a whole should be regarded as a sacri­ fice.</p>
+<p>The conquest over temptations, which have root in our bodily cravings, is man's Dich-ha,—bis preparation to enter upon the life-sacrifice.</p>
+<p>Its fruits are penance, liber­ ality, righteousness, kindness and truthfulness.</p>
+<p>And the ycujna is completed with death, which is the arabh. ilha, the closing ceremonial of the sacrifice.</p>
+<p>A person who enters upon the path laid down in our sacred books, oven though be begins with faith alone, is eventually led up to know­ ledge.</p>
+<p>And when good works and knowledge arc com­ bined. be is in the right road to salvation.</p>
+<p>This is the ethics of the Vedantin built upon the solid foundation of his inner suit, strengthened as it may be by a knowledge of theSastrns.</p>
+<p>The Vedanta philosophy “ has</p>
+<p>•Ibid.</p>
+<p>fBrih. Up. 4, 4. N. TTRjrTTTPt ^ lio l^ ^ g le cte d to quote the words of Prof.</p>
+<p>Max Muller,</p>
+<p>“ the important sphere of Ethics, but, on the contrary, we find Ethics in the beginning, Ethics in the middle, Ethics in the end, to say nothing of the fact that minds so engrossed with divine things as the Vedanta philosophers, are not likely to fall victims to the ordinary temptations of the world, the flesh and other powers”.</p>
+<p>III.</p>
+<p>By VASUDEVA .7. KIRTIKAR. *</p>
+<p>PART I. ' I 'H E ethical ideal of the Vedanta is at least as high as the Christian ideal, if not higher, and occupies an important place in the Indian system which recognises the doctrine of fjc^RIR as containing the highest philosophic truth.</p>
+<p>The greatest error which Christian writers commit and this can never be too often repeated) consists in their ignoring the distinction which the Vedanta has emphasised and which Philosophy ought always to emphasise in a’l its teachings.</p>
+<p>I mean the distinction between the two kinds "f knowledge— spiritual and empirical— called the edanta, higher and lower, ijrp and lower knowledge has reference to the world of sense-experience, while the higher one is spiritual in its charac­ ter.</p>
+<p>Both are recognised as essential to the development Oi man one as a step to the other.</p>
+<p>But it would be absolutely unphilosophical to apply considerations which are true in one sphere to the other where they look •obviously absurd.</p>
+<p>Now, Ethics and Morality admittedly belong to the "orld of sense-experience, having for their object the development of man in practical life, which necessarily Presupposes the dualism of Man and Nature, finding their ultimate reconciliation and explanation in the Highest, Reality, by whatever name that Reality may be called.<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">7</a></sup></p>
+<p><em>Scan pages 76–108 of the <a href="https://www.indianculture.gov.in/rare-books/title=Aspects_of_the_Vedanta/nid=241124">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p92-1">
+<p>real religion of the Vedanta was practised by a few</p>
+<p>and those few left society and took to the forest life,&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p99-1">
+<p>Reprinted from t!io Brahmavadln for October ld'Jo.&#160;<a class="footnote-backref" href="#fnref:p99-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>When thou hast surrendered all this, then thou mayest enjoy.” f</p>
+<p>The Vedantin ' beholds all beings in the self, and the self in all beings</p>
+<p>J and the human race, nay, all animate existence, has its true being in Brahman.</p>
+<p>The self should, therefore, be merged in this conception of the oneness or solidarity of all beings.</p>
+<p>[Skt.] “ Verily, a husband is not dear, ■that you may love the husband ; but that you may love the self, therefore a husband is' dear.</p>
+<p>Verily, a wife is not •dear, that you m ;y love the wife ; that you may love the si 'b therefore a wife is dear”.</p>
+<p>Here is a basis for the&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-2">
+<p>act ce of virtue in universal love, before which the injnnc-</p>
+<p>n tb&gt; t wo should love our neighbours as ourselvea windlcs into insignificance.&#160;<a class="footnote-backref" href="#fnref:p104-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-3">
+<p>laa-</p>
+<p>Up. 2.</p>
+<p>f Ibid. 1.</p>
+<p>Ibid. 0.</p>
+<p>t Brill. Up. 2,4-&#160;<a class="footnote-backref" href="#fnref:p104-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>i bid. 8, ti. t ’ bid. 4, 3. t Bill. Up. 4,4. [Skt.] Ibid. [Skt.] Brih. Up. 4.4'.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>Keprint from The Imlutu Berieu'.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="aspects-of-the-vedanta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: ASPECTS OF THE VEDANTA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+ASPECTS OF THE VEDANTA
+</div>
+</div>
+</a>
+<a href="aspects-of-the-vedanta-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: ASPECTS OF THE VEDANTA (2)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+ASPECTS OF THE VEDANTA (2)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

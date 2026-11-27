@@ -1,0 +1,515 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-241268-text/cultivation-of-attention.html">
+<link rel="prev" href="mental-control.html">
+<link rel="next" href="cultivation-of-perception.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. CULTIVATION OF ATTENTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-cultivation-of-attention" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. CULTIVATION OF ATTENTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Series of Lessons in Raja Yoga (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="raja-yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+RAJA YOGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="publishers-notice.html" class="md-nav__link">
+<span class="md-ellipsis">
+PUBLISHERS’ NOTICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE “1”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ego-s-mental-tools.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE EGO'S MENTAL TOOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-expansion-of-the-self.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE EXPANSION OF THE SELF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mental-control.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MENTAL CONTROL
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. CULTIVATION OF ATTENTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="cultivation-of-attention.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. CULTIVATION OF ATTENTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-cultivation-of-attention" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 CULTIVATION OF ATTENTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="cultivation-of-perception.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CULTIVATION OF PERCEPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="unfoldment-of-consciousness.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. UNFOLDMENT OF CONSCIOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="highlands-and-lowlands-of-mind.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. HIGHLANDS AND LOWLANDS OF MIND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mental-planes.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE MENTAL PLANES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sub-consciousing.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. SUB-CONSCIOUSING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sub-conscious-character-building.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SUB-CONSCIOUS CHARACTER BUILDING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sub-conscious-influences.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SUB-CONSCIOUS INFLUENCES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-cultivation-of-attention" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 CULTIVATION OF ATTENTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-cultivation-of-attention">Chapter 5: CULTIVATION OF ATTENTION<a class="headerlink" href="#chapter-5-cultivation-of-attention" title="Permanent link">&para;</a></h1>
+<h2 id="51-cultivation-of-attention">5.1 CULTIVATION OF ATTENTION<a class="headerlink" href="#51-cultivation-of-attention" title="Permanent link">&para;</a></h2>
+<p>The “ I ” wills that the mind be focused on some par­ ticular object or thing, and the mind obeys and “stretches toward ” that object or thing, focusing its entire energy upon it, observing every detail, dissecting, analysing, consciously and subconsciously, drawing to itself every possible bit of information regarding it, both from within and from without. We cannot lay too much stress upon the acquirement of this great faculty, or, rather, the development of it, for it is necessary for the intelligent study of Raja Yoga.</p>
+<p>In order to bring out the importance of the subject, suppose we start in by actually giving our Attention to the subject of Attention, and see how much more there is in it than we had thought. We shall be well repaid for the amount of time and trouble expended upon it. Attention has been defined as a focusing of conscious­ ness, or, if one prefers the form of expression, as “ deten­ tion in consciousness.” In the first case, we may liken it to the action of the sun-glass through which the sun’s rays are concentrated upon an object, the result being that the heat is gathered together at a small given point, the intensity of the same being raised many degrees until the heat is sufficient to burn a piece of wood, or evaporate water. If the rays wfere not focused, the same rays and heat would have been scattered over a large surface, and the effect and power lessened. And so it is with the mind. If it is allowed to scatter itself over the entire field of a subject, it will exert but little power and the results will be weak.</p>
+<p>But if it is passed through the sun-glass of attention, and focused first over one part, and then over r. V Jgl^otfiibr, and so on, the matter may be mastered in w aul, result accomplished that will seem little less 4mm marvellous to those who do not know the secret. Thompson has said: “ The experiences most perman­ ently impressed upon consciousness are-those upon which the greatest amount of attention has been fixed.’</p>
+<p>Another writer upon the subject has said that “Atten­ tion is so essentially necessary to understanding, that without some degree of it the ideas and perceptions that pass through the mind seem to leave no trace behind them.” Hamilton has said: “ An act of attention, that is, an act of concentration, seems thus necessary to every exer­ tion of consciousness, as a certain contraction of the pupil is requisite to every exertion of vision. Attention then is to consciousness what the contraction of the pupil is to sight, or to the eye of the mind what the microscope or telescope is to the bodily eye. It constitutes the better half of all intellectual power.”</p>
+<p>And Brodie adds, quite forcibly: “ It is Attention, much more than any difference in the abstract power of reasoning, which constitutes the vast difference which exists between minds of different individuals.” Butler gives us this important testimony: “ The most important intellectual habit I know of is the habit of attending exclusively to the matter in hand. It is com­ monly said that genius cannot be infused by education, yet this power of concentrated attention, which belongs as a part of his gift to every great discoverer, is unques­ tionably capable of almost indefinite augmentation by resolute practice.”</p>
+<p>And, concluding this review of opinions, and endorse­ ments of that which the Yogis have so much to say, and to which they attach so much importance, let us listen to the words of Beattie, who says: “ The force where- - a n y t h i n g strikes the mind is generally in proportijm^l j tp the. degree of attention bestowed upon it. Moreover, the great art of memory is attention, and inattentive people always have bad memories.”</p>
+<p>There are two general kinds of Attention. The first is the Attention directed within the mind upon mental objects and concepts. The other is the Attention directed outward upon objects external to ourselves. The same general rules and laws apply to both equally.</p>
+<p>Likewise there may be drawn another distinction and division of attention into two classes, viz., Attention attracted by some impression coming into consciousness without any conscious effort of the Will—this is called Involuntary Attention, for the Attention and Interest is caught by the attractiveness or novelty of the object. At'ention directed to some object by an effort of the Will is called Voluntary Attention. Involuntary Atten­ tion is quite common, and requires no special training. In fact, the lower animals, and young children seem to have a greater share of it than do adult men. A great percentage of men and women never get beyond this stage to any marked degree. On the other hand, Volun­ tary Attention requires effort, will, and determination—a certain mental training, that is beyond the majority of people, for they will not “ take the trouble ” to direct their attention in this way. Voluntary Attention is the mark of the student and other thoughtful men.</p>
+<p>They focus their minds on objects that do not yield immediate interest or pleasure, in order that they may learn and accomplish. The careless person will not thus fasten his Attention, at least not more than a moment or so, for his Involuntary Attention is soon attracted by some pass­ ing object of no matter how trifling a nature and the Voluntary Attention disappears and is forgotten. Volun­ tary Attention is developed by practice and perseverance il well worth the trouble, for nothing in the ra®ta| accomplished without its use. The Attention does not readily fasten itself to unin­ teresting objects, and, unless interest can be created, it requires a considerable degree of Voluntary Attention in order that the mind may be fastened upon such an object. And, more than this, even if the ordinary atten­ tion is attracted it will soon waver, unless there is some interesting change in the aspect of the object, that will give the attention a fresh hold of interest, or unless some new quality, characteristic or property manifests itself in the object. This fact occurs because the mind mechan­ ism has not been trained to bear prolonged Voluntary Attention, and, in fact, the physical brain is not accus­ tomed to the task, although it may be so trained by patient practice.</p>
+<p>It has been noticed by investigators that the Attention may be rested and freshened, either by withdrawing the Voluntary Attention from the object, and allowing the Attention to manifest along Involuntary lines toward passing objects, etc.; or, on the other hand, by directing the Voluntary Attention into a new field of observation —toward some new object.</p>
+<p>Sometimes one plan will seem to give the best results, and again the other will seem preferable.</p>
+<p>We have called your attention to the fact that Interest develops Attention, and holds it fixed while an unin­ teresting object or subject requires a much greater effort and application.</p>
+<p>This fact is apparent to anyone. A common illustration may be found in the matter of read­ ing a book.</p>
+<p>Nearly everyone will give his undivided attention to some bright thrilling story, while but few are able to use sufficient Voluntary Attention to master the pages of some scientific work. But, right here, we wish to call your attention to the other side of the case, paradoxes. , Ju'st as Interest develops Attention, so it is a truth tnat Attention develops Interest.</p>
+<p>If one will take the trouble to give a little Voluntary Attention to an object, he will soon find that a little perseverance will bring to light points of Interest in the object.</p>
+<p>Things before unseen and unsuspected are quickly brought to light. And many new phases and aspects of the subject" or object are seen, each one of which, in turn, becomes an object of Interest. This is a fact not so generally known, and one that it will be well for you to remember, and to use in practice. Look for the interesting features of an uninteresting thing, and they will appear to your view, and before long the uninteresting object will have changed into a thing having many-sided interests.</p>
+<p>Voluntary Attention is one of the signs of a developed Will. That is, of a mind that has been .veil trained by the Will, for the Will is always strong, and it is the mind that has to be trained, not the Will. And on the other Rand, one of the best ways to train the mind by the Will is by practice in Voluntary Attention. So you see how the rule works both ways. Some Western psychologists have even advanced theories that the Voluntary Attention is the only power of the Will, and that that power is sufficient, for if the Attention be firmly fixed and held upon an object, the mind will “ do the re“st.” We do not agree with this school of philosophers, but merely mention the fact as an illustration of the importance attributed by psychologists to this matter of Voluntary Attention. A man of a strongly developed Attention often accomplishes far more than some much brighter man who lacks it.</p>
+<p>Voluntary Attention and Application is a very good substitute for Genius, and often accomplishes far more in the long run. ISf W Y qftm tary Attention is the fixing of thelfiijuSid X ^tni&amp; stly and intently upon some particular obj^cgi|atj the same time shutting out from consciousness other objects pressing for entrance.</p>
+<p>Hamilton has defined it as “ consciousness voluntarily applied under its law of limitations to some determinate object.” The same writer goes on to state that “ the greater the number of objects to which our consciousness is simultaneously extended, the smaller is the intensity with which it is able to con­ sider each, and consequently the less vivid and distinct will be the information it contains of the several objects. When our interest in any particular object is excited, and when we wish to obtain all the knowledge concern­ ing it in our power, it behoves us to limit our considera­ tion to that object to the exclusion of others.”</p>
+<p>The human mind has the power of attending to only one object at a time, although it is able to pass from one object to another with a marvellous degree of speed, so rapidly, in fact, that some have held that it could grasp several things at once. But the best authorities, Eastern and Western, hold to the “ single idea ” theory as being correct. On this point we may quote a few authorities.</p>
+<p>Jouffroy says that “ It is established by experience that we cannot give our attention to two different objects at the same time.” And Holland states that “ Two thoughts, however closely related to one another, cannot be pre­ sumed to exist at the same time.” And Lewes has told us that “ The nature of our organism prevents our having more than one aspect of an object at each instant pre­ sented to consciousness.”</p>
+<p>Whateley says: “ The best philosophers are agreed that the mind cannot actually attend to more than one thing at a time, but, when it . appears to be doing so it is really shifting with prodigious rapidity backward and forward from one to the other.' By giving a concentrated Voluntary Attention to ar V- C^b/eci we not only are able to see and think abop^f 1 the greatest possible degree of clearness, but the "■ mind has a tendency, under such circumstances, to bring into the field of consciousness all the different ideas .associated in our memory with that object or subject, , and to build around the object or subject a mass of asso­ ciated facts and information. And at the same time the Attention given the subject makes more vivid and clear all that we learn about the thing at the time, and, in fact, all that we may afterwards learn about it. It seems to cut a channel, through which knowledge flows.</p>
+<p>Attention magnifies and increases the powers of per­ ception, and greatly aids the exercise of the perceptive faculties. By “ paying attention ” to something seen or heard, one is enabled to observe the details of the thing seen or heard, and where the inattentive mind acquires, say, three impressions, the attentive mind absorbs three times three, or perhaps three times “ three times three,” or twenty-seven. And, as we have just said, Attention brings into play the powers of association, and gives us the “ loose end ” of an almost infinite chain of associated facts, stored away in our memory, forming new combina­ tions of facts which we had never grouped together before, and bring out into the field of consciousness all the many scraps of information regarding the thing to which we are giving attention.</p>
+<p>The proof of this is within the experience of everyone. Where is the one who does not remember sitting down to some writing, painting, reading, etc., with interest and attention, and finding, much to his surprise, what a flow of facts regarding the matter in hand was passing through his mind?</p>
+<p>Attention seems to focus all the knowledge of a thing that you possess, « and by bringing it to a point enables you to combine, t associate, classify, etc., and thus create new knowledge. Gibbon tells us that after he gave a brief glance and £A}ns&#36;eration to a new subject, he suspended fiMj^r work upon it, and allowed his mind (under concentrktetP-A attention) to bring forth all his associated knowledge regarding the subject, after which he renewed the task with increased power and efficiency. The more one’s attention is fixed upon a subject under consideration, the deeper is the impression which the subject leaves upon the mind. And the easier will it be for him afterwards to pursue the same train of thought and work.</p>
+<p>Attention is a prerequisite of good memory, and, in fact, there can be no memory at all unless some degree’ of attention is given. The degree of memory depends upon the degree of attention and interest. And when it is considered that the work of to-day is made efficient by the memory of things learned yesterday, the day before yesterday, and so on, it is seen that the degree of attention given to-day regulates the quality of the work of to-morrow.</p>
+<p>Some authorities have described Genius as the result of great powers of attention, or, at least, that the two seem to run together. Some writer has said that “ pos­ sibly the best definition of genius is the power of concen­ trating upon some one given subject until its possibilities are exhausted and absorbed.”</p>
+<p>Simpson has said that “ The power and habit of thinking closely and continu­ ously upon the subject at hand, to the exclusion, for the time, of all other subjects, is one of the principal, if, indeed, not the principal, means of success.” Sir Isaac Newton has told us his plan of absorbing information and knowledge. He has stated that he would keep the subject under consideration before him continually, and<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">1</a></sup> he. considered that he knew of no more important rule for rising to eminence in any profession or occupation than the ability to do one thing at a time, avoiding all distracting and diverting objects or subjects, and keeping the leading matter continually before the mind.</p>
+<p>And others have added that such a course will enable one to observe relations between the subject and other things that will not be apparent to the careless observer or student.</p>
+<p>The degree of Attention cultivated by man is the degree of his capacity for intellectual work. As we have said, the “ great ” men of all walks of life have developed this faculty to a wonderful degree, and many of them seem to get results “ intuitively,” whereas, in truth, they obtain them by reason of their concentrated power of Attention, which enables them to see right into the centre of a sub­ ject or proposition—and all around it, back and front, and all sides, in a space of time incredible to the man who has not cultivated this mighty power. Men who have devoted much attention to some special line of work or research are able to act almost as if they possessed “ second sight,” providing the subject is within their favourite field of endeavour. Attention quickens every one of the faculties—the reasoning faculties—the senses the deciding qualities—the analytical faculties, and so on, each being given a “ fine edge ” by their use under a concentrated Attention.</p>
+<p>And, on the other hand, there is no surer indication of a weak mind than the deficiency in Attention. This weakness may arise from illness or physical weakness reacting upon the brain, in which case the trouble is but temporary. Or it may arise from a lack of mental develop­ ment. Imbeciles and idiots have little or no Attention. The great French psychologist, Luys, speaking of this rjfoct,.says, “ Imbeciles and idiots see badly, hear Tsotw,. feel, badly, and their sensorium is, in consequence, i n a similar condition of sensitive poverty.</p>
+<p>Its impression­ ability for the things of the external world is at a mini­ mum, its sensibility weak, and, consequently, it is difficult to provoke the physiological condition necessary for the absorption of the external impression.”</p>
+<p>In old age the Attention is the first faculty to show signs of decay.</p>
+<p>Some authorities have held that the Memory was the first faculty to be affected by the approach of old age, but this is incorrect, for it is a matter of common experience that the aged manifest a wonder­ fully clear memory of events occurring in the far past. The reason that their memory of recent events is so poor is because their failing powers of Attention have prevented them from receiving strong, clear mental impressions, and as is the impression so is the memory. Their early im­ pressions having been clear and strong, are easily recalled, while their later ones, being weak, are recalled with diffi­ culty. If the Memory were at fault, it would be difficult for them to recall any impression, recent or far distant in time.</p>
+<p>But we must stop quoting examples and authorities, and urging upon you the importance of the faculty of Attention. If you do not now realize it, it is because you have not given the subject the Attention that you should have exercised, and further repetition would not remedy matters. Admitting the importance of Attention, from the psycho­ logical point of view, not to speak of the occult side of the subject, is it not a matter of importance for you to start in to cultivate that faculty? We think so. And the only way to cultivate any mental or physical part of faculty is to Exercise it. Exercise “ uses up ” a muscle, or mental faculty, but the organism makes haste to rush to V. V &lt;|§?e/sc6ne additional material—cell-stuff, nerve forc^jmicJ,. to repair the waste, and it always sends a little more than 1S heeded. And this “ little more,” continually accruing and increasing, is what increases the muscles and brain centres. And improved and strengthened brain centres give the mind better instruments with which to work.</p>
+<p>One of the first things to do in the cr’Hvation of Attention is to learn to think of, and do, one thing at a time. Acquiring the “ knack ” or habit of attending closely to the things before us, and then passing on to the next and treating it in the same way, is most conducive to success, and its practice is the best exercise for the cultiva­ tion of the faculty of Attention. And on the contrary, there is nothing more harmful from the point of view of successful performance—and nothing that will do more to destroy the power of giving Attention—than the habit of trying to do one thing while thinking of another. The thinking part of the mind and the acting part should work together, not in opposition.</p>
+<p>Dr. Beattie, speaking of this subject, tells us: “ It is a matter of no small importance that we acquire the habit of doing only one thing at a time ; by which I mean that, while attending to any one object, our thoughts ought not to wander to another.” And Granville adds: ' A frequent cause of failure in the faculty of Attention is striving to think of more than one thing at a time.” And Kay quotes, approvingly, a writer who says: “ She did things easily, because she attended to them in the doing. When she made bread, she thought of the bread, and not of the fashion of her next dress, or of her partner ■ at the last dance.” Lord Chesterfield said, “ There is time enough for everything in the course of the day, if you do but one thing at a tim e; but there is not time enough in the year if you try to do two things at a time.” To attain the best results one should practise concen- (’ y ll^tjJng upon the task before him, shutting out, asVai Is X^yy^pb^sible, every other idea or thought. One shoukrevCTm forget self—personality—in such cases, as there is nothing more destructive of good thinking than to allow morbid self-consciousness to intrude.</p>
+<p>One does best when he “ forgets himself ” in his work, and sinks his personality in the creative work. The “ earnest ” man or woman is the one who sinks personality in the desired result, or per­ formance of the task undertaken. The actor, or preacher, or orator, or writer, must lose sight of himself to get the best results. Keep the Attention fixed on the thing before you, and let the self take care of itself.</p>
+<p>In connection with the above, we may relate an anec­ dote of Whateley that may be interesting in connection with the consideration of this subject of “ losing one’s self ” in the task. He was asked for a recipe for “ bash­ fulness,” and replied that the person was bashful simply because he was thinking of himself and the impression he was making. His recipe was that the young man should think of others—of the pleasure he could give them—and in that way he would forget all about himself. The pre­ scription is said to have effected the cure.</p>
+<p>The same authority has written:</p>
+<p>“ Let both the extemporary speaker, and the reader of his own compositions, study to avoid as far as possible all thoughts of self, earnestly fixing the mind on the matter of what is delivered; and they will feel less that embarrassment which arises from the thought of what opinion the hearers will form of them.” The same writer, Whateley, seems to have made quite a study of Attention, and has given us some interesting information on its details. The following may be read with interest, and if properly understood may be em­ ployed to advantage. He says: “ It is a fact, and a ver curious one, that many people find that they can bes V- v I f c S 0 any Seri0US matter when they are o c c u p ie M J, S 8 ? 1ng eIf which requires a little, and but a litfleT oan&gt; 7 ' SU 1 aS r king With the needIe’ cufing open paper leaves, or, for want of some such employment fiddling anyhow with the fingers.” He does not give the reason for this, and at first sight it might seem fike a ntradiclion of the “ one thing at a tim e” idea</p>
+<p>But closer examination will show us that the minor work or a u S kaVCS- etC'’ iS in ,he "a‘“re °f “ tomatxc movement, inasmuch as it requires little i no vo untary attention, and seems to “ do itself ” It does not take off the Attention from the main subject but perhaps acts to catch the “ waste Attention” that often tries to divide the Attention from some voluntary wh-'E tb^A u</p>
+<p>*llC kab't m'ncl may be doing one thing, ntl°n ,S fixed °n another‘ For instance, ith his attention firraiy fixed upon nought he wishes to express, while at the time his a i v t n “ r apparently with ao attention to wririno f L f But et a boy’ 0r Person Unaccustomed you wifi fin? t,° f l PreSS !?is th°ughts in this way, and thoughts hi I f hC, ,S hamPered in the flow of his to the meohw *?*. that,he has t0 give much attention the beeinnp</p>
+<p>1ICa, acl writing.</p>
+<p>In the same way. pose to l m0n ,the typewriter finds it difficult to comthe m echanicsr*1116, While the expen'enced typist finds f l o w T f t o S r ; r ntS 110 hindrance whatever to the find t J T</p>
+<p>8ht d focusinS of Attention ; in fact, many at th®y can compose much better while using the We S h r voh,a"</p>
+<p>“ a by dicte,i"8 *“ » ^ o g la p h e r o think you will see the principle And now for a little Mental Drill in Attention that faculty^ ^ StartCd °n the f0ad t0 Cultivate this important</p>
+<p>E-xercise I. Begin by taking some familiar object and placing it before you ; try to get as many impressions regarding it as is possible for you. Study its shape, its colour, its size, and the thousand and one little peculiari­ ties about it that present themselves to your attention. In doing this, reduce the thing to its simplest partsanalyse it as far as is possible—dissect it, mentally, and study its parts in detail. The more simple and small the part to be considered, the more clearly will the impression be received, and the more vividly will it be recalled. Reduce the thing to the smallest possible proportions, and then examine each portion, and, mastering that, then pass on to the next part, and so on, until you have covered the entire field.</p>
+<p>Then, when you have exhausted the object, take a pencil and paper and put down as nearly as possible all the things or details of the object examined. When you have done this, compare the written descrip­ tion with the object itself, and see how many things you have failed to note.</p>
+<p>The next day take up the same object, and after re-examining it, write down the details, and you will find that you will have stored away a greater number of impressions regarding it, and, moreover, you will have discovered many new details during your second exam­ ination.</p>
+<p>This exercise strengthens the memory as well as the Attention, for the two are closely connected, the memory depending largely upon the clearness and strength of the impressions received, while the impres­ sions depend upon the amount of attention given to the thing observed. Do not tire yourself with this exercise, for a tired Attention is a poor Attention. Better try it by degrees, increasing the task a little each time you try it. Make a game of it if you like, and you will find it quite be lnterestin§ to practise this in connection s°.me friend&gt; varying the exercise by both examining object, and writing down their impressions, separ­ ately, and then comparing results. This adds interest to the tash, and you will be surprised to see how rapidly Doth ot you increase in your powers of observation, which powers, of course, result from Attention.</p>
+<p>Exercise II. This exercise is but a variation of the first one. it consists in entering a room, and taking a hasty glance around, and then walking out, and afterward writing down the number of things that you have observed .with a description of each.</p>
+<p>You wifi be surprised to observe how many things you have missed at first sight, and how you will improve in observation by a little practice.</p>
+<p>This exercise, also, may be improved by the assistance of a friend, as related in our last exercise. It is astonishing how many details one may observe and remember, after a little practice. It is related of Houdin, the French conjurer, that he improved and developed his faculty of Attention and Memory by playing this game with a young relative. They would pass by a shop winciow, taking a hasty, attentive glance at its contents 1 hen they would go around the corner and compare notes. At first they could remember only a few prominent arucles that is, their Attention could grasp only a few. But as they developed by practice, they found that they could observe and remember a vast number of things and objects in the window. And, at last, it is related that Houdin could pass rapidly before any large shop window, bestowing upon it but one hasty glance, and then tell the names of, and closely describe, nearly every object in plain sight in the window. The feat was accomplished by the fact that the cultivated Attention enabled Houdin to fasten upon his mind a vivid mental image of the (* y v||ddwyand its contents, and then he was able to desoahjpj tfie articles one by one from the picture in his mind. k</p>
+<p>Houdin taught his son to develop Attention by a simple exercise which may be interesting and of value to you. He would lay down a domino before the boy—a five-four, for example. He would require the boy to tell him the combined number at once, without allowing him to stop to count the spots, one by one. “ Nine,” the boy would answer after a moment’s hesitation.</p>
+<p>Then another domino, a three-four, would be added. “ That makes six­ teen,” cried the boy. Two dominoes at a time was the second day’s task. The next day three was the standard. The next day four, and so on, until the boy was able to handle twelve dominoes—that is to say, give instantane­ ously the total number of spots on twelve dominoes, after a single glance. This was Attention, in earnest, and shows what practice will do to develop a faculty. The result was shown by the wonderful powers of observation, memory and attention, together with instantaneous mental action, that the boy developed. Not only was he able to add dominoes instantaneously, but he had powers of observation, etc., that seemed little short of miraculous. And yet it is related that he had poor attention and defi­ cient memory to begin with. Jf this seems incredible, let us remember how old whist players note and remember every card in the pack, and can tell whether they have been played or not, and all the circumstances attending upon them.</p>
+<p>The same is true of chess players, who observe every move and can relate the whole game in detail long after it has been played. And remember, also, how one woman may pass another woman on the street, and without seeming to give her more than a careless glance, may be able to relate in detail every feature of the other woman’s apparel, including its colour, texture, style of fashioning, probable the material, etc., etc. And a mere man wo^rifr*^ have noticed scarcely anything about it—because he would not have given it any attention. But how soon would that man learn to equal his sister in attention and observation of woman’s wearing apparel if his business success de­ pended upon it, or if his speculative instinct was called into play by a wager with some friend as to who could remember the most about a woman’s clothing, seen in a passing glance? You see, it is all a matter of Interest and Attention.</p>
+<p>But we forget that the Attention may be developed and cultivated, and we complain that we “ cannot remem­ ber things,” or that we do not seem to be able to “ take notice.” A little practice will do wonders in this direction.</p>
+<p>Now, while the above exercises will develop your memory and powers of observation, still that is not the main reason that we have given them to you. We have an ulterior object, that will appear in time.</p>
+<p>We aim to develop your Will-power, and we know that Attention stands at the gate of Will-power. In order to be able to use your Will, you must be able to focus the Attention forcibly and distinctly. And these childish exercises will help you to develop the mental muscles of the Attention. If you could but realize the childish games the young Yogi students are required to play, in order to develop the mental faculties, you would change your minds about the Yogi Adepts whom you have been thinking about as mere dreamers, far removed from the practical. These men, and their students, are intensely practical.</p>
+<p>They have gained the mastery of the Mind, and its faculties, and are able to use them as sharp-edged tools, while the untrained man finds that he has but a dull, unsharpened blade that will do nothing but hack and hew roughly,<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">2</a></sup> (* p . &lt;°rkv and he spends much time in tempering and sQafe-J ^eriing these tools. Oh, no, the Yogi are not idle dreamfere4^ V!!! Their grasp of “ practical things ” would surprise many a practical, matter-of-fact Western business man, if he could but observe it.</p>
+<p>And so, we ask you to practise “ observing things.” The two exercises we have given are but indications of the general line. We could give you thousands, but you can prepare them yourselves as well as could we. The little Hindu boy is taught Attention by being asked to note and remember the number, colour, character and other details of a number of coloured stones, jewellery, etc., shown for an instant in an open palm, the hand being closed the moment after. He is taught to note and describe passing travellers, and their equipages—houses he sees on his journeys—and thousands of other every­ day objects. The results are almost marvellous. In this way he is prepared as a chela or student, and he brings to his guru or teacher a brain well developed—a mind thoroughly trained to obey the Will of the “ I ’’—and with faculties quickened to perceive instantly that which others would fail to see in a fortnight. It is true that he does not turn these faculties to “ business ” or other so-called practical ” pursuits, but prefers to devote them to abstract studies and pursuits outside of that which the Western man considers to be the end and aim of life. But remember that the two civilizations are quite different —following different ideals—having different economic conditions—living in different worlds, as it were.</p>
+<p>But that is all a matter of taste and ideals—the faculty for the " practical life ” of the West is possessed by the chela, if he saw fit to use it.</p>
+<p>But all Hindu youths are not chelas, remember—nor are all Western youths “ captains of industry,” or Edisons.</p>
+<p>MANTRAM (AFFIRMATION) . 1 am usin§ my attention to develop my mental facul- }£• ,so as t0 §ive the “ I ” a perfect instrument with which to work. The mind is My instrument, and I am ringing it to a state of capacity for perfect work.</p>
+<p>T H E</p>
+<p>S I X T H</p>
+<p>L E S S O N M an gains his knowledge of the outside world through his senses.</p>
+<p>And, consequently, many of us are in the habit of thinking of these senses as if they did the sensing, instead of being merely carriers of the vibrations coming from the outside world, which are then presented to the Mind for examination. We shall speak of this at greater length a little later on in this lesson. Just now we wish to impress upon you the fact that it is the Mind that per­ ceives not the senses. And, consequently, a development of Perception is really a development of the Mind.</p>
+<p>The Yogis put their students through a very arduous course of practice and exercises designed to develop their powers of perception. To many this would appear to be merely a development of the Senses, which might appear odd in view of the fact that the Yogis are constantly preaching the folly of being governed and ruled by the senses. But there is nothing paradoxical about all this, for the Yogis, while preaching the folly of sense life, and manifesting the .caching in their lives, nevertheless believe in any and all exercises calculated to “ sharpen the Mind, and develop it to a keen state and condition.</p>
+<p>They see a great difference between having a sharp­ ened perception, on the one hand, and being a slave to the senses on the other. For instance, what would be thought of a man who objected to acquiring a keen eye­ sight, for fear it would lead him away from higher things, by reason of his becoming attached to the beautiful things he might see? To realize the folly of this idea, . that one would then be much better off if all his senses were destroyed. The absurdity, not to say wickedness, of such an idea will be apparent to everyone, after a</p>
+<p><em>Scan pages 88–107 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Series_of_Lessons_in_Raja_Yoga/nid=241268">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p95-1">
+<p>then would wait till the first dawning of perception gradu­ ally brightened into a clear light, little by little. A mental sunrise, in fact.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>instead of being able to produce the finished product. The Yogi believes in giving the “ I ” good tools with which to&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="mental-control.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. MENTAL CONTROL">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. MENTAL CONTROL
+</div>
+</div>
+</a>
+<a href="cultivation-of-perception.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. CULTIVATION OF PERCEPTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. CULTIVATION OF PERCEPTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
