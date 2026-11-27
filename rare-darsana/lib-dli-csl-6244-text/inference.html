@@ -1,0 +1,1324 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-dli-csl-6244-text/inference.html">
+<link rel="prev" href="sense-percepti0n.html">
+<link rel="next" href="defects.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. INFERENCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-inference" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. INFERENCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Gautam aʼs Nyayasutras (with Vatsyayana-Bhasya) (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nyaya-bhasya-1-1-intro.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. NYAYA-BHASYA 1.1. INTRO.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="enunciation-of-categories.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. ENUNCIATION OF CATEGORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="process-of-success.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PROCESS OF SUCCESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sense-percepti0n.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SENSE-PERCEPTI0N
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. INFERENCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="inference.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. INFERENCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-inference" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 INFERENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="defects.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. DEFECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="final-release.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. FINAL RELEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doubt.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. DOUBT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="example.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. EXAMPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reasoning.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. REASONING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cogitation.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. COGITATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="demonstrated-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. DEMONSTRATED TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="controversy.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CONTROVERSY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="discussion.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. DISCUSSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fallacies.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. FALLACIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fallacies-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. FALLACIES (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="casuistry.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CASUISTRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-doubt.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. EXAMINATION OF DOUBT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. EXAMINATION OF PRAMANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pram-anas.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. EXAMINATION OF PRAM ANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. examination of pramAnas (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. EXAMINATION OF PRAMANAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. EXAMINATION OF PRAMANAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-doubt-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. EXAMINATION OF DOUBT (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. EXAMINATION OF PRAMANAS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. EXAMINATION OF PRAMANAS (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-perception.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. EXAMINATION OF PERCEPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pram-anas-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. EXAMINATION OF PRAm ANAS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pram-anas-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. EXAMINATION OF PRAm ANAS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pr-am-an-as.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. EXAMINATION OF PR AM AN AS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. EXAMINATION OF PRAMANAS (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="e-x-a-m-in-a-t-io-n-of-pramanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. e x a m in a t io n of PRAMANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="e-x-a-m-in-a-t-io-n-o-f-p-r-a-m-a-n-a-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. e x a m in a t io n o f p r a m a n a s
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="e-x-a-m-i-n-a-t-i-o-n-of-pramanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. e x a m i n a t i o n OF PRAMANAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-8.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. EXAMINATION OF PRAMANAS (8)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-9.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. EXAMINATION OF PRAMANAS (9)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-10.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. EXAMINATION OF PRAMANAS (10)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pram-anas-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. EXAMINATION OF PRAM ANAS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-11.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. EXAMINATION OF PRAMANAS (11)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-12.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. EXAMINATION OF PRAMANAS (12)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="e-x-a-m-i-n-a-t-i-o-n-o-f-p-r-a-m-a-n-a-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. e x a m i n a t i o n o f : p r a m a n a s
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-pramanas-13.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. EXAMINATION OF PRAMANAS (13)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="e-x-a-m-i-n-a-t-i-o-n-o-f-p-r-a-m-e-y-a-s-s-o-u-l.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. e x a m i n a t i o n o f p r a m e y a s : s o u l
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-prameyas-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. EXAMINATION OF PRAMEYAS : SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="soul-distinct-from-the-m-ind.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. SOUL : DISTINCT FROM THE M IND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="so-ul-eternal.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. SO UL ' ETERNAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nature-o-f-b-o-d-y.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. nature o f b o d y
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nature-of-body.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. NATURE OF BODY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sense-organs.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. SENSE-ORGANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sense-organs-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. SENSE-ORGANS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sense-organs-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. SENSE-ORGANS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="objects-ot-sense.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. OBJECTS OT SENSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="0-bjects-of-sense.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. 0 BJECTS OF SENSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="objects-of-sense.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. OBJECTS OF SENSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="objects-of-sense-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. OBJECTS OF SENSE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="objects-of-sense-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. OBJECTS OF SENSE (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transience-of-buddhi.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. TRANSIENCE OF BUDDHI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transience-of-buddhi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. TRANSIENCE OF BUDDHI (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="refutation-of-perpetual-flux.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. REFUTATION OF PERPETUAL FLUX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhi-is-quality-of-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. BUDDHI IS QUALITY OF SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhi-is-quality-of-soul-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+61. BUDDHI IS QUALITY OF SOUL (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhi-is-quility-of-soul.html" class="md-nav__link">
+<span class="md-ellipsis">
+62. BUDDHI IS QUILITY OF SOUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhi-i-s-q-u-a-l-it-y-o-f-s-o-u-l.html" class="md-nav__link">
+<span class="md-ellipsis">
+63. BUDDHI i s q u a l it y o f s o u l
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhi-is-quality-of-soul-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+64. BUDDHI is quality of soul (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhi-is-quality-of-soul-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+65. BUDDHI IS QUALITY OF SOUL (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhi-is-quality-of-soul-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+66. BUDDHI IS QUALITY OF SOUL (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="consciousness-does-not-belong-to-body.html" class="md-nav__link">
+<span class="md-ellipsis">
+67. CONSCIOUSNESS DOES NOT BELONG TO BODY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="consciousness-does-not-belong-to-body-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+68. CONSCIOUSNESS DOES NOT BELONG TO BODY (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-mind.html" class="md-nav__link">
+<span class="md-ellipsis">
+69. examination of mind
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="body-formed-through-destiny.html" class="md-nav__link">
+<span class="md-ellipsis">
+70. BODY FORMED THROUGH DESTINY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="body-formed-through-destiny-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+71. body formed through destiny (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="body-formed-through-destiny-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+72. BODY FORMED THROUGH DESTINY (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="body-formed-through-destiny-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+73. BODY FORMED THROUGH DESTINY (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="re-birth.html" class="md-nav__link">
+<span class="md-ellipsis">
+74. Re- birth
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="refutation-of-sunyavada.html" class="md-nav__link">
+<span class="md-ellipsis">
+75. REFUTATION OF SuNYAVADA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="t-h-e-ism-examined.html" class="md-nav__link">
+<span class="md-ellipsis">
+76. ‘t h e ism’ examined
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="examination-of-all-evanescent-theory.html" class="md-nav__link">
+<span class="md-ellipsis">
+77. EXAMINATION OF ‘ALL EVANESCENT’ THEORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="void-theory-examined.html" class="md-nav__link">
+<span class="md-ellipsis">
+78. VOID theory’ EXAMINED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="e-x-a-c-t-n-u-m-b-e-r-o-f-t-h-i-n-g-s-e-x-a-m-i-n-e-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+79. ‘e x a c t n u m b e r o f t h i n g s ’ e x a m i n e d
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nature-of-pa-in-exam-ined.html" class="md-nav__link">
+<span class="md-ellipsis">
+80. ‘nature of pa in’ exam ined
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nature-of-pa-in-examined.html" class="md-nav__link">
+<span class="md-ellipsis">
+81. ‘nature of pa in’ examined
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nature-of-final-release.html" class="md-nav__link">
+<span class="md-ellipsis">
+82. NATURE OF FINAL RELEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nature-of-final-release-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+83. NATURE OF FINAL RELEASE (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="component-and-composite.html" class="md-nav__link">
+<span class="md-ellipsis">
+84. COMPONENT AND COMPOSITE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="atom-without-parts.html" class="md-nav__link">
+<span class="md-ellipsis">
+85. ATOM WITHOUT PARTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="external-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+86. EXTERNAL WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="true-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+87. TRUE KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="guarding-of-true-knowledge.html" class="md-nav__link">
+<span class="md-ellipsis">
+88. GUARDING of true KNOWLEDGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="futile-rejoinders.html" class="md-nav__link">
+<span class="md-ellipsis">
+89. futile rejoinders
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="futile-rejoinders-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+90. FUTILE REJOINDERS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fut1le-rejoinders.html" class="md-nav__link">
+<span class="md-ellipsis">
+91. FUT1LE REJOINDERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="futile-rejoinders-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+92. FUTILE REJOINDERS (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="futile-rejoinders-4.html" class="md-nav__link">
+<span class="md-ellipsis">
+93. FUTILE REJOINDERS (4)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="futile-rejoinders-5.html" class="md-nav__link">
+<span class="md-ellipsis">
+94. FUTILE REJOINDERS (5)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="futile-rejoinders-6.html" class="md-nav__link">
+<span class="md-ellipsis">
+95. FUTILE REJOINDERS (6)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="futile-rejoinders-7.html" class="md-nav__link">
+<span class="md-ellipsis">
+96. FUTILE REJOINDERS (7)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="clinchers.html" class="md-nav__link">
+<span class="md-ellipsis">
+97. CLINCHERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="clinchers-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+98. CLINCHERS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-gl0ssary.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX GL0SSARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX-GLOSSARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-glossary-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+index- glossary
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-inference" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 INFERENCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-inference">Chapter 5: INFERENCE<a class="headerlink" href="#chapter-5-inference" title="Permanent link">&para;</a></h1>
+<h2 id="51-inference">5.1 INFERENCE<a class="headerlink" href="#51-inference" title="Permanent link">&para;</a></h2>
+<p>there is no such contact of it (with the other o b jectsH ^^ ^w rnch shows that the operation of the Mind is necessary in every act of perception ;—and all this goes to prove that the Mind is sense-organ and this obviates the necessity of providing another definition (of Perception, for including the perception of the Soul, &amp;c.).</p>
+<p>Then again [even though the Sutra does not mention the Mind among the ‘ sense-oigans ’], the fact that the Mind is a ‘ sense-organ’ can he learnt from another philosophical system (the Vai'sesika,); and it is a rule w ith all systems that those doctrines of other systems which are not directly negatived are meant to be accepted as true *</p>
+<p>Thus has Sense-perception been defined.</p>
+<p>INFERENCE</p>
+<p>Sutra 5.<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">1</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">2</a></sup></p>
+<p>L The first explanation of the three kinds of Inference ] ' ’ 1 —( A ) the Purvavat Inference is that in which the effect rs inferred from the cause;* e. g. when we see clouds, rising, we infer that there will be rain. (B ) The S'esaVat Inference is that e. g., when we in which the cause is inferred from the effectjf see that the water of the river is not like what it used to be, and that the stream is fuller and the current swifter,' we infer that there has been rain.</p>
+<p>( C ) The Samanyatodrsta Inference [ is that in which the inference is based upon a general obser­ vation J; e. g,, we have observed in all cases that we see a thing Jn a place dfferent from where we saw it before only when it has moved; and from this fact of general observation we infer that the sun must be moving, even though we cannot perceive it (because we see the sun in the evening in a place different from where we saw it in the morning).</p>
+<p>[ Another explanation of the three kinds of Inference ]. Or, we may explain the three names in the following m anner:—</p>
+<p>The Purvavat Inference is that in which out of turn things as perceived on some former occasion, the one that is not perceived U ^ th e tim e of inference) is inferred from the preception of the other ; e. g., when fire is inferred from smoke.§</p>
+<p>( B ) The word S esavat' means remainder; with regard to an object, there are certain possibilities-and some of these possibili­ ties are eliminated; and there being no other possibilities—when the remaining possibility is cognised in relation to the said object, this cognition is S'esavat; || e. g., in regard to Sound, we find that it is an entity and is transient ; and as these two properties [being an entity and being transient) are found to be common to Substances, Qualities and Actions only, their presence in Sound' distinguishes it from the remaining categories of Community, ete IV1/Ua^ anc* T erence (all of which three are entities, but Siib^ ’</p>
+<p>t*len t*iere arising a doubt as to Sound being either a ance^or a Quality, or an Action, we reason ( by a process of inferences bTseVunon't’h ° ' ^<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">3</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">4</a></sup> XV^Hmraation) in the following manner :—(a) Soundcahnot be'a'Stro- ^ '^stamce, because it inheres in a single substance ( Aka'sa ) [ while there is no Substance which inheres in only one substance, all substances being either not inherent in any substance.—e. g., the atoms,—or inherent in more than one substance,—e. g., the jar, which inheres in more than one atom ];—(b) Sound is not an Action, because it is the originator of another sound [ it thus gives rise to something that is of its own kind; and this is never the case with any Action, which always brings about effects that are entirely unlike itself;—e. g., Action, in most cases, produces some kind of conjunction or disjunction] ;—and by this eliminative reasoning we come to the conclusion that Sound must be a Quality (this being the;only member of the three that is not eliminated ) *</p>
+<p>The Samanyatodrstz Inference is that in which, the relation between the probans and the probandum being im­ perceptible, the imperceptible probandum is inferred from the simil irity of the probans to something else ; e.g. when the Soul is inferred from Desire ;—Desire is a Quality, and Qualities always inhere in Substances; and (from this similarity of Desire to other qualities we come to the conclusion that Desire must inhere in a Substance) and this leads to the inference that that Substance in which Desire inheres is the Soul.</p>
+<p>It is true that the fact of there being three kinds of Infer­ ence is sufficiently indicated by the enunciation of the three kinds,^ and hence the additional word ‘ trividham,’ ‘ it is of three kinds,’ in the Sutra could well have been left out;__but this additional curtailment of the Sutra was not considered desirable by the author of the Sutra, as he thought that he had secured sufficient conciseness in expressing by means of the short Sutra the entire extent of the vast subject of Inference.</p>
+<p>This method of explanation of being satisfied with one form of conciseness and not minding other possible form s-is often employed by the author of the Sutra ; as we find in the case of his dewrim; the various kinds o f8S iddhanta&gt;, ‘ Chain ’, ‘ S ’abda ’ and m forth!</p>
+<p>Bh&amp;fyais one ot the affirmative -negative kht'd the example cited by the v s j &lt;,':&gt;:'[The difference between Perception and Inference is thaln-JJL^ Perception pertains to things present, while Inference pertains to things present as well as not present (i. e. past and future). “ How so ? ”</p>
+<p>As a m atter of fact, Inference is applicable to all the three points of time : by means of Inference, we apprehend things past, present and future: for instance, we infer (a) that 1 such and such a thing will happen ’,—(b) that ‘ such and such a thing is present ’,—and also (c) that ‘ such and such a thing existed in the past.’</p>
+<p>The past and the future are 1 not present ” [hence we speak of Inference as pertaining to the present as well as to the not-present].</p>
+<p>ANALOGY</p>
+<p>Analogy is next considered—</p>
+<p>Sutra 6</p>
+<p>* Analogy is that which accomplishes its purpose through similarity to a known object.</p>
+<p>T That is, Analogy is that which makes known what is to be made known, through sim ilarity to an object that is already well</p>
+<p>The confused use of the w ord‘pramana’ continues-</p>
+<p>We have seen that Pratyaksa has been defined as the cognition that is brought about by sense-contact etc.; and here we find U pamana being defined as that which accomplishes the purpose of making known,—i• e. a means of cognition.</p>
+<p>f There is some difference between the Bhasya on the one hand and the Vdrtika and the Tatparya on the other. As regards the object of analo­ gical cognition and the exact form of that cognition, there is no difference; as according to both the object is the connection of the name with the object; the form of the cognition being ‘this object is what is named gavaya.’ There is however a marked difference of opinion as to the means of the cognition; that it is the similarity between the two objects that is the means, on this also all are agreed ; but according to the Bhasya, it is this similarity as expressed in the assertion ‘the gavaya is like the cow’,—which assertion is remembered at the time that the man sees the animal resembl­ ing the cow; while according to the Vdrtika and the Tatparya it is the similarity that is actually seen when the animal is seen to resemble the c0 ,—t^1's Perceived similarity being aided by the remembrance of the similarity expressed in the assertion ‘the gavaya is like the cow.’</p>
+<p>Says the ParUuddhi.</p>
+<p>T he 1 dtpary a interprets the Bhasya passage ‘yathd gauh tathd gavayah' (II. 1-2) to mean that the similarity should be one that is already known animal called gavaya ’ is like the cowj.</p>
+<p>“ What is it that is accomplished by this analogy ? ”</p>
+<p>When a person finds similarity to the cow, he actually per­ ceives the object that had been referred to in the analogy ; and thence he comes to cognise the connection of that object with the name mentioned in that Analogy; so that it is this latter cognition that is the purpose accomplished by Analogy. For instance, when the Analogy, in the form ‘ the animal called gavaya is like the cow ’, has been put forward,— and the man who has heard this happens, subsequently, to perceive through the contact of his sense-organs, an object similar to the cow,— he realises that ‘ the word gavaya is the name of this object ’, and comes to cognise the connection of that particular name with that particular object. Similarly in the case of such analogies as ‘ the mudgaparnl is similar to the mudga</p>
+<p>‘ the masaparnl is similar to the masa’— being put forward, the observer, by means of these analogies, comes to know the connection of the particular names w ith the particular objects, and thereby obtains the particular herb (mudgaparni or masaparnl) that he requires.</p>
+<p>In the same m anner we can explain other objects of Analogy m et w ith in common experience.</p>
+<p>WORD</p>
+<p>We now proceed to describe the Word [as an Instrum ent of Right Cognition]—</p>
+<p>Sutra 7</p>
+<p>The assertion* of a reliable person is ‘word’. by means of such assertions. But we find (in 1. 4) the Bhdsya calling this assertion itself ‘Upamdna.'</p>
+<p>There is no doubt that the view of the Vartika and the Tdtparya is more logical. The latter rightly remarks that for the cognition that ‘this animal is what is called gavaya’ it is necessary that the observer should know of the assertion ‘the gavaya is similar to the cow’, and also that he should perceive the similarity to the cow in the animal concerned.</p>
+<p>If the analogical cognition had for its means only this remembered similarity, then its validity would be as doubtful as that of the Remembrance itself. '<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">5</a></sup></p>
+<p>That person is called lapta ‘reliable’, who possesses the direct and right knowledge of things, who is moved by a desire to make known (to others) the thing as he knows it, and who is fully capable of speaking of it.</p>
+<p>The word ‘ apta ’ is explained as denoting one who acts or proceeds, through 1 apti i. e. through the direct right knowledge of things.</p>
+<p>This definition applies to sages, *as well as to Aryas and Mlecchas ;f the activities of all these people are carried on through such ‘ Words.’</p>
+<p>Thus we find that it is by means of the aforesaid four Instru­ ments of Cognition,— and not by any other means—that the acti­ vities of Deities, Men and Animals are carried on.</p>
+<p>Sutra 8</p>
+<p>The said Word is of two kinds—the Drstartha, that of which the thing spoken of is perceived, and the Adrstartha, that of which the thing spoken of is not perceived.</p>
+<p>That ‘ W ord’ of which the thing spoken of is perceived in this world is called Drstartha while that of which the thing<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">6</a></sup> spoken of is only believed to exist in the other world is * Adrstar-</p>
+<p>These are the two divisions under which are included all the assertions of sages and ordinary men.</p>
+<p>soul, Body, Sense-organs, Things, Apprehension, Mind, Activity, Defect, Re-birth, Fruition, Pain, and Ultimate Gobd really* constitute the Objects of Cognition.</p>
+<p>Of these—(1) the Soul is the perceiver (of all that brings about pain and pleasure),—the experiencer (of all pains and pleasures) the knower of all (pains, pleasures and their causes)—who attains all things.f</p>
+<p>(2) The Body is the receptacle of the SouL’s expe­ riences.</p>
+<p>(3) The sense-organs are the instruments of the expe­ riences,</p>
+<p>(4) The Things are the objects to be enjoyed and experienced.</p>
+<p>(5) Apprehension consists of the experience itself. (6) §The Mind is that internal organ which is capable of bringing about the apprehension of all things,— which the Sense-organs (being limited in their scope) cannot do. (7) Activity is the cause of the propagation of the body, the sense-organs, the thing and the sensing of pleasure and pain.</p>
+<p>(8) So also are the Defects* (9) Rebirth;—the body that belongs to the Soul in one life is not the first that the Soul has h ad ; nor is it the la s t; in fact there can be no ‘ first ’ in the previous bodies that the soul has had [as we cannot trace the beginning of the worldly process]; and as for its subsequent bodies there can be an end to these only when Ultimate Good is attained ;— and it is this that constitutes Rebirth. (10) Fruition consists in the experiencing of pleasure and pain along with the causes leading to these. (11) Pain—by the special mention of ‘pain’ (and the omission of ‘pleasure’) it is not meant that there is no pleasure at all,—which is what is actually felt as agreeable [just as much as Pain is felt as disagreeable]; what is<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">7</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">8</a></sup></p>
+<p>to lay stress upon the teaching that it is desirable that - ^ ^ ^ s h o u ld practise the thoughtful contemplation of the fact that rleasure also is only a form of Pain,— being as it is, along with its causes, found to always end in pain, to be never also entirely free from pain, and to be inseparable from various difficulties; as when one is thoughtful and contemplates upon the said fact, he becomes d i s g u s t e d t h i s disgust makes him free from all attachm ent, and brings Dispassion;—and having become dispassionate, he attains the Ultimate Good, Emancipation.</p>
+<p>(12) Ultimate Good or Emancipation consists in the cessation of the series of births and deaths, and the consequent disappearance of all pain.</p>
+<p>1 hough apart from these enumerated, there are many other objects of cognition also—such as Substance, Quality, Action Community, Individuality and Inherence,—yet it would be im­ possible to enumerate all such objects severally; so what the Sutra has done is to make specific mention of only those ‘ objects ’ whose right know-ledge brings Emancipation and wrong knowledge eads to Birth and Rebirth [and it does not mean that these are the only objects that can be cognised.]</p>
+<p>Soul— The First Prameya.</p>
+<p>in t r o d u c t o r y b h a sy a h-_H f f aplatteroffaCt)itisfound that the Soul is not appre hended by Perception ; the question then arises as to whether U is known only by means of ‘ reliable assertion ’.</p>
+<p>The answer4 !​<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">9</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">10</a></sup></p>
+<p>Desire, Aversion, Effort, Pleasure, Pain and Cognition are the indicatives of the Soul.</p>
+<p>The Soul having experienced pleasure by coming into contact with a certain kind of things, whenever, in the future, he happens to see a thing of that same kind, he wishes to acquire that thing ; and this wish to acquire is possible only in one who, while remaining one and the same, perceives several things ; as it arises from his remembrance of a previous perception ; it is thus that Desire becomes an indicative (a sign or proof) of the Soul.* No such desire would be possible [if there were not one and the same agent to cognise and to recognise the thing, and] if there were only a series of distinct cognitions, each pertaining to its own distinct object;</p>
+<p>for the recognition of one cognition by another cognition would be as possible as the recognition by one body of the experiences of another body.t</p>
+<p>^ 1 Similarly it is only when one and the same agent jferce*ves several things, that, on recollecting a previous perception, he comes to have Aversion to the thing that has been the cause of pain to him.</p>
+<p>[C] When a certain kind of thing has been found to be the cause of pleasure, on subsequently seeing a thing of that kind, the man makes an attempt to obtain that thing ; and this Effort would not be possible if there were not one agent perceiving a number of things and recollecting his past perceptions ; specially no such Effort would be possible if there were only a series of distinct cognitions, each pertaining to its own distinct object ; for the Effort of one cognition on the basis of the experience of another cognition would be as impossible as the Effort of one body on the basis of the experiences of another body.</p>
+<p>This explanation also applies to the Effort that is put forth for the getting rid of what has been found to be a cause of pain.</p>
+<p>[D and E]</p>
+<p>It is only by reason of his remembrance of his previous experience of pleasure and pain that when the man gets by the thing that had caused him pleasure he is pleased, and when he gets by what had caused him pain he feels unhappy ; and thus it is that he experiences Pleasure and Pain.</p>
+<p>And in this also the reason is the same as before [that is to say, the said pleasure and pain are possible only when the person getting by the thing remembering the previous experiences is the same who had had those experiences; and this proves the Soul as the experiencer of Pleasure and Pain in the past, their rememberer and their experiencer in the present].</p>
+<p>[F] When a man is desirous of knowing or understanding (the real character of a certain thing), at first he ponders over it m the form what may this be ? ’ ; and pondering thus he comes</p>
+<p>This Knowing of the to know it in the form—' this is so and so ’. thing is by the same agent as the previous desire to know and the consequent pondering so that this Knowledge, Cognition, becomes of the common agent i„ the sh Of the Soul.</p>
+<p>And here also the reason is the same as before.</p>
+<p>Now we proceed to explain the phrase dehantaravat, ‘as in the case of another body</p>
+<p>[that we have used twice before] ■— The philosopher who does not admit the Soul readily admits that ‘the diverse Cognitions, each pertaining to a distinct object, when appearing in different bodies, are never recognised [and never fuse together, the cognitions of one body not being recognised b another body] ; and for the same reason the diverse cognitions, appearing in the same body also, could not be recollected , the two cases being for the said philosopher exactly alike, [so far as the absence of the common agent is concerned ; there being no such agent in either case].</p>
+<p>Thus then, with regard to a single agent we find that he recognises only what he has perceived, and not what he has not perceived or what has been perceived by another; similarly with regard to diverse agents also, we find that one agent does not recognise what has been perceived by another; neither of these two well-known facts can be adequately explained by the philosopher who does not admit a Soul.</p>
+<p>Thus it is proved that there is such a thing as Soul.</p>
+<p>Body— The Second Prameya.</p>
+<p>INTRODUCTORY BHASYA</p>
+<p>* The receptacle of the Soul’s experiences is—</p>
+<p>Sutra 11</p>
+<p>The Body, which is the vehicle of actions, of sense-organs and of objects, t</p>
+<p>“ How is the Body the vehicle of actions ? ”</p>
+<p>With regard to things that the Soul desires to obtain or to discard, there arises in the Soul the desire to obtain, or to discard it respectively ; urged by this desire, the Soul puts forth exertion embodying the operation of the means for obtaining or discarding i t ; and that wherein this exertion appears is the Body.<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">11</a></sup> .w^xB]</p>
+<p>“ How is the Body the vehicle of sense-organs ? ”</p>
+<p>That thing alone can be regarded as the vehicle of the sense-organs by whose benefit the sense-organs are benefited, and by whose injury they are injured,—and it is according to this benefit or injury, that they act upon their objects good and bad ;— and such a thing is the Body.</p>
+<p>“ How is the Body the vehicle of objects ? ”</p>
+<p>That is to be regarded as the vehicle of objects in which receptacle there appear the feelings of pleasure and pain caused by the contact of the sense-organs with those objects ;— and such a receptacle is the Body.</p>
+<p>1 he Sense-organs— The Third Prameya.</p>
+<p>INTRODUCTORY BHASYA</p>
+<p>* The instruments that bring about the experience (of pleasure and pain) are—</p>
+<p>Sutra 12</p>
+<p>The Olfactory, the Gestatory, the Visual, the Cutaneous and the</p>
+<p>Auditory</p>
+<p>Organs, proceeding from material substances.</p>
+<p>That by whose instrumentality one smells things is the Olfactory Organ ; so called because it apprehends odour.</p>
+<p>That by whose instrum entality one tastes things is the Gestatory Organ ; so called because it apprehends taste.</p>
+<p>That by whose instrumentality one sees things is the Visual Organ; so called *<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">12</a></sup> X'% : -because it apprehends colour.</p>
+<p>That which is located in the skin is the Cutaneous Organ ; so called indirectly because of its loca­ tion.*</p>
+<p>That by whose instrumentality one hears things is the Auditory Organ ; so called because it apprehends sound.</p>
+<p>Thus from the force of the literal signification of the names, we learn that the sense-organs are to be defined as the apprehenders of their respective objects.</p>
+<p>t Proceeding from material substances— adds the</p>
+<p>Sutra. The meaning of this is that it is because the organs proceed from diverse sources (in the shape of the material substances) that they are restricted to particular objects ; this would not be possible if they all proceeded from a single source [in the shape of the self-consciousness’ of the Sankhyas]; and it is only when each of them is restricted to a particular object that it can be defined as the apprehender of its object.</p>
+<p>The Material Substances.</p>
+<p>INTRODUCTORY BHASYA</p>
+<p>“ What are the causes from wrhich the Sense-organs proceed ? ”</p>
+<p>Sutra 13</p>
+<p>§ The Material Substances are Earth, Water, Fire, Air, and Akas'a.</p>
+<p># The other organs are named after what is apprehended by them; the Cutaneous Organ apprehends the touch of things; hence the name 'Cutaneous Organ’ applies to it, not directly, in the sense in which the names of the other organs apply, but only indirectly, in the sense that the skin is the locus of that organ.</p>
+<p>t Asa matter of fact, odour, which is the specific quality of Earth, is apprehended by the Olfactory Organ only ; taste, the specific quality of Water, is apprehended only by the Gestatory Organ ; and so forth. This is so because the Olfactory Organ proceeds from—is built of—Earth, and the Gestatory Organ of Water. If both proceeded from a single source, as held by the Sahkhya, then we could not account for the aforesaid facts.</p>
+<p>§ The Vartika and the Tdtparya do not take any note of this Sutra; but the Nydyasucir.ibandha has this as an independent Sutra. The Bhdsya also speaks of this as containing the upadesa of the bhiitas ; and this word could have been used only with reference to the words of the Siitrakdra.</p>
+<p>Here we find the Material Substances mentioned by their respective names with the view that when they are thus clearly mentioned, it will be easy to point out which Sense-organ is the product of which substance.</p>
+<p>Artha— Things or Objects.</p>
+<p>The Fourth Prameya.</p>
+<p>INTRODUCTORY BHASYA</p>
+<p>Of the endless objects, the following are those ‘ objects ’ [which, when pondered upon as things apprehended by the sense-organs, lead to that dispassion which helps the attainm ent of Release; and which, when not rightly discerned, become the cause of endless births and rebirths]—</p>
+<p>Sutra 14</p>
+<p>* Odour, Taste, Colour, Touch and Sound, which are the qualities of Earth [W ater, Fire, Air, and Akas'a], are the objects of the aforesaid [sense-organs], v -rf;h Thsl- IOn here follows the interpretation of the Bhasya. The and th o t^ hf6 1 atparya however do not agree with the view that Odour I h e S ttr T Z r » r m *S al°ne 316 'Perceptible’. Hence they interpret inv ™</p>
+<p>?ya differently- The first difference lies in the follown the 5 ^</p>
+<p>SUggl £ted ^ the TM PoW -'Tadarthar, the last word se n t /<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">13</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">14</a></sup><sup id="fnref:p59-3"><a class="footnote-ref" href="#fn:p59-3">15</a></sup></p>
+<p>The qualities mentioned, belonging to Earth and the other elementary substances, are the ‘ objects ’ of the sense-organs respectively;</p>
+<p>in accordance with the actual functioning operating of the sense-organs.</p>
+<p>Buddhi—Apprehension. The Fifth Prameya.</p>
+<p>INTRODUCTORY BHASYA</p>
+<p>* Some people (the Sankhyas) have held the view that Jnana, ‘ Cognition,’ is the function of Buddhi, ‘Cosmic Intellect,’ which latter is a non-intelligent or unconscious instrum ent; while Upalabdhi, ‘Apprehension,’ is the function of the intelligent (Soul), which latter is not-active.</p>
+<p>And our Author makes the following declaration, with a view, it would seem ,t to set aside this view.<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">16</a></sup></p>
+<p>Intellection,’ ‘ Apprehension,’ and ‘ Cognition ’ are synonymous terms*</p>
+<p>It is not possible for Cognition to belong to the unconscious in­ strument Buddhi; as if it were, then Buddhi could be a conscious entity ; while there is a single conscious entity, apart from the aggregate of the body, and the sense-organs, t Though the sentence composing the Sutra is for the purpose of providing the definition of one of the objects of cognition, yet it is taken as implying the other fact (the refutation of the Sankhya theory ) by the force of the argument ( implied in the mention of the synonyms ). §</p>
+<p>Manas Mind.</p>
+<p>The Sixth Prameya.</p>
+<p>INTRODUCTORY BHASYA</p>
+<p>Remembrance, Inference, Verbal Cognition, Doubt, Intuition, Dream, Imagination, as also the Perception of Pleasure etc. and Desire and the rest-all these are indicative of the existence of the Mind ; and in addition to all these, we have the following also—</p>
+<p>Sutra 16</p>
+<p>The non-appearance of simultaneous cognitions is indicative of the existence of Mind.</p>
+<p>Inasmuch as Remembrance and the rest ( enumerated above ) are not brought about by the instrumentality of the ( external) t sense-organs, they must be due to some other organ.</p>
+<p>As a matter</p>
+<p>^act’ we find that even though at one and the same time several perceptible objects, odour and the rest, are in close proximity to the respectively perceptive sense-organs, the Olfactory organ and<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">17</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">18</a></sup></p>
+<p>yet there is no simultaneous cognition of them ; and fro k J-L j this we infer that there is some other cause, by whose proximity cognition appears, and on account of whose non-proximity cogni­ tion does not appear,—this other organ being in contact with the several sense-organs, and helping them, and being non-pervasive ( limited ) in its dimension.</p>
+<p>If the proximity of sense-organs to their objects, by themselves, independently of the contact of the Mind, were the sole cause of cognitions, then it would be quite possible for several cognitions to appear simultaneously.</p>
+<p>Pravrtti, Activity— The Seventh Prameya.</p>
+<p>INTRODUCTORY BHASYA</p>
+<p>After Mind comes the turn* of A ctivity; and</p>
+<p>Sutra 17</p>
+<p>Activity consists in the operating of Speech, of Mind and of Body.</p>
+<p>By the word ' buddhi ’ in the Sutra the Mind is meant, the word being taken in the sense of that by means of which things are cognised (buddhyate anaya)t.</p>
+<p>§ The various ‘ operatings ’ by the Body, by Speech and by the Mind are righteous and unrighteous ; and are of ten kinds. This we have already explained above under Sutra 2.</p>
+<p>* As Activity belongs to the Mind (see Sutra), Activity has to be defined after Mind has been described.</p>
+<p>f The word ‘buddhi’, when explaind as ‘buddhyate iti', that which is apprehended, denotes cognition ; and when explained as buddhyate anaya, it denotes the instrument of cognition, Mind.</p>
+<p>§ Says the Tdtparya</p>
+<p>Operations are of two kinds—some give rise to cognition, others give rise to action. For instance, the operation of Speech becomes the cause of virtue or sin according to the nature of the cognition that it produces (in the mind of the person spoken to). So that ‘Speech’ must be taken here to stand for all those operations that bring about cognitions ; and thus the operations of the Eye and other organs, which consist in the perceiving of agreeable or disagreeable things, become included. Operations leading to Action are of two kinds—that haring the Body for its cause, and that caused by the Mind.</p>
+<p>ri hese two expressions are explained by the Parisuddhi to mean that of which the body is the object’ and ‘that of which the Mind is the object’. For instance, the operation or effort involved in the actions of giving, steal-</p>
+<p>Sufra iS Defects have urging or inciting for their distinguishing feature.</p>
+<p><em>Scan pages 45–62 of the <a href="https://archive.org/details/dli.csl.6244">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p45-1">
+<p>t After Perception comes Inferential Cognition, [Skt.] which is led up to by Perception; it is of three kinds—(1)** the purvavat, (2 ) the S esavat and (3 ) the SSm inyatodrsta.tt</p>
+<p>b h a sy a</p>
+<p>The expression led up to by Perception’ refers to the percep­ tion of the relation between the probans and the probandum, as also to the perception of the probans itself; and the perception of the relation between the probans and the probandum also implies the remembrance of the probans ; and thus it is by m eans of remem­ brance and perception of the probans that the non-perceptible thing is [Skt.]</p>
+<p>Dinnaga, the Buddhist Logician, hae objected to this declaration, in his f ramdnasamuccaya, remarking 'if silence was the proof of assent, why did the Nyaya-Sutra not remain silent regarding the other five Sense-</p>
+<p>Indian Logic—pp. 86-81, footnote ). organs also ?’ (See S. C. Vidyabhusana.</p>
+<p>t This is how the Tdtparya explains the word atha.</p>
+<p>[Skt.] The Vdrtika expands this into-'that which is preceded by other forms of Valid cognition and by two perceptions.’&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>These are technical names, of which the Bhasya supplies two dif­ ferent meanings. Hence the names are left untranslated.</p>
+<p>t t Another interpretation of the Sutra has been proposed by the Vdrtika</p>
+<p>[Skt.] We see the fire and smoke together—this is one perception, that of the relation between fire and smoke -—after some time we see thJ smokethis is the second perception</p>
+<p>on seeing the smoke we remember the rela­ tion that we had perceivedand this leads us to the inference of fire—.the unperceived member of the relat on.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>htmCe ^</p>
+<p>Which the or a priori</p>
+<p>P°n the c°En,tl0n °f the cause, has been called Purvavat i ThC tf eCt being ‘Sesa or posterior,' to the Cause. J rZ ZrVaVa[ inference would thus be Inference per Prior Perception.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>esavat inference would thus be Inference per Elimination.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>‘The word Cpadesa, standing for words uttered for the benefit of others, here applies to the Sentence as well as to what is expressed by the sentence. When the sentence is regarded as the ‘means’ of the cognition, the result brought about by it is the knowledge of what is expressed bv it; and when this latter is th e ‘means’ the ‘result’ consists in the idea of acquiring or discarding the thing spoken of .—Tatparyat&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>'One who has direct intuitive knowledge of things is a Sage.</p>
+<p>The name Arya stands for the people of the Central Land (bounded by the Bay of Bengal, the Arabian Sea, the Vindhya and the Himalaya).</p>
+<p>And the residents of the rest ot the world are called Mlecchas 1</p>
+<p>t ‘There are cases where the word of the worst man is true and reliable. For instance, after a robber has taken away all that a traveller possessed, if he is asked to point out the way to a certain place, what he indicates does turn out to be the right path. The word of such people is reliable only when they have no motive for giving incorrect information. Hence for being an 'apta’, for the purposes of the validity of his assertions, it is not necessary that he should be completely free from all defects, as has been asserted by some philosophers’.—Tatparya.</p>
+<p>On this the Parisuddhi observes as follows:—There are two kinds of persons—omniscient and not-omniscient; of these, the unreliabity of the r-.ic-r is set aside by the very proof that establishes his existence ; as the deWt* "fl0 1S proved t0 be “mmiscient is also proved to be free from all</p>
+<p>S °. *Bnorance, l°ve&gt; hatred and the like.</p>
+<p>As for the not-omniscient person,</p>
+<p>is assertions can bear testimony to his being reliable, by&gt; reason o</p>
+<p>is eing possessed of—(a) due knowledge of the thing spoken of,</p>
+<p>^S3re</p>
+<p>conVey true information, (c) efficient faculty of right articula.; 10n e c*’ an °”e Can be sure of this only after having repeatedly found thei man to be possessed of these qualities.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>According to the Parisuddhi there are two readings in the Siitraone with ‘tu’, and the other without it.</p>
+<p>We shall see later on how this particle is essential.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>If the Soul did not attain all things, it could not know ‘all things’.</p>
+<p>‘The point in which the Soul differs from the other objects is that it is only as the experiencer of pleasures and pains that the Soul is something to be got rid of (fceya); in its own positive form, it is never hey a, it is alwayg upadeya, to be acquired and treasured ; while all the rest—except Ultimate Good are always only fit to be got rid of ; and Ultimate Good is a.lwayS to be acquired and treasured.’</p>
+<p>[Skt.] There is much uncertainty on the exact nature of manas. The later Logicians regard it as an ‘indriya’ ; while the Bhasya is not clear on this point. We shall deal w'ith this subject later on, under ‘ Manas’.&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>H o i so F</p>
+<p>S° 5 38 S0Ul " COgniSed ^ mCanS °f ^ feren ceT lso.-</p>
+<p>Thst there is such a thin8 as Soul is known, in a general Reliable Assertion (of the Veda, for instance), and this knowledge is ratified by Inference</p>
+<p>Tatparya. ‘By being ratified is meant that the value cognition is specified’-sa y s the Pariseddhi. That is, the existen ticular souls in particular bodies becomes recognised.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>Par'</p>
+<p>In connection with the opening sentence of the Bhdsva the nKraised as to why the perception of the Soul is denied when a,</p>
+<p>b)ectl0n 18 fact, the Soul is always an object of mental perception, being *1 ^ ceived as I , a conception that appears along with every eocmt l answer to this is that it is true that we have the notion of V might be (and actually is) taken as referring to the body • and '</p>
+<p>Ut u *S could not afford 0 sufficient proof for the existence of the Soul the body ; so long as it is not strengthened and ratified bvj wmer means of</p>
+<p>N. B. 3 cognition, Inference &amp;c. This is the answer from the stand-point of one stand n"S' *l°" [egar&lt;1 She as Pure'y perceptible ; the answer from the S r s t o T h e l . ^ 1 ° IC8ardS 80111 38 P e b b l e is that the passage refers to the Soul of others, one’s own Soul being always perceptible,-[Is beld^bv some Logicians, called by Jayanta Bhatta, ‘svayuthyah’l-Parisuddhi. avmg found a certain kind of thing to give pleasure, the man for­ mulates the judgment ‘this kind of thing gives pleasure’,-this is the major premiss; when he sees that kind of thing again, he has the idea ‘this is that md of thing’; this forms the minor premiss ; from these two premisses he comes to the conclusion ‘this will give pleasure’; and then desires to acquire that thing. Thus this Desire proves that the agent who has this desire must ne the same who has the three cognitions represented by the two premisses an the resultant conclusion,—there being a common agent for all the four; n t - agent were not the same there could be no such recollection or fusion +he ° SeVera^ cognitions involved ; and it is this common agent—who is me seer of the thing, the experiencer of pleasure, the rememberer of the .SeuV—T&amp;tp?' S°Urce of Pleasure&gt; and the desirer of the thing,—who is the o } .J1 his anticipates the following argument:—‘Even in the absence of a e rwo lection and fusion of cognitions would be possible under the ypo esis of every cognition setting up, and forming a factor in, a series _ cogm ions If this were so, then every cogntion would recall and fuse ln ° reJj’cr^ other cognition of the same series. Tdtparya. I he phrase 'dehdntaravaV is explained by the Bhdsya itself later on.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>As the Body is the receptacle of the Soul’s experiences of pleasure and pain, it lies at the root of the series of births and rebirths ; hence its treatment comes next after the Soul.’—Tdtparya.</p>
+<p>t According to the Bhasya and the Vdrtika, this Sutra contains three definitions of the Body—(1) It is the vehicle of the Soul’s actions ; (2) it is the vehicle of the Soul’s sense-organs</p>
+<p>(3) it is the vehicle of the Soul’s objects. Some philosophers have taken the Sutra as providing a single definition—"It is the vehicle of actions etc. etc.” . This is rejected by the Vdrtika.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>The sense-organs being the presenters [as they serve to bring before the Soul through the body, definite objects, which become the source of pleasure and pain—Parisuddhi], they differ, in this respect, from the objects that are presented ; and as such they have to be defined before the Objects. As the Sutra only provides the definitions of the particular organs — and as these particular definitions are not intelligible until we have the definition of ‘Sense-organ’ in general, the Bhasya in this introductory clause, supplies this general definition. The general definition should have been stated in the form that the sense-organs are the instruments by which direct cognitions are brought about; but it is with a view to excite disgust against the organs (along with every thing else), that the Bhasya speaks of them as the ‘instruments of the experience of pleasure and pain.’_Tatparya.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>mC?nS that which Is sought after-:. e. acted upon,-bv the of cop V 311' :-S° I</p>
+<p>thlS " 0rd embodies the definition of the fourth ‘object \:L n , v&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>T ; and t*le rest of the Sstrn is not a definition ; it only</p>
+<p>certain details of information; though not in a precise manner as it is meant for a friendly listener, and not for a critical opponent.</p>
+<p>he reason why the Tatparya had recourse to this explanation of the de finition of artha lay in the fact that according to the view of the Vartika thl</p>
+<p>could not be taken as supplying an accurate enumeration of S objects of perception ; so the precise definition had to be found where m the ^&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-3">
+<p>and this was found in the word 'tadarthah&gt;</p>
+<p>Ih e word prthtvyadtgunah' is taken by the Vartika to included in gunah,</p>
+<p>their separate mention is regarded information supplied in a friendly spirit, with a view to indicate X u s precisely apprehended by each sense-organ.</p>
+<p>The great weakness in this explanation of the Sutra is that Prthivv/idi has to be taken as standing for only three out of five bhutas ; while the eunne of the other two areas perceptible as those of the other three. It is not easy to see why the Vdrtika and the Tdtparya fought shy of the Bhasya’s explanation; the only reason appears to be that this explanation precludes the ‘perceptibility’ of the other qualities of ‘Prthivyadi'—viz : number, separateness etc.&#160;<a class="footnote-backref" href="#fnref:p59-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>The Sankhya theory is thus explained in the Tdtparya :—Buddhi is a product of the three gunas, which are unconscious entities.</p>
+<p>Hence Buddhi also is unconscious. Through the medium of the Sense-organs, the Buddhi becomes modified into the form of the object. The faculty of consciousness on the other hand is unmodifiable, and is ever conscious. When Buddhi comes into close proximity to this conscious entity, it reflects within itself this consciousness ; and thereby appears as itself conscious; and becoming modified into the form of the object, it cognises i t ; hence the modification of the Buddhi into the form of the thing cognised completes the ‘cognition’ of that thing. While the connection of the conscious entity, through reflection, with the Buddhi in the shape of the object cognised, constitutes a function of the conscious Soul, and is called the ‘apprehen­ sion’ of the object by the Soul. Just as the moon though without light of its own, reflects the light of the Sun, and with this reflected light illumines objects, in the same manner Buddhi, though itself unconscious, reflects the consciousness of the Soul and thereby cognises objects and makes them apprehended.</p>
+<p>t "It would seem”—This qualifying clause is added with a view to indicate that this refutation is not the main purpose of the Sutra. The Sutra is for the purpose of providing a definition of Buddhi ; and the way in which the definition is put forward serves also the purpose of setting aside the Sankhya view.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>hus the definition of Buddhi comes to be this_‘TV,ot+i ■ is denoted by these synonymous words is Buddhi.’</p>
+<p>^ Whl°h</p>
+<p>lhis refutation is thus explained by the Tatbarvn •_n,, mureflect the conscious Soul, in the way that the moon reflects the l i g h t " Sun. As consciousness being non-modifiable, there can be no reflection of&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>i t. Hence it would be necessary to attribute consciousness to the Buddhi itself. So that every cognition will have two conscious agents.</p>
+<p>[Skt.] Thus explained by the Parisuddhi.</p>
+<p>&#36; This qualification is added by the Tatparya.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="sense-percepti0n.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. SENSE-PERCEPTI0N">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. SENSE-PERCEPTI0N
+</div>
+</div>
+</a>
+<a href="defects.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. DEFECTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. DEFECTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

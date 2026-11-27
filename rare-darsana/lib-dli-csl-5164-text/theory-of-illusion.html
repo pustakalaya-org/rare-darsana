@@ -1,0 +1,879 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-dli-csl-5164-text/theory-of-illusion.html">
+<link rel="prev" href="the-theory-of-ignorance-in-advaitism.html">
+<link rel="next" href="falsity-of-subjective-facts.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. THEORY OF ILLUSION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-theory-of-illusion" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. THEORY OF ILLUSION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ajnana (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ajnana.html" class="md-nav__link">
+<span class="md-ellipsis">
+AJNANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-theory-of-ignorance-in-advaitism.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE THEORY OF IGNORANCE IN ADVAITISM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. THEORY OF ILLUSION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="theory-of-illusion.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. THEORY OF ILLUSION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-theory-of-illusion" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THEORY OF ILLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="falsity-of-subjective-facts.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. FALSITY OF SUBJECTIVE FACTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ownness-of-objectivity.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. OWNNESS OF OBJECTIVITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ajnanaone-or-many.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. AJNANA—ONE OR MANY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cessation-of-ajnana.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CESSATION OF AJNANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-theory-of-illusion" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THEORY OF ILLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-theory-of-illusion">Chapter 2: THEORY OF ILLUSION<a class="headerlink" href="#chapter-2-theory-of-illusion" title="Permanent link">&para;</a></h1>
+<h2 id="21-theory-of-illusion">2.1 THEORY OF ILLUSION<a class="headerlink" href="#21-theory-of-illusion" title="Permanent link">&para;</a></h2>
+<p>in terms of experience and to adjudge its cognitive value and status can claim to be of any metaphysical interest.</p>
+<p>As Ignorance lias been defined as the cause of illu­ sions, the issues that can be raised are:</p>
+<p>I. What is the essence of an illusion?</p>
+<p>Has it any cause? and</p>
+<p>III.</p>
+<p>What is the ontological status of the illusory object? it is convenient to consider the first and the last issues together.</p>
+<p>(a) Illusion, as conceived by Vedanta, is an identi­ fication (adhyasa, adhydropa) of the unreal with the real (satydnrta rnithuniJiaranam).</p>
+<p>(h) The identification is mutual (itaretara),</p>
+<p>It is inconceivable, if one term held aloof and were known separately.</p>
+<p>Though mutual, there is a vital difference between the identification of the unreal with the real and vice versa. The unreal is by its very nature (svarupatdh) super-imposed on the real; it does not exist even where it is supposed to do so.</p>
+<p>In contrast to this, only the relatedness (samsarga) of the real with the unreal is false.</p>
+<p>(c) The identification itself is false, unreal—rnithya. Identification is the only relation that can subsist between the real and the unreal; the latter can confront us only by appearing as the real. The appearance of the unreal and its identification with the real are but one and the same fact.</p>
+<p>The unreality of the relation is a necessary implication of the unreality of one of the relata and vice versa.</p>
+<p>No real relation can subsist between the real and A c unreal. The unreal,* to define it tentatively, is ‘that which is not to be found where it is presumed to exist, or ‘that which is cancelled, contradicted in experience. The experience of cancellation (badha) carries with it a convincing certainty. Exactly opposite is the real; it is not only what is hitherto uncontradicted, but is the uncontradictable.</p>
+<p>A consideration of some of the opposed theories aboutf the nature of error might be helpful in bringing out the significance of the Vedantic contention. To assert that illusion is a wrong identification of the unreal with the real is to mean that it is analysable; every illusion, must have a dual character, though initially it appears simple and unitary.</p>
+<p>Discrimination, analysis</p>
+<p>(viveka) is necessary to realise its composite nature.</p>
+<p>(i) Error, to hold a diametrically opposite view, is an unanalysable surd, a hard fact; it is not an identification of the unreal with the real or Vice versa.</p>
+<p>This process has to stop somewhere with the analysis into the real and the unreal ; why not do so before?</p>
+<p>Our analysis, how­ ever, has this merit of showing that the unreal depends for its very existence on the real; and it is the real that serves as the basis for the illusion.</p>
+<p>On the hypothesis<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">1</a></sup> that error is unanalysable, both the real and the unreal would have to be conceived as indefinable co-ordinates. 'There is thus no point in calling one real and the other •unreal.</p>
+<p>Both or neither of them shall have to be con­ ceived as self-evident.</p>
+<p>In either case no distinction can be made between them.</p>
+<p>The difference might be supposed to consist in a qualitative mode, akin to that holding between ‘red’ and ‘green’.</p>
+<p>A qualitative difference of this kind, however, favours only distinction, and does not serve as a ground for the rejection of the one or the other. On the Vedantic contention, the unreal is intelligible as that which is dependent on the real for its existence, for its appearance even.</p>
+<p>There is thus no illusion without the unreal appearance and the real substratum (adhisthana).*</p>
+<p>Even the seemingly unitary T , the Ego, which is considered as the first illusion is, on analysis, found to bfe dual.</p>
+<p>It is constituted of the object and the subject (idam anidatn rupacaitanya).</p>
+<p>(ii) Identification is but a positivistic way of expressing the non-apprehension of the distinctness of separate entities cognised.</p>
+<p>The function of the mind is not to identify things that are separate; it is confined to selecting them.</p>
+<p>In the ‘This is silver’ the ‘thisness’ alone of the shell is picked up, while memory revives the sliver previously experienced.</p>
+<p>The two knowledges —Perception and Memory in the example chosen, are different, and so are their objects ; neither of them is false. When the conch-shell is seen yellow, the yellow-<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">2</a></sup> ness pertains to the jaundiced eye, but the form and size of the percept belong to the conch-shell.</p>
+<p>The distinc­ tion between the two acts of knowledge—two Percep­ tions in the second example—as well as the difference in their respective objects is not experienced.</p>
+<p>There is no super-imposition of one object of knowledge upon another, but merely a selection.</p>
+<p>This is the only way open to a Realist intent on safeguarding objects from being considered in any sense mind-dependent. Alexander very precisely states it</p>
+<p>‘ ‘This leads us to a final point” , says he, after pointing out that the relation of mind and object is one of compresence of two entities of dissimilar order, ‘‘which is of great importance. The plant selects from the soil; but the phosphates are already there, and it does not make them.</p>
+<p>Mind is equally a reaction to external things, and what it selects for its objects is present in the thing or in some other part of the universe” *</p>
+<p>His explanation of illusion is in con­ formity with the selective function assigned to the mind. ‘ ‘It will, then, I think” , says he, “appear that real appearances are indeed selected by the subject but are really contained in the thing; that mere appearances arise from the failure to separate the thing from other things with which it is combined as apprehended; while illusory appearances arise from the introduction by the mind of new objects into the thing or, what in certain cases comes under the same heading, the omission of objects which belong to it” .f</p>
+<p>A sense of unreality haunts us in these endeavours<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">3</a></sup> ^ % j^ r n d of illusion.</p>
+<p>It is denied that identification is a conscious fact of experience; it is not even a datum; and yet attempts are made to analyse it away into distinct acts of knowledge having two real objects.</p>
+<p>1 he very least that is required for the possibility of such an analysis —the question of its validity apart—is that the identifica­ tion, the illusion should be taken as a datum, as a pro­ position to start with.</p>
+<p>What appeared as an indivis.ble unitary object is, after analysis, found to be dual, com­ posite.</p>
+<p>If nothing appeared, the analysis is chimerical. Moreover, if the analysis is to be valid, it must be affirm­ ed that the elements—the two knowledges and their respective objects—are together identical with the illu­ sion, with the apparently unitary object.</p>
+<p>1 his identity, however, cannot but remain for ever a matter of belief; it is not a given fact. One can always question the ident fication of a complex entity with two or more simple things in isolation. Thus, a relation of identification—an unprovable identity should be so termed—is posited by him who vehemently denies that identification is a fact of experience.</p>
+<p>If this were not accepted, we should have to forego all relations; for, to say that two or more things are related is to be able to assert that what can exist apart from this particular collocation are now together. Other­ wise, the distinction of the relational whole into two or more terms is quite illegitimate.</p>
+<p>All relations rest on the position of identity between terms in isolation and the same in combination.</p>
+<p>If terms in isolation were different from those in combination or vice Versa, it is a misnomer to call the combination a combination sustain­ ed by those terms.</p>
+<p>It should be treated as a unique fact.</p>
+<p>(m) To avoid all these, let us accept identification ' ^ ^ ^ 'n ec es8 ary fact of the experience of illusion; how else can we discuss it, even to the extent of denying it? But it is a wrong identification of tw o real ob jects and not of the unreal with the real, as held by the Vedantins.</p>
+<p>F he work of the mind consists in wrongly bringing together the real objects that exist separately. A particular relation is unreal though the terms constituting it are real.</p>
+<p>fire ‘silver’ is real and the nacre (shell) too is real, though the appearance of the shell Os silver, i.e. the inherence of the ‘silver’ in the shell, is unreal.</p>
+<p>The image is a real object but its being mistaken for another, i.e. its assumed relationship with the face, is false.</p>
+<p>The ‘silver’ that appeared in the illusion at the particular time has nothing to do with the real silver existing somewhere. It is not in keeping with the initial experience of the ‘silver’ as an immediate presentation to take it as a memory-object. We recognize an object previously cognised; a feeling of familiarity about the object is indispensable for memory. "Ihe revived object is never a pure presentation ; but the ‘silver is one. The cancelling judgment—‘This is not silver’—does not, even by implication, establish real silver elsewhere.</p>
+<p>Can­ cellation only requires that real silver should not be here in the illusion; it is perfectly indifferent to the existence of silver elsewhere. If 1 have my eyes open, I can consciously perceive the absence of A in the room; to reach this conclusion it is not necessary for me to hunt him up and locate his existence in the un .verse; for aught, A may not be a real person at all.</p>
+<p>Moreover, we shall be leaving the plane of experience if we sought to relate, by way of identity or otherwise, the ‘silver’ with any entity not within the field of presentation. lllRI'KS &amp;4.K HMW -Hrf;</p>
+<p>k y ft i shall thereby be committing another error; for the relation in question, not being a presented fact, will always remain an assumption. The ‘silver’ that appeared here is entirely exhausted in its appearance; there is nothing dark about it; nothing lies underneath or above it.</p>
+<p>Its character and existence are identical with the appearance, To posit any hidden relation, to connect the appearance with any lurking entity, is the best way of getting into error.*<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">4</a></sup><sup id="fnref:p131-2"><a class="footnote-ref" href="#fn:p131-2">5</a></sup></p>
+<p>Difficulties about the silver present elsewh&amp;s Appearing here and now in this context to sustain a false relation with the shell are insuperable; no such obstacles are encountered in conceiving the ‘silver’ as but an idea projected out. Only the externality of the idea, the ‘silver’ appearing over there is false; and the cancelling judgment ’This is not silver’ merely reinstates the subjective character of the idea.</p>
+<p>Silver is not out-side but just within; it was never anywhere and anything else.</p>
+<p>There is little evidence, however, to consider the ‘silver’ as in any sense mental, as an idea.</p>
+<p>The initial presentation of the ‘silver’ does not admittedly favour such a conception; the ‘silver’ appears to all intents as an object external to thought. The cancelling experience implies that the ‘silver’ is not real silver, that it is utterly unrelated to the real.</p>
+<p>The identity of the ‘silver’ with the idea-silver or a mental modification rests on no experiential basis.</p>
+<p>The spiritual function of intuiting or knowing is the only thing that is unequivocally mind or mental.</p>
+<p>The relation of the ‘silver with the mind or its modification by way of identity or otherwise cannot by any means be known.</p>
+<p>Such an assertion, to be valid, requires a knowledge of the togetherness of the mind or its modification with the ‘silver.</p>
+<p>This again necessitates that knowing itself should be made an object of know­ ledge.</p>
+<p>The ‘silver’, however closely scrutinised does not betray any trace of its relationship with the subject, knowledge. It is in no way mental, because it is known as an object (drsya).</p>
+<p>(n) All the alternatives, fairly exhaustive in them­ selves, being thus untenable the Vedantic thesis has emerged unshaken.</p>
+<p>It is a simpler and less objectionhypothesis to hold that the appearance—‘silver’ is unique and underived (anirvacaniya). If some elements not present in the presented field were assigned as its' co nstituents, we should have to posit a relation of identity hie tween the ‘silver’ and its constituents—an identity that ?is unprovable.</p>
+<p>On this view alone are the illusory knowledge and its subsequent cancellation adequately explained.</p>
+<p>The illusion has for its object some entity, that is actually present in the context.</p>
+<p>Unlike other theories, the ‘silver’ is neither explained away, nor is it assumed to exist elsewhere in some form other than that of its appearance. In the illusory knowledge, over and above the appearance—‘silver’ there is a suggestion, a beilef that it is real.</p>
+<p>Some relationship of the appearance with something not actually present is implicitly posited.</p>
+<p>Badha or Cancellation repudiates all such unwarranted suggestions, unprovable relationships. merely brings out the unique unrelated character of the appearance; the tacit identification of the appearance with the real is negated.</p>
+<p>The greatest mistake that we can commit is to take the appearance as the apperance o f something.</p>
+<p>It is this seductive ‘of’ that has been responsible for the illusion.</p>
+<p>We may profitably consider here in detail the status of the illusory object.*</p>
+<p>It is successively taken as real, then negated, and finally contemplated as unreal.</p>
+<p>(i) To begin with, This i3 a snake’ is, for all pur­ poses, one indivisible presentation perfectly analogous<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">6</a></sup></p>
+<p>percept of the same content.</p>
+<p>The relatio n s i f e ‘this’ to the ‘snake’ and Vice Versa is one of complete identity, so complete that there is no inkling that they have separate existences.</p>
+<p>The identity is not marked by any conscious effort to bring together two entities. This state may well be called the state of Illusion (adhyasa); the ‘snake’ is real to all intents.</p>
+<p>(li) The second state is represented by a knowledge of the attendant circumstances expressed in the judgment ‘This is but a rope’.</p>
+<p>Consequent and perhaps simult­ aneous with it is the judgment ‘This is not a real snake’.</p>
+<p>The ‘this’ in both the statements as well as in the illusory knowledge stands for the unique presentation ‘snake’.</p>
+<p>If we have grounds to think that some relevant circumstances have changed between the first presentation and the subsequent disillusionment, we shall not be in a position to assert ‘this is but a rope’ not ‘a snake’ ; for before we could bring a light or return to the spot in daytime the real snake might have gone its way ; the previous presentation might have been a real snake.</p>
+<p>The ‘this’ serves as a nexus between ‘This is a snake’ and ‘This is but a rope*; both refer to the same subject.</p>
+<p>The latter judgment cancels, or negates the identity of the ‘rope’ with the ‘snake’, and consequently the identification of the ‘snake’ with the real ceases. And this is expressed, as though it were an independent judgment, in the form ‘This snake is not a real snake’. In the contradiction-stage we seem to know the ‘snake’ as what it is not; it has nothing to do with the real—with the rope or the snake elsewhere.</p>
+<p>It is not true that the ‘snake’ was real when it was so apprehended, and became unreal later when cancelled.</p>
+<p>Its unreality, our ^ ^jjO^reccjgnition of it notwithstanding, is unqualified by time.</p>
+<p>Cancellation must imply this.* A succession of ideas is necessary to pass from the state of illusion to that of c .ontradiction ; but time does not enter constitutively into th e contents of the illusion or its cancellation.</p>
+<p>When we know the rope it is invariably coupled with the conviction, that it has been always there in spite of our misperception.</p>
+<p>(Hi) For the practically minded all interest ceases with disappointment.</p>
+<p>A theoretical consideration about the status of the unreal object cannot be avoided by us. What is the unreal snake’ that was till now confronting us? Can the contradiction involved in something being an object of thought though unreal be removed? Not real like the rope the ‘snake’ is not mere nothing, for the presentation, at least the memory of what was once vivid, still haunts us. A ready way out of the difficulty is suggested in taking the illusory object as a subjective fact.</p>
+<p>But the facthopd of the latter is dependent on the tenability of the object, the content.</p>
+<p>After the disillu­ sionment, we always refer to our perceiving the ‘snake’ in apologetic terms.</p>
+<p>As conscious agents now in posses­ sion of right knowledge—as Pramatr—it seems derogatory that we could ever have perceived the ‘snake’ at all. begin to cast aspersions on the seeing even.</p>
+<p>The ‘snake’ is referred to as ‘felt’ to have been perceived; for we poignantly feel the difficulty of entertaining a percept<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">7</a></sup> Nj^jOT^Sdut any pointable object.</p>
+<p>We cannot ovvn nor disown it.</p>
+<p>It is not through any assignable empirical psychosis {aniahkarana Vrtti) that the ‘snake’ could have been seen; it was directly ‘given’ to the Sakst</p>
+<p>Nothing can be predicated of the illusory object e.g. the ‘rope-snake’ ; nor can it serve as a predicate of any subject.</p>
+<p>Can we say that the ‘snake’ was of a particular colour and length, or that it was seen lying in such a direction etc.?</p>
+<p>All these characters are now definitely known to have belonged, even then, to the rope.</p>
+<p>Its temporal and spatial position is not its own.</p>
+<p>It is not passible to accomodate and fix its relative position amidst the empirical objects.</p>
+<p>The reflected image in the mirror has not any size, shape, colour etc. of its own, for they all belong to the original object or to the mirror (upadhi). These characters, the would-be predicates do not and cannot get related to the ‘snake’ or the virtual image; for they are not existent subjects.</p>
+<p>The illusory snake is not the subject of any proposition; can it be the predi­ cate of any subject ? This might be possible if its relation with anything, with any existent subject be provable. We know, on the contrary, that its supposed relation­ ship with the real, with the rope is unwarranted. real entity will accommodate within its bosom the illusory object.</p>
+<p>It is not the character o f something.</p>
+<p>As the ‘snake’ appeared in knowledge, the latter at least cannot prove inhospitable.</p>
+<p>The relation between the two, however, is not tenable. To validate the relation between knowledge and the appearance we should be in a position to know their togetherness, their compresence, thereby requiring knowledge to behave as an object.</p>
+<p>The illusory appearance, therefore, does not S M get related to any entity.</p>
+<p>It cannot characterise any­ thing; not can it be characterised. All attempts to express it in terms of others, to define it, and explain it causally or by way of identity through others have proved futile.</p>
+<p>It is not expressible in terms of others, being Anirvacaniya; not the subject or the predicate of any proposition, it is the utterly unrelated; it is what it. is. Of the illusory all but purely tautological statements are false, inapplicable. That it appeared in knowledge is to say nothing intrinsic about it; its character and existence are entirely exhausted in the appearance (pratibhasamatrsariratva).</p>
+<p>The Vedantic definition of the illusory (mithya) is but a paraphrase of the reason given for its illusoriness; the world is illusory because it is given, because it is an object (drsyatvdt, jadatvdt). This can be expressed as a case of immediate inferenceobversion; the ‘given* is not the not-given, it is different from the not-given.. Of the not-given, we can conceive only two types-—the subject which knows but is not known and the utterly unreal, e.g., the son of a barren woman.</p>
+<p>As indubitable and independent, the subject is real while the other, about which no question ,of truth or falsity is suggested even, is utterly non-existent.</p>
+<p>The illusory because it is given as an object, because it is a character, cannot be either the reed—Sat, or the utterly unreal—Asat.</p>
+<p>No contradiction or violation of the Excluded Middle is to be apprehended. For, the Asat is not conceived as the very negation of Sat, but as that which does not confront us as real. Had the. Sat and the Asat been conceived as mutual contradictories e.g. the Sat as the uncontradictable, and the Asat as the contradict­ ed, the acceptance of the one would have ipso facto the rejection of the other and V ice-versa*</p>
+<p>Tire Afiirvacamya, thus, is and can be different from the not-given, from the Sat and the Asat (sad asad vilu^xartci), ^ he unique, the unrelated can only thus be defined negatively by dissociating its alleged relationship with other categories.</p>
+<p>It is thus seen that the only inherent character of the dlusoriness of the snake' etc. consists in their appear­ ing as the given</p>
+<p>(drSyatoa).</p>
+<p>I his is equally and invariably present in those objects believed to be real. 1 hey also are as false as the accepted illusory objectf ratibhasika.</p>
+<p>Ultimately therefore, the distinctions ‘illusory’ and the ‘real’ (oyaVahariha) seem to be based on nothing more than purely practical considerations. The distinction that the illusory alone is false (mif/iyo) is itself false—Mithyatvamithyatva.</p>
+<p>As all phenomena are on a par with the ‘snake’ or the silver , the Vedantic contention comes to mean that all expression of one thing in terms of others is false. Any explanation or relation is unwarranted. Vedantism is one with Bradley in uncompromisingly declaring that a related view, one that moves on the cog-wheels of terms and relations’, is false.</p>
+<p>In other words, that is false which is established by others, which depends on them. The self-evident (svayarnprakasa) alone is real.</p>
+<p>The only difference between the illusory (mithya and the utterly nureal (tuccha) consists the initial appearance of the former as real, in its pseudo-claim.</p>
+<p>There is a legitimate demand, when; this claim is fonud hollow, to experience the illu-<sup id="fnref:p138-1"><a class="footnote-ref" href="#fn:p138-1">8</a></sup></p>
+<p>k X L J 'sXry, the unreal, as mere nothing or as absolutely identi­ cal with knowledge.* “The unreal, is ‘given’ in absolute mockery of thought” ; and memory, however apologeti­ cally, testifies that the ‘snake’ was perceived.</p>
+<p>This bespeaks a deep subjective distemper which theoretical considerations seem powerless to appease.</p>
+<p>A dhyasa is thus best understood as an identification of the unreal with the real.</p>
+<p>It has already been pointed out that the relation is mutualf and is false. From the falsity of the relation, it follows that all the terms consti­ tuting the relation are false.</p>
+<p>The ‘silver’ that appeared is false by its very nature ; it has not even a semblance of existence apart from the shell where it appeared; what it is in itself apart from this connection cannot be deter­ mined.</p>
+<p>Its intrinsic nature is indescribable.</p>
+<p>The ‘thisness’ (idamta) of the shell is also false, for it appeared not independently in its own right, but as identified with the ’silver’.</p>
+<p>The relatedness (sam sarga, tadatmya) of the shell with the silver is therefore false; it is not justified by right knowledge. Not only is the reality of the virtual image (pratibimba) untenable but the relationship of the face as the original object of the reflection (bimhatva) is clearly not an intrinsic character of the face. We are in a position to make this distinction, as we do come across the nacre or the rope in their pure form without the illusory relation. Otherwise, there would have been no difference in the status of the shell and that of the ’silver’.</p>
+<p>The real, therefore, never appears in' an<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">9</a></sup></p>
+<p>JL.—A and conversely, whatever appears in an illusion is false.</p>
+<p>A distinction is therefore made between the Adhara—the ‘this’ which is connected with the illusory object ‘silver’ and the A dhisthana, the real e.g. shell, a knowledge of which cancels the illusion, but which never appears in the illusion.* The Adhara or the ‘this’ serves as the nexus between the real and the unreal. It is only in this sense that the identification is said to be mutual; only thus can we escape the predicaments of both being real or unreal.f</p>
+<p>As an application of this distinction in the nature of the Adhyasa, we may mention that objective facts are illusory by their very nature, as they cannot be shown to have independent or dependent existence, while the sub­ jective states are false because of their contact (sam sarga) with objects.</p>
+<p>This is to say that the Spirit in its own nature has no states.</p>
+<p>Thus there seem to be only two classes of illusions—objective facts and subjective states.</p>
+<p>Can we assign any cause for illusion? The question is not whether the illusory appearance e.g . the ‘snake’ has any cause, for we have already seen that it is unique and unrelated.</p>
+<p>To assign any cause for the appearance is not to take it as a mere appearance, as we should, but as the appearance o f something.</p>
+<p>It is, however, legiti­ mate and significant to ask why was the unique character of the appearance not known, even at the time of illusion, as it is done after its cancellation, ft need not have been identified with the real.</p>
+<p>If the illusion were uncaused or had any cause other than the ignorance of the real, it<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">10</a></sup><sup id="fnref:p140-2"><a class="footnote-ref" href="#fn:p140-2">11</a></sup><sup id="fnref:p140-3"><a class="footnote-ref" href="#fn:p140-3">12</a></sup> . ToFSTR* y 4_ / wpuld prove permanent and, in no case, would cease on our attaining a knowledge of the real; and even if it did, it would be capricious.</p>
+<p>It is not necessary, in assigning ignorance as the cause of illusion, to leave the plane of experience; for we are accounting for it in terms of know­ ledge, in relation to the cancelling judgment.</p>
+<p>The contention of the Vedanta is that in all illusion, Ignorance of the Real (the adhisthana) is the only cause of the origin and sustenance of the illusion.</p>
+<p>This might be obviated by urging that other conditions too are necessary as causes, or that the whole plausibility lies in the ambiguity of the term ‘Ignorance’.</p>
+<p>An analysis of any illusion will give the following, factors as involved therein</p>
+<p>(i) A privation of the knowledge of the true state of affairs; the real nature of the rope or the shell—the Adhisthana i.s not known.</p>
+<p>This is indispensable, for a knowledge of the true state would not only put an end to the illusion any time, but would make it impossible from the very outset.</p>
+<p>Technically, this is the Avarana, There is thus a necessary connection between the illusion and the ignorance of the real.</p>
+<p>(if") This by itself is inadequate; then, there would result a mere blank.</p>
+<p>Something must also crop up, the ‘silver’ or the ‘snake’, so that its identification with the real be possible. The appearance of this unique factor is what gives a content, a character to the illusion* as the illusory perception of ‘snake’, ‘silver’ etc. This is the Vifisepa.</p>
+<p>It is thought that mental traces operate, as in a case of memory, in the production of ‘silver’ or ‘snake’.</p>
+<p>It may further be urged that these traces must have been left by a valid experience, and hence point to V;-, a teal silver.</p>
+<p>If 1 take my stand on the vantage ground"' of actual experience, the operation of the traces is not a fact to me at a ll; what I know immediately is the appearance ‘silver’ ; that it is produced by traces is a retrospective belief based on the presentation—‘silver’. 1 his belief may or may not be true; the appearance, how­ ever, is indispensable if at all anything is to be taken for the real.</p>
+<p>Moreover, in order to see the reflection of m y face in the mirror, or the stick Bent in water, no previous traces are required; the appearance alone is necessary.</p>
+<p>(Hi) The thing misperceived e.g. the shell or the rope, the non-knowledge and knowledge of which allows and cancels the illusion, is an indispensable factor; else, nothing can be taken for the real.</p>
+<p>It may be that what I consider real may turn out to be unreal later; the rope need not be considered ultimate; for the time-being it is real and its existence is in no way less extensive* than that of the ‘snake’.</p>
+<p>Because the real (the adhisthana) lends itself to be misrepresented, it is sometimes taken as a cause.</p>
+<p>But no change is observ­ able in it by the presence or absence of the ‘snake*; the illusion does not touch it.</p>
+<p>It is the passive ground of the super-imposition, of the appearance,</p>
+<p>(Viuartadhisthana).</p>
+<p>(iv) W e have also to grant a consciousness which knows both the illusion and its cancellation, and which, therefore, to assert the least, must remain unchanged to that extent.</p>
+<p>Its connection with the illusion as causing<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">13</a></sup><sup id="fnref:p142-2"><a class="footnote-ref" href="#fn:p142-2">14</a></sup> Vx^fi«^ttCT cannot be a matter of experience; for then knowledge shall have to make itself an object—i.e. cease to be knowledge.</p>
+<p>These factors alone are relevant for any illusion.</p>
+<p>A knowledge of similarity (sadrsya-jfiana), sensecontact and some defect (dosa)—either in the sense-organ, as jaundice and squinting or some environmental defect as darkness, the refracting medium and distance, are also assigned as causes.*</p>
+<p>It is possible to maintain, with a show of plausibility, that in illusions like ‘rope-snake or shell-silver’ the knowledge of similarity is operative.</p>
+<p>This, however, is not true of others e.g. the blueness of the sky’ and ‘the diminutive size of the perceived moon’.</p>
+<p>Contact of the senses with the real objects is consider­ ed necessary in cases of perceptual illusion. The percep­ tibility of the illusory object is due to that of the real one. But this rule is violated in the illusion that the ‘sky is blue, and glaringly so in dreams; for admittedly the sense-organs do not function in dreams.</p>
+<p>The only rule that we can frame is that in a perceptual illusion (aparoksa bhrama) the ground of it must be immediately aPPrehended—whether through the sense or otherwise.f</p>
+<p>It is more difficult to dispose of the claim that some defect—physical or physiological—is to be found in all cases of illusion.</p>
+<p>Darkness, for instance, is responsible for the mischief of the ‘snake’ ; drowsiness or nervous excitation causes dreams. One defect may not be at the back of all illusion; some one or other is.</p>
+<p>But how am<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">15</a></sup></p>
+<p>JL.—Jk J to know that the presence of a certain factor, say dark­ ness, engenders illusions or its removal cancels it, or in some way contributes to either? How is the causal efficiency of the defect in producing the illusion to lx* determined at all? To know that a particular knowledge is caused by some factor, 1 must consciously experience a state when it was absent and the factor alone was present.</p>
+<p>Besides, the necessary connection of the factor with knowledge must also be known.</p>
+<p>I may know darkness, but darkness as conditioning the illusory presentation of ‘snake' S do not know.</p>
+<p>The assigning of material conditions for the pro­ duction of knowledge e.g. the contact of the senses with objects or their activity, is a popular but a thoroughly wrong view of things.</p>
+<p>W hat 1 actually see are the objects about m e; that 1 am seeing through the eye is not a datum to me. I may subsequently come to see the e y e either in a mirror or internally—leaving alone the difficulties on this view—hut never the seeing through the eye. To conclude, we cannot determine that know­ ledge is engendered by objective conditions—physical or physiological—as it is impossible to get at the back of knowledge.</p>
+<p>The same criticism might have applied with equal force against ignorance being the cause of illusion, but for a vital difference. When 1 come to have a knowledge of the rope 1 can at the same time say, without leaving the vantage ground of experience, that I was not having a knowledge of it before.</p>
+<p>It is immediately patent that the illusion falls away consequent on my knowledge of the rope.</p>
+<p>It is legitimate to conclude that my previous non-possession of this knowledge was the cause of the ail other conditions being equal.</p>
+<p>A knowledge of the rope ia the only factor newly introduced; and it comes to us with the consciousness that it was not present before.</p>
+<p>This is evident from the almost reproachful tones in which we accuse ourselves—‘1 could have known that this was a rope*.</p>
+<p>A ll this is eminently satisfied, it might be urged, if in the actual stage of illusion i.e. before its cancellation there were merely an absence of the knowledge of the rope; we need not have recourse to a positive ignorance of the rope.</p>
+<p>Here we have to draw a distinction between a factual absence of knowledge and a knowledge of its absence. The latter we could not have had, for to have a conscious knowledge of absence we should have to bring the absent entity before our mind, and consciously perceive its absence in a presented field.</p>
+<p>If we had such a knowledge we could not have been ignorant of the rope; the illusion -could not have started even.</p>
+<p>To escape such a predicament, the other alternative of a factual absence of the knowledge of the rope accompanying the knowledge of the ‘snake’ may be tried, but in vain.</p>
+<p>This is tantamount to accepting an unknown and unknowable fact—which Vedanta cannot entertain for a moment.</p>
+<p>Admission of any unknowable entity is nothing short of a veiled materialism.</p>
+<p>Nothing can be asserted which ia not experienced.</p>
+<p>On the hypothesis of a positive ignorance which shrouds, like darkness, the rope from view in the stage of illusion, we are not expilcitly aware of our ignorance then.</p>
+<p>But an experience of it is necessary for our later and more explicit recognition.</p>
+<p>The whole scheme of ignorance rests on the cessation of illusion consciously ^^/k^crieiiced, on something, without an assignable begin­ ning, coming to a termination consequent on our knowing the real.</p>
+<p>The foregoing discussion would not be in vain if it has made our notions of illusion as a mutual identification of the real and the unreal and of the status of the illusory object clearer.</p>
+<p>The later portion was devoted to showing that illusions are made of the stuff of ignorance, and cease when it is removed by a knowledge of the real. The world (prapanca) is considered as the modification of a primordial ignorance (mulajnana), and that it. is of the nature of a super-imposition, an identification of the unreal with the real. Our interest, therefore, is to know the Reality the ignorance of which constitutes the stuff of the world.</p>
+<p>This would be to demand evidence both for the Reality and its Ajnana,</p>
+<p>Evidence for Ajnana</p>
+<p>Ajnana is asserted! by Vedanta as the cause of the world-illusion; the concept of causality is applicable only when the cause can be shown to exist, logically at least, prior to its effect.</p>
+<p>Ignorance, if it is deemed to be the cause of the empirical world, should exist and be known apart from it.</p>
+<p>Such a claim necessitates, therefore, a consciousness to apprehend ignorance.</p>
+<p>Besides, we should also be told how and in which specific state such an apprehension is possible.</p>
+<p>Actual perception, Inference, Implication (A rthsp a ttf y and Scriptual testimony are the hinds of evidences usually adduced to prove Ajnana.* Of perceptual or direct evidence three modes are mentioned. Two are explicit avowals of ignorance—-viz., i do not know myself and others’ and ‘I do not grasp what you mean’, and the third is the remembrance of ignorance directly experienced in sleep.</p>
+<p>AH these, as pointed out before, refer to a direct apprehension of ignorance by a conscious­ ness other than the empirical. The arguments have much in common and can be expounded as a critique of knowledge.</p>
+<p>The function of knowledge is to reveal the object, to make us acquainted with it. All other suppositions are self-contradictory. To consider a few divergent but<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">16</a></sup> ^rgjpresentative views about the character of knowledge. It may be viewed as constituting, distorting or copying the objects.</p>
+<p>Are these assertions compatible with the knowledge of these assertions ? By knowledge constitut­ ing the objects the least that could be meant is that the two are coincident both in extent, and duration.</p>
+<p>How can such a knowledge know itself as constituting the object, as ex h y p o th ec, it is one with the object and does not extend before or after it?</p>
+<p>In the last resort some knowledge must be credited with the awareness of the coincidence of knowledge and its object. It cannot be said that that knowledge too is coincident with its object, for this see-saw shall never end.</p>
+<p>We shall never be in a position to validate the statement.</p>
+<p>Knowledge is a distorting medium or that it ‘copies* the objects-—it may be said. To assert these, we must have known the objects in themselves, first as not distort­ ed or as the originals and then, what is more difficult, know these very objects as distorted or copied by know­ ledge.</p>
+<p>The mutual contradiction is very patent.</p>
+<p>Moreover, these assertions are assertions about knowledge as well.</p>
+<p>Let us suppose that knowledge, instead of simply revealing, changes, constitutes or distorts the object.</p>
+<p>For aught this may be so.</p>
+<p>But bow do we know the function of knowledge to be such and not otherwise ?</p>
+<p>Ex hypothcsi, the second knowledge may change its object, viz., the first knowledge. And this means that the conception of knowledge as anything but simply revelatory would cut at the root of that assertion.</p>
+<p>A ll these assertions, be it noted, require knowledge to be presented as an object and assume an absolute, though unprovable, identity between knowledge as knowing and the same as subsequently presented. The identity itself must be considered still another object. These contentions are assumptions to bolster up faulty theories.</p>
+<p>We have been considering knowledge as an entity existing by itself, inviting thereby all troubles—it may be pointed out. It is but a resultant of the environment and the organism—a spark that flies as at the clash of flint and steel.</p>
+<p>It is by this spark, however, that we can descry and survey the alleged causes.</p>
+<p>The origination of knowledge has to be established by knowledge.</p>
+<p>This knowledge further could not have been conditioned in any way. Likewise, knowledge cannot be proved to exist in anything as a character, nor can it be property o f an agent different from it.</p>
+<p>The ‘in’ and the ‘of’ cannot be validated.</p>
+<p>Knowledge exists in its own right and shines by its own light.</p>
+<p>If we conceive Reality as that which exists and is known in itself, knowledge is indis­ putably such an entity. And this can be said of no other. Never an object, it is always immediately and indubitably luminant.* That which illumines others cannot itself be shrouded in darkness. This is indispen­ sable to make the least assertion right or wrong, even this assertion that there is no knowledge, or that it is an object.f</p>
+<p>On the search-light theory of consciousness the illumination of objects by knowledge is explicable. There is however this difficulty that knowledge cannot know itself as knowing, as revealing; ‘knowing’ itself is not<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">17</a></sup> &gt; . an object. The assertion does require that we shd»io®! know ‘knowing.’</p>
+<p>Moreover, if the knowledge-function were invariable and continuous, it can never know itself as revealing. I cannot suspect that I know any object if I have been knowing it invariably and ever.</p>
+<p>This theory too does not seem to escape the fate of others.</p>
+<p>When we know either by perception, by inference or by any other means of knowledge an object, it is always coupled with the consciousness that the specific means of knowledge (Pramana vrtti) acquaints us with something not known* (ajnata) before in that specific way.</p>
+<p>The incoming knowledge breaks in upon us as a modification of a dim background.</p>
+<p>If this position be not acceptable, the object will either be alw ays known without any specific functioning of knowledge, or be alw ays unknown in spite of such a functioningneither of which is tenable, or even plausible.f</p>
+<p>‘Knownness’ or ‘unknownness’ is not an objective characteristic—a mark which every object invariably carries with it.</p>
+<p>If we were confined to one object, the distinctions of ‘known’ and ‘unknown’ would never have arisen.</p>
+<p>If they were objective characteristics, they should be known with the thing and by all persons in­ differently.</p>
+<p>We shall not be wrong if we take ‘known­ ness’ or ‘unknownness’ as relational properties or rela­ tions born out of a contrast between two states.</p>
+<p>If this in conceded, we should further grant that the two termini of a relation must be known before the relation is known.<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">18</a></sup></p>
+<p>Ks_^r-Jk»_J -The ‘unknown' has therefore to be apprehended in some way prior to the rise of the specific source of knowledge— Perception, Inference etc.</p>
+<p>None of these sources of knowledge is in a position to give us an apprehension of the prior ’unknownness' of its object; each is confined to the actually present.</p>
+<p>A conscious experience prior to the rise of any specific knowledge (pramanavrtti) has to be accepted.</p>
+<p>And to this consciousness Ajhana is ‘given’ immediately without the help of any empirical psychosis.</p>
+<p>Attempts to explain, in some other ways, the situa­ tion immediately preceding any specific knowledge may appear plausible.</p>
+<p>‘I was not knowing the table before* can be taken as a transcription of the negative implication of *1 know the table now,’ or it may be merely an express­ ion of the factual absence of this very knowledge before its rise (pra ga b h a V a or even as the presence of some other particular knowledge discrete and disconnected with the succeeding one.</p>
+<p>The last alternative, advocating momentariness of consciousness, is palpably untenable. As each state is discrete, it cannot take cognisance of another’s presence or absence, precedence or succession, or its own presence or absence.</p>
+<p>Its character as knowledge, as knowing anything, can hardly be made out, for no distinction is possible between Knowledge and Object. The momen­ tariness of consciousness is incompatible with this assertion, with the knowledge of momentariness. present state emerges with the content ‘momentariness of consciousness’ contained in it—it might be said.</p>
+<p>But it is evident that ‘momentariness of consciousness’ is merely the content of a new state, of one state; it is not asserted</p>
+<p>/states. This is to say, that no generalisation i# * p o s s i b l e — leaving alone the tenability or otherwise of any existent objective universal.</p>
+<p>The feeling i was not knowing this before’ is least susceptible of explanation on this hypothesis.</p>
+<p>Prior to the rise of any specific knowledge, a factual absence of that knowledge exists; ‘I was not knowing this before’ is but an expression of such an absence—it may be averred, as is done, by the Naiyayika. We should begin by demanding evidence for the assertion about the absence of knowledge. It is not possible to have a per­ ceptual knowledge of the absence o f all k n ow ledge (jnana-sdm dnyabhdoa), for this very knowledge about absence will militate against it. Nor is it possible to have a perception of the absence of a particular knowledge jjnana-visesabhava) e.g. “the knowledge of the table.' tTo negate a thing or to perceive its absence, it has first to be brought within consciousness, to be imagined or remembered.</p>
+<p>And this from the nature of the case is impossible; if the knowledge of the table whose absence is to be perceived is brought within consciousness, how can we assert, in the same breath, its absence? The pre­ non-existence of knowledge may be proved through infer­ ence, through a universal of the form ‘A ll knowledge is preceded by its previous absence.’ But this is question­ begging. An attempt will be made to establish this universal by bringing it under a wider one, by pointing out that ‘all effect as such is preceded by its pre-non­ existence,’ else the effect would not have a beginning to time.</p>
+<p>That knowledge is an effect can be ascertained only by actually perceiving its emergence preceded by its absence; and the absence of knowledge is sought to be cW L -i; gn&amp;ved on the ground of its being an effect—ra veritable vicious circle.* The tenet that every effect is preceded by it® absence {pragabhaVa)f is also assailable.</p>
+<p>The hypothesis of a negative implication too fares no better. By negative implication we should mean that on the strength of a known incompatibility of two or more entities we draw certain consequences.</p>
+<p>If A is known to go always with C and the latter is available invariably in the absence of B, then we should be right in inferring from A to non-B or vice versa.</p>
+<p>Implication is thus a line traced among known and relevant entities. A knowledge of the table acquaints me with the particular object, but cannot by itself say anything about its non­ perception before or after.</p>
+<p>We have thus to fall back upon a known absence of this knowledge, and all that has been urged against the previous view will apply here too.. An acceptance of a pure undifferentiated consciousness without afiy objective presentation will hardly improve matters; such a consciousness is present invariably, even now ; yet the ‘unknownness’ is not a present fact.</p>
+<p>To explain the now known character of any object or its previous unknownness, we have to appeal to a consciousness, to some objective experience other and more primordial than the several empirical modes of cognition.</p>
+<p>Such a consciousness did not and could not know the absence of the empirical modes of cognition explicitly during their non-emergence, yet that is implied in our knowing the absence later op.</p>
+<p>‘One who is bom blind has not consciousness of not seeing. But if such a<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">19</a></sup> man cornes to see, like Cheselden s patient, he will hare an explicit perception of the previous absence of seeing which will at the same lime be recognition of the absence as that implicitly cognized during the absence” .*</p>
+<p>Can we assign any determinate content as constitut­ ing that primordial experience?</p>
+<p>If we do, then it is not in any way different from the empirical modes of cogni­ tion.</p>
+<p>If the table were already known deterrninately before its perception, how can it be said to have been previously unknown.</p>
+<p>If no determinate content is assigned, in what way can an identity be establish­ ed between the same object ‘unknown’ before and 'known' after?</p>
+<p>As every determinate cognition is claimed to be a recognition, it must be shown that the cognition and its recognition refer to the same object. We have instances of such an indeterminate recognition even on the empirical level.</p>
+<p>Left in a dark unfamiliar room with little or no light, darkness alone is known. Subsequently, when light is brought in, we not only per­ ceive the things in the room, as darkness rolls away, but recognise them as having been there enveloped by dark­ ness.</p>
+<p>The identity of the objects previously known but as ‘unknown* and the same in full light cannot reasonably be doubted, unless we know for certain that there Has been some tampering in the meanwhile.</p>
+<p>From this example, it is also evident that darkness is seen immediately, without the help of any light, as an object jf light is required to see other objects, but only the light of consciousness is necessary to see Ajnana.</p>
+<p>Also, the seeing of darkness stands in the way of other objects being<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">20</a></sup> g B / y V d a r k n e s s comes between objects and the perceiver. The role of Ajnana is similarly to cover that which should have been patent and to make it seem non-existent.*</p>
+<p>In the recognitive knowledge ‘1 was not knowing this table before’ all the known empirical characters should be excised away to get at the primary apprehen­ sion.</p>
+<p>The past tense ‘was’ is clearly seen to be a hybrid bom of collating two experiences; when the object of memory is experienced it is always a present fact, the pastness is due to our position in a later state.</p>
+<p>We have already seen that the definite content ‘table’ also could not have been known before.</p>
+<p>Nor can a form like T do not know this’ be a true transcription of that experience. There cannot be any conscious non-perception (anupalabdhi) at that level. A primary acquaintence with some­ thing set against consciousness without the apperception ‘that 1 know this’ would answer the case.</p>
+<p>What is given is the bare duality of the subject and the object; the sub­ ject is exercising its purely spiritual function of intuiting and the object is a bare ‘homogeneous mass’.</p>
+<p>All this comes to mean that thought presupposes the distinction between the knower and the known. conscious exercise of reason does not usher in duality ab initio; it can nevertheless question the distincton. What has been implicity held need not be thought unquestionable, self-evident.</p>
+<p>Akin with this is the<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">21</a></sup> ^^^a^jemoh that Ajnana, if ‘given’ as an object to any consciousness—Saksi or Pramatr—, would cease to "foe illusory.</p>
+<p>Starting with the experience of the Ego of which we took as an instance, ‘l was not knowing this before’, we perceive that this can be explained only on the hypothesis of a more primal objective experience of &amp; consciousness other than the empirical.</p>
+<p>The Ego, accustomed to handling determinate objects, can express the homogeneous indeterminate experience of the Saksi only negatively; the empirical determinations are not to be found in the experience of the Saksi.</p>
+<p>Both the experiences, however, stand or fall together.</p>
+<p>I he knowledge of the Saksi is not more sacrosanct, more valid than that of the Ego; it is notorious, on the contrary, that the evidence of the Saksi is. veTy unreliable,* because he does not, being impartial, make any attempt at sifting the matter presented to him.</p>
+<p>We must be ‘given’ every­ thing, however indeterminately, before we can exercise our critical faculty.</p>
+<p>The givenness’ does not amount to accepting it as valid.</p>
+<p>There is nothing, therefore, to prevent Ajnana from being ‘given’ and being false at once.</p>
+<p>It is said to be primordial and beginningless; however further and deeper we carry the critique of knowledge, we shall always find the belief in an object distinct from the knowing of it.</p>
+<p>We should call this ‘belief*, for no attempt, before our conscious questioning of it, was made to ascertain the validity of such distinc­ tion,</p>
+<p>Every activity of ours, including the specific cogni­ tive functions, assumes such a duality.</p>
+<p>With the belief in objectivity, difference is ushered in ; what is in its own<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">22</a></sup> '^ ^fflfe^e/infinite—Akhanda—becomes bifurcated into the knower and the known (Khandita), however incipient and unobtrusive the distinction be.</p>
+<p>If such an object, a general sense of objectivity, is to he considered as ignorance, it should satisfy both the definitions stated before. A conscious exercise of reason, right knowledge must cancel it ; secondly, it is to be the material cause, the stuff of all illusions.</p>
+<p>Every specific knowledge arises as the modification of a primal blank known by the non-empirical conscious­ ness ; the emergence of the specific knowledge is coincident with the cessation of the ‘unknownness' of its, object.</p>
+<p>The very form-—T was not knowing this before’ —in which such knowledge is couched, the pastness of the unknown, is a sufficient indication that it is transcend­ ed by knowledge.* It must however be accepted that any specific empirical knolwedge—Vrtti—is able, only to a very limited extent, to remove unknownness, exter­ nality. We should, if our contention is to be fully validated, point to some knowledge which cancels com­ pletely all ignorance.</p>
+<p>Such an experience is to be had in the identity of the self with Brahman in the aIih&amp;ndarthavrUi:f Nothing is left unknown; reality is not external to the apprehending thought.</p>
+<p>The possi­ bility of such an all-embracing experience shall have to be shown. We can however urge theoretical considera­ tions to prove the untenability of the belief in objectivity, in the difference between subject and object.<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">23</a></sup></p>
+<p>general trend of the argument may be indicated, leaving a fuller treatment to be taken up later.</p>
+<p>The existence of the object—ignorance in this case—can be proved only if its distinction from the subject or know­ ledge were made out.</p>
+<p>And this from the very nature of die case cannot be evidenced.</p>
+<p>The difference between the two is itself not an object.</p>
+<p>To apprehend the distinc­ tion, the subject has to be made an object; this is clearly illegitimate.</p>
+<p>Accepting the objectification of the subject, we have further to assert the absolute identity of the objectified subject with the knowing subject.</p>
+<p>This identity shall always remain problematic, questionable. Again, even if the difference were an object of know­ ledge, its distinction from that very knowledge shall have to be evidenced, and so on. Such are the anomalies and prevarications that we are led into by trying to uphold the difference.</p>
+<p>As the relation between subject and object is unreal, not existent, it will jeopardise the being of the terms. If there is no difference between the two, they will collapse into one. The object is nought, and therefore, the connec­ tion of the subject with it, i.e. subjecthood (saksitva) is also fake.</p>
+<p>From the unreality of a relation the unreality of the terms comprising the relation should follow; this was established as a corollary in the previous section.*</p>
+<p>We have tried to show in a general way, why ignor­ ance itself should be considered false, and how it is the cause of all phenomena.</p>
+<p>In the following sections two-fold task will be attempted; firstly, to show in detail that subjective and objective facts are but derivatives! of<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">24</a></sup> ^^^~ffi^^3rim.ordial belief in the existence of the object, ue. ' in a duality; and secondly, to prove that they are false.</p>
+<p>This would justify why ignorance is termed Mulajnana, rJSjVr-. root of the world-illusion.</p>
+<p>It may be found useful to sum up the considerations urged so far.</p>
+<p>(i) Any definite knowledge of the Ego presupposes Si ignorance, the general but unproved existence of the jfi object presented to a consciousness other than the Ego.</p>
+<p>(») By a critique into the state prior to any Vrtti-jnana—empirical psychosis—, we have been able to</p>
+<p>. ascertain that the spiritual function of the spirit consists ir mere intuition, in revealing and illuminating what is 4' I presented.</p>
+<p>The spirit, we also saw, illumines the unreal ^ 1 objects as w ell; otherwise, the illusory cannot be the topic of our discussion.</p>
+<p>It does not therefore reject or iT ; choose, and hence cannot relate. So constituted, it does not know itself as knowing.</p>
+<p>(in) The Ego—Pramatr is hostile to ignorance; he chooses and rejects.</p>
+<p>We have thus to make a distinction between consciousness which does not apperceive, but , merely intuits—the Saksi—and the Ego which relates and 'Sri apperceives.</p>
+<p>(iv) At no time is the object outside consciousness.</p>
+<p>Everything is illumined by the Saksi either as ‘known’ or as ‘unknown’ (Sarvam jnatatayii, ajnatataya Oa saksi iif caitanyasya visayah).</p>
+<p>Reference:—1 he importance of ‘Ajnatata unknownness known by the</p>
+<p>Saksi was recognised very early</p>
+<p>Vedanta.</p>
+<p>find</p>
+<p>Suresvaracaryn recurring to this topic several times.</p>
+<p>Sambandhavarttika, 686-99.</p>
+<p>ibid., 987 ff.</p>
+<p>Br. Up. Varttika, 1. iv., 221 ff.</p>
+<p>Ibid., IV. iii. 136 ff.</p>
+<p>Srip- rilso Samfyetoatiaririha. 11. 8 ff.</p>
+<p>f alsity o f Subjective Facts</p>
+<p>Idealists in the West, while rejecting external objects, have invariably evinced an inconsistent partiality towards subjective facts—ideas, volitions, emotions and the like. Plurality and change in the physical realm have been denied, often with great vehemence - but history or spiritual evolution has always found unquestioned approbation. Berkeley and even Hume felt constrained to admit succession and association of ideas, while reject • mg causation and substance.</p>
+<p>The Neo-ldealistic school of Croce and Gentile is but following the established tradition m the West in exalting history and spiritual evolution over natural events.</p>
+<p>All this is due to a confused conception of the spirit and the spiritual. abolition of the ‘outer circle’ leads logically to the dissolu­ tion of the inner as w ell; once assail objective facts, sub­ jective facts too crumble away, conditioned as they are by the former.</p>
+<p>This is the contention of Vedanta.</p>
+<p>A subjective fact can, with least violence to common usage, be defined as that which is not shared in common by conscious entities, as objects are. The word that best symbolises the object is ‘th is— Idam or Yusmad. When I hear a song or see a flower, the song or the flower is common property, while the hearing or the seeing is peculiarly mine. A thought-content though not pointable as an outer object is still communicable through concepts and universals; but the thinking is private and unique. Volitions and Feelings are admittedly subjective.</p>
+<p>What the</p>
+<p>Ego—the</p>
+<p>T —appropriates ir.disputabi)', • Kh - subjective fact.</p>
+<p>The body is on the border line; both !f:|). . t h i s is my body’ and ‘I am stout’ etc. are fairly common, and are representative of the privileged position of the body. It sets a convenient limit between the subjective and the objective.</p>
+<p>Thus defined, the subjective seems clearly to involve the notions of ‘internal’ and ‘external’ ; the former is the subjective, while the latter is the objective. But the external too is not altogether external; within knowledge alone are these distinctions significant.</p>
+<p>The Ego is readily seen to identify itself with a portion of the known field, making it thereby internal.</p>
+<p>This tacit admission of outer objects smacks of a realistic bias.</p>
+<p>There is nothing like the external; all is equally within.</p>
+<p>The distinction between the external and the internal, however useful in practical life, is bereft of any speculative value.</p>
+<p>The Solipsist can, and does very cogently deny outer objects, even other minds. But any solipsism that is not a solipsism oi. the present moment is logically contemptible.</p>
+<p>Confined to a moment, the distinction of the knower and the known is untenable and does not arise. We cannot speak of the diversity of ideas, their succession and association. The ‘1’ must go into the melting pot.</p>
+<p>Such an attitude is welcome.</p>
+<p>It is a legitimate, though most difficult pose —-one that has to be cherished and cultivated.</p>
+<p>It consists in a persistent refusal to believe in anything other than the immediately given.</p>
+<p>Beliefs, however, are always creeping in, beliefs in the existence of physical substances, in other minds and in oneself at other times. He would be dishonest, if the sceptic did not admit the presence of such beliefs in him.</p>
+<p>Some beliefs are primordial" and comprehensive, others derived and less . Pe™asive- A hierarchy—at least a sequence—logical or - causal, is traceable in them.</p>
+<p>Whether subjective facts are acepted or not, a legitimate and fruitful field for a theoretical exercise does exist.</p>
+<p>When the Vedanta derives the w orld-the Ego included-from ignorance, it claims to do nothing else than trace the cosmological history of beliefs.</p>
+<p>It is to be pointed out how the entire phenomenal show is an unwarranted super-imposition of unreal characters on the pure spirit.</p>
+<p>The question that should naturally suggest itself to us is whether the so-called states of the self do really pertain to it.</p>
+<p>Issues that can be raised are: What are the states ? Who knows them ? And whose are they ?</p>
+<p>Spirit is the light which illumines things and makes tnem actual.</p>
+<p>It is intuition, the attention that is necessary if things are to be known, but which is never, except figuratively, turned upon itself.</p>
+<p>It is not, therefore, a theme of disbelief or doubt.</p>
+<p>Spirit neither generates anything nor is itself generated.</p>
+<p>Generation is incom­ patible with the nature of spirit, unity and actuality. For, spirit must not only generate but know that it has done so. The generated becomes an object of intuition and not the intuition itself.</p>
+<p>An identity—which by the nature of the case is unprovable—has to be posited between intuition and its object.</p>
+<p>Again, any genuine generation militates against the actuality of the spirit; from it something must emanate which was not before; and nothing is latent in spirit.</p>
+<p>If anything were hidden in the bosom of the spirit before its actual production, spirit could have known that then too, and as known, as an object, the generated is certainly different from the spirit.</p>
+<p>If the latter does not know it, none else can ; there is no evidence</p>
+<p><em>Scan pages 125–162 of the <a href="https://archive.org/details/dli.csl.5164">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p126-1">
+<p>It may be expedient to restrict the use of the term ‘unreal’ to the utterly non-existent (asat) signified by such symbols as ‘.square-circle ‘son of a barren woman' etc., and the term ‘Illusory’ should be used for the false appearance.</p>
+<p>This distinction, however, will be made.</p>
+<p>f It is universal with the Vedantic writers to discuss and criticise the different Theories of Error iK hyali-ttadas) advocated by the several systems. Only</p>
+<p>four</p>
+<p>theories—the</p>
+<p>Asat</p>
+<p>Khyati,</p>
+<p>Akhyati</p>
+<p>(non-apprehension difference),</p>
+<p>Anyafhakhyati</p>
+<p>and</p>
+<p>Atm akhyati-are</p>
+<p>noticed</p>
+<p>here.</p>
+<p>See A d ca itm M h i, pp. 645 ff; Citsufehi, pp. 61 ff; KiMranu, pp. 26 ff; and B ham ati, pp. 25 ff.&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>The Madhyamikas or Sunyavadins</p>
+<p>are invariably</p>
+<p>represented advocating the theory that illusions occur without any reality as basis {nirdhi&amp;thana-bhrama).&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>Space, T im e &amp; Deity, vol. II, p. 105. t I b i d vol. II, p. 186.&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>In situations like the reflection in the mirror, colour-displacement as in the suffusion of the crystal with the redness of a flower etc., it might he thought that there is merely a confusion of two real things.</p>
+<p>Tire mistaken object being at hand, what happens is a little transposition, wrong locafisation.</p>
+<p>The virtual image seen in the mirror is the real face in a slightly different place.</p>
+<p>But here too, it is evident that the appearance is different from the real; the reflected face in the mirror is not my face, for how can it be at two places at once; how can one and the same entity be the seer and the seen? (For a fuller discussion whether the Pratibimba is different from the Bimba or not, see SiddhantaleSa, pp. 308ff (Chovvkhamba Edition). The Ted’ seen in the crystal is other than the redness of the flower, for they appear at different places.</p>
+<p>It is indeed held by some Vedantins, e.g. the author of Vedanta Paribhasa, that when the superimposed (Adhyasta) is at hand, Anyathakhyiiti—the identification of two reals- should be adopted. He says</p>
+<p>“Yatra ardpyam asannikrstam tatraiva pratibhasikavastutpatter ahgikarat; ata eva mdriyaaannifcrstataya japakusumagatalauhityasya sphatike bhanasarribhavuu na sphatike anirvacan^ya-lauhityotpattih.,,</p>
+<p>Vedanta Paribhasa,</p>
+<p>151.</p>
+<p>Again&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-2">
+<p>Aropya</p>
+<p>sannikarsasthale</p>
+<p>sarvatra</p>
+<p>anyathakhyater</p>
+<p>eva vyavasthapanat” . p, 283.</p>
+<p>This is by no means the accepted view ; and the above author himself is alive to the fact that here too the appearance must be unique.</p>
+<p>“Astu via pratiyogimati tadabhavabhramasthale, tadabhavasya anirvacaniyatvam.'* Ibid., p. 283.</p>
+<p>The redness of the- crystal is, accordnig to the accepted view Anirvacanlya.</p>
+<p>See</p>
+<p>Pancapadika,</p>
+<p>“Katham</p>
+<p>punah</p>
+<p>sphatike lohitimanah mithyalvam” , etc.&#160;<a class="footnote-backref" href="#fnref:p131-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>! am indebted to Prof. K. C. Bhattacaryya’s penetrating analysis of illusion contained in bis paper “ Sankara s Doctrine of Maya</p>
+<p>published in. the Proceedings of the 1st Session of the Indian Phil. Congress.&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>Advaitaaiddhi, p. 14, pratipannopadhau [Skt.] vam mithyatvam,&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-1">
+<p>Cf. A dvaiiasiddhi, pp. 50, 51,&#160;<a class="footnote-backref" href="#fnref:p138-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>Cf. Tuccha ’nirvacamya ca vastavi [Skt.] tridha/</p>
+<p>Jneya maya tribhir bodhaih srauta-yauktika-laufeikaih//</p>
+<p>Pancadasi, VI, 130. j S a m k s e p a S a r i r a k a , 1. 34.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>Sarfik?ep&gt;a Saruaa,&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-2">
+<p>&amp; 31&#160;<a class="footnote-backref" href="#fnref:p140-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-3">
+<p>‘Adhyastam eva parisphiuftti bhrawieau", etc. etc, f Ibid., I. 32.&#160;<a class="footnote-backref" href="#fnref:p140-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>A dvaitasiddhi,</p>
+<p>101&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-2">
+<p>Nisedhasya</p>
+<p>badhyatvaip</p>
+<p>paramarthikaaattvavirodhitve na tan tram, kin tu nisedhyapeksaya anyunasattakatvam”.&#160;<a class="footnote-backref" href="#fnref:p142-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>S a m k f e p n - S a r i r a k a , J, 2 8, 30. t Ibid,. I. 41, 42.&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>The most complete and coherent statement of the evidences is to be found in A daaitasiddhi, pp. 548-74.</p>
+<p>Cf. alao Vw arana, pp. 12 ff. and Citomkh*' pp- 58 ff.&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>This is the Vedantic conception of Svayamprafcasa., t Samhandha Varttika, 674; Br. Up. Vartiika, IV, iii. 156.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>“Avijnatartha-gantrni pramananiti vadinam; sarvesam abhytipetortKah feuto’saviti cintyate". Br. Up. Var. I, iv, 221.</p>
+<p>f Sambandhct V arttia, 685, 687, 689.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>Certain other arguments special to sleep-experience are dealt in sec. 4,</p>
+<p>t Pragabhuva has been finally disposed of in A dvaltasiddhi, pp- *&gt;51 .imA Adtiaitadipika&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>Prof. Bbattacharyya's Studies in Vedantiam, p. 8. t Ajcana h therefore always known by the [Skt.] Immediately, and by the Pramatj-, not through any empirical vrtti. A s it has been well aald “He who essays to apprehend Ajnana through Knowledge, the great fool, 'verily does but endeavour (fruitlessly) to perceive darkness with a powerful light’*. Siddhanta-m aktavali, p. 125.&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>Avaranakrtya.</p>
+<p>“Nasti,</p>
+<p>prakasate,</p>
+<p>iti</p>
+<p>vyavahSrap3daxmsp’*. A dcaiiasiddhi, p. 537.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>"Sskai-jnanasya</p>
+<p>satyasatyaviaayataya,</p>
+<p>pramanyamyainSd</p>
+<p>afwa maayoktih eampradayilanam</p>
+<p>Vedanta Paribhaqa, p. I35.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-1">
+<p>Sam bandhavarttika, 181.</p>
+<p>Avidyaya ayidyatve idam tiva tu laksarmm</p>
+<p>Managh5tasaKi?Ji?iUlvam asadhamnam ieyate. f Infra : Sec. 7,&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>Supra p. 141.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-theory-of-ignorance-in-advaitism.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THE THEORY OF IGNORANCE IN ADVAITISM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THE THEORY OF IGNORANCE IN ADVAITISM
+</div>
+</div>
+</a>
+<a href="falsity-of-subjective-facts.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. FALSITY OF SUBJECTIVE FACTS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. FALSITY OF SUBJECTIVE FACTS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
