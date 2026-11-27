@@ -1,0 +1,1007 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-wg936-text/introduction.html">
+<link rel="prev" href="the-questions-of-milinda-king.html">
+<link rel="next" href="the-questions-king-milinda-book.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1894 -The Sacred Books Of East Vol 36 Of 50 Buddhishm (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-questions-of-milinda-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE QUESTIONS OF MILINDA KING
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-questions-king-milinda-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE QUESTIONS KING MILINDA. BOOK
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>I then omitted to notice. Mr. Bunyiu Nanjio in his Catalogue of Chinese Buddhist Books 1 mentions a Chinese book called Na-sien PiMiu Kin<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup><sup id="fnref:p15-2"><a class="footnote-ref" href="#fn:p15-2">2</a></sup><sup id="fnref:p15-3"><a class="footnote-ref" href="#fn:p15-3">3</a></sup><sup id="fnref:p15-4"><a class="footnote-ref" href="#fn:p15-4">4</a></sup><sup id="fnref:p15-5"><a class="footnote-ref" href="#fn:p15-5">5</a></sup> since made good by the work of two French scholars. Mons. Sylvain Levi forwarded to the Ninth International Congress of Orientalists, held in London in the autumn of 1893, a careful study on the subject by M. Edouard Specht, preceded by an introductory essay by himself. It appears from this paper, which excited much interest when it was read, that there are, not one, but two separate under the name and distinct works</p>
+<p>China extant Na-sien Vikkiu Kin, the one inserted in the Korean collection made</p>
+<p>A. D., and country</p>
+<p>1010 other that</p>
+<p>Buddhist books published printed collection under the Sung in 1239.</p>
+<p>Neither the date nor the author</p>
+<p>Bunyiu seems known, but version either of his work, which Nanjio is probably one of the states it was composed between</p>
+<p>317 and 420</p>
+<p>A. D. 1 two, that The Korean gives much book matter conless later work our books</p>
+<p>II and than tained</p>
+<p>III the Sung former only collection, the containing</p>
+<p>13,752 characters while the latter has</p>
+<p>In the matter of</p>
+<p>22,657. the order of the questions also the later of the two Chinese books follows much more closely the order found in the present translation than does the work found in the Korean collection. This paper has since been published in the Proceedings and</p>
+<p>Congress 2 of the gives several translations episodes on questions in which the Chinese is said to throw</p>
+<p>Both M. Specht and M. Sylvain Levi light on the</p>
+<p>Pali. seem that the two Chinese books were to think translations of older recensions of the work than the one preserved argument seem</p>
+<p>This does not</p>
+<p>Pali.</p>
+<p>It by no means present advised, at follows certain.</p>
+<p>all is shorter, must that a shorter recension, merely because necessarily be older than longer quite one. possible that the longer one gave rise to the shorter ones.<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">6</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">7</a></sup></p>
+<p>Xlll The story of a discussion between Nagasena and Milinda is no doubt, if the arguments in the Introduction to Part of any historical romance with avail, an are ethical become had tendency.</p>
+<p>constant repetition, after popular, it is precisely those parts which do not appeal so they popular ear</p>
+<p>(because deal, not with easily ordinary puzzles, but with dilemmas or with higher mysteries of Arahatship), that would be naturally omitted. I do not go so it must have been far as to say that But judgment venture think that for critical the comparative dates of the three works on subject, now known exist, we same must wait till translations of the whole of the two independent Chinese</p>
+<p>And further that the arguments versions are before must then turn on quite other considerations than the very ambiguous conclusions to be drawn merely from the length or shortness of the different treatment in each case. very much to be hoped therefore that M. Specht will soon complete versions of the two</p>
+<p>Chinese works give question.</p>
+<p>that we have only be present can a very said much propounded more pretty puzzle puzzle solve than those which king</p>
+<p>Milinda put difficult Nagasena shorter version sage.</p>
+<p>rather paraphrase, for it does not seem to be a version at all sense)—that from the Korea—be our modern really the original, how comes</p>
+<p>Chinese that other book, in a collection made two centuries included later, should happen to differ from in which in the precise parts the supposed original, differs from the</p>
+<p>Surely the</p>
+<p>Pali ? only probable hypothesis would be of the Chinese that books, both working on the same original, the later is more</p>
+<p>\: and that we simply have here one exact than the earlier more instance of an already well-known characteristic of Chinese reproductions of Indian books—namely, that the is more</p>
+<p>The accurate than the later version older one. later a Chinese 'translation'</p>
+<p>in the few cases better, where comparison is possible, it has proved to be (that is, the nearer to our idea of what a translation should XIV and Tibetan versions are better, as a rule, than the best of the Chinese. Since very publication interesting paper, this M. Sylvain LeVi has had the great kindness to send me an advance proof of a more complete paper, to be published in Paris, in which M. Specht and himself have made a detailed analysis of the three versions, setting out over against the English translation of each question</p>
+<p>(as contained in the first volume of the present work) the translations of it as they appear in each of the Chinese versions.</p>
+<p>I have not been able by a study of this analysis to add anything to summary admirable conclusions relations of these two books to one another and to the Pali which are given by M. Specht in his article in the Proceed-</p>
+<p>The later version ings of the Ninth Congress.</p>
+<p>is throughout much nearer to the Pali</p>
+<p>; but neither of the two give more than a small portion of it, the earlier does not seem to go much further than our Volume</p>
+<p>I, page 99 (just where<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">8</a></sup> volumes the story told in those thirty-nine pages is very much in place</p>
+<p>; as an Introduction to the first two chapters first two and a portion of the only, or to the third,</p>
+<p>And accordingly we in the very quite incongruous.</p>
+<p>find beginning of the Introduction a kind of table of contents in which the shape of the whole book, as we have it here, is detail, and in due proportion. foreshadowed</p>
+<p>This will have to be taken into account when, with full translations of the two Chinese books before us, we shall have to consider whether they are really copies of the original statue, or whether they are interesting fragments. I ought not reference labours close this MM. Levi and Specht without calling attention to a slip expression used by M. Sylvain of the pen in one</p>
+<p>Levi c La science ne connaissait</p>
+<p>. He says, regarding the Milinda1 jusqu'ici de cet ouvrage qu'un texte ecrit en Pali et incorpore</p>
+<p>Now dans canon</p>
+<p>Singhalais?'</p>
+<p>there accurately canon such thing speaking,</p>
+<p>Sinhalese Buddhist Scriptures, any more than there is a French or an</p>
+<p>The canon of English canon of the Christian Scriptures.</p>
+<p>Ganges three valley of the</p>
+<p>Pi/akas, settled (probably at Patna in the time of Asoka),has been adhered is true, in Ceylon, Burma, and Siam.</p>
+<p>But it cannot properly be or a Burmese either a Ceylonese called a Siamese canon.</p>
+<p>In that canon the Milinda was never</p>
+<p>And not only so, but the expression used incorporated.</p>
+<p>Now there clearly implies that there is some other canon. has never been any other canon of the Buddhist Scriptures</p>
+<p>Many Buddhist one besides of the three</p>
+<p>Pi/akas.</p>
+<p>this books, not incorporated in the canon, have been composed languages—Pali,</p>
+<p>Chinese,</p>
+<p>Tibetan, different</p>
+<p>Sanskrit,</p>
+<p>&amp;c.—but no new</p>
+<p>Sinhalese, Burmese, Siamese, Japanese, canon, in the European meaning of the phrase, has ever been formed. One meets in European books occasionally, no doubt,</p>
+<p>Buddhism canon allusions references later<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">9</a></sup> XVI supposed to have been settled at the Council of Kanishka. The blunder originated, I believe, with Mr. Beal.</p>
+<p>But the only account of that Council which we possess, that of Yuan Thsang 1</p>
+<p>, there is no mention at all of any new canon</p>
+<p>The having been is long and account detailed.</p>
+<p>settled. An occurrence of so extreme an importance would scarcely have</p>
+<p>But escaped</p>
+<p>Chinese notice writer. throughout the account the canonicity of the three Pi/akas</p>
+<p>The members of the Council is simply taken for granted.</p>
+<p>those who knew the three were chosen exclusively from Pi/akas, and the work they performed was the composition of three books—the Upadcra, the Vinaya Vibhasha, and the Abhidharma Vibhasha.</p>
+<p>The words which follow in the Chinese have been differently interpreted by the European</p>
+<p>Julien says translators.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">10</a></sup><sup id="fnref:p20-2"><a class="footnote-ref" href="#fn:p20-2">11</a></sup><sup id="fnref:p20-3"><a class="footnote-ref" href="#fn:p20-3">12</a></sup><sup id="fnref:p20-4"><a class="footnote-ref" href="#fn:p20-4">13</a></sup><sup id="fnref:p20-5"><a class="footnote-ref" href="#fn:p20-5">14</a></sup></p>
+<p>XV11 This was already pointed out in my little manual,</p>
+<p>' Buddhism/ published in 1877, an&lt;3 it is a pity that references in subsequent books to a supposed canon settled at Kanishka's Council have perpetuated</p>
+<p>Sylvain blunder.</p>
+<p>still for whose genius and</p>
+<p>I have the LeVi, scholarship profoundest respect, does not actually say that there was such a canon</p>
+<p>; but his words must lead readers, ignorant of the facts, to imply that there was one. I have also to add that M. Barth has called attention x to the fact that M. Sylvain Levi has added another service as rendered by him to the to those already mentioned terpretation of the Milinda, by a discussion of the reference to our book in the Abhidharma-ko^a-vyakhya, referred to in my previous Introduction, p. xxvi.</p>
+<p>This discussion w ras</p>
+<p>I have not seen 2</p>
+<p>But published in a periodical it seems that M. Levi, with the help of two Chinese translations, has been to show that the not only able citation commentary, but text, of Vasubandhu's work.</p>
+<p>in the also M. L&lt;£on Feer has been kind enough to send me the actual words of the reference, and they will be found published in the 'Journal of the Royal Asiatic Society</p>
+<p>' for 1891, p. 476. Professor Serge d'Oldenbourg has also been good enough to point out to me that the two Cambridge MSS. of Kshemendra's Bodhisattvavadana-kalpalata read</p>
+<p>Milinda</p>
+<p>(not as the name Millinda as given by Rajendra Lai Mitra 3 in the 57th Avadana, the Stupavaof the king referred to</p>
+<p>I had not noticed this reference to the character in dana.</p>
+<p>It comes in quite incidentally, the our historical romance. Buddha prophesying to Indra that a king Milinda would</p>
+<p>There erect a stupa at Pa/aligrama.</p>
+<p>is no allusion to our book, and the passage is only interesting as showing that the memory of king Milinda still survived in India at the time when Kshemendra wrote in the eleventh century A. D. Another reference to one of the characters in the Milinda<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">15</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">16</a></sup><sup id="fnref:p21-3"><a class="footnote-ref" href="#fn:p21-3">17</a></sup><sup id="fnref:p21-4"><a class="footnote-ref" href="#fn:p21-4">18</a></sup><sup id="fnref:p21-5"><a class="footnote-ref" href="#fn:p21-5">19</a></sup> XV111 which has come to notice since the publication of part in the closing words of the Attha-Salini-Atthayq^anct his commentary on</p>
+<p>/ika on Buddhaghosa's first work, the Dhamma Sanga/zi), which was written in Siam after the twelfth century by iVanakitti, and edited in 1890 at Galle,</p>
+<p>On page %&amp;&#36; we read by Pa/Hasekhara Unnanse. Vattaniya-senasane</p>
+<p>Vattaniya-sena-</p>
+<p>Vwg'/isLta.viyani</p>
+<p>Tena vuttam Mahava;/zse: sane.</p>
+<p>Assagutta-mahathero pabhinna-Parisambhido</p>
+<p>Sa//^i-bhikkhu sahassani Vi^/za^/aviyam adiya</p>
+<p>Vattaniya-senasana nabhasa tattha-m-otariti. c The words Vattaniya-senasane mean, " in the Vattaniya Hermitage in the Vindhya Desert."</p>
+<p>Therefore said in the Mahava^sa 6 " The great Thera Assagutta, who knew so well Pa/isambhida, bringing sixty thousand brethren from the Vattaniya Hermitage in the Vindhya Desert through the sky, descended there." This quotation is very interesting.</p>
+<p>It follows that in the original text of the Attha is something about</p>
+<p>Salini there</p>
+<p>And the Vattaniya Hermitage.</p>
+<p>the author of that also before him some</p>
+<p>Tika. must have had text of our this Mahavamsa ours, or perhaps some differing from other</p>
+<p>For the Mahava/^sa.</p>
+<p>lines quoted not occur our</p>
+<p>The nearest approach to them is one line text. description of the assembly that came together at the consecration of the Mah&amp; Thupa at Anuradhapura in the year</p>
+<p>It runs 1 157 B.C.</p>
+<p>Vi/l^M/avi-Vattaniya-senasana 2 tu Uttaro</p>
+<p>Thero sa^i-sahassani bhikkhu adaya agama.</p>
+<p>with him 'The thera Uttara came up sixty bringing</p>
+<p>Hermitage thousand</p>
+<p>Bhikshus from the Vattaniya</p>
+<p>[not as Tumour Uttania Temple the Vindhya translates] Desert/ The resemblance</p>
+<p>But passages of the striking.</p>
+<p>all<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">20</a></sup><sup id="fnref:p22-2"><a class="footnote-ref" href="#fn:p22-2">21</a></sup></p>
+<p>XIX is that the author of our Mahavawsa, that can be concluded Mahanama, who wrote in the middle of the century, fifth knew of the Vattaniya Hermitage;</p>
+<p>and that the author of the text quoted by iVanakitti passage probably describing the same event) mentions an Assagutta as having come to the festival from his hermitage at Vattaniya. Both these references are</p>
+<p>In order entirely legendary. to magnify the importance of the great festival held Ceylon on the occasion referred to, it is related that certain famous members</p>
+<p>Buddhist came, attended of the order by many followers, through the to take part in the sky,</p>
+<p>A comparison list with previous ceremony.</p>
+<p>this list, also given in the Mahavawsa</p>
+<p>, of the missionaries sent will show before, by Asoka, nearly a hundred years out that the names in the second list are in great part an echo</p>
+<p>But in selecting well-known names, of those in the first. Mahanama in list has, according to second, fabulous, his the Vattaniya published included that also text, to the new verse Hermitage, and, according in the other text, has associated with that place the name of Assagutta,</p>
+<p>In that book not found elsewhere except in the Milinda. the residence of Assagutta is not specified—it friend is his Roha^a who lives at the Vattaniya, and the locality of the is not specified— it would seem from the state- Vattaniya it was ment i, p. 20 of this translation) that</p>
+<p>I, 25 (part</p>
+<p>' the Guarded is, in the a day's journey from</p>
+<p>Slope,' that</p>
+<p>But apt Himalayas.</p>
+<p>geographical allusions are of Bhikshus who misleading when the could talk fly through the air. And it seems the most probable explanaadopting these that the authors of these verses, tion names, had the Milinda story their mind.</p>
+<p>the name and [Tumour's not reading</p>
+<p>Uttara,</p>
+<p>Dipava;/zsa, chap. XIX, confirmed by Assagutta, fourteen names verses 4-6, where of the all the visitors from India are given (without any details as to the districts corresponding name whence they came), and also Uttara there.]<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">22</a></sup> The above sets out all the new information</p>
+<p>I have been to glean about the Milinda since the publication of able first volume of this translation. I had hoped this Introduction to discuss the doctrines, as apart from the historical and geographical allusions, of author—comparing our standpoint with that his earliest Buddhists, set out in the four great Nikayas, with that of later books contained in the Pi/akas, and with that of still later works not included in the canon at all.</p>
+<p>I have to express my regret that a long and serious illness, culminating in a serious accident that was very nearly a fatal one, has deprived me altogether of the power of work, and not only prevented me from carrying out this perhaps too ambitious design, but has so long delayed the writing of this Introduction. Only one intended preliminary labours through the Katha Introduction was completed.</p>
+<p>read Vatthu, which has not yet been with a view edited, time when book was ascertaining whether, that is, in the time of Asoka, the kind of questions written, that agitating the Buddhist community bore any relation to the kind of questions discussed by the author of our Milinda. As is well known, the Katha Vatthu sets out a number of school, that of the Therapoints on which the orthodox vadins, differed in Asoka's time from the other seventeen schools (afterwards called collectively the Hinayana) which had sprung up among the Buddhists between the time of<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">23</a></sup></p>
+<p>XXI the two their views, Nagasena instance authors agree in the Milinda always advocating the opinion which Tissa puts forward as that of the Thera-vadins.</p>
+<p>This is especially the case with those points which Moggali-putta Tissa thinks of so much importance at much discusses them that he greater length than the others. His first chapter, for instance, by far the longest in his is on the question whether, in the high and book, truest</p>
+<p>* soul sense of the word, there can be said to be a</p>
+<p>It is precisely this question which forms also the subject of the discussion between Milinda and Nagasena, the very first leading up conversation celebrated simile chariot by which N&amp;gasena apparently convinces Milinda of the truth of the orthodox Buddhist view that there really no such ordinary sense 2 thing as</p>
+<p>'soul' On leaving the sage, the king returns palace, and his officer who the next day escorts Nagasena there renew the discussion, occupies the time to raise again the same and answered question, simile</p>
+<p>Not content with these two musicians 3 expositions this important doctrine, the author of the Milinda returns again soon afterwards to the same point, which he illustrates by the simile of the palace 4</p>
+<p>, and further on in the book he the commonly held discuss and takes occasion refute opinion that there is a soul in inanimate things, such water 5 of the Katha It cannot be doubted authors that Vatthu and the Milinda were perfectly justified in putting this crucial question in the very forefront of their discussion —just as the Buddha himself, as is well known, made the subject of the very first discourse he addressed to his converted</p>
+<p>Anatta-lakkha/za</p>
+<p>Sutta, earliest followers, the Vinaya and</p>
+<p>Anguttara both included Nikaya 6<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">24</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">25</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">26</a></sup><sup id="fnref:p25-4"><a class="footnote-ref" href="#fn:p25-4">27</a></sup><sup id="fnref:p25-5"><a class="footnote-ref" href="#fn:p25-5">28</a></sup><sup id="fnref:p25-6"><a class="footnote-ref" href="#fn:p25-6">29</a></sup> XXU</p>
+<p>But the outlines of written.</p>
+<p>it are pretty well established, and there is nothing to show that the Indian notions on the subject, apart perhaps from the subsidiary beliefs in Karma and transmigration, were different from those materially</p>
+<p>Already obtaining times elsewhere.</p>
+<p>prehistoric peoples, whether Aryan by race ancestors of the Indian or not, had come to believe, probably through the influence inside each man of dreams, in the existence of a subtle the man image</p>
+<p>This and weird himself.</p>
+<p>intangible form left the body during sleep, and at death it continued in some way to</p>
+<p>It was crude hypothesis found live.</p>
+<p>explain the phenomena of dreams, motion, useful to</p>
+<p>And and it was applied very indiscriminately to life.</p>
+<p>things—the phenomena apparent external allied life and motion, not only of animals, but also plants and rivers, of winds and celestial bodies, being explained</p>
+<p>The varying by the soul within them.</p>
+<p>hypothesis of a conditions and appearances of the external world gave rise to the various powers and qualities ascribed to these external souls, and hence to whole systems of polytheism</p>
+<p>And just as the gods, which never had and mythology. any existence except ideas their worshippers, were born and grew and changed and passed away with those ideas, so also the hypothesis of internal souls had, no less in India than elsewhere, a continual change, a continual development— and this not only as to ideas on the nature internal human and origin of the souls, but their</p>
+<p>And when specularelation to the external souls or gods. tion, which busy loved itself with mysterious these and fanciful hypotheses, had learnt to conjecture a unity behind the variety of external spirits, the relation of men's to God, became the one souls great cause, first subject of endless discussions, of varying views invented to harmonise with varying preconceived conceptions. When Buddhism arose these hypotheses<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">30</a></sup></p>
+<p>XX111 all such subjects which has been throughout its history</p>
+<p>Now a distinguishing characteristic of the Indian people.</p>
+<p>is one work, of more importance than any other there Buddhism, the collection of the Dialogues of Gotama the the Digha and Ma^^ima Buddha, brought together</p>
+<p>It contains the views of the Buddha set out, as Nikayas. they appeared to his very earliest disciples, in a series of will some day come 185 conversational discourses, which to hold a place, in the history of human thought, akin to that held by the Dialogues of Plato.</p>
+<p>it a mere chance, it the actual result of the necessities of the case, that or is c souls is put into question forefront this this first and at the collection, just as is the point treated in the Katha Vatthu, and put greatest length first also in the Milinda ? The</p>
+<p>Brahma^ala these</p>
+<p>185 dialogues first</p>
+<p>Net, net Suttanta, discourse called</p>
+<p>Perfect whose meshes that no are superstition, folly fine however subtle, can slip through—the clearing away of the for the new palace rubbish before the foundations are laid of good out sixty-two sense.</p>
+<p>are varieties set all of them has after each and existing hypotheses, and rejected, the doctrine of Arahatship is put forward been</p>
+<p>The sixty-two heresies are right solution. follows 1-4. SASSATA-VADA.</p>
+<p>People who, either from meditation of three degrees, or fourthly through logic reasoning, have come and that both believe a whole, and external world individual souls, are eternal. 5-8. Ekaaxa-SASSATIkA.</p>
+<p>People who, four ways, that some eternal, while others hold souls are are not.</p>
+<p>that God a. Those who hold eternal, but not the individual souls.</p>
+<p>b. Those who hold that all the gods are eternal, but not the individual souls.</p>
+<p>c. Those who hold illustrious gods are that certain eternal, but not the human souls. XXIV d. Those who that while the bodily forms are hold something, not there subtle eternal, called</p>
+<p>Heart or Mind, or Consciousness, which 9-12. AntAntika.</p>
+<p>People who chop logic about finity and infinity.</p>
+<p>a. Those who hold the world to be finite.</p>
+<p>b. Those who hold it to be infinite.</p>
+<p>c. Those who hold it to be both.</p>
+<p>d. Those who hold it to be neither. 13-16. Amara-vikkhepika.</p>
+<p>People who equivocate about virtue and vice a. From the fear that if they express a decided opinion grief at possible mistake will injure them.</p>
+<p>b. That they may form attachments which will injure them.</p>
+<p>c. That they may be unable answer skilful disputants.</p>
+<p>d. From dullness and stupidity. 17,18. Adhlo-a-samuppanika.</p>
+<p>People who think that things can explained without origin a cause. 19-50. Uddhama-aghatanika.</p>
+<p>People who believe the future existence of human souls.</p>
+<p>a. Sixteen phases different hypothesis conscious existence after death.</p>
+<p>b. Eight phases hypothesis different unconscious existence after death.</p>
+<p>Eight phases different hypothesis existence between consciousness and unconsciousness after death. 51-57. Ukkheda-vada.</p>
+<p>People who teach the doctrine that there is a soul, but that it will cease to exist on the death of the body here, or at the end of a next life, or of further lives in higher and ever higher of being.</p>
+<p>states 58-62. DirraA-DHAMMiKA-NiBBANA-vADA.</p>
+<p>People who hold that there is a soul, and that it can attain to perfect bliss in this present world, or in whatever world it happens to be</p>
+<p>XXV a. By a full, complete, and perfect enjoyment of the five senses. b. By mental enquiring abstraction</p>
+<p>First</p>
+<p>Dhyana). c. By undisturbed mental bliss, untarnished by enquiry</p>
+<p>(the Second Dhyana). d. By mental peace, free alike from joy and pain and enquiry (the Third Dhyana). e. By mental peace plus a sense of purity (the this</p>
+<p>Fourth Dhyana).<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">31</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">32</a></sup> XXVI how a layman, who is a layman after becoming an Arahat, can enter the Order 1</p>
+<p>, is entirely in accord with the opinion the Katha the Uttarapathak&amp;, maintained, against</p>
+<p>Our Milinda ascribes the verses, Vatthu IV,<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">33</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">34</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">35</a></sup><sup id="fnref:p30-4"><a class="footnote-ref" href="#fn:p30-4">36</a></sup><sup id="fnref:p30-5"><a class="footnote-ref" href="#fn:p30-5">37</a></sup></p>
+<p>XXVli emancipation alone makes a man an Arahat</p>
+<p>, or whether</p>
+<p>Arahatship, and breaking of the</p>
+<p>Fetters constitutes whether the into Arahatship suffices to break insight all</p>
+<p>Fetters 2</p>
+<p>, and The discussion of these details gives no opportunity for enthusiastic eloquence of the author of our Milinda, and the very eloquence argues fact his later date. But there can be no doubt superiority of his</p>
+<p>And</p>
+<p>I still adhere to the opinions expressed in the style. former Introduction that the work, as it stands in the Pali, is of its kind (that is, as a book of apologetic controversy) the best in point of style that had then been written in any</p>
+<p>; and that it country is the masterpiece of Indian prose.</p>
+<p>T. W. RHYS DAVIDS. Temple,</p>
+<p>May, 1894.<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">38</a></sup></p>
+<p>THE QUESTIONS KING MILINDA.</p>
+<p>BOOK The Solving</p>
+<p>Dilemmas.</p>
+<p>Chapter</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0032.jpg" alt="Page 32 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="935">
+<figcaption><strong>Scan page 32.</strong> Page 32 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 15–32 of the <a href="https://archive.org/details/wg936">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>The Book of the Bhikshu Nagasena ' Sutra) 2</p>
+<p>I have (that is been so fortunate as to receive detailed information about this book both from Dr. Serge d'Oldenbourg in St. Petersburg and from M. Sylvain Levi</p>
+<p>Professor Serge</p>
+<p>in Paris. d'Oldenbourg</p>
+<p>forwarded</p>
+<p>the</p>
+<p>spring</p>
+<p>1892, a translation into English (which he himself had been kind enough</p>
+<p>Russian by</p>
+<p>make)</p>
+<p>from</p>
+<p>translation</p>
+<p>into Mr. Ivanovsky, of the Chinese Introduction, and of various</p>
+<p>in the Chinese which seemed to</p>
+<p>differ from the episodes</p>
+<p>This</p>
+<p>very</p>
+<p>valuable</p>
+<p>the</p>
+<p>interpretation Pali.</p>
+<p>aid</p>
+<p>Milinda, which</p>
+<p>these two the</p>
+<p>the</p>
+<p>unselfish</p>
+<p>courtesy</p>
+<p>at my disposal, Russian</p>
+<p>scholars intended thus</p>
+<p>place was most unfortunately lost in the post</p>
+<p>; and</p>
+<p>I have only been able to gather from a personal interview with Professor d'Oldenbourg that the Introduction was a sort of Gataka story in which the Buddha appeared as a white elephant 3 By a curious coincidence this regrettable loss has been&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-2">
+<p>Called on the title-page&#160;<a class="footnote-backref" href="#fnref:p15-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-3">
+<p>Catalogue</p>
+<p>of the Chinese Translation</p>
+<p>of the</p>
+<p>It includes a number Buddhist Tripi/aka.'</p>
+<p>But this must surely be a mistake. of works which are not translations at all, and translations of a large number of others which do not belong to the Pi/akas.&#160;<a class="footnote-backref" href="#fnref:p15-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-4">
+<p>No. 1358</p>
+<p>Translated under the Eastern Tsin Dynasty,</p>
+<p>in the Catalogue. 317-420.&#160;<a class="footnote-backref" href="#fnref:p15-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p15-5">
+<p>As there is nothing about this curious Introduction in either of M. Specht's papers</p>
+<p>to be mentioned immediately,</p>
+<p>it seems possible that there are</p>
+<p>really three Chinese books on the same subject.&#160;<a class="footnote-backref" href="#fnref:p15-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>It would be very interesting to have this point decided</p>
+<p>; namely, whether the volume in the India Office Library is identical with either of the two very</p>
+<p>If not, we have, then, still another Chinese book on different books in Paris. Milinda.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>Vol.</p>
+<p>i. pp. 520-529.&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Here end the questions of king the Pali has the remark,</p>
+<p>later, though it goes beyond this point, Milinda '), and the apparently stops at Volume I, page 114. These details are of importance</p>
+<p>for the decision of the</p>
+<p>The book critical question of the history of the Milinda.</p>
+<p>and</p>
+<p>very</p>
+<p>with</p>
+<p>elaborate</p>
+<p>skilful</p>
+<p>introduction, starts</p>
+<p>first an account of the way in which Nagasena and giving Milinda had met in a previous birth, then the</p>
+<p>life history, in order, of each of them in this birth, then the account of how they met.</p>
+<p>Throughout the whole story the attention</p>
+<p>ability of the two is constantly directed to the very great disputants, and</p>
+<p>that they had been</p>
+<p>the</p>
+<p>specially</p>
+<p>fact prepared through</p>
+<p>their whole existence</p>
+<p>for this great encounter, which was to be of the first importance for religion</p>
+<p>This introductory story occupies in my and for the world.</p>
+<p>likely that so stately translation</p>
+<p>thirty-nine</p>
+<p>pages. an entrance hall should have really been built to lead only</p>
+<p>small rooms?—to two chapters into one or two</p>
+<p>occupying only sixty pages more ?</p>
+<p>it not more probable that</p>
+<p>architect had the</p>
+<p>a better sense</p>
+<p>of proportion?</p>
+<p>original As an</p>
+<p>the book as we have</p>
+<p>Introduction to</p>
+<p>these&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-1">
+<p>Transactions of the Ninth International Congress of Orientalists/ vol. 5i8.&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>They (the members of the Council) thoroughly explained</p>
+<p>Pi/akas, and</p>
+<p>placed them</p>
+<p>above the</p>
+<p>three</p>
+<p>thus</p>
+<p>the</p>
+<p>all books of antiquity V Beal, on the other hand, renders 'Which</p>
+<p>(namely, which</p>
+<p>books)</p>
+<p>thoroughly</p>
+<p>three</p>
+<p>There was no work of antiquity plained the three Pi/akas. to be compared with (placed above) their productions 3 .' It is immaterial which version best conveys the meaning</p>
+<p>They both clearly show that, in the view of the original. of Yuan Thsang, the Council of Kanishka did not establish any new</p>
+<p>canon.</p>
+<p>Since</p>
+<p>time</p>
+<p>that</p>
+<p>the</p>
+<p>China,</p>
+<p>rulers Japan, and Tibet have from time to time published collec-</p>
+<p>But none</p>
+<p>of Buddhist tions</p>
+<p>books.</p>
+<p>of these</p>
+<p>collections</p>
+<p>They</p>
+<p>to be</p>
+<p>canon even</p>
+<p>purports</p>
+<p>of the</p>
+<p>Scriptures. contain works of very various, and some quite modern, ages and authors</p>
+<p>\: and can no more be regarded as a canon of the Buddhist Scriptures than Migne's voluminous collection of Christian books can be called a new canon of the Christian Scriptures.</p>
+<p>pp. 173-178, and Mr. Beal's own</p>
+<p>Julien's translation,</p>
+<p>vol.</p>
+<p>translation,</p>
+<p>There</p>
+<p>are two or three 147-157.</p>
+<p>incidental references</p>
+<p>the Council in</p>
+<p>See my&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-2">
+<p>Buddhism,' p. 239. other works.&#160;<a class="footnote-backref" href="#fnref:p20-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-3">
+<p>Voyages des Pelerins Bouddhistes,' vol.</p>
+<p>St. Julien,</p>
+<p>i, pp. 177, 178.&#160;<a class="footnote-backref" href="#fnref:p20-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-4">
+<p>Beal,&#160;<a class="footnote-backref" href="#fnref:p20-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-5">
+<p>Buddhist Records of the Western World/ vol.</p>
+<p>i, p. 155.&#160;<a class="footnote-backref" href="#fnref:p20-5" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>In the&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>Revue de l'Histoire des Religions' for 1893 (which has only just reached me), p. 258.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-3">
+<p>The&#160;<a class="footnote-backref" href="#fnref:p21-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-4">
+<p>Comptes</p>
+<p>rendus</p>
+<p>des</p>
+<p>Seances</p>
+<p>l'Academie</p>
+<p>des</p>
+<p>Inscriptions Belles-lettres/ 1893, p. 232.&#160;<a class="footnote-backref" href="#fnref:p21-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-5">
+<p>Nepalese Buddhist Literature,' p. 60.&#160;<a class="footnote-backref" href="#fnref:p21-5" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>Chapter XXIX, p. 171, of Tumour's edition.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-2">
+<p>Tumour has Vattaniya-senasanu.&#160;<a class="footnote-backref" href="#fnref:p22-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Tumour, pp. 71-73.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Journal the Buddha and that of Asoka.</p>
+<p>I published in the of the Royal Asiatic Society' for 1892 a statement, both in</p>
+<p>Pali and</p>
+<p>thus the</p>
+<p>English,</p>
+<p>the</p>
+<p>points</p>
+<p>original</p>
+<p>all</p>
+<p>author of the Katha Vatthu, Moggalidiscussed by the putta TissaThera, giving (from the commentary) the names of the various schools against whom, in each instance, his remarks were directed.</p>
+<p>is now possible</p>
+<p>to judge from</p>
+<p>analysis</p>
+<p>of the</p>
+<p>this</p>
+<p>what</p>
+<p>which</p>
+<p>were</p>
+<p>proposed,</p>
+<p>the</p>
+<p>subjects questions differences obtained among</p>
+<p>There</p>
+<p>Buddhists.</p>
+<p>the</p>
+<p>early are a number of points raised</p>
+<p>in Tissa's discussions which are also discussed by the author of the Milinda.</p>
+<p>In every&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>soul ' has The</p>
+<p>about</p>
+<p>yet</p>
+<p>history</p>
+<p>ideas</p>
+<p>the&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Katha Vatthu I,&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>Milinda,</p>
+<p>i, pp. 40-41.&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-4">
+<p>Milinda,&#160;<a class="footnote-backref" href="#fnref:p25-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-5">
+<p>Milinda,</p>
+<p>i, pp. 86-89.</p>
+<p>i, p. 48.&#160;<a class="footnote-backref" href="#fnref:p25-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-6">
+<p>Milinda,</p>
+<p>ii, pp. 85-87. e Vinaya Texts (S. B. E. XIII), part</p>
+<p>i, pp. 100, 101, and Anguttara Nikaya.&#160;<a class="footnote-backref" href="#fnref:p25-6" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>souls,'</p>
+<p>as to internal and</p>
+<p>external, formed the</p>
+<p>basis of all the widely differing, and very living and earnest, religious and philo-</p>
+<p>of the Ganges, where sophical speculations</p>
+<p>in the valley</p>
+<p>marvellous freedom there then obtained that</p>
+<p>of thought&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>Sankhya Philo-</p>
+<p>Professor Garbe, in</p>
+<p>his just published sophic 1 ,' holds that the</p>
+<p>first persons attacked</p>
+<p>this</p>
+<p>list</p>
+<p>The double view of the are the followers of the Sankhya. Sassata-vada is no doubt the basis of the Sankhya system. But the system contains much more, and it would be safer to say that we have here a warning against the philosophical view which</p>
+<p>developed</p>
+<p>Sankhya,</p>
+<p>afterwards</p>
+<p>into</p>
+<p>the rather which became afterwards a fundamental part of the</p>
+<p>The Vedanta, Sankhya.</p>
+<p>either of</p>
+<p>its forms,</p>
+<p>not,</p>
+<p>in any one will be</p>
+<p>referred</p>
+<p>the sixty-two</p>
+<p>noticed,</p>
+<p>but</p>
+<p>views</p>
+<p>forming divisions</p>
+<p>philosophical</p>
+<p>part</p>
+<p>the Vedanta may be</p>
+<p>The</p>
+<p>traced</p>
+<p>Nos. scheme</p>
+<p>intended</p>
+<p>as a</p>
+<p>not</p>
+<p>refutation of the</p>
+<p>views, as</p>
+<p>by any</p>
+<p>individual, but whole,</p>
+<p>held</p>
+<p>school</p>
+<p>special as a statement of erroneous views on two</p>
+<p>special</p>
+<p>points,</p>
+<p>this may be,</p>
+<p>However</p>
+<p>soul and the world. namely,</p>
+<p>the we find an ample justification</p>
+<p>this comprehensive and systematic condemnation of all current</p>
+<p>or possible forms of the soul-theory for the prominence which the author of the Milinda gives to the subject. The other points on which the Milinda may be compared</p>
+<p>The</p>
+<p>Katha Vatthu</p>
+<p>need</p>
+<p>comment. with</p>
+<p>the</p>
+<p>will</p>
+<p>less</p>
+<p>to the manner</p>
+<p>in which the</p>
+<p>in the Milinda as discussion Divine Eye can arise in a man 2</p>
+<p>, is a reminiscence of the</p>
+<p>in the Katha Vatthu III, 7 as to whether question</p>
+<p>raised</p>
+<p>can, through strength of dhamma, grow the eye of flesh</p>
+<p>The discussion</p>
+<p>in the Milinda as to into the Divine Eye.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>Milinda,</p>
+<p>i, pp. 179-185.</p>
+<p>Introduction, p. 57.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Exert yourselves, be strong, and to the faith/ &amp;c,</p>
+<p>the Buddha 2</p>
+<p>had</p>
+<p>the</p>
+<p>note</p>
+<p>passage</p>
+<p>that pointed out that they are ascribed, not to the Buddha, but</p>
+<p>the Buddha to Abhibhu</p>
+<p>texts, and</p>
+<p>certain Pi/aka himself only in late Sanskrit works.</p>
+<p>In the exposition of Katha Vatthu</p>
+<p>the</p>
+<p>the verses</p>
+<p>are</p>
+<p>also</p>
+<p>ascribed</p>
+<p>The proposition</p>
+<p>in the Katha Vatthu II, 8 that Buddha.'</p>
+<p>was</p>
+<p>Buddha,</p>
+<p>ordinary</p>
+<p>not the</p>
+<p>the</p>
+<p>affairs</p>
+<p>life,</p>
+<p>Nagasena's</p>
+<p>argument transcendental, agrees</p>
+<p>with</p>
+<p>in the</p>
+<p>The discussion</p>
+<p>in the Milinda Milinda, part</p>
+<p>ii, pp. 8-12.</p>
+<p>to whether an Arahat can be thoughtless or guilty of an offence 3 is foreshadowed by the similar points raised in</p>
+<p>And the two the Katha Vatthu</p>
+<p>II, 1, 2, and VIII, 11. dilemmas, Nos. 65 and</p>
+<p>to the cause of</p>
+<p>especially as space, may be</p>
+<p>in Katha</p>
+<p>compared</p>
+<p>with</p>
+<p>the</p>
+<p>discussion Vatthu VI, 6, as to whether space is self-existent. The general</p>
+<p>result of a comparison between these two</p>
+<p>interesting books of controversial apologetics seems very to me</p>
+<p>to be</p>
+<p>differences between them</p>
+<p>that</p>
+<p>the</p>
+<p>are just such as one might expect</p>
+<p>(a) from the difference of date, and</p>
+<p>(b) from</p>
+<p>the</p>
+<p>that</p>
+<p>the</p>
+<p>controversy</p>
+<p>the</p>
+<p>older</p>
+<p>fact book is carried on against members of the same communion, whereas in the Milinda we have a defence of Buddhism as</p>
+<p>The Katha Vatthu takes almost the against the outsider. whole of the conclusions reached in the Milinda for granted, and goes on to discuss further questions on points of detail. It does not give a description</p>
+<p>of Arahatship</p>
+<p>in glowing terms, but discusses minor points as to whether the realisation of Arahatship includes the Fruits of the three lower paths 4</p>
+<p>, or whether all the qualities of an Arahat are free from</p>
+<p>the Asavas 5</p>
+<p>whether</p>
+<p>knowledge</p>
+<p>the</p>
+<p>his&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Milinda,</p>
+<p>ii, pp. 96-98 (compare 57-59).&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>Milinda, ii, p. 60.</p>
+<p>Milinda,</p>
+<p>ii, pp. 98 foil.&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-4">
+<p>Katha Vatthu IV, 9.&#160;<a class="footnote-backref" href="#fnref:p30-4" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-5">
+<p>Katha Vatthu IV,&#160;<a class="footnote-backref" href="#fnref:p30-5" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>Katha Vatthu V, 10, and X, Katha Vatthu V,&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-questions-of-milinda-king.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: THE QUESTIONS OF MILINDA KING">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+THE QUESTIONS OF MILINDA KING
+</div>
+</div>
+</a>
+<a href="the-questions-king-milinda-book.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE QUESTIONS KING MILINDA. BOOK">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE QUESTIONS KING MILINDA. BOOK
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
