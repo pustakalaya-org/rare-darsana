@@ -1,0 +1,1173 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240321-text/the-patanjali-darsana.html">
+<link rel="prev" href="the-sankhya-darsana.html">
+<link rel="next" href="appendix.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. THE PATANJALI-DARSANA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-the-patanjali-darsana" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. THE PATANJALI-DARSANA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sarva-Darsana-Samgraha (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-charvaka-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CHARVAKA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-naiyayika-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE NAIYAYIKA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddha-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE BUDDHA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-arhata-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ARHATA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ramanuja-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE RAMANUJA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nakulisa-pasupata-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE NAKULISA-PASUPATA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vaisesiika-or-aulukya-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE VAISESIIKA OR AULUKYA DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-akshpada-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE AKSHPADA-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pantarjaliya-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE PANTARJALIYA-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhya-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE SANKHYA-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. THE PATANJALI-DARSANA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-patanjali-darsana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. THE PATANJALI-DARSANA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-the-patanjali-darsana" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 THE PATANJALI-DARSANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-the-patanjali-darsana" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 THE PATANJALI-DARSANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-the-patanjali-darsana">Chapter 11: THE PATANJALI-DARSANA<a class="headerlink" href="#chapter-11-the-patanjali-darsana" title="Permanent link">&para;</a></h1>
+<h2 id="111-the-patanjali-darsana">11.1 THE PATANJALI-DARSANA<a class="headerlink" href="#111-the-patanjali-darsana" title="Permanent link">&para;</a></h2>
+<p>become tranquil, self-subdued, loftily indifferent, '^ itfibht, full of faith and intent, let him see the soul in the soul.” 1</p>
+<p>For can the word atlut imply the necessary precedence, in the teacher, of a profound knowledge of the truth, and a desire to import it to others; because, even granting that both these are present, they need not to be mentioned thus prominently, as they are powerless in themselves to produce the necessary intelligence and effort in the;student,</p>
+<p>Still [however we may settle these points] the question arises, Is the exposition of the yoga ascertained to be a cause of final beatitude or not ? If it is, then it is still a desirable object, even if certain presupposed condi­ tions should be absent; and if it is not, then it must be un­ desirable, whatever conditions may be present.2</p>
+<p>But it is clear that the exposition in question is such a cause, since we have such a passage of the Sruti as that [in tin Katha Upanisbad, ii. 12]: “ By the acquirement of yoga or in­ tense concentration on the Supreme Soul, the wise man having meditated leaves behind joy and sorrow; ” and again, such a passage of the Smriti as that [in the Bhagavad Gita, ii. 53]: “ The intellect unwavering in contem­ plation will then attain yoga.”</p>
+<p>Hence we conclude that it is untenable to interpret atha as implying that the expo­ sition must follow “ after” a previous inquiry on the part of the student, or “ after ” a previous course of ascetic training and use of elixirs, &amp;e. [to render the body strong].</p>
+<p>But in the case of the Vedanta Sutras, which open with the aphorism, “ Now, therefore, there is the wish to know Brahman,” Sankara Acliarya has declared that the incep­ five meaning of atha must be left out of the question, as the wish to know Brahman is not to he undertaken [at w ill], and therefore it must be there interpreted to mean “ after,” i.e., that this desire must follow a previous<sup id="fnref:p260-1"><a class="footnote-ref" href="#fn:p260-1">1</a></sup><sup id="fnref:p260-2"><a class="footnote-ref" href="#fn:p260-2">2</a></sup><sup id="fnref:p260-3"><a class="footnote-ref" href="#fn:p260-3">3</a></sup> course of tranquillity, &amp;c., as laid down by the well-known rule which, enjoins the practice of tranquillity, self-control, indifference, endurance, contemplation, and faith, the object being to communicate the teaching to a proper student as distinguished by the possession of the four so-called “ means.” 1</p>
+<p>“ Well, then, let us grant that atho cannot mean ‘ after; ’ hut why should it not he simply hn auspicious particle?” hut this it cannot he, from the absence of any connection between the context and such auspicious meaning.</p>
+<p>Aus­ piciousness implies the obtaining of an unimpeached and desired good, and what is desired is so desired as being the attainment of pleasure or the avoidance of pain ; but this auspiciousness cannot belong to the exposition of yoga, since it is in itself neither pleasure nor the cessation of pain.*</p>
+<p>Therefore it cannot bo at all established that the meaning of the aphorism .is that “ the exposition of the yoga is auspicious;” for auspiciousness cannot he either the primary meaning of atha or its secondary meaning by metonymy, since it is its very sound which is in itself auspicious [without any inference to the meaning], like that of a drum.</p>
+<p>“ But why not say that just as an im­ plied meaning may enter into the direct meaning of a sentence, so an. effect [like this of auspiciousness] may also be included, since both are equally unexpressed so far as the actual words are concerned? ” 3</p>
+<p>We reply, that in the meaning of a sentence the connection must he between the meaning of one word and that of another; otherwise we should be guilty of breaking the seal which the rule of the grammarians has set, that “ verbal expectancy4 can be fulfilled by words alone.”<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">4</a></sup><sup id="fnref:p261-2"><a class="footnote-ref" href="#fn:p261-2">5</a></sup><sup id="fnref:p261-3"><a class="footnote-ref" href="#fn:p261-3">6</a></sup></p>
+<p>TH E P A T A N J A L l -D A R S A N A.</p>
+<p>237</p>
+<p>“ But ought not a prayer for an auspicious commence­ ment to be put at the beginning of a &#36;astra, in order to lay the hosts.of obstacles that would hinder the com­ pletion of the work which the author desires to begin, and also to observe the ’immemorial practice of the good, since in has been said by the wise, 'Those Sastras become widely famous which have , auspicious commencements, auspicious middles, and auspicious endings, and their students have long lives and are invincible in disputa­ tion5?1</p>
+<p>Now the word atha implies ‘ auspiciousness,' dace there is a Smriti which says, ’“ The word 'Jia and the word atha,— these two in the ancient time, “ ‘ Cleaving the throat of Brahman, came forth; there­ fore they are both auspicious.’ “ Therefore let the word atha stand here as signifying * auspiciousness/ like the word 1 rriddki ’ used by Panini in his opening ‘ultra ‘ vriddhir ad aieh! ” i</p>
+<p>This view, however, is untenable ; since the very word atha, when heard, has an auspicious influence, even though it be employed to convey some other special signification, just as the hearing the sound of lutes, flutes, &amp;c. [is aus­ picious for one starting on a journey].</p>
+<p>If you still object, “ How can the particle atha have any other effect, if it is specially used here to produce the idea that the meaning of the sentence is that a new topic is commenced?” we reply that it certainly can- have such other additional effect, just as we see that jars of water brought for soma other purpose are auspicious omens at the commence­ ment of a journey.®</p>
+<p>Nor does this contradict the smriti,<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">7</a></sup><sup id="fnref:p262-2"><a class="footnote-ref" href="#fn:p262-2">8</a></sup><sup id="fnref:p262-3"><a class="footnote-ref" href="#fn:p262-3">9</a></sup> 238</p>
+<p>THE SAIiVA-DARSAMA-SANGRAHA. since the smpti will still hold good, as the words “ they are both auspicious " mean only that they produce aa auspicious effect. Nor can the particle atha have here the meaning of “ reference to a previous topic/' since the previously men­ tioned faults will all equally apply here, as this meaning really involves that of “ after ” [which we have already dis­ cussed and rejected],</p>
+<p>And again, in such discussions as this, as to whether this particular'"atha means “ the inceptive now ” or “ after,” if another topic had been previously sug­ gested, then “ reference thereto ” would be a possible mean­ ing ; but in the present case [where no other topic has been previously suggested] it is not a possible meaning. There­ fore, by exhaustion, the commentator finally adopts, for the atha of the sfitra, the remaining: meaning of “ the inceptive now.”</p>
+<p>So, when it is said [in the Tandya Br&amp;hniana, xvi. 8, 1 ; xvi. to, 1], “ Now this is the Jyotis,” “ Now this is the ViSvajyotis,” 1 the particle atha is accepted as signifying the commencement of the descrip­ tion of a particular sacrifice, just as the atha in the commencement of the Mah&amp;bhashyu, “ now comes the exposition of words,” signifies the commencement of the. Institutes of Grammar.</p>
+<p>This has been declared by Vyasa in his Commentary on the Yoga Aphorisms, “ the atlia in this opening aphorism indicates a com­ mencement;” and Vachaspati has similarly explained it in his gloss; therefore it may be considered as settled that the atha here indicates a commencement and also signifies auspiciousness.</p>
+<p>Therefore, accepting the view<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">10</a></sup> iTin,t this atha implies a commencement, let the student be left in peace to strive after a successful understanding of the lustra through the attainment of the yoga. which is its proposed subject, by means of the teacher’s explana­ tion of its entire purport.</p>
+<p>But here some one may say, “ -Does not the smriti of Yajxiavalkya say, ‘ Hiranyagarbha is the promulgator of the Yoga, and no other ancient sage ? ’ how then is Tatanjali. the teacher thereof 1 ” reply that it was for this reason that the venerable Patau - jali,1 that ocean of compassion, considering how difficult it was to’graap all the different forms of Yoga scattered up and down in the Puranas, &amp;c., and wishing to collect together their essence, commenced his anusdsctna, — the preposition ariu implying that it was a teaching which followed a primary revelation and was not itself the immediate origin of the system.</p>
+<p>Since this atha in the aphorism signifies “ commence­ ment,” the full meaning of the sentence cornea out as follows.</p>
+<p>be it known that the institute for the exposi­ tion of the yoga is now commenced.”</p>
+<p>In this institute ti e object-matter, as being that which is produced by it, is yoga, [or the “ concentration of the mind ”], with its means and its fruit; the producing this is its inferior "end;” supreme absorption (kaivalya) is the highest "end ” of the yoga when it is produced.</p>
+<p>The “ connection” between the institute and yoga is that of the producer and the tiling to he produced; the “ connection ” between yoga. and supreme absorption is that of the means and'the end; and this is well known from j§ruu and Smriti, as I have before shown.</p>
+<p>And it is established hv the general context that those who aim at liberation are the duly qualified, persons to hear this institute.</p>
+<p>Nor need, any one he alarmed lest a similar course should be adopted with the opening aphorism of the Vedanta siitras, “ Now, therefore, there is a wish to know Brahman; ” and lost here, too, we should seek to establish by t he general context that all persons who aim at liberation are duly qualified students of the Vedanta.</p>
+<p>For the word atha, as there used, signifies “ succession,” [or/after”] &#36; and it is a settled point that the doctrine can only be transmitted through a regular channel to duly qualified students, and consequently the question cannot arise as to whether any other meaning is suggested by the context.</p>
+<p>Hence it has been said, “ When Srutf comes [as the determining autho­ rity] ‘ the subject-matter ’ and the rest have 110 place.” 1 The full meaning of this is as follows: Where a thing is not apprehended from, the Veda itself, there the “ subject-matter"’ and the rest can establish the true meaning, not otherwise ; bur wherever we can attain the meaning by a direct text, there the other modes of interpretation are irrelevant.</p>
+<p>For when a thing is declared by. a text of the Veda which makes its meaning obvious at once, the “ sub­ ject-matter” and the. rest either establish a contrary con­ clusion or one not contrary.</p>
+<p>Now, in the former case, the authority whic,h would establish this contrary conclusion is [by the very nature of “ Sruti ”] already precluded, from having any force ; and in the latter it is useless.</p>
+<p>This .is all declared in Jaimini’s aphorism [hi, 3,14] ; “ A definite text, a ‘ sign,’ the ‘ sentence,’ the ‘ subject-matter,’ the ‘ relative position,’ or ‘ the title,’— when any of these come into collision, the later in order is the weaker because its meaning is more remote ” 2 [and therefore less obvious]. It has been thus summed up—<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">11</a></sup><sup id="fnref:p265-2"><a class="footnote-ref" href="#fn:p265-2">12</a></sup></p>
+<p>THE PATANjALLpARSANA.</p>
+<p>241 “ A text always precludes the re stth e ‘ title ’ is always precluded by any of the preceding modes; “ But, whether any ^evening one is precluded, or itself precludes, 'Upends on circumstances.” Therefore [after all this long discussion] it may be now considered as settled that, since it has an “ object,” as well as the other preliminaries, the study of tbs Sdstra, which teaches the Yoga, is to be commenced like, that .of the Vedanta, which discusses the nature of Brahman. it may be objected, “ it is the Yoga which.was said to be the object-matter, since it is this which is to he produced, not the Sastra ”</p>
+<p>We grant that the Yoga is the principal object, as that which is to be produced; but since it is produced by the Sastra, especially directed thereto, this Sastra is the means for its production, and, as a general rule, the agent’s activity is directly concerned with the means rather than with the end.</p>
+<p>Just as the operations of Devadatta the woodcutter, i.e., his lifting his arm up and down, &amp;c., relate rather to the instrument, i.e., the axe, than to the object, i.e., the tree, so here the speaker, Patafijali, in his immediate action of speaking, means the Yoga-Sdstra as Ids primary object, while'-he intends the Yoga itself in his ultimate action of “ denotation.” In consequence of this distinction, the real meaning is that the commencing the Yogasastra ia that which primarily<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">13</a></sup></p>
+<p>27/E 5.4KF-d-ZhlJ?S4NA-SAN&amp;RAHA. 242 claims our attention; while the “ yoga,” or the restraint of the modifications of the mind, is what is to he. expounded in this Saitra.</p>
+<p>“ But as w e read in the lists of roots that the root, yuj is used in the sense of ‘joining,’ should not the word yoga, its derivative, mean ‘ conjunction,’ and not ‘ re­ straint’ ? And indeed this lias been said by Yajfiavalkya :x— ‘ The conjunction of the individual and the supreme souls is called yoga’ ” This, however, is untenable, since there is no possibility of any such action,2 &amp;c., in either as would produce this conjunction of the two souls.</p>
+<p>[Nor, again, is such an explanation needed in order to remove the opposition of other philosophical schools]; for the notion of the con­ junction of two eternal things is opposed to the doctrines of the VaiSeshika and Nyiiya schools [and therefore they would still oppose our theory]. And even if we accepted the explanation in accordance with the Mnioimsa [or Vedanta], our Yogasastra would ho rendered nugatory by this concession [and the very ground cut from under our feet]; because the identity of the individual and supreme souls being in that school something already accomplished, it could not he regarded as something to he produced by our £3astra.</p>
+<p>And lastly, as it is notorious that roots are used in many different senses, the root yuj may very well be used here in the sense of “ contemplation.” 3</p>
+<p>Thus it has been said—</p>
+<p>“ Particles, prepositions, and roots— these three are all held to be of manifold meaning; instances found in reading are their evidence.” Therefore some authors expressly give yuj in this sense, and insert in their lists “ yuj in the sense of samddhL”. Nor does this contradict Yajfiavalkya’s declaration, as the word yoga, used by him, may bear this meaning j and he has himself said—<sup id="fnref:p267-1"><a class="footnote-ref" href="#fn:p267-1">14</a></sup><sup id="fnref:p267-2"><a class="footnote-ref" href="#fn:p267-2">15</a></sup> " - 1 ^Samddhi is the state of identity of the individual ami supreme sou’s; this abiding absolutely in Brahman is the saMddhi of the individual soul.” It has been also said by the venerable Vyasa [in his Com­ mentary on the Yoga-sutras, i. i], “ Yoga is sa-mdclhi.”</p>
+<p>An objection, however, may be here raised that “ the term samddhi is used by I’atafijali [in ii. 29] in the sense of one of the eight ancillary parts1 of the eightfold con­ centration (or yoga); and the whole cannot be thus itself a par* as well as a whole, since the principal and the ancillary must be completely different from each other, as all their attendant circumstances must be different, just as we see in the dar&amp;apxirriam&amp;sa sacrifices and their ancillary rites the jpr'aydjas, and therefore samddhi cannot bo the •meaning of yoga."</p>
+<p>We however reply that this objection is incorrect; for although the term samddhi is used, for etymological reasons 2 to express the ancillary part which is really defined [in hi. 3] as “ the contemplation whi&lt;h assumes the form of the object, and is apparently de void of any nature of its own;" still the further use of this term to describe the principal state is justified by the author’s wish to declare the ultimate oneness of the two states [as the inferior ultimately merges into the superior].</p>
+<p>Nor can you hold that etymology alone can decide where a word cun be used; because if so, as the word go, “ a bull,” is derived by all grammarians from the root gam, “ to go,” we ought never to use the phrase “ a standing b u ll” [as the two words would be contradictory], and the man Devadatta, when going, would properly be called go, “ a bu ll; ” and, moreover, the Sutra, i. 2, distinctly gives us a definite justification for employing the word in this sense when it declares that “ concentration {yoga) i3 the suppression of the modifications of the thinking principle,” [The second of principal sense of samddhi will therefore be quite distinct from the first or inferior.]<sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">16</a></sup><sup id="fnref:p268-2"><a class="footnote-ref" href="#fn:p268-2">17</a></sup> « But surely if yoga is held to be the suppression of the modifications of the thinking principle, then as these modi­ fications abide in the soul as themselves partaking of the nature of knowledge, their suppression, or in other words their ‘ destruction,’ would also abide in the soul, since it is a principle in logic that the antecedent non-existence and de­ struction abide in tire same subject as the counter-entity to these negations; 1 and consequently in accordance with the maxim, * This newly produced character will affect the sub­ ject in which it resides,’ the absolute independence of the soul itself would be destroyed.”</p>
+<p>This, however, we do not allow; because we maintain that these various modifica­ tions which are to be hindered,3 such as “ right notion,” “ misconception,” “ fancy,” “ sleep,” and “ memory” (i. 6), are attributes of the internal organ (chitta), since the power of pure intelligence, which is unchangeable, cannot, become the site of this discriminative perception.</p>
+<p>.Nor can you object that this unchangeable nature of the intelligent soul3 has not been proved, since there is an argument to establish it ; for the intelligent soul must be unchange­ able from the fact, that it always knows, while that which is not always knowing is hot unchangeable, as the internal organ, &amp;e.</p>
+<p>And so again, if this Soul were sus­ ceptible of change, then, as this change would be occa­ sional, we could not predicate its always knowing these modifications.</p>
+<p>But the true view is, that while the intelligent soul always remains ns the presiding witness, there is another essentially pure substance* which abides always the same; and as it is this which is affected by any given object, so it is this perceptible substance which is reflected as a shadow on the soul, and so produces an<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">18</a></sup><sup id="fnref:p269-2"><a class="footnote-ref" href="#fn:p269-2">19</a></sup><sup id="fnref:p269-3"><a class="footnote-ref" href="#fn:p269-3">20</a></sup><sup id="fnref:p269-4"><a class="footnote-ref" href="#fn:p269-4">21</a></sup> ^ N S ^ to i4ssion; 1 'and' thug Soul itself is preserved in its own ^^'^pfoper independence, and it i.s maintained to be the always knowing, and no suspicion of change alights upon</p>
+<p>That object; by which the understanding becomes affected is known; that object by which it is not affected is not known ; for the understanding is called “susceptible of change,” because it resembles the iron, as it is suscep­ tible of being affected or not by the influence or Want of influence of the object which resembles the magnet,— this influence or want of influence producing respectively knowledge or the want of knowledge.</p>
+<p>“ But inasmuch as the understanding and the senses which spring from egoism are all-pervading, are they not always connected with all objects, and thus Would it not follow that there should bo a knowledge everywhere and always of all things ? ” We reply that even although we grant that they are all-pervading, it is only where a given understanding has certain modifications in a given body, and certain objects are in. a connection with that body, that the knowledge of these objects only, and none other, i-; produced to that understanding; and therefore, as this limitation is abso­ lute, we hold that objects are just like magnets, and affect the understanding just as these do iron,— comingin contact with it through the channels of the senses. Therefore, the “ modifications ” belong to the understanding, not to the soul; and so says the Sruti, “ Desire, volition, doubt, faith, want of faith, firmness, Want of firmness,— all this is only the mind,” Moreover, the sage Paffehalikha declared the unchangeable nature of the intelligent soul, “ The potver that enjoys is unchangeable; ” and so Patafijali also (iv. 18), “ The modifications of the under­ standing are always known,— this arises from the unchangeableness of the Ituling Soul.”</p>
+<p>The following is the argument drawn out formally to establish the change-<sup id="fnref:p270-1"><a class="footnote-ref" href="#fn:p270-1">22</a></sup></p>
+<p>THE S A R V A -DAR S A N A -S A N G R A I1A. 246 abkness of the understanding.</p>
+<p>The understanding is susceptible of change because its various objects are now known and now not, known, just like the organ of hear­ ing and the other organs of sense. Now, this change is no­ toriously threefold, i.e., a change of “property,” of “aspect,”1 2 and of “ condition.” When the subject, the understanding, perceives the colour “ blue,” See., there is a change of “ property” just as when the substance "gold” becomes a bracelet, a diadem, or an armlet; there is a change of "as­ pect” when the property becomes present, past, or future; and there is a change of “ condition ” when there is a mani­ festation or non-manifestation3 of the perception, as of blue, &amp;c.; or, in the case of gold, the [relative] newness or oldness [at two different moments] would be its change of condi­ tion.</p>
+<p>These three kinds of change must be traced out by the reader for himself in different other cases.</p>
+<p>And thus we conclude that there is nothing inconsistent in our thesis that, since “ right notion ” and the other modifica­ tions are attributes of the understanding, their “ suppres­ sion ” will also have its site in the same organ.</p>
+<p>[Our opponent now urges a fresh and long objection to what we have 'said above.] “ But if we accept your definition that ‘ yoga is the suppression of the modifica­ tions of the chitta,’ this will apply also to ‘ sound sleep,’ since there too we may find the suppression [or suspen­ sion] of the modifications found in kshipta, vikshipta, mtidha* Sec. ; but this would be wrong, because it is im­ possible for the ‘ afflictions' to be abolished so long as those states called kshipta, &amp;c., remain at all, and because they only hinder the attainment of the stimmum bonum. Let us examine this more closely.</p>
+<p>For the understand­<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">23</a></sup><sup id="fnref:p271-2"><a class="footnote-ref" href="#fn:p271-2">24</a></sup><sup id="fnref:p271-3"><a class="footnote-ref" href="#fn:p271-3">25</a></sup></p>
+<p>excess of the quality rajas], as being tossed about, amidst various objects which engage it. It is called m&amp;dha, ‘ blinded,’ when it is possessed by the modification * sleep ’ and is sunk in a sea of darkness [owing to an excess of the quality tamas]. It is called vikshipta, ‘ unrestless,’ when it is different from the first state1 [as filled with the quality sattva]. We must here, however, note a distinction; for, in accordance with the line of the Bhagavad Gita (vi. 34), ‘ The mind, 0 Krishna, is fickle, turbulent, violent, and obstinate/ the mind, though naturally restless, may occasionally becom red by the transient fixedness of its objects ; but restkw</p>
+<p>-&gt; is innate to it, or it is produced in it by sickness, &amp;c., or other consequences of former actions; as it is said [in the Yoga Sutras, i. 30], ‘ Sickness, languor, doubt, carelessness, laziness, addiction to objects, erroneous perception, failure to attain some stage, and instability,— these distractions of the mind are called ‘ obstacles’.’</p>
+<p>Here ‘ sickness’ means fever, &amp;c., caused by the want of equilibrium between the three humours; ‘ languor ’ is the mind’s want of activity; ‘ doubt ’ is a sort of notion which embraces two opposite alternatives; ‘ carelessness’ is a negligence of using the means for producing meditation; ‘ laziness ’ is a want of exertion from heaviness of body, speech, or mind; 1 addiction to objects ’ is an attachment to objects of sense ; ‘ erroneous perception’ is a mistaken notion of one thing for another; ‘ failure to attain some stage ’ is the failing for some reason or other to arrive at the state of abstract medita­ tion; ‘ instability’ is the mind’s failure to continue there, even when the state of abstract meditation has been reached.</p>
+<p>Therefore we maintain that the suppression of the Jnind’s modifications cannot be laid down as the defi­ nition of yoga.” We reply, that even although we allow that, so far as regards the three conditions of the mind called Jcshipta,<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">26</a></sup> muMa, and vikshipta, which [as being connected with the three qualities] arc all to be avoided as faulty states, tile suppression of the modifications in these conditions is itself something to bo avoided [and so cannot be called yoga], this does not apply to the other two conditions called cMgra and niruddha, which are to be pursued and attained; and therefore the suppression of the modifica­ tions in these two praiseworthy conditions is rightly to he considered as yoga.</p>
+<p>Now by ehigra we mean that state when the mind, entirely filled with the salt on quality, is devoted to the one object of meditation; and by niruddha we mean that state when all its develop­ ments are stopped, and only their latent impressions [or potentialities] remain. Now this sam&amp;dki, “ meditation ” [in the highest sense], is twofold: “ that in which there is distinct recognition” (samprajndta), and “ that in which distinct recognition is lost” (asampra/ndiet) [Toga S„ i. 17, 18].1</p>
+<p>The former is defined as that meditation where the thought is intent on its own object, and all the “ modifications,” such as “ right notion,” Ac., so far as they depend on external things, are suppressed, or, according to the etymology of the term, it is where the intellect2 is thoroughly recognised {samyak pragfo&amp;yaU) as distinct from Nature. It has a four­ fold division, as savitarka, sanekdra, s&amp;mnda,- and sdsmita. Now this “ meditation ” is a kind of ‘‘pondering” (Wtdvand), which is the taking into the mind again and again, to the exclusion of all other objects, that which is to be pon­ dered.</p>
+<p>And that which is thus to be pondered is of two kinds, being either Lbvara or the twenty-five principles. And these principles also are of two kinds— senseless and not senseless.</p>
+<p>Twenty-four, including nature, intellect, egoism, &amp;c.,are senseless; that which is not senseless is Soul. Now among these objects which axe to he pondered, when, having taken as the object the gross elements, as earth,<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">27</a></sup><sup id="fnref:p273-2"><a class="footnote-ref" href="#fn:p273-2">28</a></sup> •^ ^ ^ ^ T idorii3g is pursued in the form of an invest igation ^ktaSbtf) which is antecedent and which consequent,1 * or in the form of a union of the word, its meaning, and the idea, which is to be produced [cf. i. 42]; then the meditation 18 called “ argumentative” (samlarJca).</p>
+<p>When, having taken as its object something subtile, as the five subtile elements and the internal organ, pondering is pursued in relation to space, time, &amp;c., then the meditation is called “ deliberative’' (,savicMm).</p>
+<p>When the mind commingled with some “ passion” and "darkness,” is pondered, then the meditation is called “ beatific” (sdnanda), because “ good­ ness” is then, predominant, which consists in the mani­ festation of joy.8</p>
+<p>When pondering is pursued, having as its object the pure .element of “ goodness,” unaffected by e ven a little of “ passion " or “ darkness,” then that medita­ tion is called “ egoistical ” (s&amp;mita), because here personal existence8 only remains, since the intellectual faculty becomes now predominant, and the quality of “ goodness” has become quite subordinate [as a mere stepping-stone to higher things]. But the “ meditation, where distinct recognition is lost,” consists in the suppression of all “ modifications ” whatever. “ But ” [it may be asked] “ was not ‘ concentration ’ defined as the suppression of all the modifications ?</p>
+<p>How, then, can the ‘ meditation where there is distinct recogni­ tion ’ he included in it at all, since we still find active in it that modification of the mind, with the quality of goodness predominant, which views the soul and the quality of good­ ness as distinct from each other?”</p>
+<p>This, however, is un­ tenable, because wo maintain that concentration is the sup­ pression of the " modifications ” of the thinking power, as especially stopping the operation of the “ afflictions” the<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">29</a></sup><sup id="fnref:p274-2"><a class="footnote-ref" href="#fn:p274-2">30</a></sup><sup id="fnref:p274-3"><a class="footnote-ref" href="#fn:p274-3">31</a></sup><sup id="fnref:p274-4"><a class="footnote-ref" href="#fn:p274-4">32</a></sup> The “ afflictions” (kk&amp;i) are well known as five, viz., ignorance, egoism, desire, aversion, and tenacity of mun­ dane existence.</p>
+<p>“ But here a question is at once raised, lit what sense is the word avidyd, “ignorance,” used here ? Is it to he considered as an cwyayibhdvct compound, where the former portion is predominant, as in the word ‘ above­ hoard:’ ?1 or is it a tatpivrusha [or htrmadhdraya] com­ pound, where the latter portion is predominant, as in the word “ town-clerk” ? or is it a bahuvrihi compound, where both portions are dependent on something external to the compound, as “ blue-eyod” ’</p>
+<p>It cannot he. the first; foi if the former portion of the compound were predominant, then we should have the negation the emphatic part in avidyd (i.e., it would be an instance of what is called the express negation, or prasajya-pratis'hcdha) ;2 and consequently, as avidyd would be thus emphatically a negation, it would be unable to produce positive results, as the. “ afflictions, &amp;c., and the very form of the word should not he feminine, hut neuter. It cannot he the second; for any knowledge, what­ ever thing’s absence it may be characterised by (a + vidyd), opposes the “ afflictions,” &amp;c., and cannot therefore be their source.</p>
+<p>Nor can it be the third; for then,— in accordance with the words of the author of the Vritfci/ “ there is a bahuvrihi compound which is formed with some word meaning ‘ existence’ used after ‘ not,’ with the optional elision of this subsequent word” 4— we must explain this supposed lahuirihi compound avidyd as follows: “ That Imddhi is to be characterised as avidyd (sc. an adjective),<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">33</a></sup><sup id="fnref:p275-2"><a class="footnote-ref" href="#fn:p275-2">34</a></sup><sup id="fnref:p275-3"><a class="footnote-ref" href="#fn:p275-3">35</a></sup><sup id="fnref:p275-4"><a class="footnote-ref" href="#fn:p275-4">36</a></sup></p>
+<p>TH E PATANJALI-DAAISANA. of which there is not a vulyd existing.”</p>
+<p>But this explana­ tion is untenable; for such an avidyA could not become the source of the " a fflictio n s1 and yet, on the other hand, it ought to be their source,2 even though it were associated with the suppression of all the “ modifications,” 3 and were also, accompanied by that discriminative knowledge of the soul and the quality of goodness [which is found in the sdsmita meditation].</p>
+<p>" How it is said [in the Yoga Sutras, ii, 4],“ Ignorance is the field [or place of origin, i.e., source] of the others, whet her they be dormant, extenuated, intercepted, or simple.'’ They are said to be “ dormant ” when they are not manifested for want of something to wake them up; they are called “ extenuated ” when, through one’s meditating on something that is opposed to them, they are rendered inert; they are called “ intercepted” when they are overpowered by some other strong “ affliction;” they are called “ simple” when they produce their several effects in the direct vicinity of what co-operates with them. This has been expressed by Viiehaspati MMra, in his Gloss on Vvdsa’s Commentary, in the following memorial stanza:— “ The dormant ‘afflictions’ are found in those souls which are absorbed in the tattvas [ie, not embodied, but existing in an interval of mundane destruction];</p>
+<p>the c extenuated14 are found in yogins; but the</p>
+<p>4 intercepted ’ and the ‘ simple ’ in those who are in contact with worldly objects.” “ Kb one proposes the fourth solution of the compound avid,yd as a dvandva compound,5 where both portions are equally predominant, because we cannot recognise here two equally independent subjects.</p>
+<p>Therefore under any<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">37</a></sup><sup id="fnref:p276-2"><a class="footnote-ref" href="#fn:p276-2">38</a></sup><sup id="fnref:p276-3"><a class="footnote-ref" href="#fn:p276-3">39</a></sup><sup id="fnref:p276-4"><a class="footnote-ref" href="#fn:p276-4">40</a></sup><sup id="fnref:p276-5"><a class="footnote-ref" href="#fn:p276-5">41</a></sup> one of these three 'admissible alternatives 1 the common notion of ignorance as being the cause of the ‘ afflictions ’ would be overthrown.” [We do not, however, concede this objector’s view], because we may have recourse to the other kind of nega­ tion called paryuddsa [whore the affirmative part is em­ phatic], and maintain that avidyd means a contradictory [or wrong] kind of knowledge, the reverse of viclyd; and sort has been accepted by ancient writers.</p>
+<p>Thus it has been said—</p>
+<p>“ The particle implying ‘ negation ’ does not signify ‘ ab­ sence’ [or ‘ non-existence’] when connected with a noun or a root; thus the words abrdhmana and adkarma respectively signify, ‘ what is other than a Brahman’ and ‘ what is contrary to justice.’” And again—</p>
+<p>“ We are to learn all the uses of words from the custom of the ancient writers ; therefore a word must not be wrested from the use in which it has been already employed/’</p>
+<p>Vachaspati also says,2 “ The connection of words and their meanings depends on general consent for its- cer­ tainty; and since we occasionally see that a tatpurusha negation, where the latter portion is properly predominant, may overpower the direct meaning of this latter portion by its contradiction of it, we conclude that even here too [in avidyd] the real meaning is something contrary to vidyd ” [be., the negative “ non-knowledge” becomes ulti­ mately the positive “ ignorance ” *].</p>
+<p>It is with a view to this that it is said in the Yoga Aphorisms [ii. 5], “ Ignor­ ance is the notion that the non-eternal, the impure, pain, and the non-soul are (severally) eternal, pure, pleasure, and soul.”</p>
+<p>Viparyaya, “ misconception,” is defined as<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">42</a></sup><sup id="fnref:p277-2"><a class="footnote-ref" href="#fn:p277-2">43</a></sup><sup id="fnref:p277-3"><a class="footnote-ref" href="#fn:p277-3">44</a></sup> “ the imagining of a thing in what is not that thing,” 1 [i.e., in its opposite j; as, for instance, the imagining the “ eter­ nal ” in a “ non-eternal ” thing, ix., a jar, or the imagin­ ing the “ pure in the “ impure ” body,2 when it, has- been declared by a proverbial couplet3— “ The wise recognise the body as impure, from its original place [the womb],— from its primal seed,— from its composition [of humours, &amp;e.],— from per­ spiration,— from death [as even a Brahman’s body defiles],— and from the fact that it has to be made pure by rites.” So,— in accordance with the principle enounced in the aphorism (ii, 15), “ To the discriminating everything is simply pain, through the pain which arises in the ult imate issue of everything,4 or through the anxiety to secure it [while it is enjoyed], or through the latent impres­ sions which it leaves behind, and also from the mutual opposition of the influences of the three qualities” [in the form of pleasure, pain, and stupid indifference],— ignor­ ance transfers the idea of “ pleasure” to what is really “ pain,” an, e.g., garlands, sandal-wood, women, &amp;c.; and similarly it conceives the “ non-soul,” e.g., the body, &amp;c, as the “ soul.”</p>
+<p>As it has been said—</p>
+<p>“ But ignorance is when living beings transfer the notion of ‘ soul ’ to the ‘ non-soul,’ as the body, &amp;c.;</p>
+<p>“ This causes bondage; but in the abolition thereof is liberation,”</p>
+<p>Thus this ignorance consists of four kinds.5</p>
+<p>“ But [it may be objected] in these four special kinds of ignorance should there not be given some general defi­ nition applying to them all, as otherwise their special<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">45</a></sup><sup id="fnref:p278-2"><a class="footnote-ref" href="#fn:p278-2">46</a></sup><sup id="fnref:p278-3"><a class="footnote-ref" href="#fn:p278-3">47</a></sup><sup id="fnref:p278-4"><a class="footnote-ref" href="#fn:p278-4">48</a></sup><sup id="fnref:p278-5"><a class="footnote-ref" href="#fn:p278-5">49</a></sup> characteristics cannot he established ?</p>
+<p>For thus it has been said by Bhatta Kunuirik— 1 Without some general definition, a more special defi­ nition. cannot be given by itself; therefore it must not be even mentioned here.’ ” This, however, must not be urged here, as it is sufficiently met by the general definition of misconception, already ad­ duced above, as “ the imagining of a thing in its opposite.” “ Egoism ” (asmitd) is the notion that the two separate things, the soul and the quality of purity,1 * are one and the same, as is said (ii. 6), “ Egoism is the identifying of the seer with the power of sight.”</p>
+<p>“ Desire ” (rdga) is a long­ ing, in the shape of a thirst, for the means of enjoyment, preceded by the remembrance of enjoyment, on the part of one who has known joy.</p>
+<p>“ Aversion ” (dveahd) is the feel­ ing of blame felt towards the means of pain, similarly pre­ ceded by the remembrance of pain, on the part of one who has known it.</p>
+<p>This is expressed in the two aphorisms, “ Desire is what dwells on pleasure; ” " Aversion is wind dwells on pain ” (ii. 7, 8). Here a grammatical question may be raised, “ Are we to consider this word cmu&amp;ayin (‘ dwelling ’) as formed by the krit affix nini in the sense of ‘ what is habitual,’ or the taddhita affix mi in the sense of mcUttp ? It cannot be the former, since the affix nini cannot be used after a root compounded with a preposition as anusi; for, as the word supi has already occurred in the Sutra, hi. 2, 4, and has been exerting its influence in the following siitras, this word must have been introduced a second time in the Sdtra, iii. 2, 78, supy ajdtau ninis tdchchhilye * on purpose to exclude prepositions, as these have no case termina­ tions ; and even if we did strain a point to allow them, still it would follow by the Siitra, vii. 2, 115, acho ttniti? that<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">50</a></sup><sup id="fnref:p279-2"><a class="footnote-ref" href="#fn:p279-2">51</a></sup></p>
+<p>THE PA TA NJA LI-DA RSA NA.</p>
+<p>255 the radical vowel must be subject to vriddhi, and so the word must be anuidyin, in accordance with the analogy of such words as atiSdyin, Ac.</p>
+<p>Nor is the latter view tenable (i.e., that it is the taddhitci affix in i1), since ini is forbidden by the technical verse—</p>
+<p>‘ These two affixes2 are not used after a monosyllable nor a krit formation, nor a word meaning ‘ genus,’</p>
+<p>nor with a word in the locative case; ’ and the word anuSaya is clearly a krit formation as it ends with the affix acb8 [which brings it under this prohibition, and so renders it insusceptible of the affix ini].</p>
+<p>Conse­ quently, the. word a/indayin in the Yoga aphorism is one the formation of which it is very hard to justify.” 4</p>
+<p>This cavil, however, is not to be admitted ; since the rule is only to be understood as applying generally, not abso­ lutely, as it does not refer to something of essential im­ portance.</p>
+<p>Hence the author of the Vritti has said— “ The word Hi, as implying the idea of popular accep­ tation, is everywhere connected with the examples of this rule 6 [i.e., it is not an absolute law].” Therefore, sometimes the prohibited cases are found, as Mryin, Mryiha [where the affixes axe added after a krit formation], tnndulin, tandulika. [where they are added after a word meaning “genus”].</p>
+<p>Hence the prohibition is only general, not absolute, after krit formations and words meaning “ genus,” and therefore the use of the affix ini is justified, although the word anuSaya is formed by a krit affix.</p>
+<p>This doubt therefore is settled. of a base ending in a vowel, when rdn; (4.) dxmdamtUdld (i.e., dar.ild that which has an indicatory n or n axydm nanti). follows ; ” nini has an indicatory n.</p>
+<p>J By iii. 3, 56.<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">52</a></sup><sup id="fnref:p280-2"><a class="footnote-ref" href="#fn:p280-2">53</a></sup><sup id="fnref:p280-3"><a class="footnote-ref" href="#fn:p280-3">54</a></sup><sup id="fnref:p280-4"><a class="footnote-ref" href="#fn:p280-4">55</a></sup><sup id="fnref:p280-5"><a class="footnote-ref" href="#fn:p280-5">56</a></sup><sup id="fnref:p280-6"><a class="footnote-ref" href="#fn:p280-6">57</a></sup></p>
+<p>THE SAR VA DARSANA -SANGRAHA. 2 56 The fifth “ affliction,” called “ tenacity of mundane existence" (abhimvefa), is what prevails in the ease of all living beings, from the worm up to the, philosopher, springing up daily, without any immediate cause, in the form of a dread, “ May 1 not be separated from the body, things sensible.. &amp;c." through the force of the impression left by the experience of the pain of the deaths which were suffered in previous lives, this is proved by uni­ versal experience, since every individual has the wish, “ May I not cease to be,” “ May I be.’</p>
+<p>This is declared in the aphorism, “ Tenacity of mundane existence, flowing on through its own nature, is notorious even in the case of the philosopher ” [li. 9].</p>
+<p>These five, “ ignorance,” &amp;c., are well known as the “ afflictions” (kleSa), since they afflict the soul, as bringing upon it various mundane troubles.</p>
+<p>[We next describe the karmdhya of ii. 12, the “ stock of works ” or “ merits ” in the mind.]</p>
+<p>“ Works ” (learnmn) consist of enjoined or forbidden actions, as the jyotishfoma sacrifice, brahmanieide, &amp;c.</p>
+<p>“ Stock ” (d&#36;aya) is the balance of the fruits of previous works, which lie stored up in the mind in the form of “ mental deposits” of merit or demerit, until they ripen in the individual soul’s own experience as “ rank,” “ years,” and “ enjoyment” [ii. 13].</p>
+<p>Now “ concentration” {yoga] consists [by i. 2] in “ the suppression of the modifications of the thinking principle,” which stops the operation of the “ afflictions,” &amp;c.; and this “ suppression ” is not considered to be merely the non­ existence of the modifications [i.e., a mere negation], because, if it were a mere negation, it could not produce positive: impressions on the mind; but it ia rather the site of this non-existence,1— a particular state of the thinking principle, called by the four names [which will be fully described hereafter], midhwnati, madhi .prattled, viioM, and samskdraieshatd,</p>
+<p>The word nirodha thus corresponds to its etymological explanation as “ that in which the modi­ fications of the thinking principle, right notion, miscon-<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">58</a></sup> caption, &amp;c., are suppressed (nlnulhyante).</p>
+<p>This suppres­ sion of the modifications is produced by “ exercise” and “ dispassion ” [i. 12].</p>
+<p>“ Exercise is the repeated effort that the internal organ shall remain in its proper state ” [i. 13]. This “ remaining in its proper state ” is a particular hind of development, whereby the thinking principle remains in its natural state, unaffected by those modifications which at different times assume the form of revealing, ener­ gising, and controlling.1</p>
+<p>“ Exercise” is an effort directed to this, an endeavour again and again to reduce the in­ ternal organ to such a condition. The locative case, sthitau, in the aphorism is intended to express the object or aim, as in the well-known phrase, “ He kills the elephant for its skin.” 2</p>
+<p>“ Dispassion is the consciousness of having overcome desire in him who thirsts after neither the objects that are seen nor those that are heard of in reve­ lation” [i. 15].</p>
+<p>“ Dispassion” is thus the reflection, “ Those objects are subject to me, not I to them,” in one who feels no interest in the things of this world or the next, from perceiving the imperfections attached to them. How, in order to reduce the “ afflictions” which hinder meditation and to attain meditation, the yogin must first direct his attention to practical concentration, and “ exer­ cise " and “ dispassion ” are of especial use in its attain­ ment.</p>
+<p>This has been said by Krishna in the Bhagavad Gita [vi. 3]— “ .Action is the means to the sage who wishes to rise to yoga; “ But to him who has risen to it, tranquillity is said to be the means.” Patafijali has thus defined the practical yoga : “ Practical concentration is mortification, recitation of texts, and resignation to the Lord” [ii. 1].</p>
+<p>Yajfiavalkya has de­ scribed" mortification”—<sup id="fnref:p282-1"><a class="footnote-ref" href="#fn:p282-1">59</a></sup><sup id="fnref:p282-2"><a class="footnote-ref" href="#fn:p282-2">60</a></sup> 25S</p>
+<p>T H E S A R V A - D A R S A M A .- S A N G R A H A. “ XJy the way prescribed in. sacred rule, by the difficult clnindrayana fast, &amp;c., « phus to dry up the body they call the highest of all mortifications,” 1 « Eecitation of texts ” is the repetition of the syllable O111, the gdyatri, &amp;c.</p>
+<p>Now these mantras are of two kinds, Yaidik and Tdntrik.</p>
+<p>The Vaidik are also of two kinds, those chanted and those not, chanted.</p>
+<p>Those chanted are the sdmans; those not chanted are either in metre, ie., the richas, or in prose, i.e., the yaj-fapshi, as has been said by Jaiarni** “ Of these, that is a rich in which by the force of the sense there is a definite division into pddas [or portions of a verse]; the name sdman is applied to chanted portions; the word yajus is applied; to the rest.”</p>
+<p>Those mantras are called Tantrik which are set forth in sacred books that are directed to topics of voluntary devotion;® and these are again threefold, as female, male, and neuter; as it has been said—</p>
+<p>“ The mantras are of three kinds, as female, male,, and neuter:</p>
+<p>&lt;• pjje female are those Which end in the wife of fire</p>
+<p>(i.e., the exclamation svdhd); the neuter those which end in namas;</p>
+<p>« The rest are male, and considered the best.</p>
+<p>They are all-powerful in mesmerising another’s will, &amp;c.”</p>
+<p>They are called “ all-powerful” (siddha) because they counteract all defects in their performance, and produce their effect even when the ordinary consecrating cere­ monies, as bathing, &amp;c., have been omitted.</p>
+<p>Now the peculiar “ consecrating ceremonies ” (samskdra) are ten, and they have been thus described in the Sdraddtilulca—<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">61</a></sup><sup id="fnref:p283-2"><a class="footnote-ref" href="#fn:p283-2">62</a></sup><sup id="fnref:p283-3"><a class="footnote-ref" href="#fn:p283-3">63</a></sup><sup id="fnref:p283-4"><a class="footnote-ref" href="#fn:p283-4">64</a></sup></p>
+<p>THE PATANJALI-DARSANA.</p>
+<p>259 “ These mantras are thus made complete; they are thoroughly consecrated. “ The ‘ begetting,’ the ‘ vivifying,’ the ‘ smiting/ the</p>
+<p>‘ awakening,’ “ The ' sprinkling,’ the ' purifying,’ the ‘ fattening/ “ The ‘ satisfying,’ the ‘ illumining/ the 1 concealing/— these are the ten consecrations of mantras. “ The ‘ begetting’ (jancma) is the extracting of the mantra from its vowels and consonants. “ The wise man should mutter the several letters of the mantra, each united to Om, “ According to the number of the letters.</p>
+<p>Tills they call the 1 vivifying ’ (jiniana). “ Having written the letters of the mantra, let him smite each with sandal-water, “ Uttering at each the mystic ‘ seed’ of air.1</p>
+<p>This is called the ‘ smiting ’ (tadana). “ Having written the letters of the mantra, let him strike them with oleander flowers, “ Each enumerated with a letter.</p>
+<p>This is called the</p>
+<p>' awakening ’ ( boclhcmd), “ Let the adept, according to the ritual prescribed in his own special tantra, “ Sprinkle the letters, according to their number, with, leaves of the Ficus religiosa,</p>
+<p>This is the ‘ sprink­ ling ’ (abhi&amp;heka). “ Having meditated on the mantra in his mind, lot him consume by the jyotir-mantra “ The threefold impurity of the mantra.</p>
+<p>This is the</p>
+<p>‘ purification’ (vimal'C-karana). “ The utterance of the jyotir-mantra, together with Om, and the mantras of Vyoman and Agui, “ And the sprinkling of every letter with water from a hunch of kuiSa grass, “ With the mystical seed of water 2 duly muttered,— this is held to he the ‘ fattening ’ (dpy&amp;yam),<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">65</a></sup><sup id="fnref:p284-2"><a class="footnote-ref" href="#fn:p284-2">66</a></sup></p>
+<p>THE s a r v a -d a r s a n a .s a n g r a h a. « The satiating libation over the mantra with mantrahallowed water is the ‘ satisfying ’ (tarpana). » The joining of the mantra with Om and the 1 seeds ^ of Mays! 1 and Kama2 is called its ‘ illumining “ The" non-publication of the mantra which is being muttered—this is its ‘ concealing ’ (gopana). “ These ten consecrating ceremonies are kept close m all tantras; “ And the adept who practises them accortun0 tradition obtains his desire; « And ruddha, hUita, vichkinna, swpta, Sapta, and the rest, « All these faults in the mantra rues are abolished by these excellent consecrations. But enough of this venturing to make public he tmtm mysteries connected with mantras, which has suddenly led us astray like an unexpected Bacchanalian dance.* The third form of practical yoga, “resignation to the Lord” (tivara-pranidhdna)M the consigning all due s w p g whether mentioned or not, without regard to trait, to, Supreme Lord, the Supremely Venerable.</p>
+<p>As it has been ’,U« ■ Whatever I do, good or bad, voluntary or involuntary,</p>
+<p>“ That is all made over to thee; I act as impelled by</p>
+<p>This self-resignation is also sometimes defined as the surrender of the fruits of one’s actions,” and is tuns a peculiar kind of faith, since most men act only with a selfish regard to the fruit. Thus it is sung m the Bhagavad</p>
+<p>“ Let thy sole concern be with action and never with the fruits;</p>
+<p>“ Be not attracted by the fruit of the action, nor be thou attached to inaction.”</p>
+<p>The harmfulness of aiming at the fruit of an action has been declared by the venerable Nilakantha-bharati—<sup id="fnref:p285-1"><a class="footnote-ref" href="#fn:p285-1">67</a></sup></p>
+<p>T H E PA T A N J A L 1-DA R S A N A.</p>
+<p>261</p>
+<p>“ Even a penance accomplished by great effort, but vitiated by desire,</p>
+<p>“ Produces only disgust in the Great Lord, like milk which has been licked by a dog.”</p>
+<p>Now this prescribed practice of mortification, recitation, and resignation is itself called yoga, because it is a means for producing yoga, this being an instance of the function of words called “ superimponent pure Indication,” as in the well-known example, “ Butter is longevity.” “ In­ dication ” is the establishing of another meaning of a word from the incompatibility of its principal meaning with the rest of the sentence, and from the connection of this new meaning with the former; it is twofold, as founded on notoriety or on a motive.</p>
+<p>This has been declared in the K&amp;vya-prahtta [ii. 9]—</p>
+<p>“ When, in consequence of the incompatibility of the principal meaning of a word, and yet in connection with it, another meaning is indicated through note­ riety or a motive, this is * Indication,’ the super-added function of the word.” Now the word “ this ” [i.e„ tat in the neuter, which the neuter yat in the extract would have naturally led us to expect instead of the feminine sd] would have signified some neuter word, like "implying,” which is involved as a subordinate part of the verb “ is indicated.”</p>
+<p>But sd is used in the feminine [by attraction to agree with laJcshand], "this is indication,” i.e., the neuter “ this” is put in the feminine through its dependence on the predicate.</p>
+<p>This has been explained by Kaiyata, “ Of those pronouns which imply the identity of the subject and the predicate, the former takes the gender of the former, the latter of the latter.” 1 Now “ expert (ludala) in business ” is an example of Indication from notoriety; for the word kuiala, which is<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">68</a></sup> f iirnificant in. its pans by being analysed etymologically as kltam.+ldti, « one who gathers ku6a grass for the sacrifice," is here employed to mean "expert ” through the relation of a similarity in character, as both are persons of discern­ ment; and this does not need a motive any more than Denotation does, since each is the using a word In its recog. niaed conventional sense in accordance with the ini memorial tradition of the elders.</p>
+<p>Hence it has been said "Some instances of * indication’ are known by notoriety from their immediate significance, just as is the case in ‘ denotation ’ [the primary power of a word].”</p>
+<p>Therefore indication based on notoriety has no regard to any motive.</p>
+<p>Although a word, when it is employed, first establishes its principal meaning, and^ then by that, meaning a second meaning is subsequently indicated, and so indication belongs properly to the principal meaning and not to the word; still, since it is superaddod to the woid which originally established the primary meaning, it is called [improperly by metonymy] a function of the word. It was with a view to this that the author of the Kavya-prakaia used the expression, “ This is ‘ Indication, the superseded function of the word.” But the indication based on a motive is of six kinds: i. inclusive indication1 as "the lances enter” [where we really mean “ men with the lances”]; 2. indicative indication, as “ the benches shout [where the spectators are meant without the benches]; 3. qualified2 superimponent indication, as “ the man of the Panjab is an ox ” [here the object is not swallowed up in the simile]; 4‘ qualified introsusceptivo indication, as “ that ox ” [here the man is swallowed up in the simile]; 5. pure superimponent indication, as " ghi is life ; 6. pure<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">69</a></sup><sup id="fnref:p287-2"><a class="footnote-ref" href="#fn:p287-2">70</a></sup> letrosasceptive indication, as “ verily this is life.”</p>
+<p>This has been all explained in the Kavya-prakaia [ii, 10-12].. But enough of this churning of the depths of rhetorical discussions.</p>
+<p>This-yaga has been declared to have eight things ancillary to it (anga) ; these are the forbearances, religious observ­ ances, postures, suppression of the breath, restraint, atten­ tion, contemplation, and meditation [ii. 29].</p>
+<p>Patanjali says, “ Forbearance consists in not wishing to kill, veracity, not stealing, continence, not coveting ” [ii, 30]. “ Religious observances are purifications, contentment, mortification, recitation of texts, and resignation to the Lord ” [ii. 32]; and these are described in the Vishnu Lunina [vi. 7, 36-38]—</p>
+<p>“ The sage who brings his mind into a fit state for attaining Brahman, practises, void of all desire,</p>
+<p>“ Continence, abstinence from injury, truth, non-steal­ ing, and non-coveting;</p>
+<p>“ Self-controlled, he should practise recitation of texts, purification, contentment, and austerity,</p>
+<p>“ And then he should make his mind intent on the</p>
+<p>Supreme Brahman.</p>
+<p>“ These are respectively called the five ‘ forbearances’</p>
+<p>and the five ‘ religious observances;’ , “ They bestow excellent rewards when done through desire of reward, and eternal liberation to those void of desire.” “ A ‘ posture ’ i3 what is steady and pleasant ” [ii. 46]; it is of ten kinds, as the padrm, bhadra, vim, t-vastika, dandalca, sopdSraya, paryaiika, krauuclmiisliadwm, ushtranishadema, samasamsthdna.</p>
+<p>Yajfiavalkya has described each of them in the passage which commences— “ Let him hold fast his two great toes with his two hands, but in reverse order, “ Having placed the soles of his feet, 0 chief of Brah­ mans, on his thighs; “ This will be the padma posture, held in honour by all.”</p>
+<p>THE SAR VA-DA KSANA -SANGRAHA. 264 The descriptions of the others must be sought in that ■work.— "When this steadiness of posture has been attained* *' regulation of the breath ” is practised, and this consists in “°a cutting short of the motion of inspiration and ex­ piration” [ii. 49].</p>
+<p>Inspiration is the drawing in of the external air; expiration is the expelling of the air within the body; and “ regulation of the breath ” is the cessa­ tion of activity in both movements.</p>
+<p>“ But [it may be objected] this cannot be accepted as a general definition of ‘ regulation of breath,’ since it fails to apply to the special kinds, as rechaka, p'ttraka, and kuinbhaka. reply that there is here no fault in the definition, since the « cutting short of the motion of inspiration and expira­ tion” is found in all these special kinds.</p>
+<p>Thus rechaka, which is the expulsion of the air within the body, is only that regulation of the breath, which has been mentioned before as “ expiration; " and ptiraka, which is the [regulated] retention of the external air within the body, is the “ inspiration; ” and kumbhaka is the internal suspension of breathing, when the vital air, called prdna, remains motionless like water in a jar (kumbhct)»</p>
+<p>Thus the “ cutting short of the motion of inspiration and ex­ piration ” applies to all, and consequently the objector’s doubt is needless. Now this air, beginning from sunrise, remains two ffhatikds and a half1 in each artery2 (nddi), like the re­ volving buckets on a waterwheel.3</p>
+<p>Thus in the course of a day and night there are produced 31,600 inspirations<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">71</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">72</a></sup><sup id="fnref:p289-3"><a class="footnote-ref" href="#fn:p289-3">73</a></sup></p>
+<p>TUB PATANJAU.DARSANA. aad expirations.</p>
+<p>Hence it has been said by those who know the secret of transmitting the mantras, concerning the transmission of the ajn.pdmantra :1~-</p>
+<p>“ &gt;Six hundred to Ganeia, six thousand to the sfclfexistent Brahman,</p>
+<p>“ Six thousand to Vishnu, six thousand to &amp; y»</p>
+<p>" One thousand to the Guru (Brihaspati), one thousand to the Supreme Soul,</p>
+<p>And one thousand to the soul: thus I. make over the performed muttering.”</p>
+<p>at the time of the passing of the air through the arteries, the elements, earth, &amp;c., must be understood, according to their different colours, by those who wish to obtain the highest good.</p>
+<p>This has been thus explained by the wise— “ Let each artery convey the air two ghafis and a half from sunrise, “ There is a continual resemblance of the two arteries2 to the buckets on a revolving waterwheel.</p>
+<p>Hine hundred inspirations and expirations of the air take place [in the hour],</p>
+<p>And all combined produce the total of twenty-one thousand six hundred in a day and night.</p>
+<p>The time that is spent in uttering thirty-six guna letters,3 “ That time elapses while the air passes along in the interval between two arteries. “ There are five elements in each of the two conduct­<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">74</a></sup><sup id="fnref:p290-2"><a class="footnote-ref" href="#fn:p290-2">75</a></sup> “ They bear it along day and night; these are to he.</p>
+<p>known by the self-restrained. _ « Fire bears above, water below; air moves across; ,:|Earth in the half-hollow ; ether moves everywhere. “ They bear along in order,— air, fire, water, earth, ether; “ This is to be known in its due order .in the two con­ ducting arteries, « The pains1 of earth are f ffcy, of water forty, “ Of lire thirty, of air twenty, of ether ten. “ This is the amount of time taken for the bearing ; hut the reason that the two arteries are so disturbed “ Js that earth has five properties,3 water four, “ Eire has three, air two, and ether one. “ There are ten polos for each property; hence earth lias fifty palas, « And each, from water downwards, loses successively.</p>
+<p>Now the five properties of earth “ Arc odour, savour, colour, tangibility, and audiblencss and these decrease one by one. “ The two elements, earth and water, produce their fruit by the influence of ‘ quiet,’ « But fire, air, and ether by the influence of ‘ brightness,</p>
+<p>‘ restlessness,* and Am mensity.’ 3 “ The characteristic signs of earth, water, fire, air, and ether are now declared;— “ Of the first steadfastness of mind; through the cold­ ness of the second arises desire; “ From the third anger and grief; from the fourth fickleness of mind; « From the fifth the absence of any object, or mental im pressions of latent merit. “ Let the devotee place his thumbs in his ears, and a middle finger in each nostril, . Sixty Fa'a. make a, ghatiU<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">76</a></sup> """ -A^And the little finger and the one next to it in the corners of his mouth, and the two remaining fingers in the corners of his eyes,</p>
+<p>“ Then there will arise in due order the knowledge of the earth and the other elements within him,</p>
+<p>“ The first four by yellow, white, dark red, and dark, blue spots,1— the ether has no symbol.”</p>
+<p>"When the element air is thus comprehended and its restraint is accomplished, the evil influence of works which concealed discriminating knowledge is destroyed [ii. 52]; hence it has been said-—</p>
+<p>“ There is no austerity superior to regulation of the breath.” 2 And again—</p>
+<p>“ As the dross of metals, when they are melted, is con­ sumed,</p>
+<p>“ So the serpents of the senses are consumed by regu­ lation of the breath.” 3</p>
+<p>Now in this way, having his mind purified by the “ for­ bearances ” and the other things subservient to concen­ tration, the devotee is to attain “ self-mastery ” (samyama) 4 and “ restraint ” {praty&amp;h&amp;m).</p>
+<p>“ Restraint ” is the accom­ modation of the senses, as the eye, &amp;e., to the nature of the mind,° which is intent on the soul’s unaltered nature, while they abandon all concernment with their own several ob­ jects, which might excite desire or anger or stupid indiffer­ ence.</p>
+<p>This is expressed by the etymology of the word; the senses are drawn to it (d + hri), away from them (jrrnUpa). “ But is it not the mind which is then intent upon the soul and not the senses, since these are only adapted for external objects, and therefore have no power for this supposed action ? How, therefore, could they be accoinmo-<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">77</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">78</a></sup><sup id="fnref:p292-3"><a class="footnote-ref" href="#fn:p292-3">79</a></sup><sup id="fnref:p292-4"><a class="footnote-ref" href="#fn:p292-4">80</a></sup><sup id="fnref:p292-5"><a class="footnote-ref" href="#fn:p292-5">81</a></sup> ae ■ and therefore the author of the aphorisms, having an eye to their want of power for this, introduced the words “as it were/5 to express “ resemblance.'</p>
+<p>’ l:testraun is, as it were, the accommodation of the Senses to the nature of the mind in the absence of 'concernment with each one’s own object” [ii. &#36; 4 absence of con­ cernment with their several objects for the sake of being accommodated to the nature of the mind is this “ resem­ blance” which we mean.</p>
+<p>Since, when the mind is re­ strained, the eye, &amp;c., are restrained, no fresh effort is to be expected from them, and they follow the mind as bees follow their king. This has been declared in the Yishnupurana [vi. 7, 43, 44-]“</p>
+<p>“ Let the devotee, restraining his organs of sense, wnicn ever tend to pursue external objects,</p>
+<p>- Himself intent on restraint, make them conformable to the mind;</p>
+<p>“ By this is effected the entire subjugation of the un­ steady senses;</p>
+<p>“ If they are not controlled, the yogin will not accom­ plish hia yoga!'1</p>
+<p>« Attention ” ( ih&amp;mnd) is the fixing the mind, by with­ drawing it from all other objects, on some place, whether connected with the internal self, as the circle of the navel, the lotus of the heart, the top of the sushmna artery, &amp;c., or something external, as Prajapati, asava, Himnyagarbha, &amp;c.</p>
+<p>This is declared by the aphorism, «&lt; Attention ’ is the fixing the mind on a place</p>
+<p>[m. ij; and so, too, say the followers of the Paninas—•</p>
+<p>“ By regulation of breath having controlled the air, and by restraint the senses,</p>
+<p>“ Let him next make the perfect asylum the dwellingplace of his mind.” 2<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">82</a></sup><sup id="fnref:p293-2"><a class="footnote-ref" href="#fn:p293-2">83</a></sup></p>
+<p>THE PATANJALI-DARSAKA.</p>
+<p>a6c&gt;</p>
+<p>The continual flow of thought in this place, resting on the object to be contemplated, and avoiding all incon­ gruous thoughts, is “ contemplation ” (dhydna) ; thus it is said, “ A course of uniform thought there, is ‘ contem­ plation ’ ” [iii, 2].</p>
+<p>Others also have said—</p>
+<p>“ A continued succession of thoughts, intent on objects of that kind and desiring no other,</p>
+<p>“ This is * contemplation,’— it is thus effected by the first six of the ancillary things,”</p>
+<p>We incidentally, in elucidating something else, dis­ cussed the remaining eighth ancillary thing, “ meditation” (samddhi, see p. 243).</p>
+<p>By this practice of the ancillary means of yoga, pursued for a long time with uninterrupted earnestness, the “ afflictions” which hinder meditation are abolished, and through “ exercise” and “ dispassion” the devotee attains to the perfections designated by the names Madhumati and the rest.</p>
+<p>“ But why do you needlessly frighten us with unknown and monstrous words from the dialects of Karndta, Gauda/ and Lata ?” ’</p>
+<p>We do not want to frighten you, but rather to gratify you by explaining the meaning of these strange words; therefore let the reader who is so needlessly alarmed listen to us with attention. i. The Madhumati perfection,— this is the perfection of meditation, called “ the knowledge which holds to the truth,” consisting in the illumination of unsullied purity by means of the contemplation of “ goodness,” composed of the manifestation of joy, with every trace of “ passion” or “ darkness” abolished by “ exercise,” “ dispassion,” &amp;e. Thus it is said in the aphorisms, “ In that case there is the knowledge which holds to the truth ” [i, 48].</p>
+<p>It holds<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">84</a></sup><sup id="fnref:p294-2"><a class="footnote-ref" href="#fn:p294-2">85</a></sup><sup id="fnref:p294-3"><a class="footnote-ref" href="#fn:p294-3">86</a></sup> 270 or devotees to the practice of yoga are well known to be of four kinds, viz.,—</p>
+<p>I. The prdlhani.akalpika, in whom the light has just entered,1 but, as it has been said, " he, lias not won the light which consists in the power of knowing another’s thoughts, ike.;’’ 2. The 7nadhul&gt;h&amp;m/tka, who possesses the knowledge which holds to the truth; 3. The prafndiji/otis, who has subdued the elements and the senses; 4. The atikrdntablulmmya, who has attained the highest dispassion. ii. The MadhupraUka perfections are swiftness like thought, &amp;c.</p>
+<p>These are declared to be “ swiftness like thought, the being without organs, and the conquest of nature” [iii. 49].</p>
+<p>“ Swiftness like thought” is the attain­ ment by that body of exceeding swiftness of motion, like thought; " the being without bodily organs ” 2 is the attain­ ment by the senses, irrespective of the body, of powers directed to objects in any desired, place or time; “ the con­ quest of nature” is the power of controlling all the mani­ festations of nature</p>
+<p>These perfections appear to the full in the third kind of yogin, from the subjugation by him of the five senses and their essential conditions.3</p>
+<p>These per­ fections are severally sweet, each one by itself, as even a particle of honey is sweet, and therefore the second state is called M'adhupratiJcd [i&amp;, that whose parts are sweet], iii. The Vi£okd perfection consists in the supremacy over all existences, &amp;c.</p>
+<p>This is said in the aphorisms, “ To him who possesses, to the exclusion of all other ideas, the discriminative knowledge of the quality of goodness and the soul, arises omniscience and the supremacy over all existences” [iii. 50].</p>
+<p>The “ supremacy over all ex­ istences ” is the overcoming like a master all entities, as these are hut the developments of the quality of “ good­ ness ” in the mind [the other qualities of “ passion ” and<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">87</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">88</a></sup></p>
+<p>T E E F A T A N J A L I - B A R S A N A.</p>
+<p>2 f t “ darkness” being, already abolished], and exist only in the form of- energy and the objects to he energised upon.1 The discriminative knowledge of them, as existing in the modes “ subsided,” “ emerged,” or “ not to be named,” 2 is “ omniscience.” This is said in the aphorisms [1. 36], “ Or a luminous immediate cognition, free from sorrow1 [may produce steadiness.of mind].”</p>
+<p>The SmnskdraSeshatd state is also called a&amp;ampntj adta, i.e., “ that meditation in which distinct recognition of an object is lost;” it is that meditation “ without a seed ” [i.e., without any object] which is able to stop the “ afflictions” that produce fruits to he afterwards experienced in the shape of rank, length of life, and enjoyment; and this meditation belongs to him who, in the cessation of all modifications of the internal organ, has reached the highest “ dispassion,”</p>
+<p>“ The other kind of meditation [i.e., that in which distinct recognition of an object is lost] is pre­ ceded, by that exercise of thought which produces the en­ tire cessation of modifications; it has nothing left but the latent impressions” [of thought after the departure of; 11 ob­ jects] [i.e., sanisMraiesha, i. 18]. Thus this foremost of men, being utterly passionless towards everything, finds that the seeds of the “afflictions,” like burned rice-grains, are bereft of the power to germinate, and they are abolished together with the internal organ.</p>
+<p>When these are destroyed, there ensues, through, the full maturity of his unclouded “ discri­ minative knowledge,” an absorption of all causes and effects into the primalpfalcriti; and the soul, which is the power of pure intelligence, abiding in its own real nature, and escaped from all connection with the phenomenal, under­ standing (imddhi), or with existence, reaches “ absolute isolation” (Icaivalyn). Final liberation is described by Patahjali as two perfections : "■ Absolute isolation is the repressive absorption4 of the ‘ qualities ’ which have consummated<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">89</a></sup><sup id="fnref:p296-2"><a class="footnote-ref" href="#fn:p296-2">90</a></sup><sup id="fnref:p296-3"><a class="footnote-ref" href="#fn:p296-3">91</a></sup><sup id="fnref:p296-4"><a class="footnote-ref" href="#fn:p296-4">92</a></sup> 272</p>
+<p>T H E SA R V'A -D A R SA N A S AN GR .1H A, the ends of the soul, i.e., enjoyment and liberation, or the abiding of the power of intelligence in its own nature” [iv. 33].</p>
+<p>Nor should any one object, “ Why. however, should not the individual be bom again even though this should have been attained ? ” for that is settled by the well-known principle that “ with the cessation of the cause the effect ceases,” and therefore this objection is * utterly irrelevant, as admitting neither inquiry nor de­ cision ; for otherwise, if the effect could arise even in the absence of the cause, we should have blind men finding jewels, and such like absurdities; and the popular proverb for the impossible would become a possibility.</p>
+<p>And so, too, says the Srutij “ A blind man found a jewel; one without fingers seized it; one without a neck put it on; and a dumb man praised it." 1</p>
+<p>Thus we see that, like the authoritative treatises on medicine, the Yoga-Sastra consists of four divisions;. as those on medicine treat of disease, .its cause, health, and medicine, so the 'Yoga-S&amp;atra also treats of phenomenal existence, its cause, liberation, and its cause.</p>
+<p>This exist­ ence of ours, full of pain, is what is to be escaped from; the connection of nature and the soul is the cause of our having to experience this existence ; the absolute abolition of this connection is the escape; and right insight is the cause thereof.3 The same fourfold di vision is to be similarly traced as the case may be in other Sastras also.</p>
+<p>Thus all has been made clear. called vyutthdna (whenit is chiefly monfc of these ‘ qualities ’ when one characterised by * activity,’ or 1 darkor another becomes predominant, ness,’ iii. 9) and nirodhn (when it is<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">93</a></sup><sup id="fnref:p297-2"><a class="footnote-ref" href="#fn:p297-2">94</a></sup><sup id="fnref:p297-3"><a class="footnote-ref" href="#fn:p297-3">95</a></sup></p>
+<p>THE PA TANJA Ll~DA RSA XA,</p>
+<p>273 The system of Sankara, which comes next in succession, and which is the crest-gem of all systems, has been ex­ plained by us elsewhereit is therefore left untouched here.5</p>
+<p>E. B. C.<sup id="fnref:p298-1"><a class="footnote-ref" href="#fn:p298-1">96</a></sup><sup id="fnref:p298-2"><a class="footnote-ref" href="#fn:p298-2">97</a></sup></p>
+<p><em>Scan pages 260–298 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sarva-Darsana-Samgraha:_Or_Review_of_the_Di.../nid=240321">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p260-1">
+<p>different conditions which atha is&#160;<a class="footnote-backref" href="#fnref:p260-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-2">
+<p>datapath* Br., xiv. 7, 3, 28.&#160;<a class="footnote-backref" href="#fnref:p260-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-3">
+<p>I read in the second clause tad-</p>
+<p>supposed to assume as being neceahMve’pi, understanding by tad the</p>
+<p>sandy present. i Tli..'ste are, i., the discrimination&#160;<a class="footnote-backref" href="#fnref:p260-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>Granting that atha d o » D('b of the eternal from the phenomenal;</p>
+<p>here mean “. auspicious, why should ii the rejection of the fruit of ao-</p>
+<p>not this be the implied meaning, tiom here or hereafter ; iii, thepos-</p>
+<p>as all allow that the particle atha session of the six qualities, tranquil-</p>
+<p>does produce an suspicions mtlulity, Ac.; and, iv„ the desire for</p>
+<p>ence ? liberation.&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-2">
+<p>*«* » word a incspsc'tjr to con-&#160;<a class="footnote-backref" href="#fnref:p261-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-3">
+<p>It may be ruhha-jaml-a, but it</p>
+<p>vey a meaning without some other is not itself suklia.</p>
+<p>word to complete the construction.&#160;<a class="footnote-backref" href="#fnref:p261-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-1">
+<p>This is found with some vima-</p>
+<p>as “ the second strengthening of a tions in the Mahabhrishya (p, 7,</p>
+<p>vowel.’* Kiolhona’s ed.)&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-2">
+<p>In the old Bengali poem Chan-&#160;<a class="footnote-backref" href="#fnref:p262-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-3">
+<p>The commentators hold that the</p>
+<p>dl, we hare an interesting list of word, vriddhih is placed at the be-</p>
+<p>these omens.</p>
+<p>The hero Chandra­ ginning of the first Bfitra,</p>
+<p>while</p>
+<p>ketu, starting on a journey, has the gunah in the second is placed at the</p>
+<p>following good omens ; On his right end (ad en gvnah), in order to ensure ‘ hand a cow, a deer, a Brdhitiaii a an auspicious opening, in-rWAi mean-</p>
+<p>full-blown lotus; on his left, a jackal iug “ increase,” “ prosperity,” as well</p>
+<p>and a jar foil of water.</p>
+<p>lie hears on his right hand the sound of five omen according to all sd-traa, and and a cowherdc.s calling “ m ilk” to so is a tortoise, a rhinoceros, the buyers. He s e e s a cow with her call, tuberous root of the • water-lily, and a woman calling “ jaya,n dirrad grass, a- bare. Itlsewhere, a vultuie, a rice, garlands of flowers, diamonds, bite, a lizard, and a woodman carrysapphire-. pearls, corals ; and.on the lag wood arc called bad omens, left twelve women. He hears drums&#160;<a class="footnote-backref" href="#fnref:p262-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>These are the names of two out and cymbals, and men darioing and of the four sacrifices lasting for one singing “ Hari.”</p>
+<p>It is, however, all day, in which a thousand cows are spoiled by seeing a guana {godkikd).</p>
+<p>given to the officiating Brahmans. The author adds, “ This is a bad J 1 He is here called . phanijpati, tbor of the Mahiibhfehya, being re-lord of snakes,’ 1’atafijaH, the anpresented as a snake in mythology.&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-1">
+<p>1 Of. Sankara, Vedanta-Sdt., .Hi</p>
+<p>must be a liquid like ghee, sinae a</p>
+<p>ladle could not divide solid things - This Is the Miuufaprf rule for</p>
+<p>like the baked flour cakes, settling the relative value of the</p>
+<p>Vdkya, “ the being mentioned in pivots that one thing is ancillary to</p>
+<p>one sentence,’’ it., the</p>
+<p>context, another. 1. Sruti, “ a definite text,”</p>
+<p>as in the te x t‘“ (I cut) thee for a s “ lethim offer with curds,” whore</p>
+<p>food,’ thus saying,</p>
+<p>he cuts tha curds are clearly an ancillary part of</p>
+<p>branch</p>
+<p>here the words “ (I cut) the sacrifice.</p>
+<p>2. Lingo, “ a sign,” or</p>
+<p>thee for food” are ancillary to the&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p265-2">
+<p>the sense of the words, ” as leading</p>
+<p>action of cutting ; or in the text, “ I to an inference, as in the text “ he</p>
+<p>offer the welcome</p>
+<p>(oblation) divides by the l a d l e h e r o we in-</p>
+<p>Agni,” the words “ the welcome far that the thing to be divided</p>
+<p>(oblation) to A gn i,” as they form ore sentence with the words “ I divine work," in connection with the offer,” are ancillary to the act of mention of the sdnndyya vessels, offering. 4. Prakamnia, “ the sub-where this position proves that the jeot“matter viewed as a whole, with hymn is ancillary to the action of an interdependence of its party” as sprinkling those vessels. &amp; Samdin the dmda-piirnmndM ' sacrifice, .kkyd, “ title thus the *V ajurveda where the praydja ceremonies, which is called the special book for the have no special fruit mentioned, adhvariju priests ; hence in any rite produce, as parts, a mystic influmentioned in it they are pnptd ence (aptirm)' which helps forward facie to be considered as the priests that influence of the whole by which employed. The order in the aphorthe worshippers obtain heaven, ism represents the relative weight Here the praJcamna proves them to to be attached, to each ; the first, be ancillary. 5. SthAna (or ferama), 6rutit being the most important; the&#160;<a class="footnote-backref" href="#fnref:p265-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>relative position” or “ order,” as</p>
+<p>last, mmtikh/jd, the least.</p>
+<p>Of. Jab the recital of the hymn Sundha-</p>
+<p>mini’s Stitras, iii. 3, 14 : Mimimtsd' dhvam, &amp;c,, “ Be ye purified for the</p>
+<p>panbhdsM■, pp. 8, 9. l Jr Yogi-YUSiavalkya, the an- kriyd, which properly belongs only thor of the YdjAavalkya-trltd. See to the body, as the soul is dmthfp. Hall, Bibl Index, p. 14 ; Aufrecht,&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-1">
+<p>So if. aamddlu, or the restraining Mod!, 0atal,, p,;87 6.</p>
+<p>die mind and senses to profound&#160;<a class="footnote-backref" href="#fnref:p267-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-2">
+<p>Karman seems here used for contemplation.&#160;<a class="footnote-backref" href="#fnref:p267-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-1">
+<p>Sell, “ forbearance, religious nb-</p>
+<p>plation, and meditation (samtiilhi).” servaiice, postures, Suppression of the&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-2">
+<p>See Bhojn, Comin. iii. 3, [Skt.] breath, restraint, attention, .content-</p>
+<p>ddhiyaU inam yatm aa mnuidkih.&#160;<a class="footnote-backref" href="#fnref:p268-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>Thus, e.ff., the antecedent non-&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-2">
+<p>I read niroddhitvydnikn for niivexistence and the destruction of the</p>
+<p>dh'tvam. pot are foui d in the two halves in&#160;<a class="footnote-backref" href="#fnref:p269-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-3">
+<p>Chit ■ iatiti</p>
+<p>and</p>
+<p>chiti ■ iakti which the jiot itself (the counter-</p>
+<p>ScuL entity to its own non-existence) re-&#160;<a class="footnote-backref" href="#fnref:p269-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-4">
+<p>The mttva of the bviM&lt;i or the sides bv intimate relation [samavaya-</p>
+<p>internal organ. sambarullw).&#160;<a class="footnote-backref" href="#fnref:p269-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-1">
+<p>This second substance, “mind” the image of the object on h second or “ understanding” {buddhi, ekitta),</p>
+<p>looking-glass (ec. soul), is like a looking-glass, which mi sets ing is called kshipta, ‘ restless,’ when it is restless [with&#160;<a class="footnote-backref" href="#fnref:p270-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>Viiohaspati explains lahhana as</p>
+<p>of the Uihkana-par ’iuhna.</p>
+<p>Cf, the l ilabhedn.</p>
+<p>Commentaries on iii. 13.&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-2">
+<p>I take ddi as meaning aaphu-&#160;<a class="footnote-backref" href="#fnref:p271-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-3">
+<p>These are generally called the ■(ali-a.</p>
+<p>The change of state takes</p>
+<p>five states of the thinking principle, place between the several memento chittaMnlmiifasmavasthdii. Cf. Com­</p>
+<p>mentary, i. 2, 18.&#160;<a class="footnote-backref" href="#fnref:p271-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>These three conditions respectively characterise men, demons, and gods.&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-1">
+<p>Much of this is taken from</p>
+<p>borrowed Ballantyne’s translation. 1 Bhoja’s Commentary, and I have&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-2">
+<p>Can chittcc mean “ soul</p>
+<p>here; “actions ” the “ fructifications,” and the “ stock of deserts.” 1&#160;<a class="footnote-backref" href="#fnref:p273-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>?•«.. .-*8, r &lt;/., whether the senses&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-2">
+<p>la p. 164, line 2 infra, read produce the elements or tile elements sattdmdtra for mttva-.</p>
+<p>Bhoja wall the erases, &amp;c,</p>
+<p>distinguishes asmikt from afuMpMreL&#160;<a class="footnote-backref" href="#fnref:p274-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-3">
+<p>in p. 164, line 4 infra, read&#160;<a class="footnote-backref" href="#fnref:p274-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-4">
+<p>* P ot these see vufrm, and.of. Yoga sUKhU[jmkdi:a&gt;iiaiia!!i/a.</p>
+<p>S .,ii. 3, 12, 13.&#160;<a class="footnote-backref" href="#fnref:p274-4" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>I have ventured to alter the</p>
+<p>(a.) “ Not a drum was heard, not; a examples, to suit the .English trans-</p>
+<p>funeral note, lutioii.</p>
+<p>(ft.) “ tlnwatched the garden bough&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-2">
+<p>Where the negation is promi-</p>
+<p>shall sway.” nent it is called prasajya-prati-</p>
+<p>The former corresponds to the logisheilha; but where it is not promt-</p>
+<p>cian’s al&gt;/antdbhdva, the latter to nent, we have the iwyudiUa nega-</p>
+<p>amjonijdhhdva or Iheda. tion.</p>
+<p>In the former the negate o&#160;<a class="footnote-backref" href="#fnref:p275-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-3">
+<p>Cf. the v&amp;rttika in Siddhanta is connected with the verb; in the</p>
+<p>Katun., i. 401. latter it is generally compounded&#160;<a class="footnote-backref" href="#fnref:p275-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-4">
+<p>Thus adhma stands for aw iw - with some other word, as, e.g.—</p>
+<p>m&amp;nadhana, with vhtyamdiMomitted</p>
+<p>in the compound.&#160;<a class="footnote-backref" href="#fnref:p275-4" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>A* its subject would confessedly&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-2">
+<p>I read tnnvavasthrUcha with tile be buddhi.</p>
+<p>printed edition of Vdchaspati’s Gloss,&#160;<a class="footnote-backref" href="#fnref:p276-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-3">
+<p>As it is aridyd after all.</p>
+<p>If ta iitdagdMseha, is correct, it must&#160;<a class="footnote-backref" href="#fnref:p276-3" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-4">
+<p>In p. i6'„ lines 16, 17, read (with</p>
+<p>mean tanutvenu, dagdhih. my MS.</p>
+<p>Vach&amp;spatj’s Gloss),&#160;<a class="footnote-backref" href="#fnref:p276-4" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-5">
+<p>A s in rdmalakshmanmt, Rdma sarmvrittinirodham'tnpannAyd</p>
+<p>api</p>
+<p>and Lakshrnana. tathdlvaprasaAydt,&#160;<a class="footnote-backref" href="#fnref:p276-5" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-1">
+<p>I road palcshitmy* for pahJia-</p>
+<p>not, on the other hand, a “ non-dvaye.</p>
+<p>friend,” but something positive, an - I n his Comm, on Sftt., ii. 5-&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-2">
+<p>enemy.”</p>
+<p>So agoshpada is said to&#160;<a class="footnote-backref" href="#fnref:p277-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-3">
+<p>Thus inimhm is not a “ friend,"</p>
+<p>mean “ a forest.”&#160;<a class="footnote-backref" href="#fnref:p277-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>Of. Yoga S a t, i. 8.</p>
+<p>his explanation of i t ; he calk it&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-2">
+<p>In p. 166, line 4 infra, read vaiydsakt gdthd. My&amp;cUit for Mrytidxxu.&#160;<a class="footnote-backref" href="#fnref:p278-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-3">
+<p>Since the continued enjoyment&#160;<a class="footnote-backref" href="#fnref:p278-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-4">
+<p>This couplet is quoted by V y&amp; a</p>
+<p>of an object only increases the desire in his Comm, on Yoga, Siitras, ii. J,</p>
+<p>for more, and its loss gives correspond and I have follows ! Vtiohaspati in</p>
+<p>dent regret (cf. Bhag. (3. xviii. 38).&#160;<a class="footnote-backref" href="#fnref:p278-4" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-5">
+<p>Literally, “ it has four feet.”&#160;<a class="footnote-backref" href="#fnref:p278-5" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>Thus “ sight,” or the power of</p>
+<p>a root in the sense of what is habitual, seeing, is a -modification of the- qua-</p>
+<p>when the upapacke, or subordinate Uty of mUva unobstructed by rajas</p>
+<p>word, is not a word meaning‘genus ’ and lam s.</p>
+<p>and ends in a case,” - ■ Let the affix nini be used after&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-2">
+<p>“ Let vriddld be the substitute&#160;<a class="footnote-backref" href="#fnref:p279-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-1">
+<p>It ia curious to see the great&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-2">
+<p>So- anukiya 4 ini - amiayin.&#160;<a class="footnote-backref" href="#fnref:p280-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-3">
+<p>Ini and (han, which respectively</p>
+<p>grammarian’s favourite., study obh ave in and ilea ; thus danifa gives</p>
+<p>trading itself here on such a slender dan&lt;l.in and dandiia.</p>
+<p>The line is</p>
+<p>pretext. quoted by Boehtlingk, vol. ii. p.217,&#160;<a class="footnote-backref" href="#fnref:p280-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-4">
+<p>See the KdHkA on Bin. v. 2, on Pin. V. 7, 115, and is explained&#160;<a class="footnote-backref" href="#fnref:p280-4" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-5">
+<p>15.</p>
+<p>For vivahshdrtka</p>
+<p>(meaning in the Kdiihi., ad I'M.</p>
+<p>The different&#160;<a class="footnote-backref" href="#fnref:p280-5" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-6">
+<p>general currency ” ), compare Coinprohibitions are illustrated by the</p>
+<p>mentary on Bin. "ii. 2, 27.</p>
+<p>The edioxamplcs:— (1.) smvdn, Human; (2.)</p>
+<p>Won in the Benares Pandit reads him hivun; (3.) yydgmhqmn, sintha*</p>
+<p>vishayamyavuirtha.&#160;<a class="footnote-backref" href="#fnref:p280-6" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>i.e., Tima nirodha is not vjitter abhdvah, but abh&amp;taoy&amp;iryah. MfaM 1&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-1">
+<p>I read in p. 168, last line, prakilfapravfittiniyamariipa, from Bhoja’s comment, on i. 12.&#160;<a class="footnote-backref" href="#fnref:p282-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p282-2">
+<p>Sac ICaaika, ii, 3, 36,&#160;<a class="footnote-backref" href="#fnref:p282-2" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>There are said to be ten preliminary ceremonies which</p>
+<p>give to mantras efficacy:&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-2">
+<p>This passage probably occurs in&#160;<a class="footnote-backref" href="#fnref:p283-2" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-3">
+<p>Mlmdipsd SUtraa, ii. r, [Skt.] Y^vaOtl/affUd of Yogi-yitjSa-&#160;<a class="footnote-backref" href="#fnref:p283-3" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-4">
+<p>The tantras</p>
+<p>are not properly valkyai Sea Golobrooke’s Essays concerned with what is</p>
+<p>nrtja cr (ed "2), vol. i. p. 145, note,</p>
+<p>mimitiiku,; they are kamya.&#160;<a class="footnote-backref" href="#fnref:p283-4" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-1">
+<p>The vlja of air is the syllable jayi.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-2">
+<p>The vlja of</p>
+<p>iter is the syllable bain.&#160;<a class="footnote-backref" href="#fnref:p284-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-1">
+<p>&#36;V/W, l " S a v a is the frantic dance of the god &amp;v» and his votaries,&#160;<a class="footnote-backref" href="#fnref:p285-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>Literally "they take severally in</p>
+<p>provMnm, aeutum, plenum rationis order the gender of one of the two.”</p>
+<p>ctconsilii, quem vooivmus hominem*” Of. “ Theb;e ipste quod Boeofe caput</p>
+<p>Cic., Ltyj, i. 7. eat.,” Livy, alii. 44; “ Animal hoc&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>I have borrowed those terms</p>
+<p>from bis stupidity j pare indication from Baibvntyiie’s translation of the</p>
+<p>from any other relation, as cause and I d h i t y a S</p>
+<p>th" a butt“&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-2">
+<p>th° CaUSe ° E a Qualified indication arises from</p>
+<p>longevity, likeness, as the man is like an ox&#160;<a class="footnote-backref" href="#fnref:p287-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>I.e., m hour, a ghafikd being</p>
+<p>Iras repeated with the offerings to t wentv four minutes.</p>
+<p>the seasons, is discussed. ^</p>
+<p>In e&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>The nddU or tubular vessels ate</p>
+<p>seasons never stand s till; following generally reckoned to he toi, with</p>
+<p>each other in order one by one, as ten principal ones ; others make</p>
+<p>spring1, summer, the rains, autumn, sixteen principal ntfis.</p>
+<p>They seem</p>
+<p>the cold and the foggy seasons, each taken afterwards in pairs.</p>
+<p>consisting of two months, and so&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-3">
+<p>Mndhava uses the same Ulus,</p>
+<p>constituting</p>
+<p>the year</p>
+<p>ot twelve tration in his commentary on the</p>
+<p>months,</p>
+<p>they</p>
+<p>continue revolving passage in the Aitaroya Briihmana</p>
+<p>again and again like a waterwheel (iii. 2ot where the relation of the</p>
+<p>(tiliatUjuntnzvat) ; la nce the seasons vital airs, the seasons, and the man-</p>
+<p>never pause in their course. ing arteries,—&#160;<a class="footnote-backref" href="#fnref:p289-3" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>Tbi* refers toapeculiar tenet of&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-2">
+<p>T cannot</p>
+<p>explain this. Hindu mysticism, that each invo-</p>
+<p>might road guruvarmindm for gunaiuntary inspiration and expiration</p>
+<p>r&lt;muhuim, as the time spent in constitutes a mantra, as their sound</p>
+<p>uttering a qururanm is a vipala expresses the word so’kam</p>
+<p>sixty of which male a</p>
+<p>and two liammh),</p>
+<p>I am be.”</p>
+<p>This mantra</p>
+<p>and a half paid* make a minute ; but is repeated 21,600 times in every</p>
+<p>this Berms inconsistent wi th the other twenty-four hoars; it is called the numerical details.</p>
+<p>The whole pasajapitmantra, i.e., the roaotra uttered sage may be compared with the</p>
+<p>opening of the fifth act of the Mdla- Without voluntary muttering.</p>
+<p>i.e., that which convoys the in-</p>
+<p>Umddhuva. haled and the exhaled breath.&#160;<a class="footnote-backref" href="#fnref:p290-2" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-1">
+<p>Ct Colebrooke's Essays, VoU. the^oto i"n3tVo « d t half</p>
+<p>^Literally “the being ever more.” or oiie hour).&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>For these colours cf. Chhdndogya&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>This is defined in the Tog* Sfit</p>
+<p>.6; MaitH Up., vi. 30.</p>
+<p>ill. 4, m consisting of the'’ united _1 ins is an anonymous quotation</p>
+<p>operation towards one object of conin Yyasa’s Comm.</p>
+<p>temptation, attention, and raedita-&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-3">
+<p>This seems a variation of Sloha</p>
+<p>tion.&#160;<a class="footnote-backref" href="#fnref:p292-3" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-4">
+<p>[Skt.] the Ampta-ndila Up.&#160;<a class="footnote-backref" href="#fnref:p292-4" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-5">
+<p>J.t . the internal organ (c/utta)</p>
+<p>See Weber, Indische Stud., is. 26.&#160;<a class="footnote-backref" href="#fnref:p292-5" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>Vishnu-pur., A . 7 , 45. ^&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-2">
+<p>This couplet ie corrupt in the</p>
+<p>r follow the reading of thft</p>
+<p>or two vitiations.</p>
+<p>I he</p>
+<p>Per£e« Bombay edition of the Purdna (only</p>
+<p>asylum</p>
+<p>is Brahman, formless reading in line 3 chaldtmandm).</p>
+<p>possessing form.&#160;<a class="footnote-backref" href="#fnref:p293-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>to the truth,” i.e., to the real; it is never overshadowed by error. “ In that case,” ie., when firmly established, there arises this knowledge to the second yogin.</p>
+<p>For the yngins 1 2&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-2">
+<p>The old name for the central</p>
+<p>and part of Guzerat; it is the Aawni part of Bengal.</p>
+<p>of Ptolemy.&#160;<a class="footnote-backref" href="#fnref:p294-2" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-3">
+<p>A country comprising Khandesh&#160;<a class="footnote-backref" href="#fnref:p294-3" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>In p. 178, I. 2, infra, read pra-</p>
+<p>aspati explains it as “ videfumdm invr.ita iot pramtti.</p>
+<p>01. Yoga 8,,</p>
+<p>driyaridin, karanabh&amp;vah,” jit 52 in B hojaV Comm.</p>
+<p>(50 in&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>Vyfoa, has karMiapahchaka/rtipa-</p>
+<p>j a9a 1 Vifchaspaii explains nipa by Vydin’s Corom.) Read vikarai}abh&vah;</p>
+<p>Yiieh-</p>
+<p>yrahonddi (of, iii. 47V&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>t read in p, 179, 1. ri, lo/nro*&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-2">
+<p>VUoM. sayavyatmseydtmaMmim, from Yya-&#160;<a class="footnote-backref" href="#fnref:p296-2" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-3">
+<p>This is explained by Ydchaspati, sa s Comm.&#160;<a class="footnote-backref" href="#fnref:p296-3" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-4">
+<p>The latent impressions produced as past, present, or future.</p>
+<p>by the states of the internal organ&#160;<a class="footnote-backref" href="#fnref:p296-4" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>This curious passage occurs in</p>
+<p>the Taittirlya - Aranyakn i. II , 5. chiefly characterised by the quality of ‘goodness’ ), are absorbed in the</p>
+<p>Mddhava in his Comment, there internal organ itself; this in ‘egoism’</p>
+<p>explains it of the soul, and quotes (asmitd); ‘ egoism ’ In the ‘ merely theSvetdsv. XTp , iii. 19.</p>
+<p>Miiahava once resolvable1 (i.e., bnddhi); and</p>
+<p>here takes avimiut as “ he pierced buddhi into the 'irresolvable' {i.e.,</p>
+<p>the jewel,” but X have followed his pmkrili).''</p>
+<p>Prakriti consists of the</p>
+<p>correct explanation in the Comm, three 1 qualities ’ in equilibrium; and&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-2">
+<p>This is taken from Yjjjfiiaspafci’tt the entire creation, consisting of</p>
+<p>Comm, on Yoga S. ii. 15.</p>
+<p>Cf. the causes and effects, is the develop-&#160;<a class="footnote-backref" href="#fnref:p297-2" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-3">
+<p>four truths ” of Buddhism. NOTE ON THE YOGA. There is an interesting description of the Yogins on the Mountain Raivataka in. Mdgha (iv. 55):—&#160;<a class="footnote-backref" href="#fnref:p297-3" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-1">
+<p>T here the votaries oi meditation, well skilled in benevolence (matiri) and those other purifiers of the mind,—having successfully abolished the‘ afflictions' and obtained the ‘ meditation possessed "f a seed/ and having reached that knowledge which recognises the essential difference between the quality Goodness and, the Soul, —■desire yet further to repress even this ultimate meditation.”</p>
+<p>It is curious to notice that maitrl., which plays such a prominent part in buddhism, is counted in the Yoga as only a preliminary condition from which the votary is to take, as it were, his first start towards his final goal. It is called a parifomnan (■= pmsddhaka) in Vyasa’s Comm, i, 33 (cf. 111. 22), whence the term is borrowed by Mdgba.</p>
+<p>Bhoja expressly says that this purifying process is an. external one, and not an intimate portion of yoga itself; just as in arithmetic the operations of addition, &amp;c., are Valuable, not in them­ selves, but as aids in effecting the moreimportant calculations w hich arise subsequently. The Yoga seems directly to allude to Buddhism in this marked depreciation of its cardinal virtue.</p>
+<p>NOTE ON P. 237, LAST LINE. For the word vy&amp;kopa in the original here (see also p. 242, 1. 3 infra), cf. K UBUinfuijali, p. 6,1. 7.&#160;<a class="footnote-backref" href="#fnref:p298-1" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-2">
+<p>This probably refers to the Pafl-</p>
+<p>tddhydya-brahinnna, p. x), but, if cnadnhi. ^ A Calcutta Pandit told this is the same as the vivarana* r e that it referred to the Prameya-</p>
+<p>prairiey- sawgraha, it is by BMravivaraija-sangraha (cf. Dr. Burnell’s tftlrthavidyuranya (see Dr. Burnell’s preface to his edition of the Deva-</p>
+<p>Cat of Tanjore [Skt.] p. 88).&#160;<a class="footnote-backref" href="#fnref:p298-2" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-sankhya-darsana.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. THE SANKHYA-DARSANA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. THE SANKHYA-DARSANA
+</div>
+</div>
+</a>
+<a href="appendix.html" class="md-footer__link md-footer__link--next" aria-label="Next: APPENDIX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+APPENDIX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

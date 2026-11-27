@@ -1,0 +1,694 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240321-text/the-buddha-system.html">
+<link rel="prev" href="the-naiyayika-system.html">
+<link rel="next" href="the-arhata-system.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. THE BUDDHA SYSTEM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-the-buddha-system" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. THE BUDDHA SYSTEM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sarva-Darsana-Samgraha (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-charvaka-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CHARVAKA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-naiyayika-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE NAIYAYIKA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. THE BUDDHA SYSTEM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-buddha-system.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. THE BUDDHA SYSTEM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-buddha-system" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE BUDDHA SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-arhata-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ARHATA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ramanuja-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE RAMANUJA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nakulisa-pasupata-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE NAKULISA-PASUPATA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vaisesiika-or-aulukya-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE VAISESIIKA OR AULUKYA DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-akshpada-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE AKSHPADA-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pantarjaliya-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE PANTARJALIYA-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhya-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE SANKHYA-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-patanjali-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PATANJALI-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-buddha-system" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE BUDDHA SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-the-buddha-system">Chapter 3: THE BUDDHA SYSTEM<a class="headerlink" href="#chapter-3-the-buddha-system" title="Permanent link">&para;</a></h1>
+<h2 id="31-the-buddha-system">3.1 THE BUDDHA SYSTEM<a class="headerlink" href="#31-the-buddha-system" title="Permanent link">&para;</a></h2>
+<p>Rentationism).1 Though the venerated Buddha be the only one teacher (his disciples) are fourfold in consequence of this. diversity of views; just as when one has said, “ The sun has set,’' the adulterer, the thief, the divinity student, and others understand that it is time to set about their assignations, their theft, their religious duties, and so forth, according to their several inclinations. It is to be borne in mind that four joints of view have been laid out, viz., (i.) All is momentary, momentary; (2.) all is pain, pain; (3.) all is like itself alone; (4.) all is void, void. Of these points of view, the moinbntariness of fleeting things, blue and so forth (».«., whatever be their quality), is to be inferred from their existence. thus, whatever is is momentary (or fluxional) like a bank of clouds, and all these things are?</p>
+<p>Nor may any one object that the middle term (existence) is unestablisbed; for an existence consisting of practical efficiency is established by percep­ tion to belong to the blue and other momentary things; and the exclusion of existence from that which is not momentary is established, provided that we exclude from<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">1</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">2</a></sup> it the non-momeatary succession and simultaneity, accord­ ing to the rule that exclusion of the continent is exclusion of the contained.</p>
+<p>Now this practical efficiency (here identified with existence) is contained under succession and simultaneity, and no medium is possible between succession and non-succession (or simultaneity); there being a. manifest absurdity in thinking otherv, ise, accord­ ing to the rule—</p>
+<p>“ In a reciprocal contradiction there exists no ulterior alternative;</p>
+<p>“ Nor is their unity in contradictories, there being a repugnance in the very statement.” 1</p>
+<p>And this succession and simultaneity being excluded from the permanent, and also excluding from the per­ manent all practical efficiency, determine existence of tl'o alternative of momentariness.— Q.E.D.</p>
+<p>Perhaps some one may ask: Why may not practical efficiency reside .in the non-fluxional (or permanent) ? so, this is wrong, as obnoxious tp the following dilemma. Has your “permanent” a power of past and future practical efficiency during its exertion of present practical efficiency or no ?</p>
+<p>On the former alternative (if it has such power), it cannot evacuate such past and future efficiency, because we cannot deny that it has power; and because we infer the consequence,, that which can at any time do anything does not fail to do that at that time, as, for instance, a com­ plement of causes, and this entity is thus powerful. On the latter alternative (if the permanent has no such power of past and future agency), it will never do anything, because practical efficiency results from power only; what at any time does not do anything, that at that time is unable to do it, as, for. instance, a piece of stone does not produce a germ; and this entity while exerting its present practical efficiency does not exert its past and future practical efficiency.</p>
+<p>Such is the contradiction. You will perhaps rejoin: By assuming successive sub-<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">3</a></sup> '^Hurries, there is competent to the permanent entity a successive exertion of past and future practical, efficiency. If so, we would ask you to explain: I)o the subsidiaries assist the entity or not?</p>
+<p>If they do not, they are not required; for .if they do nothing, they can have nothing to do with the successive exertion., if they do assist the thing, is this assistance (or supplementation) other than the thing or not ?</p>
+<p>If it is other than the thing, then this adscititious (assistance) is the cause, and the nen-momen- ■tary entity is not the cause : for the effect will then follow, by concomitance and non-concomitance, the adventitious supplementation.</p>
+<p>Thus it has been said:</p>
+<p>“ What have rain and shine to do with the soul ? Their effect is on the skin of man •</p>
+<p>“ If the soul wore like the skin,it would be non-perma­ nent ; and if the skin were like the soul, there could be no effect produced upon it.”</p>
+<p>Perhaps you will say: The entity produces its effect, together with its subsidiaries.</p>
+<p>Well, then (we reply), let the entity not give up its subsidiaries, hut rather tie them lest they fly with a rope round their neck, and so produce the effect which it has to produce, and without forfeiting its own proper nature,</p>
+<p>.Besides (we continue), does the additament (or-supplementation) constituted by the sub­ sidiaries , give rise to another additament or not ? either case the afore-mentioned objections will come down upon you like a shower of stones.</p>
+<p>On the alternative that, the additament takes on another additament, you will be embarrassed by a many-sided regress in infinitum. when the additament is to be generated another auxiliary (or additament) be required, there will ensue an endless. series of such additamgnts: this must be confessed to be one infinite regress.</p>
+<p>For example, let a seed be granted to be productive when an additament is given, consisting of a complement of objects such, as water, wind, and the like, as subsidiaries; otherwise an additament would, fee manifested without subsidiaries.</p>
+<p>Now the seed in taking on the additament takes it on -with the need of (ulterior) subsidiaries; otherwise, as there would always be sub­ sidiaries, it would follow that a germ, would always he arising from the seed.</p>
+<p>We shall now have to add to the seed another supplementation ly subsidiaries themselves requiring an additament.</p>
+<p>If when this additament is given,; the seed he productive only on condition of sub­ sidiaries as before, there will be established an infinite regression of additameuts to (or supplementations of) the seed, to be afforded by the subsidiaries. Again, we ask, does the supplementation required for the production of the effect produce its effect independently of the seed and the like, or does it require the seed and the like ?</p>
+<p>On the first alternative (if the .supplementation works independently), it would ensue that the seed is in no way a cause.</p>
+<p>On the second (if the supplementation require the seed), the seed, or whatever it may be that is thus required, must take on a supplementation or acMitament, and thus there will be over and over again an end­ less series of a'dditianaents added to the additament con­ stituted by the seed; and thus a second infinite regression is firmly set up. In like manner the subsidiary which is required will add another subsidiary to the seed, or whatever it may be that is the subject of the additions, and thus there will be. an endless succession of additameuts added to the additaments to the seed which is supplemented by the sub­ sidiaries; and so a third infinite regression will add to your embarrassment. Now (or the other grand alternative), let it. be granted that a supplementation identical with the entity (the seed, or whatever it may be) is taken on.</p>
+<p>If so, the former entity, that minus the • supplementation,-is no more, and a new entity identical with the supplementation, and desig­ nated (in the technology of Buddhism) k/urvad rtipa (or effect-producing object), comes into being: and thus the</p>
+<p>THE B A U D D H A SYSTEM. tree of my desires (my doctrine of a ‘universal flux) Las borne its fruit.</p>
+<p>Practical efficiency, therefore, in the non-moraentary is inadmissible.</p>
+<p>Nor is practical efficiency possible'-apart from succession in time; for such a possibility ia redargued by the following dilemma.</p>
+<p>Is this (permanent) entity (which you contend for) able to produce all its effects simultaneously, or does it continue to exist after produc­ tion of effects ?</p>
+<p>On the former alternative, it will result that the entity will produce its effects just as much at one time as at another ; on the second alternative, the expecta­ tion of its permanency is as reasonable as expecting seed eaten by a mouse to germinate.</p>
+<p>That to which contrary determinations are attributed is diverse, as heat and cold; but this thing is determined by contrary attributions.</p>
+<p>Such is the argumentation applied to the cloud (to prove that it has not a permanent but a. fluxion til existence).</p>
+<p>Nor is the middle term disallowable, for possession and privation of power and impotence are allowed in regard to the. permanent (which you assert) at different times.</p>
+<p>The concomitance and non-concomitance already described (viz., That which can at arty time do anything does not fail to do that at that time, and What at any time does not do anything, that at that time is unable to do it) are affirmed (by us) to prove the existence of such, power.</p>
+<p>The negative rule is : What at any time is unable to produce anything, that at that time does not produce it, as a piece of stone, for example, does not pro­ duce a germ; and this entity (the seed, or whatever it may be), while exerting a present practical efficiency, is 'incapable of past and future practical efficiencies.</p>
+<p>The contradiction violating this rule is: What at any time does anything, that at that time is able to do that thing, as a complement of causes is able to produce, its effect; and this (permanent) entity exerts at time past and time future the practical efficiencies proper to those times. (To recapitulate.) Existence is restricted to the moni*gJ.Li' tary; there'being observed in regard to existence a nega­ five rule, that in regard to permanent, succession and simultaneity being excluded, existence which contains succession and simultaneity is .not cognisable; and there being observed in regard to existence a positive rule,, in virtue of a concomitance observed (viz,, that the existent is accompanied or “ pervaded” by the momentary), and, in virtue of a non-concoinitanco observed (viz., that the noil-momentary is accompanied or “ pervaded ' by the non-existent).</p>
+<p>Therefore it has been said by Jnana-6n— “ What is is momentary, as a cloud, and as these existent things;</p>
+<p>“ The power of existence is relative to practical efficiency, and belongs to the ideal; hut this power exists not ns eternal in things eternal (ether, &amp;c.);</p>
+<p>“ Kor is there only one form, otherwise one thing could do the work of another;</p>
+<p>“ Tor two reasons, therefore (viz., succession and simul­ taneity), a momentary flux is congruous add re­ mains true in regard to that which we have to prove,”</p>
+<p>TTor is it to be hold, in acceptance of the hypothesis of the YaiSeshikas and Naiy&amp;yikas, that existence is a participation in the universal form existence; for were this the ease, universality, particularity, and co-inhesion (which do not participate in the universal) could have no existence.</p>
+<p>Tor is the ascription of existence to universality, par­ ticularity, and co-inhesion dependent on any sui gemm existence, of their own ; for such an hypothesis is operose, requiring too many m i generis existences.</p>
+<p>Moreover, the existence of any universal is disproved by a dilemma regarding the presence or non-presence (of the one m the many); and there is not presented to us any one form running through ail the diverse momentary things, mustardseeds, mountains, and so , forth, like the string running</p>
+<p>T H E B A U D D H A SYSTEM - through the gems strung upon it.</p>
+<p>Moreover (we would ask), is the universal omnipresent or present everywhere in its stibjicible subjects ? If it is everywhere, all things in the universe will be confounded together (chaos will be eternal), and you will be involved in a tenet you reject, since Pralasta-psidahas said, “ Present in all its subjects.” Again (if the universal is present only in its proper sub­ jects), does the universal (the nature of a jar) residing in ■ an already existing jar, on being attached to another jar now in making, come from, the one to attach itself to the other, or not come from it ?</p>
+<p>On the first alternative (if it comes), the universal must be a substance (for substances . alone underlie qualities and motions); whereas, if it does not come, it cannot attach itself to the new jar.</p>
+<p>Again (we ask), when the jar ceases to exist, does the universal outlast it, or cease to exist, or go to • another place ? the first supposition it will exist without a subject to inhere, in; on the second, it will be improper to call it eternal (as you do); on the third, it will follow that it is a substance (or base of qualities and motions).</p>
+<p>Destroyed as it is by the malign influence of these and the like objections, the universal is imauthentieated. Conformably it has been said— “ Great is the, dexterity of that which, existing in one place, engages without moving from that place in producing itself in another place. “ This entity1 (uni versality) is not connected with that wherein it resides, and yet pervades that which occupies that place: great is this miracle. “ It goes not away, nor was it there, nor is it subse­ quently divided, it quits.not its former repository what a series of difficulties! ” If you ask: On what does the assurance that the one exists in the many rest ?</p>
+<p>You must be satisfied with the reply that we concede it to repose ori difference "from that which is different (or exclusion of heterogeneity). dismiss further prolixity.</p>
+<p>k J - L j That all transmigratory existence is identical with pain is the common verdict of all the founders of institutes, else they would n6t be found desirous to put a stop to it and engaging in the method for bringing it to an end We must, therefore, bear in mind that nil is pain, and pain \: alone,. If you object: When, it is asked, like what? you must quote an instance,— we reply: Not so, for momentary objects self-chamcte. ised being momentary, have no com­ mon characters, and therefore ibis impossible to say that this is .like that.</p>
+<p>We must therefore hold that all is like itself alone, like itself alone. In. like manner we must hold that all is void, and void alone.' For we are conscious or a, determinate negation. This silver or the like has not, been seen by me in sleeping or waking.</p>
+<p>If what is seen were (really) existent, then reality would pertain to the corresponding act of vision, to the (nacre, &amp;e|, which is the basis of its par­ ticular nature (or hocceity), to the silver, &amp;c„ illusorily superposed upon that basis, to the connection between them, to the co-inherence, and so forth : a supposition not entertained by any disputant.</p>
+<p>Nor is a semi-effete exist­ ence admissible.</p>
+<p>No one imagines that one-half of a fowl may be set apart for cooking, and the other half for laying eggs.</p>
+<p>The venerated 'Buddha, then, having taught that of the illusorily superposed (silver, Ac.), the basis (nacre, &amp;C.), the connection between them, the act of vision, and the videhs, if one or more be unreal it will perforce ensue that all are unreal, all being equally objects of the nega­ tion ; the Madhyainikas excellently wise explain as follows, vi/., that the doctrine of Buddha terminates in that of a total void (universal baselessness or nihilism) by a slow progression like the intrusive steps of a mendicant, through the position of a momentary flux, and through the (gradual) novation of the illusory assurances of pleasurable sensi­ bility, of universality, and of reality. The ultimate principle, then, is a void emancipated from</p>
+<p>M E Ad UDDIJA SYSTEM. four alternatives, viz., from reality, from unreality, from both (reality and unreality), and from neither (reality nor unreality).</p>
+<p>To exemplify this: If real existence were the nature of a water-pot and the like, the activity of its maker (the potter) would be superfluous. If non-existence be its nature the same objection will accrue; as it is said— “ Necessity of a cause befits not the existent, ether and the like, for instance; “ No cause is efficacious of a non-existent effect, flowers of the sky and the like, for instance.” The two remaining alternatives, as self-contradictory, are inadmissible,</p>
+<p>It has accordingly been laid down by the venerated Buddha in the AlaPkaravatara1— “ Of things discriminated by intellect, no nature is ascertained;2</p>
+<p>Those things are therefore shown to be inexplicable and natureless.” And again— “ This matter perforce results, which the wise declare,</p>
+<p>No sooner are objects thought than they are dis­ sipated.” That is to say, the objects are not determined by any one of the four alternatives. Hence it is that it has been said— “ A religious mendicant, an amorous man, and a dog have three views of a woman’s person, respectively that it is. a carcass, that it is a mistress, and that it is a prey.” In consequence, then, of these four points of view, when all ideas are come to an end, final extinction, which is a void, will result. A ccordingly we have overtaken our end,<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">4</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">5</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">6</a></sup> and there is nothing to be taught to ns.</p>
+<p>There conse­ quently remain only two duties to the student— interroga­ tion and acceptance. Of these, interrogation is the putting of questions in order to attain knowledge not yet attained. Acceptance is assent to the matters -stated by the sacred, teacher. These (Bauddha nihilists) are excellent in assent­ ing to that which the religious teacher enounces, and de­ fective in interrogation, whence their conventional desig­ nation of Madhyamikaa (or mediocre). Certain other Buddhists are styled Yogaclmras, because while they accept the four points of view proclaimed by the spiritual guide, and the void of external things, they make the interrogation: Why has a void of the internal (or baselessness of mental phenomena) been admitted? Tor their technology is as follows:— Self-subsistent cogni­ tion must be allowed, or it Will follow that the whole universe is blind.</p>
+<p>It has conformably been proclaimed by phannakirti: “ To one who disallows perception the vision of objects is not competent.”</p>
+<p>An external percipibile is not admissible in consequence of the following dilemma.</p>
+<p>Does the object cognitively apprehensible arise from an entity or not ?</p>
+<p>It does not result from an entity, for that which is generated has no permanence.</p>
+<p>Nor is it non-resultant, for what has not come into being is non-existent.</p>
+<p>Or (we may proceed) do you hold that a past object is cognitively apprehensible, as begetting cognition?</p>
+<p>If so, this is childish nonsense, because it conflicts with the apparent presentness of the object, and because on such a supposition the sense organs (and other imperceptible things) might he apprehended. [Further (we ask), Is the percipibile a simple atom or a complex body ?</p>
+<p>The latter it cannot he, this alternative being ejected by the dilemma as to whether part or whole is perceived. The former alternative is equally impossible, an atom being supersensible, and it not being able to combine simultaneously with six others; as it has been said— —t" ’ If an atom could simultaneously combine with six, it would hate six surfaces; “ And each of these being taken separately, there would be a body of atomic dimension.” Intellect, therefore, as having no other penipiMk but itself, is shown to be itself its own parcipibile, self-sub-sisteut, luminous with its own light, like light,</p>
+<p>Therefore it has been said— “ There is naught to be objectified by intellect; there is no cognition ulterior thereto j “ There being no distinction between percept and per­ cipient, intellect shines forth of itself alone.” The identity of percipient and percept is inferrible, thus: That which is cognised by any cognition is not other than that cognition, as soul, for instance, is not; other than the cognition of sou.1; and blue and other momentary objects are cognised by cognitions.</p>
+<p>For if there were a difference (between percept and percipient), the object could not now have any connection with the cognition, there being no identity to determine a constancy of connection, and nothing to determine the rise of such a connection. As for the appearance of an interval between the object and subject consciousnesses, this is an illusion, like the appearance of two moons when there is only one.</p>
+<p>The cause of this illusion is ideation of difference in a stream without beginning and without interruption; as it has been said— “ As invariably cognised together, the blue object and the cognition thereof are identical; “ And the difference should be accounted for by illusory cognitions, as in the example of the single moon.” And again—<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">7</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">8</a></sup></p>
+<p>T H E S A R V A -DARSANA-SANGRAHA. juice, the energy, and the digestion derivable from an imaginary and an actual sweetmeat will be the same; for it cannot be questioned that though the intellect be in strictness exempt from the modes of object and subject, yet there is competent to it a practical distinction in virtue of the succession of illusory ideas without begin­ ning, by reason of its possessing diverse modes percept and percipient, conformably to its illusory supposition of practical agency, just as to those whose eyes are dim with some morbid affection a hair and another minute object may appear either diverse or identical; as it Las been said—</p>
+<p>“ As the intellect, not having object and subject modes, appears, by reason of illusory cognitions,</p>
+<p>“ Iiluded with the diverse forms of perception, percept and percipient;</p>
+<p>“ So when the intellect has posited a diversity, as in the example of the differences of the cognition of a hair and the like,</p>
+<p>“ Then it is not to be doubted that it is characterised as percipient and percept.”</p>
+<p>Thus it lias been evinced that intellect, as affected by beginningless ideation, manifests itself under diverse forms. When, therefore, by constancy of reflection (on the four points of view) aforesaid, all ideation has been interrupted, there arises knowledge purged from the illusions which take the form of objects, such illusions being now melted away; and this is technically called Mdhodaya (tire grand exaltation, emancipation). Others again (the Sautrantikas) hold that the position that there is no external world is untenable, as wanting evidence.</p>
+<p>JSTor (they contend) can it be maintained that invariability of simultaneous cognition is an evidence, for this simultaneous cognition which you accept as proof of the identity of subject and object is indecisive, being found in dubious and in contrary instances.</p>
+<p>If you rejoin (they</p>
+<p>THE BA UDDHA SYSTEM. proceed): Let there he a proof of this identity, and let this proof be invariability of simultaneous cognition,— we refuse this, because inasmuch as cognition must ultimately have some object, it is manifested in duality, and because 'such invariability of simultaneity as to time and place is im­ possible.</p>
+<p>Moreover (they continue), if the object, blue or whatever it be, were only a form of cognition, it should be presented as Ego, not as Hoc, aliquid, because the cognition and the object would be identical.</p>
+<p>Perhaps you will say: A blue form consisting of cognition is illusorily presented as external and.as other than self,and consequently the Ego is not suggested; and so it has been said—-</p>
+<p>“ This .side of knowledge which appears external to the other portion,</p>
+<p>This appearance of duality in the unity of cognition is an illusion.” And again— “ The principle to be known as internal also manifests itself as if it were external.” To this we reply (say the Sautrantikas): This is unten­ able, for if there be no external objects, there being no genesis of such, the comparison “ as .if they were external ” is illegitimate,</p>
+<p>.¥0 man in his senses would say, “ Vasuruitra looks like the son of a childless mother.”</p>
+<p>Again, if the manifestation of identity be proved by the illusoriness of the presentment of duality, and the presentment of duality be proved illusory by the manifestation of identity, you are involved in a logical circle.</p>
+<p>Without controversy we observe that cognitions take external things, blue or whatever they may be, as their objects, and do not take ' merely internal modifications as such, and we see that men in their everyday life overlook their internal states. Thus this argument which you adduce to prove that there is difference between subject and object, turns out a mere absurdity, like milky food made of cow-dung. When then you say “ as if it were external,'' you must already suppose ^ ' i r vatt external perdpiUIe, and your own arrow will return upon you and. w ound yon. If any one object that the externality of an object synchronous with the cognition is inadmissible, we (Sau~ trantikas) reply that this objection is inadmissible,inasmuch as the subject in juxtaposition to the sensory imposes its form upon the cognition then in production, and the object is inferrible from the form tints .imposed.</p>
+<p>The interrogation and response on this point, have been thus summarised—</p>
+<p>“ If it be asked, Huw can there be a past percipibih ?</p>
+<p>They recognise perceptibility,</p>
+<p>“ And a competent info nihility of the individual thing is its imposition of its form.”</p>
+<p>To exemplify.</p>
+<p>As nourishment is inferred from a thriving look, as nationality is inferred from language, and as affection is inferred from flurried movements, so from the form of knowledge % knowable may he inferred. Therefore it has been said—</p>
+<p>“ With half (of itself) the object moulds (the cognition)</p>
+<p>without losing the nature of a .half;</p>
+<p>“ The evidence, therefore, of the recognition of a knowable is the nature of the knowable.”</p>
+<p>For consciousness of the cognition cannot be the being of the cognition, for this consciousness is everywhere alike, and if indifference- were' to attach, itself to this, it would reduce all things to indifference.</p>
+<p>Accordingly the formal argument fox the existence of external things: Those things which while a thing exists appear only at times, all depend upon something else than that thing; as, for instance, if I do not wish to speak or to walk, presentments of speaking or walking must suppose others desirous of speaking or walking; and in like manner the presentments of activity under discussion, while there exists the recognition of a subject of them, are only at times manifested as bins and so forth.</p>
+<p>Of these, the recognition of a subject is the presentation of the Ego, the manifestation as blue and</p>
+<p>THE BA UDDHA SYSTEM. so forth is a presentment of activity, as it has been said—</p>
+<p>“ That is a recognition of a subject which is conversant about tli e Ego:</p>
+<p>“ That is a presentment of activity which manifests blue and the rest.”</p>
+<p>Over and. above, therefore, the complement of subject-recognitions., let it be understood that there is an external object world perceptible, which is the cause of present­ ments of activity; and that this external world does not rise into being only from time to time on occasion of pre­ sentments resulting from ideation.</p>
+<p>.According to the view of the Sensationalists (vijndmvddin), ideation is a power of generating such and such sensations (or presentments of activity) in subject-recognitions which exist as a single stream.</p>
+<p>The maturescence of this power is its readiness to produce its effect; of this the result is a presentment (or sensation); the antecedent .momentary object (sensation) in the mental train is accepted as the cause,-no other mental train being admitted to exercise such causality.</p>
+<p>It must therefore be stated that all momentary objects (fleeting sensations) in the subject-consciousness are alike able to bring about that toatureseence of ideation in the subject-consciousness, which maturescence is productive of presentments of activity. If any one (of these fleeting sensations) had not this power, none would possess it, all. existing alike in the stream of * subject-recognitions.</p>
+<p>On the supposition that they all have this power, the effects cannot be diversified, and therefore any intelligent man, however unwilling, if lie has a clear understanding, must decide, without putting out of sight the testimony of his consciousness, that to account for the occasional nature (of sense percepts) the six cognitions of sound, touch, colour, taste, and smell, of pleasure, and so forth, are produced on occasion of four conditions.</p>
+<p>These four conditions are known as (1.) the data, (2.) the suggestion, (3.) the medium, and (4.) the ■h h -'STH Q0mjIiauj (organ).</p>
+<p>Of these, the form of blue or the like arises from the condition of blue data in the understanding in which, there is a manifestation of blue or the like, which manifestation is styled a cognition.</p>
+<p>The resuscitation of forms or cognitions ames from suggestion as a condition. The restriction to the apprehension of this or that object arises from the medium, light, for instance, as a condition, arid from the dominant, the .eye, for example, as another condition.</p>
+<p>The eye, as determinant of one particular cognition (form) where taste, &amp;c., might have been equally cognised, is able to become dominant; for in everyday life ho who determines is regarded as dominant. must thus recognise four causes-of pleasure and the rest which constitute the understanding and its modifications.</p>
+<p>So also the universe, which consists of mind and its modifications, is of -five .kinds,"entitled (i.) the sensational, (2.) the perceptional, (3.) the afteetional, (4.) the verbal, and (5.) the irnpressional.</p>
+<p>Of these, the sensible world (r'Apa-aktmdhd) ■ ia the sense organs and their objects, according to the etymology, viz., that objects are discrimi­ nated (r&amp;pjf&amp;nte) by these.</p>
+<p>The perceptional world is the stream of subject recognitions and of presentments of activity,</p>
+<p>The affections! world is the stream of feelings of pleasure and pain generated by the two aforesaid worlds.</p>
+<p>The verbal (or symbolical) world is the stream of cognitions conversant about words— the words “ cow,” and so forth.</p>
+<p>The irnpressional world is the miseries, as desire, aversion, &amp;c., caused by the affections! world, the lesser’ •miseries, as conceit, pride, &amp;c., and merit and demerit. Reflecting, therefore;-that this universe is pain, an abode of pain, and an instrument of pain, a man should' acquire a knowledge of the principles, the method of suppressing this pain.</p>
+<p>Hence it has been said— “ The principles sanctioned by Buddha are to the saint the four methods of suppressing the aggregate of pain.” 1<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">9</a></sup></p>
+<p>fa these words the sense of pain is known to evenly one; the “ aggregate” means the cause of pain.</p>
+<p>This aggregate' is twofold, as (1.) determined by concurrence ; or (2.) deter­ mined by causation.</p>
+<p>Of these, there is an aphorism com­ prising the aggregate determined by concurrence, “ which other causes resort to this effect;” the condition of tlwse causes thus proceeding is concurrence; the concurrence of causes is the result of this only, and not of any .conscious being,— such is the meaning of the aphorism. To exemplify this.</p>
+<p>A germ, caused by a seed, is generated by the con­ currence of six elements.</p>
+<p>Of these, earth as an element produces hardness and smell in the germ; water as an. element produces viscidity and moisture; light as an element produces colour and warmth; air as an element • produces touch and motion; ether as an 'element produces expansion and sound; the season as an element produces a fitting soil, &amp;c.</p>
+<p>The aphorism comprising the aggregate determined by causation Is; “ With the To hagatas the nature of these conditions is fixed by production, or by non-production; there is continuance as a condition, and determination, by a condition, and conformity of the pro­ duction to the cause;” that is to say according to the doc­ trine of the Tathagata Buddhas, the nature of these condi­ tions, that is, the causal relation between the cause and effect, results from production or from non-production. That which comes into being, provided that something exists, is the effect of that as its cause; such is the expla­ nation of the nature (or causal relation).</p>
+<p>Continuance as a condition is where the effect is not found without its cause.</p>
+<p>The (abstract.) affix ted (in the word MhititS) has the sense of the concrete.</p>
+<p>Determination by a condition is the determination of the effect by the cause.</p>
+<p>Here some one might interpose the remark that the relation of cause and effect cannot exist apart from some conscious agent. For this reason it is added that there existing a cause, conformity of the genesis to that cause is the nature which is fixed in conditions (that is, in causes and</p>
+<p>TH E SARVA-DARSANA-SANGRAHA. effects); and in nil tins no intelligent designer is observed.1 To illustrate this, the''causal determination of a genesis to be gone through is as follows ■— From the seed the germ, from the germ the stalk, from the stalk the hollow stem, from the hollow stem the bud, from the bud the spicules, from the spicules the blossom, from the blossom the fruit. In this external aggregate neither the cause, the seed and the rest, nor the effect, the germ and the rest, has any consciousness of bringing a germ into being, or of being brought into being by the seed. In like manner in mental facts two causes are to be recognised.</p>
+<p>There is a whole ocean of scientific matter before, us, but we desist, apprehen­ sive of making our treatise unduly prolix. Emancipation is the suppression of these two causal aggregates, or the rise of pure cognition subsequent to such suppression.</p>
+<p>The method (path, road) is the mods of suppressing them.</p>
+<p>And this method is the knowledge of the principles, and this knowledge accrues from former ideas.</p>
+<p>'Such is the highest mystery.</p>
+<p>The name Saufcrantika arose from the fact that the venerated Buddha said to certain of his disciples who asked what was the ultimate purport (anta) of the aphorism (siitra), “ As you have in­ quired the final purport of the aphorism, be Sautrantikas.” Certain Bauddhas, though there exist the external world, consisting of odours, &amp;c., and the internal, consisting of colours, Sc., in order to produce unbelief in these, declared the. universe to he a void.</p>
+<p>These the venerated Buddha styled Prdtbamika (primary) disciples-.</p>
+<p>A second school, attached to the apprehension of sensations only, maintain that sensation is the only reality.</p>
+<p>A third school, who<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">10</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">11</a></sup></p>
+<p>THE BA UDDI1A SYSTEM, contend that both are true (the internal and the external), and maintain that sensible objects are inferrible.</p>
+<p>Others hold all this to be absurd language (virudihd b/idshd), and are known under the designation of Vaibhashikas.</p>
+<p>Their technical language springs1 up as follows:— According to the doctrine of. inferrible sensibles, there being flo percep­ tible object, and consequently no object from which a universal rule can be attained, it will he impossible that any illation should take place, and therefore a contradiction will emerge to the consciousness of all mankind. Objects, therefore, are of two kinds, sensible and cogitable. these apprehension is a non-diserirainative instrument of knowledge as other than more representation; cognition which is discriminative is not a form, of evidence, as being a merely ideal cognition.</p>
+<p>Therefore it lias been said-— “ Apprehension, exempt from ideality and not illusory, is non-discriminative.</p>
+<p>Discrimination, as resulting.</p>
+<p>from the appearances of things, is without con­ troversy an illusion. “ The perceptible evidence of things is perception: if it were aught else, “ There could neither he things, nor evidence of things derived from verbal communication, inference, or sense.” Here some one may say: If discriminative cognition be unauthentic, how is the apprehension of real objects by one energising thereon and the universal ednsentieney of man­ kind to be accounted for ? le t it be replied: This question does not concern us, for these may he accounted for by the possibility of an indirect apprehension of objects, just as if we suppose the light of a gem to be a gem (we may yet handle the gem, because it underlies the light, while if we were to take nacre for silver, we could not lay hold of any silver).</p>
+<p>The rest has been fully discussed in describing the Sautrantikas (cf. p. 27), and therefore need according to the'disciples’ modes of thought is not tra­ ditional (or orthodox); for it is said in the gloss on the Bodha-chitta— " The instructions of the loader of mankind (Buddha)</p>
+<p>accommodating themselves to the character and dis­ position (of those who are to be taught), “ .Are said to be diverse in repay ways, according to a plurality of methods. 11 Bor as deep or superficial, and sometimes both deep and superficial, “ Instructions are diverse, and diverse is the doctrine of a universal void which is a negation of duality.” It is well known in Buddhist doctrine, that the -worship of the twelve inner seat3 (dyatano) is conducive to felicity. ' “ .After acquiring wealth in abundance, the twelve inner seats “ Are to be thoroughly reverenced; what use of reveren­ cing aught else below ? “ The five organs of knowledge, the five organs of action, “ The common sensory and the intellect have been described by the wise as the twelve inner seats.” The system, of the Buddhists is described as follows in the Yiveka-vilAsa:— “ Of the Bauddhas Sugata (Buddlia) is the deity, and the universe is momentarily fiuxional; “ The following four principles in order are to be known by the name of the noble truths:-— “ Pain, the inner seats, and from them an aggregate is held,1 “ And the path (method); of all this let the explication be heard in order. “ Pain, and the slmulhmof the embodied one, which are declared to be five,— “ Sensation, consciousness, name, impression, and form. “ The five organs of sense, the five- objects- of. sense, sound and the rest, the common sensory,<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">12</a></sup></p>
+<p>THE BA UDbtlA SYSTEM, " Ami (the intellect) the abode of merit,— these are the twelve inner seats. ‘‘.This should be the complement of desire and so forth, when it arises in the heart of man. " Under the name of soul's own nature, it should be the aggregate. “ The fixed idea that all impressions ate momentary, “ This is to be known as the path, and is also styled emancipation. “ Furthermore, there are two instruments of science, perception and inference. “ The Baiidilhas are well known to be divided into four sects, the VaibMghiku* and the rest. “ The V’aibhashika highly esteems an object concomitant to the cognition; “ The Sautrantika allows no external object apprehen­ sible by perception: “ The Yogachara admits only intellect accompanied with forms; “ The Madhyamikas hold mere consciousness self-sub-sistent. "A il the four (sects of) Bauddh as proclaim the same emancipation, “ Arising from the extirpation of desire, &amp;c., the stream of cognitions' and impressions. “ The skin garment, the water-pot, the tonsure, the rags, the single meal in the forenoon, "The congregation, and the red vesture, are adopted by the Bauddha mendicants.” 1</p>
+<p>A. E. G.<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">13</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">14</a></sup></p>
+<p>CHAPTER III.</p>
+<p>T H E</p>
+<p>A E H A T A</p>
+<p>S Y S T E M. T he Gymnosophists1 (Jainas), rejecting these opinions of the Mnktakachohhas,2 and maintaining continued existence to a certain extent, overthrow the doctrine of the momentariness of everything.</p>
+<p>(They say); If no continuing soul is accepted, then e ven the arrangement of the means for attaining worldly fruit in this life will, tie, useless. But surely tins can never he imagined as possible— that one should act and another reap the consequences ! There­ fore as this conviction, “ I who previously did the deed, am the person who now reap its .consequences,” establishes undoubtedly the existence of a continuing soul, which remains constant through the previous and the subsequent period, the discriminating Jaina Arhats reject as unten­ able 'the ' doctrine - of momentary existence, i.e., an exist­ ence which lasts only an instant, and has no previous or subsequent part.</p>
+<p>But the opponent may maintain, “ 'the unbroken stream (of momentary sensations) has been fairly proved, by argu­ ment, so who can. prevent it?</p>
+<p>In .this way, since our tenet has been demonstrated by the. argument, ‘ whatever is, is. momentary, &amp;c./ it follows that in each parallel line of successive experiences the previous consciousness is the agent and the subsequent one reaps the fruit.</p>
+<p>For may T Yitmnuu, “ without garm en ts.”</p>
+<p>liarity of dress, apparently a. h ab it<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">15</a></sup></p>
+<p>THE ARHATA SYSTEM. you .object; that, c if this were true, effects might extend beyond-all bounds’- - A might-act, and B receive the punishment]— because there is an essentially controlling relation in the very nature of cause and effect.</p>
+<p>Thus we</p>
+<p><em>Scan pages 40–61 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sarva-Darsana-Samgraha:_Or_Review_of_the_Di.../nid=240321">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p40-1">
+<p>The Bauddbaa are thus divided is that ?</p>
+<p>That conclusion is that into_</p>
+<p>you never, even for the shortest time (1.) AKdhyamiltas or Nihilists.</p>
+<p>that can be named or conceived, see (2.) YogJicWras</p>
+<p>Subjective any abiding colour, any colour which Idealists. '</p>
+<p>truly is.</p>
+<p>Within the millionth part (3.) Sautnintilcas o r' Represents- of a second the whole glory of the tionists.</p>
+<p>painted heavens has undergone an (4.) VaibMshikas</p>
+<p>Present*- incalculable Series of mutations. One tionists.</p>
+<p>shade is supplanted by another with - Cf. Perrier’s Lectures and Re-</p>
+<p>a rapidity which sets al t measuremains, vol. i. p. 119.</p>
+<p>intent at defiance, but because the&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>Suppose yourself gazing on a</p>
+<p>process is one to which no moaswegorgeous sunset. The whole western men!, applies, . . . reason refuses heavens are glowing with roseate</p>
+<p>to lay an arrestment on any period hues, but you are aware that with-</p>
+<p>of the passing scene, or to declare in half ah hour all these glorious</p>
+<p>that it is, because in the very act of tints will have faded away into a being it is not j it has given place to dull ashen grey. You see them even</p>
+<p>something else.</p>
+<p>It is a series of now melting away before your eyes,</p>
+<p>fleeting colours, no one of which is, although your eyes cannot place be-</p>
+<p>because each of them continually fore you the conclusion which your</p>
+<p>vanishes, in another.” reason draws. And what conclusion&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>Frincipium &lt; xclusi rootjii inter duo contradietoria.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>Query, Lafikstvatira ?</p>
+<p>to which matter is reduced by the&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>Of. '.li’errier’s Institute* of Meta- tactics of speculation ; and tin’s pre-pi,vsio, p. 213.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>IE every completed dicament is described not unaptly object of cognition must consist of by calling it ajtu'x— or, as we have object plus the subject, the object depicted it elsewhere, perhaps more without, the subject must be incom- philosophically, as a never-ending plete, that is, inchoate— that is, no redemption of nonsense into sense, possible object of knowledge at all.</p>
+<p>and a never-ending relapse of sense This is the distressing predicament into nonsense.”&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>Though there is no division, the soul or intellect, by</p>
+<p>reason of illusory perceptions,&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>Appears to possess a duality of cognitions, of percepts</p>
+<p>and of percipient.” F or must it be supposed that (on this hypothesis) the&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>Of. Burnout, Latin, p. 520.—Should we read aaimmuya !&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>.01. G. H . Lowes’ History of property of bricks, mortar, wood, Philosophy, voi i. p. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>Wo not</p>
+<p>and glass.</p>
+<p>But what we know of only see that the architect s x,Ia.rt</p>
+<p>organic materials is that they hare determined</p>
+<p>the</p>
+<p>arrangement</p>
+<p>this spontaneous tendency to arrange, materials ir. the house, but we see</p>
+<p>themselves in definite forms; pre-why it must have done so, because</p>
+<p>cisely as we see chemical substances the materials have ho spontaneous</p>
+<p>arranging themselves in</p>
+<p>definite tendency to group themselves into</p>
+<p>forms without the intervention of houses ; that not being a recognised</p>
+<p>any extra-chemical agency;” not here lie further detailed. It should not be contended that a diversity of .instruction&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>These are not the .usual four ‘ sublime truths; ’ of. jp, 30,&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>MiMhava probably derived most</p>
+<p>(as, e.g., that of samuddya or samuof his know ledge of Buddhist doc-</p>
+<p>du.ya, &amp;c.) seem to be at variance&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>••trine# from Brahmanical works; -6oa-</p>
+<p>with</p>
+<p>those</p>
+<p>given</p>
+<p>Buddhist stijuently some of his explanations</p>
+<p>works.&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>“ The B u d d h ists are also ce iled</p>
+<p>of w earing th e hem of th e low er M-.dtakdchchhas, alluding to •» p a,</p>
+<p>garment u n tu cked .”— Cdebnokc.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-naiyayika-system.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE NAIYAYIKA SYSTEM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE NAIYAYIKA SYSTEM
+</div>
+</div>
+</a>
+<a href="the-arhata-system.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. THE ARHATA SYSTEM">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. THE ARHATA SYSTEM
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

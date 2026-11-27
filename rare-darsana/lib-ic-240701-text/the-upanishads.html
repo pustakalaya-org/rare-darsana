@@ -1,0 +1,782 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240701-text/the-upanishads.html">
+<link rel="prev" href="the-brahmanas.html">
+<link rel="next" href="vedanta.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. The Upanishads - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-the-upanishads" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. The Upanishads
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Thought (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-thought-past-and-present.html" class="md-nav__link">
+<span class="md-ellipsis">
+Indian Thought Past and Present
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Vedas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahmanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Brahmanas
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. The Upanishads
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-upanishads.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. The Upanishads
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-upanishads" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 The Upanishads
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Vedanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sankhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Sankhya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaiseshika-and-nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Vaiseshika and Nyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Yoga
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Buddhism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Hinduism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="position-of-woman-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Position of Woman in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="present-indian-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Present Indian Thought
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-upanishads" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 The Upanishads
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-the-upanishads">Chapter 3: The Upanishads<a class="headerlink" href="#chapter-3-the-upanishads" title="Permanent link">&para;</a></h1>
+<h2 id="31-the-upanishads">3.1 The Upanishads<a class="headerlink" href="#31-the-upanishads" title="Permanent link">&para;</a></h2>
+<p>The Upanishads rites of human sacrifice and worship of crude woodland deities. The wide gulf that, lay between the aboriginal darkskinned races and the Aryans was always in danger of being bridged by matrimonial and other alliances.</p>
+<p>The Brahmans, intent on preserving their own claims as a divinely instituted caste, strove to strengthen the caste system, so that it might form a barrier against the break­ ing down of social and racial differences. In South India, where, from the late arrival of the Aryans, the origin and growth of the caste system can be more clearly traced than in the north, it has been pointed out that; " The social standing of those men who had. been following occupa­ tions indispensable to the well-being of the Brahmans rose high in the long run, and they now pass for high-caste Hindus.</p>
+<p>Of course, learned Brahmans discovered decent Hindu pedigrees for the low hut highly serviceable tribes and stamped them with the seal of sanctity. 1 This division of the people, in the south, into hereditary castes not only led to incessant faction fights and feuds between caste and caste, but also to enmity against the Brahmans.</p>
+<p>The same account gives an instance of a tribe in Malabar which still considers the- entrances of a Brahman into their houses so polluting that the houses have to be purified after such entry.</p>
+<p>On the other hand, the Pariyas, who now form 50 per cent, of the labouring class, were independent and stubborn enough to resist Brahmanic claims, and are now considered so degraded<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">1</a></sup> that they are not allowed to approach nearer to a high-caste Hindu than thirty yards. In cases of caste pollution it may be held that "the degree of the pollution varies inversely with the degree of adoption of the Brahmanical customs and manners.” 1</p>
+<p>In the south, as in the north, the more powerful and influential indigenous rulers and chieftains were, classed as Aryan' Kshatriyas and “ the .Brahmans got.up for them genealogies which traced their ancestry to the sun, the moon, or the fire.” 2</p>
+<p>Aryamem in the home of the Brahma,nic sacrifice, the Midland, had endeavoured to keep itself free from con­ tact with the aboriginal races and to preserve its isola­ tion by a , class or caste system.</p>
+<p>So that the sacred traditions and Vedic literature should remain the birth­ right of the Aryans, every Aryan youth had to be received within the pale of Aryanism by a symbolic rebirth, wherein he was invested with art emblem of birth, a sacred covering or thread.</p>
+<p>He then became entitled, to instruction in the Vedic scriptures, which were taught to him by the Brahman who had invested him with a new birthright.</p>
+<p>Every twice-born Aryan was enjoined to divide his life into four aa'ramas, or periods.</p>
+<p>The first period, that of youth, had to be passed in study with his spiritual father, a Brahman learned in the scriptures and ritual of the sacrifice.</p>
+<p>The second period of manhood had to be spent in married life, per­ forming, under Brahmanic guidance, the daily and occasional offerings to the gods.</p>
+<p>His life’s work cul-<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">2</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">3</a></sup></p>
+<p>The Upanishads minated in the S'raddha ceremonies, wherein, oil the death of his father, he offered for ten days water and pipdas, or cakes of rice, to speed the soul of the deceased to the abode of the ancestors of the family.</p>
+<p>On the eleventh day of the S'raddha ceremonies all entitled to rank within the family bond assembled together to present offerings to the souls of the ancestors.</p>
+<p>The round of S'rtiddha ceremonies had to be repeated monthly and then yearly.</p>
+<p>In the declining period of life the ideal for all Aryans, and the duty of all Brahmans, was to sever themselves from the concerns of life, leave their homes and family, and live a hermit' life in a forest retreat, engaged in meditation, and instructing pupils in the Oral traditions of the Vedic school to which they belonged,</p>
+<p>The last stage of life was to be spent as a homeless ascetic wandering throughout the land.</p>
+<p>Ear those who lived as hermits in the forest the Aranyakaa or Forest Books were compiled, containing the treasured lore of centuries regarding the full significance and recondite meaning of the sacrifices.</p>
+<p>To these Forest Books were appended Upanishads, or books of secret knowledge.</p>
+<p>The earliest Upanishads date back Co some six hundred years before our era.</p>
+<p>On these early Upan­ ishads rests almost all of the philosophic, and much of the religious, thought; of India of to-day.</p>
+<p>The chief aim of life, according to Brahmanic tradition, was to free the soul during its endless transmigrations from rebirth in abodes of punishment, or from rebirths on earth in the body of a man of lower caste or in a degrading animal existence.</p>
+<p>This ■■could only be attained through the Doctrine of Works,</p>
+<p>If a man obeyed the will of the gods, revered the Brahmans, performed fitly all religions duties, and observed the laws and ordinances of his caste, his son! would gain rewards in heaven and be reborn on earth in an ennobled bodily frame, perhaps even in the body of a Brahman. ^Respecting the transcendental ideas of God and the Soul the Upanishads teach doctrines which, at times appear opposed one to the other.</p>
+<p>In the poetic and cryptic imaginings of the Upanishads the intuitive thought of man strives to express its conception of the spiritual which throbbed through all creation and in the heart of man.</p>
+<p>Speculations as to the why and where­ fore of the universe are at first vaguely formulated, discussed, and brooded over until they are finally taught as definite and assured beliefs and faiths of varied schools of thought. Sometimes God is declared to be a personal God presiding over the world and the soul of man.</p>
+<p>oometimes God is held to transcend the world, abiding above and apart from the world of phenomena.</p>
+<p>Finally God becomes purely spiritual and the world unreal in a spiritual unity of all. The. question which Upanishad thought set itself to solve was how, if in the Beginning there was One only, he bad resolved himself in a known world of phenomena. What was the material out of which a spiritual Being had created a world of reality ? If there existed matter,</p>
+<p>The Upanishach how had that matter been created by a God who was One only ? The answers of the Upanishads are held by orthodox thought in India not to rest solely on abstract meta­ physical reasoning, but; to be divine revelations.</p>
+<p>The Upanishads, however, contain many solutions of the universe, idealistic, pantheistic, and theistic.</p>
+<p>The question, therefore, which Indian thought had to answer was how, if the Upanishads hold a divine revelation, their speculations respecting God and the soul can*be reconciled one with the other and be shown to contain only one consistent divine revelation. Whatever the answer may be, orthodox thought in India holds that the nature of God is known and can be explained only through the correct interpretation of texts of Vedas and Upanishads, or of other works as are of such undisputed authority as to be considered revelation. In Western thought, as expressed by Kant, there are three subjects which transcend experience: namely, God, the Soul, and the freedom of the will.</p>
+<p>Kant therefore held that “ after we have satisfied ourselves of the vanity of all the ambitious attempts of reason to fly beyond the bonds of experience . . . the belief in a God and in another world is so interwoven with my moral nature that the former can no more vanish than the latter can ever be torn from me.” Kant found a basis for a moral law in the somewhat insecure evidence of his own moral nature, and, as he said, “ Two things fill my mind with ever renewed: wonder and awe the more often and deeper I dwell on them—the starry heavens above me and the moral law within me.”</p>
+<p>It mast be remembered that “ Kant inherited from Plato through Berkeley, and transmitted to Hegel and Schopenhauer, the doctrine that man is the maker of his own universe, and so destroyed the sense of reality.” 1 Schopenhauer, while pondering over these Kantian transcendental ideals of thought, gained some slight knowledge of the teachings o f . the Upanishads, and held that: “ In the whole world there is no study so beneficial and so elevating as that of the Upanishads. It has been the solace of my life, it will be the solace of my death.” Max Muller, who knew more of the Upanishads than did Schopenhauer, stated in a lecture before the Boyal Institution, that “ If Philosophy is meant to be a preparation for a happy death, or Euthanasia., I know of no better preparation for it than the Vedanta philosophy.” In India, of to-day, to orthodox thought, the Upan­ ishads are held to be as full of spiritual life and philo­ sophic thought as they were through the past ages. Bengal’s recent laureate poet, Sir Rabindranath Tagore, has said that to him the Upanishads “ have ever been things of the spirit, and therefore endowed with vital growth, and I have ever used them both in my<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">4</a></sup> own life and in my preaching as being instil: cS with individual meaning for me as for others.” 1</p>
+<p>The vague cosmological guesses of early Vedio times give place''in-the TJpamshads to the assured belief that the universe throbs with the very spirit of God, in whom all things live and persist.</p>
+<p>The world is held to be immanent in, and pervaded by, God, m the cosmic principle Brahman.</p>
+<p>Side by side with this cosmic potency of Brahman there arises the conception of the universe pervaded by a Soul or Spirit as a psychic principle underlying all things.</p>
+<p>The universe, therefore, is not only transfused with God as the cosmic principle Brahman, but it also is spiritual with the spirit of God as the Atman, spirit, or soul of the universe.</p>
+<p>This spiritual view' of the universe is clearly a later conception than the cosmological view of the world as immanent in the cosmic Brahman.</p>
+<p>In the Ujpanishada it is said that the knowledge of the universe being permeated by a Soul or Spirit, was never in the possession of the Brahmans until it was taught to an assembly of Brahmans by a Kshatriya.</p>
+<p>In the Rig Veda the Atman was merely she vital breath of man.</p>
+<p>In the .Brahmana period the Atman is, held to pervade everything as the Self of the universe.</p>
+<p>In one of the earliest Upanishads, If not the earliest, it :s taught that: “ In the Be­ ginning all this universe was Atman, or Self.</p>
+<p>There was nothing else blinking.</p>
+<p>He thought, Shall I create worlds?</p>
+<p>created these worlds.” 2</p>
+<p>In another<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">5</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">6</a></sup> Upanishad, held by some scholars to be the oldest Upanishad, it is taught that in the Beginning there was only. Atman, or Self, which, looking round, could see no Second.</p>
+<p>Then this Atman, or Self, entered into all things as male and female, as they were spread out. in name and form.1</p>
+<p>It is then said that this Atman, or Self, which existed from before all time, entered into all things as the Brahman or first principle of the universe.</p>
+<p>Here the Atman and the Brahman come to express one and the same idea.</p>
+<p>This Atman or Brahman is said to pervade the universe just as. the vital life (vayu or prana) pervades man.</p>
+<p>Sometimes the Atman or Brahman is termed “ It,” 3 sometimes</p>
+<p>The</p>
+<p>Brahman is further said to have “ created whatever is.</p>
+<p>Having created, he entered into it and became what is manifest and unmanifest, what is defined and undefined, what is knowledge and not knowledge, what is real and unreal.” 4</p>
+<p>The same Upanishad also asks':' “ Who. could breathe, who could breathe forth if that bliss, or Brahman, was not in the ether in the heart?” 5 From the primeval Atman, or Self, is said to have sprung “ ether, then from ether air, fire, water, earth.</p>
+<p>From earth herbs, from herbs food, from food seed, from seed man.” 6 In an earlier Upanishad 7 the Atman is said to have created first these worlds, then primal man or Being (purusha or<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">7</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">8</a></sup><sup id="fnref:p63-3"><a class="footnote-ref" href="#fn:p63-3">9</a></sup><sup id="fnref:p63-4"><a class="footnote-ref" href="#fn:p63-4">10</a></sup><sup id="fnref:p63-5"><a class="footnote-ref" href="#fn:p63-5">11</a></sup><sup id="fnref:p63-6"><a class="footnote-ref" href="#fn:p63-6">12</a></sup></p>
+<p>The Upanishads viraj), and then the deities,</p>
+<p>It is through these deities that the creative force enters into the universe.</p>
+<p>The Atman then entered, man: “ having split open the top of the skull, he entered that way.”</p>
+<p>Having thus entered man, the Atman or Soul of the universe abides in the heart of man in the three stages of waking, dreaming, or deep, dreamless sleep.</p>
+<p>Therefore, in deep, dreamless sleep the soul of man is said to become united with the Brahman or Atman in the ether in the heart. When a man. dreams he is then freed from the senses, but his soul is associated with his mind, and so he is capable of remembering the impressions received when awake.</p>
+<p>In the Chandogya Upaniskad1 a father instructs his son S’vetaketu in the knowledge that the Atman, or Self, abides in man as bis own soul, or self, just as salt mingled in water, although unseen as salt, remains as the real essence of the salt water.</p>
+<p>This Upanishad, therefore, says: “ Here also, in this body, forsooth, you do not perceive the True, my son; but there it is. That which is the subtle essence, in it all that exists has its Self.</p>
+<p>That is the True.</p>
+<p>That is the Self, and Thou art That.”</p>
+<p>The earlier Aitareya Upanishad 2 teaches of the Sun that: “ What I am, he is; what he is, I am.”</p>
+<p>The Big Veda had already taught that the Sun was the Self of all that moves and moves not, therefore the above Upanishad 3 says that this Self should be meditated on, for it is “ all that breathes,</p>
+<p>1 iv. 18.</p>
+<p>3 ii. 2. 4,</p>
+<p>3 ii. 8. whether it walks or flies, and all that is movable and immovable.” . The same TJpanishad a s k s “ Who is he whom we , meditate on as the self?</p>
+<p>Which is that self? , .. That self is Brahman, Inclra, Prajapati, all the gods, the five great elements. . . . All that is guided by knowledge, it rests knowledge.</p>
+<p>The world guided by knowledge.</p>
+<p>Knowledge [is its foundation. Knowledge is Brahman.</p>
+<p>He by his knowing self having left this world and having obtained all delights in the world of heaven, became immortal.”</p>
+<p>It is no doubt difficult to know whether a monism of know­ ledge is here taught or a dualism.</p>
+<p>Professor Keith, she translator of the Aitareya Aranyaka,' where this teaching occurs, says that: “ The question is whether this justifies an attribution to the author of the doctrine that knowledge alone exists. . . . The self or god is con­ ceived as creating the material world as a reality, but the exact nature of the creation is left vague.</p>
+<p>The relation of Brahman and Atman is likewise left vague, a mere identification such as may have been made being of little value.” The Upanishad of the Aitareya</p>
+<p>Aranyaka2 also states:</p>
+<p>“ Let him know that the person within all beings who is not heard, not reached, not thought, not subdued, not seen, not understood, not classified, but who hears, thinks, sees, classifies, sounds, under­ stands, and knows is his own self.”</p>
+<p>Here, as pointed<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">13</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">14</a></sup> out, by the translator,1 the Atman is oot object but subject only, and: 11 This occurs frequently later, and ■with it the doctrine that the Sell cannot be known. Professor Keith states, however, that “ the Aitareya is consistently pantheistic or cosmogonic.</p>
+<p>The Atman is the world or produces it, but its reality is not impugned,”</p>
+<p>Further says : “ We have in the Aranyaka a pantheistic view older than the idealistic, and if we accept this result we will be inclined to interpret the Upanishads generally either pantheistically or idealistically, as may best suit each passage. Indeed, probably the idealistic view is the rarer, as it is the more subtle.” a</p>
+<p>The Upanishads become theistie when they teach not only the immanence of the world in God bat the distinction of Brahman from the world,, in the words: “ He who dwelling in the earth is distinct from it, whom the earth does not know, whose body the earth is, and who within controls the earth, he is thyself, the ruling immortal soul.” 3</p>
+<p>The S'vetas'- vatara Upanishad4 teaches the most marked theistie doctrine of the Upanishads in the wordsj “ Two birds, bosom friends, move round the one tree; one eats the fruit, the other looks on.</p>
+<p>On the tree man sits in illusion, weak, having no Lord, but when he worships the other Lord, and knows His glory, his grief departs.” This Upanishad further teaches devotion—bhakti—-to<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">15</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">16</a></sup><sup id="fnref:p66-3"><a class="footnote-ref" href="#fn:p66-3">17</a></sup><sup id="fnref:p66-4"><a class="footnote-ref" href="#fn:p66-4">18</a></sup></p>
+<p>hudra-S'/va, the after God of Hindu India, along with Vishnu, and it declares that if the truths it reveals have been told to a high-minded man, who feels the highest devotion, to God, and for his Guru as for God, then these truths will indeed shine forth,” 1</p>
+<p>II, T he W oe.i,:d U neeau</p>
+<p>"When thought in the Upanishads turned from the objective to the subjective side of consciousness, the inevitable result was that the objective appearances of ieality Jaded from sight.</p>
+<p>In dreamless sleep all appearances of reality are absent, and the soul of man is said to have passed into union with the Mipre-me Atman or Soul of the universe.</p>
+<p>Man there­ fore, when awake, may likewise reject the entire objective reality of the universe, and seek for his soul rest in a mystic trance of union with the Supreme Sou!.</p>
+<p>The spiritual then reigns supreme, freed from aii the contaminations and entanglements of matter. When the mind has emptied itself of contemplation of phenomena, or appearances of things, then arises the cry, so often repeated in India, that: "The world is false, Brahman is true.</p>
+<p>There is One only and no Second.”</p>
+<p>The words “ there is One only and no Second” have been held to mean that nothing exists outside Brahman and that the world is a pure illusion. In such a conception Brahman remains unrealized</p>
+<p>1 vi, 23, anti unrealizable in any external phenomena of ex­ perience, which are merely a delusion of ignorance. Existence or Being is thus left void of even the attributes of thought and extension, assigned Spinoza to Being, so as to form a basis for conscious­ ness and body in mankind.</p>
+<p>The doctrine of the non-reality of the world, when carried to the logical conclusion that all things are illusions, was one widely accepted in India.</p>
+<p>It has been held that: “ This metaphysical, theory has had a considerable influence in Hindu life and thought, and it has undoubtedly retarded natural development and some extent moral progress, though the facts of life have been too strong for it.</p>
+<p>But, whatever the exact significance of the doctrine, it is clear that .. Yajnavalfeya, and those who followed him, did, in some sense or other, hold that the world was unreal, a view which is not in any true sense Kantian.” 1 To Kant, things as manifested in the world were manifestations or forms in which these things appear, subject to the limitations of human knowledge and the mind’s conceptions of time and space.</p>
+<p>Beyond knowledge of the appearances of things, manifesting themselves under mental limitations of time and space, there is no possibility of an absolute knowledge of things as they exist in absolute time and space.</p>
+<p>There­ fore there is, to Kant, no possibility of knowledge of a Lord or Is'vara, a knowledge which is Claimed to be</p>
+<p>Alt. A.r,” Keith, p. 42. attainable by concentration of thought on she spiritual as inculcated by Indian sages in the Yoga and "Vedanta Paths of Knowledge,</p>
+<p>In the .Brihadiiranyaka Upanishad, the sage Yajfiavalkya is described as leaving his wife Maitreyi to take up his abode in the forest to meditate on the Supreme Soul, or Self, of all things.</p>
+<p>He teaches his wife in many ways the doctrine that the Atman, or Self, is the sole reality.</p>
+<p>This knowing Self within man being subject, and not object, of thought is unknowable.</p>
+<p>He says to Maitreyi that1 : “ As a mass of salt has neither inside nor outside, but is altogether a mass of taste, thus indeed has that Self neither inside nor outside, but is altogether a mass of knowledge ; and having risen from out these elements vanishes again in them. . . . For when there is, as it were, duality, then one sees the other, one hears the other, one perceives the other, one touches the other, one knows the other; but when the Self only is all this, how should he see another, how should he hear another, how should he touch another, how should he know another?</p>
+<p>How should he know Him by whom he knows all this?</p>
+<p>That Self ia to be described as ‘ No,</p>
+<p>He is incomprehensible, for he cannot be compre­ hended ; he is imperishable, for he cannot perish; he is unattached, for he does not attach himself; unfettered, he does not suffer, he does not fail.</p>
+<p>How, 0 beloved, should he know the knower ?</p>
+<p>Thus far goes immor-</p>
+<p>* iv. 5. 13.</p>
+<p>The Upanishads tality.” •Again he teaches' :" “ If a man understands the Self, saying ’ I am He,’ desiring what or for the love of whom should he weary his body ? . , . By the mind alone the Self is to be perceived, there is in it no diversity.</p>
+<p>He who perceives therein any diversity goes, from death to death.” Therefore, if a man knows that the world is anneal in the idealistic conception that the Spirit, or Atman, is the sole reality, the result follows, as i ajfiavalkya 2 declares: “ Knowing this, the people of old did not wish for offspring.</p>
+<p>What shall we do with offspring, they said, we who have this Self and this world of Brahman?</p>
+<p>And they, having risen above the desire for sons, wealth, and new worlds, wander about as mendicants. . . . This great, unborn Self, undecaying, undying, immortal, fearless, is indeed Brahman.</p>
+<p>Fear­ less is Brahman, and he who knows this becomes Brahman.”</p>
+<p>A. later Upanishad declares that: “ There is no effect and no cause known of Him. . . . He is the one God, hidden in all things, the Self within all Beings, the witness, the only One ” 3</p>
+<p>This doctrine of non-duality, the doctrine that all appearances are unreal, is in another late Opanishad<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">19</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">20</a></sup><sup id="fnref:p70-3"><a class="footnote-ref" href="#fn:p70-3">21</a></sup><sup id="fnref:p70-4"><a class="footnote-ref" href="#fn:p70-4">22</a></sup></p>
+<p>Indian I hought like a wheel on fire, and having seen Him he obtained immortality.” &gt;</p>
+<p>Hero it is clear that the fiery circle produced by the fire-brand is the effect of an illusion, and not, as the Buddhists (vijfianavadins) contended, an illustration of iboir doctrine that reality, or continuity of life, is a mere succession of momentary flash-points of consciousnesses.</p>
+<p>Brahman, as taught in many Upanishads, is the Supreme Soul, “ without parts, without actions, tranquil, without fault, without taint,” 2</p>
+<p>Brahman is defined as neither coarse nor fine, neither short nor long,3 as ; He who is without and within unproduced,4 and as, “ this great unborn Self, undecaying, undying, immortal, fear­ less, this indeed is Brahman.” s</p>
+<p>Brahman is the Self within all things, and, like the ether, is omnipresent and eternal/ and the Self of all the universe is Brahman/ so that " Brahman is present everywhere, within everything, the Self of everything.” Therefore, once there arises knowledge that Brahman is the Soul or Self of everyone, “ there is no going out of the Soul, either before or after death; the Soul is in itself Brahman and abides as Brahman.” The earlier Aitareya Upanishad teaches the same doctrine that “ on the death of him who desires the Atman only, his vital spirits do not go elsewhere. . .. Being Brahman he goes to Brahman.”</p>
+<p>This Upanishad<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">23</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">24</a></sup> a]so states that “ when all desires which entered the heart are undone, then does the mortal become immortal, then he obtains Brahman,” for “ be who sees all as Self, and his own Self as , the infinite Self or Atman, has gained all knowledge and is for ever free from evil.” The unison between the Self of man and the Self of all things is taught where it is said: “ When he finds freedom from fear and rests in that which is invisible, incorporeal, undefined, unsupported, then be has obtained the fearless.</p>
+<p>For if he makes but the smallest distinc­ tion in it, there is fear for him.</p>
+<p>But that fear exists not for the wise man.”</p>
+<p>In the Ghandogya Upanishad Death appears on the scene aa giving instruction regarding the immortality of the Soul.</p>
+<p>Death teaches that the Soul “ ia not born, it dies not; it sprung from nothing, nothing springs from it; this Ancient is unborn, eternal, and everlasting.</p>
+<p>It is smaller than small, it is greater than great, it is hidden in the heart . . . he who knows this is freed from death.” Here the Soul of the universe and the Soul of man blend in. unity beyond "which there is no duality.</p>
+<p>They both rest forever in unconscious Oneness, pure subjec­ tivity, never more to awake to the illusion of objectivity. No longer can diversity crowd in to keep the Soul from its eternal rest, for “ just as a razor is placed in a razorcase or. fire in a receptacle of fire, so the intelligent Self enters into the corporeal Self.” 1</p>
+<p>In this inseparable<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">25</a></sup> unity there is, it is said,, no becoming greater of the Self by good works or less through sv.il deed.</p>
+<p>Therefore, it is also said that when the Self is known as “ I am that,” the Self is “ harmed by no deed whatsoever, neither by theft, nor slaying the babe unborn, nor by slaying his mother, nor by slaying his'father.</p>
+<p>Nor whan he has done evil deeds does the bloom leave his face.” This means that in the higher knowledge of God as all in One no action is possible, for no duality and no objectivity exists.</p>
+<p>Actions have no longer reality.</p>
+<p>The Soul and all things have passed away into a monism of unconscious abstract subject of thought,</p>
+<p>When the reality of the world, even as phenomenal, drifts away from before the recluse whose mind is concentrated in meditation on the Supreme Soul as the One Existent, then : “ The wise who knows the Self as bodiless within the bodies, as unchanging among changing things, as , great and omnipresent, does never grieve.</p>
+<p>That Self ) cannot be gained by the Veda, nor by understanding, nor by much learning.</p>
+<p>He whom the Self chooses, by him the Self can be gained.</p>
+<p>The Self chooses him as his own.</p>
+<p>But. he wiio has not first turned .away from his wickedness, who is not tranquil and subdued, or whose mind is not at rest, he can never attain the Self—even by knowledge.” The same Upanishad1 teaches that: “ The knowing Self is not born, it dies not; it springs from nothing, nothing sprang from, it<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">26</a></sup> everlasting ; he is not killed, though the body is killed. If the killer thinks that he kills, if the killed thinks that he is killed, they do not understand; for this one does not kill, nor is that one killed.” Another ITpanishad* says: “ As the flowing rivers disappear in the sea, losing their name and form, thus Si wise man freed from name and form goes to the Divine Person, who ia greater than the great. He who knows that highest Brahman becomes even Brahman. his race no one is born ignorant of Brahman.</p>
+<p>He over­ comes grief, he overcomes evil; free from the fetters of the heart, he becomes immortal.” Disentangled from the diffuse and obscure wording of the Upanishads, the teaching of this culminating doctrine is that there is no duality in the universe, that when the Self is known all is known; the soul of man is indeed that Atman, that immortal, that Brahman, it is indeed All.</p>
+<p>This Self, in the words ct one Upanishad, “ Is the Brahman without cause and without effect, without anything inside or outside, omnipresent and omniscient.” The idealistic teachings of the Upanishads in driving back thought to an unconscious subjectivity void of outside objective reality, reach a. point where knowledge ceases to have intelligent meaning.</p>
+<p>Knowledge, for Kant, was based on sense perceptions united with the mind’s potential impressions of relations oi: co-existence and succession.</p>
+<p>Undoubtedly the Upanishad teaching<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">27</a></sup> of all reality being an illusion would approach the teaching of Kant were not the flux of sensations, accord­ ing to Kant, provided with a unifying principle so that they may persist in time.</p>
+<p>Therefore: “ It is easy to say that substance is a fiction.of. thoughtj Kant’s reply to that charge is, that to treat successive sensations as having one source common to them (which we must constantly do in our experience) implies as a ground of its possibility am, identity or persistency in the con­ sciousness which serves as the common vehicle of the successive feelings.</p>
+<p>Unless thought supplied this per­ sistent, permanent background, it would be impossible for us to realize the relations in time known as succession and simultaneity.” *</p>
+<p>Kant therefore begins with time rind, cause as innate functions of the brain, which, coupled with the senses and objects of experience, give the intellect knowledge.</p>
+<p>He ends by holding God and the soul as transcendental ideals unknowable by intel­ lectual speculation.</p>
+<p>The immortality the soul, however, he asserts, must be assumed, as all a priori arguments for or against its immortality end in fallacies, and further because the very moral nature of man demands immortality for the soul. The idealistic and illusory doctrines of the Vedanta, taught by S'ankara, as being the ultimate transcendental teachings of the Upanishads, deny the evidences of the senses of a real or phenomenal world.</p>
+<p>They, how­ ever, accept God and the soul as knowable from the<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">28</a></sup> revelation contained in the Upanishads respecting their nature.</p>
+<p>The difficulty thus arises of how to reconcile the .contradictory views of the Upanishads respecting the true nature of the universe and of the relationship of God to man. An idealism, which holds all things to be illusions, deprives the mind of all sources of knowledge.</p>
+<p>The Upanishads, however, also teach in many places that the world is phenomenally real. . With the reality of the world are taught dualistic conceptions of God and the soul of man.</p>
+<p>At other times, although the universe remains immanent in God, still God by His nature is held to transcend the world.</p>
+<p>The Upanishads further teach the worship of a personal God. who does not transcend the world nor the thoughts of those who worship Him by devout meditation and purity of heart.</p>
+<p>In the S'vetSs'vatara Upanishad this personal God is to be believed in through faith.</p>
+<p>When they teach: “ The absorption of the individual soul into the Supreme as of a river into the ocean, and the unconsciousness of the soul when everything but himself fades away from his knowledge,” then, “ In this respect the doctrine may be regarded as Pantheistic, or as setting forth the illusory character of all phenomena. Speculation in the Upanishad times was very free, and it veered round even to the denial of the soul as a substance.” :t</p>
+<p>The mingling of varied doctrines such as these in<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">29</a></sup> the Upauishada which form, with H V«H. » * * * - ■ the foundations for the philosophic thought on wine. modem Hinduism is based, h . resulted »■■*•«&gt;* “ » religious beliefs of to-day with an irresistible tendency towards</p>
+<p>Advaita, or non-duality, where realism is tat in a sea of spiritual idealism.</p>
+<p>At times seems almost a hopeless task to trace the philosophic conceptions underlying the worship of</p>
+<p>.sunn a. S'iva to anything but a Vedantie idealism, Vaishnawnn Lad B'aivism bring the individual son! in sal™ ,on ■■ yery near ” to the Supreme Son]; they only stop s h « of the idealism of Yiijhavalkya in not equating the absolute onion and identity of the soul of man with the Supreme Soul. ' .A, with the Upanishad teachings, so likewise Hindu,sin of'to-day passes from theism to ^.theism , thence to spiritual idealism.</p>
+<p>Sometimes God is a personal God, creating a real world.</p>
+<p>Sometimes God transfuses himself into the whole universe in an alhabsorlimg pantheism, which then fades away in the idea o unreality of everything. D m » « « “ *» “ e Opanishad,- which teaches that -H e who dwelling J t h e earth is witlnn the earth, whom the eart does not know, whose body is the earth, who within the earth, is thy soul, the Inner Holer, the</p>
+<p>He who dwelling in the heavens is within tic heavens, whom the heavens do not know, whose boo,<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">30</a></sup></p>
+<p>The Upani shads are the heavens, who from within rules the heavens is thy soul, the Inner Euler, immortal.”</p>
+<p>The Upanishad then continues to declare that he, the controlling Soul, dwells in and controls the sun, the quarters, the moon and stars, the ether, the dark­ ness, the light, the elements, the vital air, speech in the Vedas and sacrifices, and this Soul “ is thy soul, the Inner Ruler, immortal.</p>
+<p>Unseen he sees, unheard he hears, unminded he minds, unknown he knows.</p>
+<p>there is none that j There is none that sees, but h e; hears, but he; there is none that minds, but he ; there: is none, that knows, but he.</p>
+<p>He is thy soul, the Inner Euler, immortal.</p>
+<p>What is different, from him perishable.”</p>
+<p>Here the knowing Soul in man and the Soul which pervades and sustains the world alone exist as One, and in this knowledge everything is known.</p>
+<p>The whole universe fades away before such a conception of ideal oneness of Soul.</p>
+<p>Should, however, the universe be viewed as existing outside the Supreme Soul, but pervaded, and identical in true essence and nature with that Supreme Soul, then abstract idealism drifts back into pantheism.</p>
+<p>If, however, it be held that the Supreme Soul created the universe, as self-existent, and then that the universe became immanent in the Supreme Soul or Being, who produced the cosmos, then there is a pure dualism so long as the universe exists as created from the beginning. The Upanishads are the record of the free speeulatinns of fcho period untrammelled by Brahmanic dogmas respecting the. spiritual; efficacy of the pray r and of the sacrificial cult.</p>
+<p>Kshatriyas, of outlying courts indulged Imply in these speculations, some of which are said to have never been known to Brahmans until they were proclaimed by Kshatriyas.</p>
+<p>It has been contended that the whole purport of the Upanishads is to teach that the world is real and that the Lord and Creator holds within Himself omni­ potent powers' of realizing Himself in. the universe and in the Soul of man. This view holds that the Upanishads reveal the Lord to the loving faith of those who seek Him and that He realizes Himself in the activities of man and in the ceaseless desires of the Soul. On the other hand, it has been held that the sole purport and aim of the Upanishads is to teach an idealistic monism wherein the soul of man is one with the soul of all things, and that “ the older the.texts of; the Upanishads are, the more uncompromisingly and expressly do they maintain this illusory character of the world of experience.” 1</p>
+<p>This doctrine of the illusion of all appearances of reality follows naturally and logically from the repeated teachings in the Upanishads regarding the non-duality of the Self or Atman, or Brahman, as the sole reality in the universe. The Soul or Self emerges, in such a doctrine, as a pure, knowing subject outside of which there is no object of<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">31</a></sup></p>
+<p>The Upanishads knowledge.</p>
+<p>Tho knowing Self is reduced to abstract consciousness without anything to be conscious of, an abstraction beyond all power-of definition or. conception. Such a condition of the Soul can only be definedaccording to the doctrine of unreality—by assigning to it attributes and then denying that these attributes exist in the words "'No, no.” This regress towards a notional abstract Self or Ego has been described as a process wherein “ you first eliminate corporeal Loci m g; you then eliminate all the contents of memory and your position as a par­ ticular ‘ this ’ in the general world, and the result is that your Ego comes to disclose itself as a mere asymptotic regress towards a notional pure subject of knowledgea thinker without thoughts, ah abstraction, nothing at all.” 1</p>
+<p>Although the S’vetas'vatara Upaniahad, in common with other Upanishads, teaches the monism or unity of souls in Brahman as the Supreme one and only Soul, still it is equally strong in inculcating the personality of a Lord or Is'vara whom he addresses as Kara, Bhagavat, Rudra, or S'iva.</p>
+<p>This seeming con­ tradiction raises the whole question which has divided Indian, thought into conflicting schools, one holding to realism, the other to idealism.</p>
+<p>According to the former the universe is an evolution, or Parinaina, of Brahman, and is a real universe.</p>
+<p>According to the idealistic school, Brahman, as Spiritual monism, remains abstract con­ sciousness, pure subject matter of thought, and any</p>
+<p>Haldane, “ Pathway to Reality,*’ p. 154.</p>
+<p>lodian Thought appearance of a universe can only be a “ turning aside,” or Vivarta, of Brahman or the Spiritual, so that the universe becomes nothing but an illusion.</p>
+<p>The Upanishads are the Vedanta, the End, or con­ summation of Vedio thought, and so sacred were they that their teachings were condensed into short sentences, or strings, or sfitras, so that future generations might have a, record of them handed down in the memory of those Brahmans whose duty it was to learn them by .heart. These efitras are known as the Vedanta Sutras or Brahma Sutras.</p>
+<p>A long line of commentators has endeavoured to explain the full meaning of these mnemonic sentences, and to show that they express the full and consistent exposition of all Upanishad teach­ ing.</p>
+<p>The first great commentator was S'ankaracarya, and he undertook the task of proving that the problem of the universe could only he solved in an idealistic monism, of Brahman.</p>
+<p>All reality was uneasy dream conjured forth by a delusion which permeated all things and the soul of man, so as to make them imagine they were separate from unconscious rest in Brahman.</p>
+<p>Many Indians and many scholars in the West main­ tain that S'ankara’s interpretation of the Vedanta in his commentary on the Vedanta Sutras, unduly strained the real meaning of the Upanishads and Sutras, thereon. It has been held that ‘ ‘ the true Vedantiste always held that behind the relatively retd there was the absolutely real, that behind the phenomenal world there was the</p>
+<p>The Upanishads full reality of Brahman.” 1</p>
+<p>S'ankara, however, held that the Brahman of the Vedanta was “ in itself impersonal, a homogeneous mass of objectless thought, transcending all attributes; a personal God it becomes only through its association with the unreal principle of Maya, so that, strictly speaking,</p>
+<p>S ankara’s personal God, his Is'vara, is himself something unreal.” *</p>
+<p>Therefore those who gain the highest knowledge of Brahman, 1 * whose soul has become enlightened by the texts embodying the higher knowledge of Brahman, whom passages, such as the great sayitig, ‘ Thou art that,’ have taught that there is no difference between his true Self and the highest, obtain at the moment of death immediate final release, a withdrawal altogether from the influence of Maya, and the Soul asserts itself in its true nature, which is nothing else but the absolute highest Brahman,’ Those who continue to believe in a real or phenomenal world remain under the influence of ignorance, and by devout meditation of the lower Brahman, or Lord, remain subject to the limitations (upadhis) of the soul, and to transmigrations until they gain perfect knowledge.</p>
+<p>The question for the future thought of India to consider is if the conclusions of S'ankara rest on a foundation of philosophic reasoning sound enough to support the vast structure of Hinduism which has been erected thereon.</p>
+<p>The contest between those who hold<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">32</a></sup> to the teachings of S'ankara and those who oppose them is being waged fiercely in India of to-day. fierce is this contest that it has Been recently recorded that a leader, prominent the S'aiva SiddhSnta school of thought of South India, wrote: “ I would rather see all India become Christian than that it should fall a prey to the Vedanta of S'ankara.” 1<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">33</a></sup></p>
+<p>CHAPTER V</p>
+<p>V E D A N T A</p>
+<p>I. L im ita tio n s op K n o w led ge H u m e held that there were some “ remote and abstruse subjects” for which the human understanding was by no means fitted.</p>
+<p>He considered that it would be well for the world if once for all a serious inquiry were made into the limitations and nature of the human under­ standing.</p>
+<p>If this were done there might perhaps no longer be occasion for the “ plausible objection against a considerable part of metaphysics that they are not properly a science, but arise from the fruitless efforts of a human vanity, which would penetrate into subjects utterly inaccessible to the understanding, or from the craft of popular superstitions.”</p>
+<p>Kant, who made an inquiry into the human understanding, found that “ on the great questions of metaphysics—Immortality, Freedom*.God—scientific knowledge is hopeless:” 1 S'ankara, in the same way, in the beginning of his commentary on the Vedanta, or end of the Vedas,<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">34</a></sup> says that learned men have in the past argued and reasoned over these metaphysical speculations concerning God and the Soul, but all these arguments have over and over again been refuted and new ones set up, all ingenious but all fallacious, Kant held that a knowledge of God could be got only in the moral life.</p>
+<p>S'ahkara held that it could only be got by “ a presentation before the mind which, is effected by meditation and devotion,” that is, m his moral nature. He therefore, in inquiring into the nature of Brahman and its relation to the universe, rejects all the methods of ordinary Indian proof, such perception and inferences therefrom.</p>
+<p>His body of proof lies in the Vedic teachings down to the Upamshads, and all succeeding books which give evidence of their being scriptural.</p>
+<p>S'ankara held that, “ as Brahman is not an object of sense, it has no connection with other means of knowledge.</p>
+<p>For the senses have, according to their nature, only external things for their objects, not , Brahman.”</p>
+<p>Therefore the true nature of God and the I goal can never be known “ either by inference or by the ; other means of right knowledge.” 1</p>
+<p>So important were the TIpardshads considered that their main teachings were summarized in 55a short sentences to be learned by heart, and so carrjed in^ the memory.</p>
+<p>These short sentences were clues wherefrom the full meaning of the original Upanishad teachings<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">35</a></sup></p>
+<p>Vedanta</p>
+<p><em>Scan pages 56–85 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Thought:_Past_and_Present/nid=240701">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p56-1">
+<p>M. Srinivasa Aiyangar, “ Tamil Studies,” p. 81.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>[Skt.] op- oil p. 90.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>Ibid, op, off p. 01.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>“ Evolution and the War,” Chalmers Mitchell, p. 105.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>“ Sadhfttia.” p. viii.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Alt. Up. it. 4. 1. - Brih. Up. i, 4.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>Chand. Up. vi. 21.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>Taitt. Up. ii. 6.&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-3">
+<p>Ibid. ii. 6.&#160;<a class="footnote-backref" href="#fnref:p63-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-4">
+<p>Ibid. ii. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p63-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-5">
+<p>Ibid. ii. 1.&#160;<a class="footnote-backref" href="#fnref:p63-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-6">
+<p>Ait. Up. ii. 4. 8,&#160;<a class="footnote-backref" href="#fnref:p63-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>“ Anecdou Oxoniensis,” pt. ix. note, p. 280.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>iii. 2.4.&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>“ Aitareya Aranyaka,” Keith, note, p. 254.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>J.B.A.S., 1906, p. 494.&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-3">
+<p>Brih. Up. iii. 7. 8.&#160;<a class="footnote-backref" href="#fnref:p66-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-4">
+<p>iv. 6-7.&#160;<a class="footnote-backref" href="#fnref:p66-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>illustrated by the analogy of a fiery circle (alata cakrara) produced, by</p>
+<p>sparks</p>
+<p>a whirling</p>
+<p>fire-brand,</p>
+<p>for&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>having cut through ignorance he saw Brahman flashing&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-3">
+<p>iv. 4. 12 and 19.</p>
+<p>= Op. cit. iv, 22,&#160;<a class="footnote-backref" href="#fnref:p70-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-4">
+<p>S'vefc. Up. vi. 8-11 ■ Mait. Up. vi. 24.&#160;<a class="footnote-backref" href="#fnref:p70-4" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>S'vet. Up- vi. 18.</p>
+<p>[Skt.] Brill. Up. iii. 8, 8.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>Mund. Up. ii. 1. 2.</p>
+<p>s Brih. Up. iv. 4.25.</p>
+<p>Ibid, iii, 4.</p>
+<p>i OhSnd. Up. vii. 25. 2.&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>Stiafeh. Up. v. 5-8. The Ancient is unborn, eternal,&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>Katlm Up. 1. 3.18 and 19, S.B.E., vol. xv.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Mund. Up. ilk 2.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>“ Kant,” Wallace, p. 175.&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>Bhandarkar, “ Vais’navisrn, etc.,” p. 2.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>Bril». Up. iil- 1-&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Deuasen, “ Philosophy of the Upanishads,” p. 228.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>■ “ VCdSnta Philosophy,” Max Mttller, p, 130. a “ Vedanta Sfitraa," Thibaut,p. xxx.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>Der S'aiva SiddhSnta,” Schomerus, 1912, p. 20. jfe? Wr ■ I f H [Skt.] I&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Wallace, “ Kant,” p. 188,&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>S'ank&amp;racarya, Commentary : Brahma Sutras i. 1. 2.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-brahmanas.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. The Brahmanas">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. The Brahmanas
+</div>
+</div>
+</a>
+<a href="vedanta.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. Vedanta">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. Vedanta
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

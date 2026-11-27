@@ -1,0 +1,633 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240812-text/presumption.html">
+<link rel="prev" href="explanation-of-niyoga-question.html">
+<link rel="next" href="things-of-the-world.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. PRESUMPTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-presumption" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. PRESUMPTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Prabhakara School of Purva Mimamsa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beginnings-of-mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BEGINNINGS OF MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="explanation-of-niyoga-question.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. EXPLANATION OF 'NIYOGA' QUESTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. PRESUMPTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="presumption.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. PRESUMPTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-presumption" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 PRESUMPTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="things-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THINGS OF THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-isub-section-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECTION I—SUB-SECTION (1)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="principle-of-syntactical-split.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PRINCIPLE OF SYNTACTICAL SPLIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authority-of-smriti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. AUTHORITY OF SMRITI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authority-of-smaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. AUTHORITY OF SMARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="words-denote-classes.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. WORDS DENOTE CLASSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apurva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. APURVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mutual-subserviency-among-actions.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MUTUAL SUBSERVIENCY AMONG ACTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="means-of-ascertaining-what-is-subsidiary-to-what.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MEANS OF ASCERTAINING WHAT IS 'SUBSIDIARY' TO WHAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-motive-of-actions.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MOTIVE OF ACTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-matters.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MISCELLANEOUS MATTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suspension-of-details.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SUSPENSION OF DETAILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-agnistoma.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE AGNISTOMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trita-mimamsa-shastra-in-hindu-legal-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRITA MIMAMSA-SHASTRA IN HINDU LEGAL LITERATURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-presumption" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 PRESUMPTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-presumption">Chapter 3: PRESUMPTION<a class="headerlink" href="#chapter-3-presumption" title="Permanent link">&para;</a></h1>
+<h2 id="31-presumption">3.1 PRESUMPTION<a class="headerlink" href="#31-presumption" title="Permanent link">&para;</a></h2>
+<p>again, this doubt, if there were any, as to whether the man is alive or not, would be set aside, not by the cognition or his being outside, bat only by the certainty o f his being alive* A ccording to the</p>
+<p>Bhatta, the basis of Presumption lies, not a Doubt, but in the mutual it reconcilability inconsistency between tw o well-ascertained th in gs; which inconsistency is removed by the presumption of a third, thing, w hich presumption constitutes * ArthapatH</p>
+<p>There is no such inconsistency between well-ascertained things in the case of Inference ; and it is in this, according to the Bha.Ua, that lies the difference between Presumption and Inference.</p>
+<p>In the other well-known, distance of Presumption,— where the fact of IJevadatta eating at night is presumed on the ground of his being fab and yet not eating during the</p>
+<p>__some people have held that what is presumed in this case •jgj the assertion ‘ he eats at night ; but this is not right j as what effects a reconciliation between the two facts of the man being fat and that of his not eating in the day, is only l i e fa ct of his eating at night, and not the mere assertion o f his doing so.</p>
+<p>S ection (2)— Sub-section (6).</p>
+<p>Other So-called Pram am s.</p>
+<p>The above five are the only pram am s accepted by Prabhakara. Over and above these five some philosophers have postulated three more,— (a) Abhava or Non-apprehension (b)<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">1</a></sup> Samliictvu or Probability, and (o) A itihya or Rum onr.</p>
+<p>Those Prabhakara rejects, on the following grounds :—</p>
+<p>(a) The .Bhaitas* posit Non-apprehension as a distinct pramana, and they argue as 'follows;~— In the case of the con­ ception ‘ there is t o jar in this place/ what is cognised is the absence of tie j a r ; this absence cannot be cognised by Per­ ception, which stands in need of positive sense-contact, which, is not possible in the ca se; nor can it be cognised by Infer­ ence or any other &lt;f§ "the above-mentioned pram am s; what then affords the cognition of the absence is. only the non-operation o f any* o f the aforesaid pram am s; and thus this Non-operation would be the means whereby we obtain the valid cognition of absence; this means of right cognition is thus quite independent of the five described before ; and it is to this that the name • Non-apprehension 7 is gi ven.</p>
+<p>In controverting the above, the Prablmhara advances the follow ing arguments : —All cognitions of things are of tw o kinds,— in one kind we cognise the thing as along with som ething else, and in another we cognise the thing alone by itself; and in this case, this; latter cognition is apprehend- , m'i in terms of things that are not there, and which, if present, w ould have been cognised.</p>
+<p>In all. cases where absence, is cognised, what we have is only the non-perception, of some thing that would have been perceived, if present; hence the negative cognition can be nothing more titan the cogni­ tion of the one thing in terms of those other things which are n o t 'perceived, and which, if present, would have been per­ ceived.</p>
+<p>Thus in. the case of the conception ‘ the jar is not in this place”, all that this means is that— ‘ even though the jar would have been quite perceptible, if it w ere present, what We perceive is the place only ’ ; and this is an ordinary positive cognition, pure Perception in this case.</p>
+<p>In this manner it can be shown that there is nothing that could bo</p>
+<p>SUokavdrtika—1 Abhava/ Slit 18 *t m i; and also Shua{mdtz&gt;iM, pp. 60-65, cognised by means of- -Ifon-apprehension, which, therefore* cannot be regarded as a ‘praviami.s</p>
+<p>3. (b) A s regards 'Probability, people who accept it as a distinct pram,ana cite as an exam ple the cognition that we have of the lesser, number ( / . i , ten) in the larger num ber (tiomfy).</p>
+<p>According to Prabhakara, and also according to tile PMlta, * this is only a case of Inference; the larger num ­ ber bears an invariable relation to the lessor number, and hence the presence of the former implies hat of the latter.</p>
+<p>4. (r) Lastly, as regards Humours this can never be accepted as a means o f valid cognition, because the Source of inform ation not being known, it'cou ld not be ascertained whether or not it is trustw orthy; hence there can be no certainty as to the validity of the resultant cognition.</p>
+<p>The Bhattaf agrees with Prabliakara in. rejecting Humour as a prqmam*</p>
+<p>S ection (3)— Subsection (1).</p>
+<p>Jfman— S elf,</p>
+<p>It becomes necessary for the Mimamsaha to prove the existence of the. Self or Soul, as apart from the body; as without some such permanent entity ensouling the body, there would be no sense in those Vedio texts that speak of the perform er of a certain action going to heaven, and so forth.</p>
+<p>W ith regard to the real character of this entity how ever there are various differences o f opinion am ong philosophers :— (a) has been variously regarded as identical with the body, the sopse-organs, and Bucldhi ;—{b) some have held it to bo per­ ceptible by the mind ; others as cognisable by Inference only; and others .as self-illum ined; while others regard it as being the element of chit or consciousness appearing in all cogn i­ tion s;— (r) it has been regarded as transient by some, and</p>
+<p>(d) some people have held it to be by others as eternal; atomic in size; others as of the size of the body ; others<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">2</a></sup> again as all-pervading, om nipresent; - (a) according to some it is one only, in all things ; while according to others it is many, one with each body.</p>
+<p>According to Prabhakara,— (a) the Soul is some­ thing entirely distinct from the body, the sense-organs and B uddhi; (b) it becomes manifest in all cognitions ; (c) it is eternal, (d) omnipresent, an d(e) many, one in each body.</p>
+<p>(a) That the cogniser is something entirely different from JBvMhi is proved by the fact, among others, that Buddhi is absent during sleep] and yet during sleep there are cogn bions.</p>
+<p>Then again, the mere fact of Buddhi being always concomitant with the Soul— even if true— could not establish the absolute identity of the two.</p>
+<p>The sense-organs cannot be regarded as the S o u l; because we often perceive a single object by more than one organ ;— ‘ I am touching with the hand the same thing that I am seeing with the eye ;* and this fact shows that the factor of ‘ I ’ which is present in both perceptions cannot be either the hand or the eye, each of which is present in one cognition only. Then again, we find that the blind man remembers the things that he had seen before he became blin d; which shows that visual memory persists after the visual organ is g on e; if the organ were the ‘ seer5, then, with the eye, the percenter having gone, the remembrance of what it had seen would not be possible. Last ly, as regards the B ody we find by its very nature, that it can never be the cogwiser. Because, in the first place the B ody is of the earth; and Cognition is a * specific * quality; [as is proved by the facts that, (1) while subsisting in substances, it does not, by itself, bring about the conjunction or disjunction of substances, which fact proves that it is a quality ;— and (2) that it. is never found apart from bodied or corporeal beings] ; and it is a rule with all c specific * qualities that, in order to be present in any product, it should abide in the constituents of that product; but in the case of the Body, we find, as a matter o f fact, that Cognition or Consciousness is not prose f; in earfch-parfciclos,— as we learn from the fact that there is no cognition in such earthy substances as the jar and the lik e; and from this it follows that it cannot be present in any thing made up of earth-particles; and this leads to the conclusion that that in which cognition abides is something distinct from all such things as a,re made up of material particles.</p>
+<p>Apart from this, in all cognitions, we are actually conscious of the cogniser as apart from the B ody ; e. g., when we see the jar, we have the notion 4 I see the ja r '; in this notion we do not find any idea of the body, which is only the collective name given to the hands, legs, head, &amp;c., and none of these limbs, either severally or collectively, enter into our consciousness at the tim e;</p>
+<p>while in all individual cognitions, it is necessary that there should be a manifest­ ation of the cogniser; as, otherwise there would bo no differ­ ence between the cognition of one person and that of another j and as in the notion ‘ I see the jar ’ the factor of 4 cogniser ’ is found to be manifested, not in the form of the body or the sense-organs,— it follows that the cogniser must be some­ thing apart from these.</p>
+<p>In cases where the word 41 ’ is found to be used in connection with the body, the use o f the word must be regarded as figurative or poetical.</p>
+<p>Then again, the word 4 Soul ’ can be applied to that only which is endowed with intelligence; and as the body is not found to be so endowed, it cannot be spoken of as the 4 Soul '; the solo proof of anything being endowed with intelligence lies in the testimony borne by our own Consciousness; and inasmuch as we have the consciousness of things of the past and the future also, intelligence cannot bo regarded as belonging to any material objects perceived by the senses; as in the case of our cognition of past and future objects, the objects are not present at the time.</p>
+<p>I f all cognitions were due solely to the Soul, then inas­ much as the Soul is everlasting, we would never have a cessation in our cognitions.</p>
+<p>In view of this difficulty, it lias been held, that even though the Soul may be regarded as the material or constituent cause of cognitions, it must stand m need of the aid of other auxiliary agencies, in the bringing about of cognitions.</p>
+<p>As this auxiliary agency, some philoso­ phers postulate the operation of the mind.</p>
+<p>This view however is not accepted by Prabhakara; because, he argues, by its very nature, this operation of the m ini would itself stand in need of further aiixilliaries.</p>
+<p>therefore, puts fo r­ ward, as the required a u x ila ry of the Soul, the thr Mmd with the S o u l this contact being brought about by j a certain aotion of the Mind, duo either to the effort of the ' Soul or to the 1 Unseen Agency * sot going by the previous •karman’ of that S ou l; these also, in their turn, are the effects of previous contacts; and so the infinite circle goes on.</p>
+<p>The existence of the Mind is proved by the mani­ festation of the qualities of the Soul itself, which would not</p>
+<p>1 oeso quali­ be possible without the operation of tin, mmd. ties of the.Soul are— Buijijhi or IntoUectiony Pleasure, tain, Desire, Aversion, Effort, Destiny (Unseen Force) and Faculty</p>
+<p>Dudhiis self-manifest, in the for The existence of Cognitions and ltem em bm nces;</p>
+<p>Pleasure,</p>
+<p>Pam,</p>
+<p>Desire Aversion and E ffort are apprehended by mental perception. By 'F a c u lty ’ or ‘</p>
+<p>Sam</p>
+<p>Aara’ is meant a certai power or capability imparted to the Soul by its cognitions; its existence is proved by the fact, that, unless we have seme such force intervening between the cognition of an object and its remembrance, wo cannot account for this latter. for Destiny, this always takes the form of 'Virtue am ice whose real character can be known only from Sonp ures, which alone can be the safe guide as to what is what is Vice.</p>
+<p>A ll our cognitions are not duo to M md-Soul cong.,in the perception of colour, if ^<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">3</a></sup> wore the solo cause, then the blind man would also be able; to perceive colour; it is in view o f this fact that we have to admit the agency of the external sense-organs, the Eye, &amp;c,; and as all perceptible external objects fall within five classes, we postulate Jive organs of perception; these five, along will) the Perceptive M ind which may bo regarded as the Universal Organ, form the six organs of which the Body is the abode.</p>
+<p>Thus the B ody may be defined as the abode of the six sense-organs,</p>
+<p>O f Bodies there are three kinds— (1), born of the womb, (2) born of eggs, and (3) born of sweat, kara does not accept the Vegetable body, [on the ground that we have no proofs for the view that vegetable organisms m e endowed with the six organs of perception.</p>
+<p>N or does he admit any such body as is not made of the Earth.</p>
+<p>T w o of the six organs— the Mind and the organ o f Touch— are pre­ sent. in all bodies.</p>
+<p>That the M ind is a substance is proved bv the fact of its having contacts with the S6ul and with the objects of cognition.</p>
+<p>It cannot be made of many constituent particles, as that would involve an unneces­ sary multiplication assumptions.</p>
+<p>Then again, ‘ as the Soul is omnipresent, and without parts, the M ind also were the same character, no contact between the two would possible;</p>
+<p>between tw o contact, 01 omnipresent things either there can bo no the two must be one and inseparable.</p>
+<p>H ence it follow s that the M ind is atomic in its dimension.</p>
+<p>And as it exists, and yet has no cause, it is etern al; it is extrem ely mobile, as is proved by the very swift contacts form ed by it, at the time that we have one perception follow ing another in quick suc­ cession, which must be due to the Mind com ing into contact with one perceptive organ after the other.</p>
+<p>Unless aided by the Mind, no organ can apprehend its o b je c t; as is found in the case of the absent-minded man who fails to see things even before his eyes.</p>
+<p>T he contact of the Mind with the conscious 1 Soul is duo to the endless series of virtues and vices— effects o f the past, deeds of that Soul.</p>
+<p>Thus then, the Soul is the evperienoer or enjoyer, the B ody the abode of experiences, the Sense-organs the instruments of experience; and the Objects of experience are of two kinds— Internal, in the shape of pleasure, pain, &amp;c., and External, in the shape of the Earth and the re st; and Experience consists in cognition or consciousness. It is in these five that all truth is cen tred ; there is nothing that exists that does not fall within one or other of these.</p>
+<p>The Soul as Gogniser is never cognised apart from the cognised o b je ct; nor is the Object ever cognised without the Gogniser entering into the Cognition as a necessary factor. It is what has already been explained above as ‘Triune Cognition’ under * Perception.’</p>
+<p>From this it follows that the Soul is cognised by the same means of V alid Cognition as the objects themselves.</p>
+<p>Even though in this manner, the Soul would bo that upon which the operation of cognising would come to bear, it is not the objective but the nominative agent of that operation ; just as even though the person who walks has the operation of walking bearing upon him, he is regard­ ed as the Nominative agent of the walking, and not its object­ ive ; specially as a true objective is that upon which bears the operation of something other then its e lf; which is not the case with the Soul, upon which its own action of cognising bears.</p>
+<p>Thus then, according to Prabhakara, the Soul is not self-illumined’, he could not regard it so, as he draws a distinc­ tion between Cognition and the Soul, both of w inch are regard­ ed as identical, by the Vedantin, who alone regards the Soul as self-illmninecl; according to Prabhakara it is Cognition alone that is so ; and as the Soul is something different from cognition, it cannot be so.</p>
+<p>This is plainly stated in the Pmkarampahchika (p. 51).</p>
+<p>The Soul then is that which is the substratum of the self-illumined cognition, in which it also enters as the cognitive element o f ‘I ’, which is insepar­ able from all cognitions.</p>
+<p>The cognition of the Soul being obtainable only along with the cognition of some other things, it is only natural that during sleep, when no things are actually cognised, there should be no cognition o f the Self. D uring the ‘fourth’ or highest stage of consciousness, how­ ever, the Soul is present, m erely as something existing, a pure esse subsisting as the substratum of the collective cognition o f all things taken together.</p>
+<p>W hile putting forw ard the above view with regard to the Cognition of the Soul, the I ’rabhvhara rejects the other tw o theories,— (1) the hypothesis o f the L ogician that the Soul is perceived by the mind ; this view is rejected on the ground that under this hypothesis the Soul would becom e the perceiver as well as the perceived, which is absurd; this absurdity the lH'abhahara has tried to explain away in his own case, as shown in the preceding paragraph ; but the real ground for rejecting the Logician’s view appears to lie in the fact that, so long as the Cognition of the Soul can be explained either by self-lum inosity, or by making it a part and parcel of the cognition of all things, there can be no justification fo r postulating an independent mental perception for the Soul; (2) the second hypothesis rejected is that o f the V edm itin, according to whom the Soul is self-illum ined; this view m ay be thus briefly stated</p>
+<p>“ Illumination is the purpose served by all means of know­ ledge ; as such, these are necessary only in the case of the cognition of such thiags as are by themselves devoid of in­ herent lum inosity; the Soul however is by its very nature illum ined; and as such does not stand m need of any other means of knowledge ; the ordinary object of cognition cannot regarded as self-luminous, because in that case every object would be always cognised and cognisable ; hence we could not account for sleep and such other apparently uncons­ cious states of the S o u l; during w hich states the cognition is not manifested, because it does not exist at the tu n e; during final Release also, the self-lum inosity of the Bout does not cease ; as if it did, then, there being nothing pre­ sent in consciousness during final release, this would not be som ething desirable.”</p>
+<p>This V a&#36;in ta view is rejected by Prabhakara on the follow ing grounds : — If the Soul were self-illumined, it would be present in consciousness during the state of Deep Sleep also, just as during the waking, dreaming and fourth states; as that which belongs to a thing by its very nature can never be set aside from i t ; and as self-luminousness would belon g to the Soul by its very nature (according to the Vedantin), it could never cease, in whatever state the Soul m ight bo. And further, so long as we can explain all our consciousness the hypothesis of the self-lum inosity of cognitions, under there is no reason w by anything else should be regarded as self-luminous. That; the Soul is not the same as the Cognition has already been shown above.</p>
+<p>A ccording to Kumarila also, the Soul is different from the body, and eternal (Shlokavartika, Atmavada, 7 and 147); and omnipresent (Ibid. 20, and also Tankramrtika, Translation, p. 516).</p>
+<p>But he holds the Soul to be either the substratum</p>
+<p>(,Shlokavctrtika, or the object</p>
+<p>Atmavada, 110) (Ibid. 126) of the notion of T Shastrappihii, p. 100), which enters into all acts of cognition; while according to Prabhakara, the Soul is that notion o f'I* itself {see above, § 8). Kum arila holds that the Soul is not self-luminous, bub known by mental perception (Shastradipika, p. 101), which latter fact Prabha­ kara denies. Kumarila again, with the Vedan, in regards the Soul to be of the nature of pure Consciousness ( Shlokdvarkika, Atm avada 73, and Tanimvartika, Translation, p. 516), while according to Prabhakara, consciousness is only a quality o f the Soul.</p>
+<p>Unlike the Vedantin however, Kumarila holds the Soul to be many, but indivisible, being eternal and om nipresent (Tantravartika, Translation, p. 521 and Shas* iradlpika p. 102).</p>
+<p>A ccording to Prabhakara, the Soul, in its liberated state, continues to exist as a mere esse, *sat</p>
+<p>W hat proof is there, it is asked, for the assertion that the Soul continues to exist as an esse, free from , and beyond, all perceptible things ? The answer to this is that it is an universally recognised fact that anything that exists, without having been brought into existence by a cause, is im perishable; as is the case with AkUsha for instance; it is also admitted that the Soul exists, as also that it is not brought into existence by any cause; hence it must follow that the Soul is imperishable.</p>
+<p>The Soul again is omniproseat, like the Akcisha; but its properties—pleasure, pain, &amp; c.— cannot manifest themselves * anywhere except in a b o d y ; as the manifestation o f the properties of the Soul can bo brought about roly by the contact of the Soul with the Mind, and the Mind cannot subsist apart from the body.</p>
+<p>This omnipresence o f the Soul obviates the necessity of postulating movement for it. JSTor is the Soul perceptible anywhere else except in a b o d y ; ,as by itself, it is beyond the reach of the senses; hence its mperceptibility not incompatible with the fact that the dimension of the Soul is the largest,— which is only another name for om nipresence; and Prabhakara, on this account, denies that the Soul is of the size of the atom ,or of that of the body it ensouls.</p>
+<p>Even though the Soul is omnipresent,, cannot experience what is going on in another b od y; because all experiencing needs certain bodies and organs, the upon the past karma o f the nature of which depends experien cer; hence a particular Soul can experience only that which goes on in the body equipped with the organs brought about by the past karma of that Soul.</p>
+<p>This leads to the question as to whether the Soul is one and the same in all beings as held by the Ved&amp;ntin, or one distinct in each body as held by the Logician and the Saukhya.</p>
+<p>Prabhakara, as also KumBrila, favours the latter view ; and that for the follow ing reasons :—</p>
+<p>In the case of other bodies, we infer the presencetherein of the Soul, only from certain activities m anifesting therein, not accountable without the presence of the S o u l; howsoever deeply we ponder over it:, we feel it to be not the same soul as our own, but something that is always known as the not-my-soul, for the person who has inferred its presence in the other b o d y ; in fact it is always known as another S o u l; what we feel is that, just as the activities of m y body are due to the effort o f my Soul, which ensouls my body, so the activities of that other body are duo to the effort of another soul, which ensouls that b o d y ; we never look upon the activities o f another person as due to our own effort.</p>
+<p>W e always find a distinct difference between the JDharma-Jdharma and the consequent</p>
+<p>Pleasure-Pain different persons.</p>
+<p>All these are qualities of the S o u l; conse­ quently if the Soul were one only, the same in all persons, its qualities also would be the same in ail bodies ensouled by i t ; and thus the J) karma, &#36;c., of one person w ould be the same as those of another person ; and the resultant experiences of the tw o would also be the sam e; that is, when one person would be happy, the other also would be happy, and so on. N or would it be right to bring forward against this reasoning the fact of the localisation of pain, wherein, even though pain is felt by the Soul ensouling the whole body, it is actually felt as localised in only a particular part of the body— e. g., the leg, the arm, and so forth.</p>
+<p>Because as a matter of fact, in all cases the pain is felt by the Soul o n ly ; and it subsists also as a quality in the Soul o n ly ; and is is only what causes the pain,— e. g., heat or cold— that is present in the part of the</p>
+<p>A s regards the Yedantin’s body, where the pain is localised. conception that— c just as the sun, though one only, yet, when reflected in different substances, becomes endowed with, distinct properties, so the Soul also, though one only, yet as ensouling different bodies, becomes endowed with diverse qualities’,— it has to be observed that the analogy in this case is not quite correct; as in the case of the Sun, the qualities that appear different are only those that belong to the reflect­ ing medium and not to the Sun which is reflected; and bo if the analogy were true, the diverse qualities appearing in connection with the Souls would also belong to the bodies ensouled, and not to the S oul; while as a matter of fact, it cannot be denied that pleasure, pain, &amp;c,, are qualities of the Soul, and not of the body, or of any other accidental adjuncts of the Soul.</p>
+<p>Section (3)— Sub-section (2).</p>
+<p>Moksa— L iberation</p>
+<p>The Liberation of the Soul, according to Prubhakara, consists in the disappearance of all dharma and adJiarmad It is on account of the dharma and adharma accruing to the Soul that it is born in various bodies ; consequently .when ! there is an entire disappearance of all dharma and adharma, * there remains nothing that could lead the Soul to be born again into any b o d y ; and when the Soul ceases to have any -connection with bodies,— and also with the organs, &amp;c.,— all his metempsychic troubles are ended, and he is fr e e.</p>
+<p>As to how all this comes about, the follow ing explanation given:— (1)</p>
+<p>First o f all, the man becomes disgusted with the troubles that he has to undergo during mundane exis­ tence.;— (2)</p>
+<p>finding the pleasures of the world also to be invariably accompanied by some sort o f pain, he comes to lose all interest in, and longing for, pleasures a lso ;— (3) he turns Ins attention towards Liberation ;— (4) he ceases to perform such deeds as are prohibited and which load to trouble, as also from those that are prescribed only as leading to some sort of happiness here or hereafter;— (5) he attenuates ail eviously accrued aand adharma, by undergoing th dharm experiences resulting tram them;</p>
+<p>(6) he destroys the sole receptacle or abode: ot his experiences by the knowledge of the Soul along with such auxilliaries as contentm ent, self-control, and so forth,— all of w hich are laid down in the Scriptures as tending to put a stop to the further return of that Soul into the w o r l d a n d it is only when all this has come about that the Soul is free.</p>
+<p>The Y edic texts speaking of the ‘ non­ return to this world * cannot be regarded as mere Arthavada; because the knowledge o f the Soul not being laid down as subservient to anything else* the result spoken of must bo regarded as a qualification for the man entitled to that know ledge.</p>
+<p>There does not appear to be much difference on this im portant point between Kum arila and Prabhakara; The JBhtilta view of Liberation we find stated in the Shlokar vartikoi, chapter on Sambandhaksepaparihara, Shlokas 108-110, in the follow ing words—</p>
+<p>(p or those that have realised the real character of the Soul, all their past Karma having been exhausted by ex ­ perience, and there being no further Karm ic residua to wipe off,— there is no further body; as the Soul is burdened with a body only for the experiencing of the results of Karm a; therefore, one desiring Liberation should not engage in such actions as are either prohibited, or are enjoined with a view to material resu lts; but he should continue to perform those that are prescribed as necessary duties, in order to avoid the sin of the neglect of such duties. ’</p>
+<p>The JVyaynratnnkara and the Kashika, on Shi.</p>
+<p>106, go on to add th a t--‘ Liberation m ust consist in the destruc­ tion of the present body, and the non- production of any further b o d y .’</p>
+<p>A nd the</p>
+<p>Prakaranapanchika find the Prabhakara view briefly stated that— ‘ Liberation is the absolute cessation of the body, caused by the disappear­ ance of all dharma, and orlharma, '— and ‘ not by Knowledge 1 edge ’ (adds KnmSrila, SIdo. Va., SambandlwPppapariham, Shi. 103).</p>
+<p>Both are also agreed as to the negative character of Liberation., as otherwise it could not be eternal (Shlo. 105-107)</p>
+<p>They are also agreed as to Liber tun not being a mere cessation of pain (as there being no body, t he Soul is free, not only from pain, but from pleasure also); or a mere blissful state (as ■without the body, the Soul can have no experience, and bliss is only a kind of experience).</p>
+<p>[See Pra-paii. p. 153, and Shlo-Vur.</p>
+<p>SambandhUkscpaparihara 105].</p>
+<p>Section (3)— S ub-section (3).</p>
+<p>Ood.</p>
+<p>The Prdbhukara denies a creator for the Universe,; Even though he admits that the Universe is made of cons­ tituent parts, and as such it must have a beginning and an end '• in time,-—yet he finds no reason for believing that the Universe, as a whole, had a beginning at any one point of time, or that it would all come to an end at any one poin t; hence if the constituent factors of the Universe have a begin' ning, they must have beginnings one after the other, and they must also cease one after the other; in fact this is what is actually found to be the case in every-day experience. Thus then, if it were true that certain factors of the Universe are brought into existence ultra-munda no Supervisor of „Dharma-AoUiarma, this could not be true for the entire Universe, as a whole.</p>
+<p>For instance, the bodies of all men and animals are found to be produced by the func­ tioning of the parents, and not by a supervening agency; and this fact will enable us to infer the same with regard to the bodies of all animals, past and future also. *</p>
+<p>Nor is there any force in the Logician’s argument that onr Pharm a-Adharma must have for a supervisor a being<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">4</a></sup> possessed of intelligence higher than our own.</p>
+<p>Because the JDharma-Adharma of the body that is the product of these must always belong to the same intelligent being to whom the body belongs; any being, howsoever intelligent, can never have any knowledge of the JDharma-Adharma of any other being ; hence the ultra-mundane * God ’ can have no knowledge of the Jpharma or Adharma of the beings born as men, animals, &amp;c.; and without such knowledge he could not exercise any intelligent control over them ; * God ’ could not perceive JDharma by his senses, as JJharma is absolutely imperceptible; nor could he perceive it by his mind alone, as the mind by itself can not perceive things outside the body, and the JDharma of all beings born in the world would alway s be outside the body occupied by the mind of he perceiving person, ‘ G od.'</p>
+<p>Then again, it becomes necessary to examine the charac­ ter of the ‘ supervision ’ that ‘ God’ is said to exercise over JDharma and Adharma.</p>
+<p>This ‘supervision’ cannot be of the nature of contact or conjunction; because JDharma and Adharma being qualities are not capable of conjunction, which is possible for substances only,</p>
+<p>Nor could it be in the form of SamavUga or inherence ; as the JDharma- Adharma inhering in other Souls could not inhere in the * God.’</p>
+<p>And as these two are the only possible alternative forms of relation, no other kind of ‘ supervision * is possible,</p>
+<p>In the case of ordinary agents,— the carpenter, for instance,— the * supervision’ consists in their contact with the tools and implements; and this is not found to be possible in the case of 1 God. ’</p>
+<p>Nor is it possible for the operations of ‘ God* to have any effect upon JDharma-Adharma; because, being qualities, they could not have any actions bearing upon them. Nor can the action bringing about the creation be held to lie in the atoms, which operate under the Will of * God; because in all our experience, we never come across ary Such c supervision ’ or ‘guidance’; as all ‘ supervision ’ or ‘ gui­ dance’ is found to be done by the Soul over that body which ifc ensouls by virtue of its JDharma and Adharma; and the atoms can not bo said to be such a body of ‘ God’; hence he could not guide the activity of these.</p>
+<p>Even if we grant such a ‘ body ’ for ‘ God,’ the activity of the body could not be due to mere wish; it must be due to an effort put forth by</p>
+<p>Nor could the wish be eternal, as, in that case, the him. activity of the atoms also would be eternal, which would lead to the absurdity of an unceasing creation.</p>
+<p>The argument that the Logician puts forward proof his</p>
+<p>‘ G od’</p>
+<p>that,</p>
+<p>“ The body must have a. supervisor, because it is non-intelligent.”</p>
+<p>To this his opponent opposes the counter-argument that God cannot be the Supervisor, because he cannot have any motive in doing so ; we cannot deny the truth of the proposition that there is intelligent supervision only in cases where - soue purpose of the supervisor is served by it.</p>
+<p>TIren again the same argument that would prove the existence of the intelligent supervisor would also prove that supervisor to be a bodied or corporeal being; as the</p>
+<p>Logic-iatl bases' his argument upon the analogy of the carpenter supervising and guiding the making of wooden article'3 &gt; an(f as this car­ penter is a bodied being, the analogy, ext,6n&lt;1ed. a little farther would prove this supervising * God’ ah'0 to be a bodied being; but at the same time we know ^ a t no bodied being can exercise any intelligent control ovc,r suc^ subtle things as the atoms, pharma and Adharma.</p>
+<p>jT’jVen if he did, he would himself, as a bodied being, have to b&gt;? the creation of another Creator or Supervisor, and so on, ad injin^um.</p>
+<p>Thus then no supervision of the creation of the IJni&gt;,erse being possible it has to be regarded as a. never-ending process of things coming into existence and passing out of ifc, under the influence of the JPharma and Adharma of the S011^3 ensouling fae bodies coming into touch with, those things'; and there is thus,no room for the assumption of an ultra-cosmic ‘ God,’</p>
+<p>3. Kumarila’s views in regard to ‘ God ’ are found in the ShlokavSfrtika, ‘Sambandhaksepaparihara’. He also denies the creation (sldoku 47) and dissolution (68) of the Universe as a whole (113); he bases his denial of the creator on the same grounds as that of the * omniscient person.’ (47-59 ; 114-16).</p>
+<p>S ection (4).</p>
+<p>P a d a r th a s— T hings op the W obld.</p>
+<p>According to Prahakara the external world is real; the stock argument of the Idealist— ‘ Cognitions have no real counterpart in the external world,— because they are cogni­ tions,— like dreams’— being rejected ; (1) on the ground of its being contrary to all experience; and (2) by showing that dreams also are not absolutely devoid of real counterparts in be external world (see above, Sec. 1).</p>
+<p>-As. regards the constituents of the Universe— called ‘patter tiu f.5’ 0r ‘ categories ’ — we have not been able to find in any Fra bhakara work, a systematic statement of what</p>
+<p>W e believe such a these are, ab cording to Prabhakara. isystematic statement is contained in the * Pro.meyapUrayana ’ mentioned in the ■ Prakaranapanchika, on pp. 110-11; from its name it appears to be a chapter of this latter work, following closely upon the chapter on ‘pramanas' called the * PramanaparUyam.</p>
+<p>In the p r i n ^ edition of the work however we do not find any such c h a p ^ .. nor }8 p found in the portion wanting in the printed tex&gt;'-}— manuscripts of which have just come to hand from Travarjcore&gt; our information on this po­ int depends upon stray declarations in the Prakaranapanchika, and upon a comparat jVe}y recent work, called the * Sarvasiddhantarahasya' Fnrm tins latter work we glean the following:— The ‘ padarlhas' according to Prabhukara, are— (.1) Pravya or Substance, (2) Quna or Quality, (3) Karman or Action, (4) admUnya or Generality, (5) Paratantrata (Subsistence or</p>
+<p>PrUbhiI, 88.</p>
+<p><em>Scan pages 83–100 of the <a href="https://www.indianculture.gov.in/rare-books/title=Prabhakara_School_of_Purva_Mimamsa/nid=240812">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p83-1">
+<p>Sharfradipika, pp. 53—54.</p>
+<p>f Hid, p, 55.</p>
+<p>Brabha. 7L&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>Shdstrad pikfe, p. 05.</p>
+<p>j Sh&amp;stradipika, p. 65.</p>
+<p>P rabb.U , 7 3.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>tact only ; c.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>The Prablxakara view is set forth in great detail in the Prak-Pah. p. 137, &amp;c,</p>
+<p>Prabha. 85.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="explanation-of-niyoga-question.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. EXPLANATION OF &#39;NIYOGA&#39; QUESTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. EXPLANATION OF 'NIYOGA' QUESTION
+</div>
+</div>
+</a>
+<a href="things-of-the-world.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. THINGS OF THE WORLD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. THINGS OF THE WORLD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

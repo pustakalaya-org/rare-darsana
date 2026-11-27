@@ -1,0 +1,646 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240636-text/xv-the-elements.html">
+<link rel="prev" href="xv-sense-organs.html">
+<link rel="next" href="xvi-controlling-faculties.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. XV.— The Elements - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-xv-the-elements" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. XV.— The Elements
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Path of Purity (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-page.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Page
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-path-of-purity.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Path of Purity
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="act-xiv-exposition-of-the-aggregates.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Act XIV —Exposition of the Aggregates
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xv-sense-organs.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. XV.—Sense-Organs
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. XV.— The Elements
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="xv-the-elements.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. XV.— The Elements
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-xv-the-elements" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 XV.— The Elements
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="xvi-controlling-faculties.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. XVI.— Controlling Faculties
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xvi-the-truths.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. XVI.— The Truths
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exposition-of-the-plane-of-understanding.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Exposition of the Plane of Understanding
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xviii-exposition-of-the-purity-of-views.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. XVIII.—Exposition of the Purity of Views
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exposition-of-transcending-of-doubt.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Exposition of Transcending of Doubt
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exposition-of-purity-in-the-knowledge-and-discernment-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Exposition of Purity in the Knowledge and Discernment of the (Right) and the Wrong Paths
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xx-the-path-and-not-the-path.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. XX.—The Path and Not the Path
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxi-knowledge-and-discernment-of-progress.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. XXI.—Knowledge and Discernment of Progress
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exposition-of-purity-in-knowledge-and-discernment.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Exposition of Purity in Knowledge and Discernment
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxii-knowledge-and-discernment.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XXII.—Knowledge and Discernment
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="exposition-of-the-advantages-of-developing-understanding.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Exposition of the Advantages of Developing Understanding
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+Conclusion
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="epilogue.html" class="md-nav__link">
+<span class="md-ellipsis">
+Epilogue
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-xv-the-elements" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 XV.— The Elements
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-xv-the-elements">Chapter 3: XV.— The Elements<a class="headerlink" href="#chapter-3-xv-the-elements" title="Permanent link">&para;</a></h1>
+<h2 id="31-xv-the-elements">3.1 XV.— The Elements<a class="headerlink" href="#31-xv-the-elements" title="Permanent link">&para;</a></h2>
+<p>Then come immediately after hese the elements which are eighteen in number: namely:—eye-element, form-element, eya-consciousness-element; ear-element, sound-element, ear-consciousness-element ; nose-element, odour-element, nose­ conscious ness-element ; tongue-element, taste-element , tongue-consciousness-element; body-element, touch-element, body-consciousness-element ; mind-element, idea-element, mind-consciousness-element. Herein,</p>
+<p>From meaning, characteristics and the rest,1 2 3</p>
+<p>Series, and also relative extent,</p>
+<p>Enumeration, causes and withal8</p>
+<p>Considerations—hence we judgment frame. Of these, as regards the meaning, that which enjoys is the eye; that which manifests itself is the shape; consciousness of the eye is eye-consciousness.</p>
+<p>In this way [485] should decision be understood from the distinctive sense.</p>
+<p>Generally, it is called element because it disposes, it carries, it is the disposing, by it the disposing is made, or in it something is kept.4 5 For among mankind, the elements, being severally fixed as reasons, dispose of the ill of the round of rebirths which is of various kinds, just as the elements of gold and of silver and so on, give rise to the gold and silver and so on. And the meaning is: sentient beings carry it, bear it along, as porters carry the burden.</p>
+<p>And it6 is just the disposing of ill, since it obeys no man’s will.</p>
+<p>And by means of these elements as reasons, beings dispose of the ill of the round of re-births. And the meaning is: the ill thus disposed of is placed, put in<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">1</a></sup><sup id="fnref:p77-2"><a class="footnote-ref" href="#fn:p77-2">2</a></sup><sup id="fnref:p77-3"><a class="footnote-ref" href="#fn:p77-3">3</a></sup><sup id="fnref:p77-4"><a class="footnote-ref" href="#fn:p77-4">4</a></sup><sup id="fnref:p77-5"><a class="footnote-ref" href="#fn:p77-5">5</a></sup> ^^^heln(elem ents, e.g., in eye, and so on)</p>
+<p>Thus each state among the eye and so on, as it arises disposes, carries. virtue of such meaning it is called an element.</p>
+<p>Further, it is not with these worldly elements as with what is known as the self of the sectarians which intrinsically does not exist. They do [exist and] carry their own intrinsic nature; thus are they called elements.</p>
+<p>And as in the world the constituents of atones such as the variegated yellow orpiment, red arsenic, are called elements, so are these (the eye and so on) like the elements; they are elements for they are variegated and are constituents of knowledge and of the knowable.</p>
+<p>Or, the name “ element ” is to be understood in regard to those constituents of a personality called the five aggregates, just as the name “ element ” is used concerning the fatty substances, blood and so on, which are the constituents, mutually distinguished by dissimilar characteristics, of the group known as the body. And these states, the eye and so on, are also distinguished from one another by dissimilar characteristics.</p>
+<p>Moreover, “ element” is a synonym just for absence of the soul.1 Accordingly the Blessed One, with intent to eradicate the idea of the soul, has taught the lesson of the elements in such passages as, “ Monk, this person is wade up of the six elements.’ Hence, according to the meaning given, decision should be understood as to the sense thus: the eye, that is the element, thus the iye-element . . . mind-consciousness, that is the element, thus raind-consciou sness-element.</p>
+<p>By way of “ characteristics and the rest” —Here decision should'also he made by way of the characteristics and so on of the eye and so forth. And their characteristics and so on should be understood in the way mentioned in the Exposition of the Aggregates.3</p>
+<p>“ By series ” — here also the serial order of instruction from among the order of arising and so on mentioned previously4 is in place.</p>
+<p>It is stated by way of determining the sequence of cause and effect. For the element of eye and the element i Jiva.</p>
+<p>i 2 Majjhtma iii, 239.<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">6</a></sup><sup id="fnref:p78-2"><a class="footnote-ref" href="#fn:p78-2">7</a></sup> of visible object together form the cause, and the element of eye-consciousness is the effect, the same everywhere. “ By relative extent” means to that extent.</p>
+<p>[486] In the various passages of the Sutta and Abhidhnnuna there are mentioned other elements (than these eighteen) such as: the radiance-element, the beauty-element, the space-infinityelement, the conaeiousness-infinity-element, the nothingnesssphere-element, the neither-perception-nor-non-perceptionsphere-element, the perception-and-feeling-cessation-c'lement. the element of sense-desire, the element of ill-will, the element of cruelty, the element of renunciation, the element of benevo­ lence, the element of kindness,1 the element of ease, the element of ill, the element of joy, the element of grief, the element of indifference,i * 3 the element of ignorance,® the element of effort, the element of exertion, the element of endeavour,3 the low element, the average element, the excellent element,4 the earth-element, the water-element, the fire-element, the air-element, the space-element, the consciousness-element,® the conditioned element, the unconditioned element,® the world of various elements and of diverse elements.7</p>
+<p>If some one should ask: ” This being so, why is the limit fixed at eighteen, and not by virtue of all these (thirty-five) elements ?” the reply would he that it is because all the elements which exist in their true nature are included in the eighteen. For the element of matter is just the radiance-element.</p>
+<p>And the beauty-clement is bound up with matter (or visible object). Why 1</p>
+<p>Because it is a mark of beauty. The mark of beauty is indeed the element of beauty; it is never freed from matter and so on.</p>
+<p>Or, matter and so on which are the objects of moral resultant consciousness being the element of beauty, the element of beauty is just matter and so on.</p>
+<p>In the elements of space-infinity and so on, thought (cittam) is the element of mind-consciousness, the remaining (associated states) are the element of state.</p>
+<p>I he perception-and-feeling-cessation-clement does not exist in its i Samyutta ii, 150-152.<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">8</a></sup><sup id="fnref:p79-2"><a class="footnote-ref" href="#fn:p79-2">9</a></sup><sup id="fnref:p79-3"><a class="footnote-ref" href="#fn:p79-3">10</a></sup><sup id="fnref:p79-4"><a class="footnote-ref" href="#fn:p79-4">11</a></sup><sup id="fnref:p79-5"><a class="footnote-ref" href="#fn:p79-5">12</a></sup><sup id="fnref:p79-6"><a class="footnote-ref" href="#fn:p79-6">13</a></sup> intrinsic nature; it is just the cessation of the twofold element (of mind-consciousness and of state).</p>
+<p>The element of sense-desire is just the element of state.1</p>
+<p>As it has been said: “ What, therein, is the element o f sense-desire ? . . . Thought, applied thinking, wrong imaginings, which are connected with sense-desire.”a Or the eighteen elements (are the element of</p>
+<p>As it has been said: “ F rom the waveless deep o f sense-desire). woe beneath up to the heaven above o f the P a ra h im tta Vasavatti devas inclusive . . . whatever has there its range, and is therein included, whether it be aggregate, element or sphere - . . matter, feelin g, perception, activities, cognition : this is called the element o f sense-desire.” 2 [487] The element of renunciation is the element of state.</p>
+<p>So also is the element of mind-consciousness from the saying, “ A ll moral states are the element o f renunciatiem.’ ’2 The elements of ill-will, of cruelty, of benevolence, of kindness, of ease and ill, of joy and grief, of indifference, of ignorance, of effort, of exertion, of endeavour, are elements of state.</p>
+<p>The low. average, excellent elements are just the eighteen elements.</p>
+<p>For the eye and so on which are inferior, medium, superior, are the low, average, and excellent elements re­ spectively.</p>
+<p>Directly speaking, the immoral element of state and the element of mind-consciousness are low element; both these kinds of element and the eye-element and so on which are worldly, moral, indeterminate, are average element; the element of state and the elements of mind-consciousness which are transcendental, are excellent element.</p>
+<p>The elements of earth, of fire, of air, are the tangible element. The elements of water and of space are elements of state. The element of consciousness is an abstract of the seven consciousness-elements beginning with eye-consciousness.</p>
+<p>The seventeen elements and a portion of the state-element are the conditioned element. A portion of the state-element is the unconditioned element.</p>
+<p>The world of various elements and of diverse elements is just the different kinds of the<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">14</a></sup> eighteen elements.</p>
+<p>Thus only the eighteen are mentioned since all elements existing in their intrinsic natures are included therein.</p>
+<p>The eighteen are also stated for the purpose of removing the error of those people who imagine a soul in consciousness which has the intrinsic nature of cognizing the object.</p>
+<p>For there are people who imagine a soul in such consciousness.</p>
+<p>To them has the Blessed One pointed out its variety through the divisions of the mind-element and rnindconsciousness-element of the eye, ear, nose, tongue and body, and its impermanence on account of its dependence on the cause of the eye and visible form and so on, and desirous of eradicating the long-latent idea of the soul he has declared the eighteen elements. Furthermore, he has declared them in accordance with the wishes of beings who are ready to receive instruction.</p>
+<p>And the eighteen have been declared in accord­ ance with the wishes of those beings who are ready to receive instruction as a result of this discourse, which is neither too abridged nor too detailed.</p>
+<p>For he has taught the Law by methods short</p>
+<p>And long, so that the darkness in the hearts</p>
+<p>Of creatures tamable is in a trice</p>
+<p>Destroyed, when struck by the Good Dhamma heat. “ Enumeration ” —first, the element of eye by virtue of the sensitive organism of the eye1 is considered as one state by origin.</p>
+<p>[488] And the same with the elements of ear, nose, tongue, body, form, sound, smell, taste by virtue of the sensitive organisms of the ear, and so on.</p>
+<p>The element of touch is considered as three states by way of earth, fire and air; the element of eye-consciousness as two states by way of moral and immoral resultant.</p>
+<p>And the same with the elements of ear-, nose-, tongue-, body-consciousness.</p>
+<p>Mind-element is considered as three states by way of five-dooradverting, moral and immoral resultant, and receiving. The element of state is considered as twenty states by way of three non-material aggregates, sixteen subtle material qualities and the unconditioned element. Mind-consciousnesa-<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">15</a></sup> element is considered as seventy-six states by way of the remaining classes of moral, immoral, indeterminate conscious­ ness. Thus decision also should be understood here by way of enumeration. “ Causes” —here the element of eye renders service to the element of eye-consciousness by six causes by way of the relations of dissociation, pre-existence, presence, non-absence, dependence, controlling faculties.</p>
+<p>The element of visible form renders service to it by four causes by way of the relations of pre-existence, presence, non-absence, object.</p>
+<p>Likewise the elements of ear and of sound and so on. render service to the elements of ear-consciousness and so forth.</p>
+<p>And to these five classes of consciousness the element of adverting mind renders service by fi ve causes by way of the five relations of immediacy, direct immediacy, non-presence, absence, immediate sufficing condition.</p>
+<p>And by way of these five relations the elements of this fivefold consciousness render service to the receiving mind-element, which in turn renders service to the examining mind-consciousness-element, which in turn renders service to the deciding mind-conseiousnesselement, which in turn renders service to the apperceptions] mind-consciousness-element. And the apperceptional mind-consciousness-element renders service to the immediately succeeding1 apperceptional mind-consciousness-element by six causes, namely, those five mentioned above and repetition. This is the manner at the five doors.</p>
+<p>And at the mind-door by the five relations mentioned above, the element of subliminal consciousness renders service to the element of advert mgmind-consciousness, which in turn renders service to the apperceptional mind-consciousness.</p>
+<p>The demerit of state? renders service to the seven elements of consciousness by many relations, such as co-existence, reciprocity, dependence, association, presence, non-absence, and so on.2 The eye-element and so on, and some of the elements of state render service to some of the mind-consciousness-elements by means 1 Bead anantardya.<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">16</a></sup></p>
+<p>relations of object and so forth.</p>
+<p>To eye-consciousness - element and so on, not only do the eye and visible form and so forth render service, but also the light of the sun and so on. Hence said the teachers of old: “ Eye-consciousness arises depending on the eye, visible form, light., wise attention.</p>
+<p>[489] Ear-consciousness arises depending on the ear. sound, ear-hole, wise attention.</p>
+<p>Nose-consciousness arises depending on the nose, smell, air, wise attention. Tongue-consciousness arises depending on the tongue, taste, watery element], wise attention. Body-consciousness arises depending on the body, touch, earth[y element], wise attention. Mind-consciousness arises depending on the life-continuum, mind, idea, wise attention.” This herein is the abridged account. The detailed account of the different kinds of causal relations will he made clear in the exposition of the Causal Genesis.1 Thus herein is decision to he understood by way of causes. “ Considerations</p>
+<p>— here decision is to be understood by viewing the elements, is the meaning.</p>
+<p>For all the con­ ditioned elements are to be regarded as devoid of intrinsic naturei 2 either in the past or in the future; as being empty of eternity, pleasantness, happiness, individuality; and as being connected with causes.</p>
+<p>But distinctively, of them the element of eye is to be regarded as the surface of a drum, the element of visible form as the drum-stick, the element of eye-conscious­ ness as the sound. Further, the element of eye is to be regarded as the surface of a mirror, the element of visible form as a man’s face, the element of eye-consciousness as the image of the face.</p>
+<p>Or, the element of eye is to be regarded as sugar­ cane and sesame, the element of visible form as the rod of the pressing machine, the element of eye-consciousness as the sugar-cane juice and sesame oil. Again, the element of eye is to be regarded as the fire-kindling plank,8 the element of visible form as the fire-kindling sticks,3 the element of eye-consciousness as the fire. And the same with the elements of car and so on. The element of mind is to be regarded as</p>
+<p>2 Vivitta. i Below, Ch. XVII.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">17</a></sup> tffiirforerunner and follower of the elements of eye-consciousness and so on, as they arise.</p>
+<p>The aggregate of feeling in the element of states should be regarded as a dart and a stake; the aggregates of perception and activities, from being con­ nected with the dart and stake of feeling,1 should he regarded as disease.</p>
+<p>Or the perception of average men, as producing the pain of (unfulfilled) desire should be regarded as the empty closed fist, or from seizing the general characteristics of unreality, as the forest deer.8 The activities, from throwing one into rebirth, should be regarded as men who throw one into a fire-pit, or from being followed by the pain of birth, as thieves pursued by the king’s men, or, from being the root-condition of the continuity of aggregates, carrying disadvantages of all kinds, as the seeds of a poisonous tree.1 * 3 Matter (or visible form) should be regarded as a razor-wheel because it is a sign for danger of various kinds.4 The unconditioned element should be regarded as death­ lessness, peace and security.</p>
+<p>Why ?</p>
+<p>Because of its oppo­ sition to that which carries disadvantage of all kinds.</p>
+<p>[490] The element of mind-consciousness, from its not determining as to the objects, should be regarded as a forest-monkey; from the difficulty of bringing it under control, as a, wild horse; from its falling on any object it pleases, as a stick thrown into the sky; and from its connection with the assumed appearance of the various kinds of vice such as greed, hate, it should be regarded as a nautch girl. Thus is ended the fifteenth chapter called the Exposition of sense-organs and elements in the section of the development of understanding in the Path of Purity, composed for the purpose of gladdening good folk.<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">18</a></sup><sup id="fnref:p84-2"><a class="footnote-ref" href="#fn:p84-2">19</a></sup><sup id="fnref:p84-3"><a class="footnote-ref" href="#fn:p84-3">20</a></sup><sup id="fnref:p84-4"><a class="footnote-ref" href="#fn:p84-4">21</a></sup></p>
+<p>CHAPTER XVI [491] EXPOSITION OF THE CONTROLLING FACULTIES AND</p>
+<p>THE TRUTHS</p>
+<p>[Controlling Faculties.] T he controlling faculties, pointed out immediately after the elements are the twenty-two controlling faculties, namely: eye-faculty, ear-faculty, nose-faculty, tongue-faculty, bodyfaculty, mind-faculty, woman-faculty, man-faculty, life-faculty, bliss-faculty, ill-faculty, joy-faculty, grief-faculty, indifference-faculty, faith-faculty, energy-faculty, mindfulness-faculty, concentration-faculty, understanding-faculty, I-shallcome-to- kno w- the - unknown - faculty, perfected - knowledge - faculty, one-who-has-come-to-know-faculty.</p>
+<p>Therein:</p>
+<p>From meaning, characteristic and so forth,</p>
+<p>And series, whether there division be,</p>
+<p>And function, plane : thus knowing we decide.</p>
+<p>“ Meaning”— the meaning of eye and so on has been set forth as: it takes delight or reveals itself, thus is it eye and so on.</p>
+<p>Of the last three terms, the first is called the faculty of I-shall-come-to-know-the-unknown because it has the sense of controlling faculty, and it arises in one who practises to the end that “ I shall come to know the path of deathlessness or the law of the Four Truths, not known previously.”</p>
+<p>The second is called the Perfected-Knowledge-Faculty because it keeps on knowing (the Four Truths) and it has the sense of controlling faculty.</p>
+<p>The third is called the One-who-hascome-to-know-faculty because it has the sense of controlling faculty, and it arises in one who has destroyed the cankers and who has come to know the Four Truths, wherein he has accomplished the function of knowledge. What then is this sense of controlling faculty %</p>
+<p>It means</p>
+<p>581 N^^%&amp;/indication of control (inda).} what is taught by the T-oifM " '(inda)1 2 what is seen by the Lord (inda),2 what is brought about3 by action (inda), what is used.4 by the Lord (inda)2 All these meanings are proper, each in its place.’ - For the Blessed One, the fully Enlightened One is inda because he is the supreme overlord; and moral and immoral acts are inda because no one can be overlord among actions.</p>
+<p>Therefore here [492] the controlling faculties which are produced by action indicate moral and immoral action, and are brought about by such action.</p>
+<p>Thus they are controlling faculties in the sense of indicating action (inda) and of being brought about by action (inda).</p>
+<p>And all of them have been explained and fully understood according as they really are by the Blessed One.</p>
+<p>Thus are they controlling faculties in the sense of being taught and seen by the Lord (inda).</p>
+<p>And some of them have been used5 by the Blessed One, the Lord of sages, for the needs of life,® some as means of developing.</p>
+<p>Thus are They con­ trolling faculties in the sense of being used by the Lord (inda). They are also controlling faculties in the sense of sovereignty, which is called the dominant influence. For the dominant influence of the eye and so on is effected at the proceeding of eye-consciousness and so on; these being sharp or mild according as those are sharp ox mild</p>
+<p>This is the decision here by the meaning. “ Characteristic and so forth decision as to the eye and so on is to be understood also by means of their characteristics, properties, manifestation and proximate cause, is the meaning. And their characteristics and so on have been stated in the exposition of the Aggregates.6 The four beginning with understanding are non-delusion in meaning.</p>
+<p>The remaining faculties axe mentioned there in their true form.<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">22</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">23</a></sup><sup id="fnref:p86-3"><a class="footnote-ref" href="#fn:p86-3">24</a></sup><sup id="fnref:p86-4"><a class="footnote-ref" href="#fn:p86-4">25</a></sup><sup id="fnref:p86-5"><a class="footnote-ref" href="#fn:p86-5">26</a></sup><sup id="fnref:p86-6"><a class="footnote-ref" href="#fn:p86-6">27</a></sup> x^VV^rics ’’—this is the serial order of instruction.</p>
+<p>The attainment of the plane of the Ariyans -is through comprehension of subjective states. Hence eye-controllingfaculties and bo on which are included in the personality</p>
+<p><em>Scan pages 77–86 of the <a href="https://www.indianculture.gov.in/rare-books/title=Path_of_Purity/nid=240636">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p77-1">
+<p>The snake, crocodile, bird, dog, fox, monkey. Ibid. 198.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-2">
+<p>Viz. the other three modes of definition, as on p. 615.&#160;<a class="footnote-backref" href="#fnref:p77-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-3">
+<p>Read atha for affha.&#160;<a class="footnote-backref" href="#fnref:p77-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-4">
+<p>These are the root-meanings of dhatu, element.&#160;<a class="footnote-backref" href="#fnref:p77-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-5">
+<p>Read esd for eta.&#160;<a class="footnote-backref" href="#fnref:p77-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>See above, p. 515 f.&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-2">
+<p>Page 562, above.&#160;<a class="footnote-backref" href="#fnref:p78-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Vibhancja 85.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-2">
+<p>SamyuUu ii, 153.&#160;<a class="footnote-backref" href="#fnref:p79-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-3">
+<p>Samyutta ii, 154.&#160;<a class="footnote-backref" href="#fnref:p79-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-4">
+<p>Ibid. 248.&#160;<a class="footnote-backref" href="#fnref:p79-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-5">
+<p>blmnmumwjani 1085-1086.&#160;<a class="footnote-backref" href="#fnref:p79-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-6">
+<p>Anguttara - l ibhanga 80.&#160;<a class="footnote-backref" href="#fnref:p79-6" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>R e-punctuate the tex t accordingly.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>For cakkhupa&amp;adavasena the Tikd reads cakkhupasado. Some texts repeat it twice.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>“ And so on ” include root-condition, predominant principles, karma, result, nutriment, controlling faculties, Jhiina, means.—TikCi.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>Adhardram, uttardranl—the base and top of the fire-kindling apparatus; not registered as such compounds in the P.T.S. Dictionary.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Some read mllasiilarogn, “ as being the disease of the dart and stake ” {of feeling).&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-2">
+<p>W hich is ap t to mistake a scarecrow in the fields for a human being.&#160;<a class="footnote-backref" href="#fnref:p84-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-3">
+<p>Re-punctuate the text accordingly.&#160;<a class="footnote-backref" href="#fnref:p84-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-4">
+<p>As in the case of the forms of men and women.&#160;<a class="footnote-backref" href="#fnref:p84-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>Of moral and immoral acts, and not of India, as explained in P.T.S. Dictionary, a.v. inda.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>I.e. the Omniscient One.&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-3">
+<p>Siffha, not in this sense in P.T.S. Dictionary.</p>
+<p>Explained by Tika as mjjitam, upjmditam.&#160;<a class="footnote-backref" href="#fnref:p86-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-4">
+<p>Jufiha, not in P.T.S. Dictionary.</p>
+<p>Explained by Tika as sevitnm.&#160;<a class="footnote-backref" href="#fnref:p86-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-5">
+<p>Oocnra-sevanuya. This is the nearest to our “ usage,” “ use” afforded by Pali.&#160;<a class="footnote-backref" href="#fnref:p86-5" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-6">
+<p>Page 515 f.&#160;<a class="footnote-backref" href="#fnref:p86-6" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="xv-sense-organs.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. XV.—Sense-Organs">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. XV.—Sense-Organs
+</div>
+</div>
+</a>
+<a href="xvi-controlling-faculties.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. XVI.— Controlling Faculties">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. XVI.— Controlling Faculties
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1183 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240321-text/the-nakulisa-pasupata-system.html">
+<link rel="prev" href="the-ramanuja-system.html">
+<link rel="next" href="the-vaisesiika-or-aulukya-darsana.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. THE NAKULISA-PASUPATA SYSTEM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-the-nakulisa-pasupata-system" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. THE NAKULISA-PASUPATA SYSTEM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Sarva-Darsana-Samgraha (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-charvaka-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CHARVAKA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-naiyayika-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE NAIYAYIKA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-buddha-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE BUDDHA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-arhata-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ARHATA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ramanuja-system.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE RAMANUJA SYSTEM
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. THE NAKULISA-PASUPATA SYSTEM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-nakulisa-pasupata-system.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. THE NAKULISA-PASUPATA SYSTEM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-nakulisa-pasupata-system" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 THE NAKULISA-PASUPATA SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-vaisesiika-or-aulukya-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE VAISESIIKA OR AULUKYA DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-akshpada-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE AKSHPADA-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pantarjaliya-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE PANTARJALIYA-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sankhya-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE SANKHYA-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-patanjali-darsana.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PATANJALI-DARSANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-nakulisa-pasupata-system" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 THE NAKULISA-PASUPATA SYSTEM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-the-nakulisa-pasupata-system">Chapter 6: THE NAKULISA-PASUPATA SYSTEM<a class="headerlink" href="#chapter-6-the-nakulisa-pasupata-system" title="Permanent link">&para;</a></h1>
+<h2 id="61-the-nakulisa-pasupata-system">6.1 THE NAKULISA-PASUPATA SYSTEM<a class="headerlink" href="#61-the-nakulisa-pasupata-system" title="Permanent link">&para;</a></h2>
+<p>m ^ T h o differenced, tire undifferenced, muttering, accep­ tance, and devotion as the fifth/’ (/) Purification is the putting array, once for all, of false conception and the other four impurities.</p>
+<p>It is dis­ tributed into five species according to the five things to he put away.</p>
+<p>Thus it is said— “ The loss of ignorance, of demerit, of attachment, of interestedness, “ And of falling, is declared to he the fivefold purifica­ tion of the state o! bondage.” (y.) The fi ve initiations are thus enumerated:— “ The material, the proper time, the rite, the image, and the spiritual guide as the fifth.” (Ji.) The five powers are as follow :— “ Devotion to the spiritual guide, clearness of intellect, conquest of pleasure and pain, “ Merit and carefulness, are declared the five heads of power.” The three functions are the modes of earning daily food consistent with propriety, for the diminution of the five impurities, viz., mendicancy, living upon aims, and living upon what chance supplies. All the rest is to he found in the standard words of this sect. In the first aphorism above recited, the word now serves to introduce the exposition of the termination of pain (or emancipation), that being the object of the interrogation about the putting away of pain personal, physical, and hyperphysical.</p>
+<p>By the word pasu we are to understand the effect (or created world), the word desig­ nating that which is dependent on something ulterior. By the word pad we are to understand the cause (or p rin eip iu m ), the word designating the Lord, who is the cause of the universe, the pati, or ruler.</p>
+<p>The meaning of the words sacrifices and rites every one knows. In this system the cessation of pain is of two kinds, impersonal and personal.</p>
+<p>Of these, the impersonal con­ sists in the absolute extirpation of all pains; the personal in supremacy consisting of the visual and active powers. Of these two powers the visual, while only one power, is, according to its diversity of objects, indirectly descrxbable iia of five kinds, vision, audition, cogitation, discrimination, and omniscience.</p>
+<p>Of these five, vision is cognition of every kind of visual, tactual, and other sensible objects, though imperceptible, intercepted, or remote^</p>
+<p>Audition is cognition of principles, conversant about all articulate Sounds. Cogitation is cognition of principles, conversant about all kinds of thoughts. Discrimination is cognition of principles conversant about the whole system of institutes, according to the text and according to its significance. Omniscience is cognition of principles ever arising and, pervaded by truth, relative to all matters declared or not declared, summary or in detail, classified and specialised. Such is this intellectual power. The active power, though one only, is indirectly describable as of three kinds, the possession of the swiftness of thought, the power of assuming forms at will, and the faculty of expatiation.</p>
+<p>Of these, the possession of the swiftness of thought is ability to act with unsurpassable celerity. The power of assuming forms at will is the faculty of employing at pleasure, and irrespective of the efficacy of works, the organs similar and dissimilar of an infinity of organisms. The faculty of expatiation is the possession of transcendent supremacy even when such organs are not employed.</p>
+<p>Such is this active power. All that is effected or educed, depending on something ulterior, it is threefold, sentieney, the insentient, and the sentient.</p>
+<p>Of these, sentieney is the attribute of the sentients. It is of two degrees according to its nature as cognitive or incognitive.</p>
+<p>Cognitive sentieney is dichoto­ mised as proceeding discriminately and as proceeding indiscriminately.</p>
+<p>The. discriminate procedure, manifest­ able by the instruments of knowledge, is called the cogita­ five.</p>
+<p>Tor by the cogitant organ every sentient being is j l l f M , { u.iV j'</p>
+<p>&lt; 4v f<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">1</a></sup> eogafuut of objects in general, discriminated or not dis­ criminated, when irradiated by the light which, is identical with the external things. The incognitive sentiency, again, is either characterised or not characterised by the objects of the sentient soul, The insentient, which while unconscious is dependent on the conscious, is of two kinds, as styled the effect and as styled the cause.</p>
+<p>The insentient, styled the effect, is of ten .'kinds, viz., the earth and the other four elements, and their qualities, colour, and the rest.</p>
+<p>The insentient, called the causal insentient, is of thirteen kinds, viz., the live organs of cognition, the fire organs of action, and the three internal, organs, intellect, the egoising principle, and the cogitant principle, which have for their respective functions ascertainment, the illusive identification of self Avith not-.self, and determination.</p>
+<p>The sentient spirit, that to which traits migratory con­ ditions pertain, is also of two kinds, the appetent and non-appetent.</p>
+<p>The appetent is the spirit associated with an organism and organs; the non-appetent is the spirit apart from organism and organs.</p>
+<p>The details of all this are to be found in the Panchdrtha-bhashyadfpika and other works.</p>
+<p>The cause is that which retracts into ,itself and evolves the whole creation.</p>
+<p>This though one is said to be divided according to. a difference of attributes and actions (into Mahe4vara, Vishnu, &amp;c.)</p>
+<p>The Lord is the possessor of infinite, visual, and active power.</p>
+<p>He is absolutely first as connected eternally with this lordship or supremacy, as possessing a supremacy not adventitious or contingent.</p>
+<p>This is expounded by the author of the Adarfia, and other institutional authorities.</p>
+<p>Union is a conjunction of the soul with God through the intellect, and is of two degrees, that characterised by action, and that characterised by cessation of action. these, union characterised by action consists of pious muttering, meditation, and so forth; union characterised by cessation of action is called consciousness, &amp;c. gw J Pate or ritual is activity efficacious of merit as its end. It is of two orders, the principal and the subsidiary. ^ Of these, the principal is the direct menus of merit, religious exercise.</p>
+<p>Religious exercise is of two kinds, acts of piety and postures.</p>
+<p>The acts of piety are bathing with sand, lying upon sand, oblations, mutterings, and devotional perambulation.</p>
+<p>Thus the revered HakulRa says “ He should bathe thrice a day, he should lie upon the dust.</p>
+<p>Oblation is an observance divided into six-members.” Thus the author of the aphorisms says</p>
+<p>“ He should worship with the six kinds of oblations, viz., laughter, song, dance, muttering hum, adora­ tion, an 1 pious ejaculation.”</p>
+<p>Laughter is a loud laugh, Aha, Aha, by dilatation of the throat and lips.</p>
+<p>Song is a celebration of the qualities, glories, &amp;c., of Ma,hdvara, according to the conventions of the Gandharva-^astra, or art of music.</p>
+<p>The dance also is to be employed according to the ats saltatoria, accompanied with gesticulations with hands and feet, and with motions of the limbs, and with outward indications of internal sentiment.</p>
+<p>The ejaculation hum is a sacred utterance, like the bellowing of a hull, accomplished by a contact of the tongue with the palate, an imitation of the sound hudung, ascribed to a bull, like the exclamation Yashat. Where the uninitiated are, all this should bo gone through in secret.</p>
+<p>Other details are too familiar to require ex­ position.</p>
+<p>The postures are snoring, trembling, limping, wooing, acting absurdly, talking nonsensically. Snoring is showing all the signs of being asleep while really awake.</p>
+<p>Trem­ bling is a convulsive movement of the joints as if under an attack of rheumatism.</p>
+<p>Limping is walking as if the legs were disabled.</p>
+<p>Wooing is simulating the gestures of an innamorato on seeing a young and pretty woman.</p>
+<p>Act­ ing absurdly is doing acts which every one dislikes, as jf bereft of all sense of what should and what should not b&amp; done,</p>
+<p>Talking nonsensically is the utterance of words which contradict each other, or which have no meaning, and the like.</p>
+<p>The subsidiary religious exercise is purificatory sub­ sequent ablution for putting an. end to the sense of unfit­ ness from begging, living on broken food, &amp;c.</p>
+<p>Thus it is said by the author of the aphorisms: Bearing the marks of purity by after-bathing.</p>
+<p>(It has been stated above that omniscience, a form of the cognitive power, is cognition of principles ever arising and pervaded by truth, relative to all matters declared or not declared, summary, or in detail).</p>
+<p>The summary is the enouncement of the subjects of attributes generally,</p>
+<p>Tim is accomplished in the first aphorism: (Now then we shall expound the Pashtpata union and rites of Paiupati). Detail is the fivefold enouncement of the five categories’ according to the instruments of true knowledge.</p>
+<p>This is to be found in the Basifeara-bbashya.</p>
+<p>Distribution is the distinct enouncement of these categories, as far as possible according to definitions.</p>
+<p>It is an enumeration of these; according to their prevailing characters, different from that of other recognised systems. For example, the cessa­ tion of pain, (or emancipation) is in other systems (as in the Sankhva) the mere termination of miseries, but in this system it is the attainment of supremacy or of the divine perfections.</p>
+<p>In other systems the create is that which has become, and that which shall become, but in this System it is eternal, the spirits, and so forth, the sentient and insentient.</p>
+<p>In other systems the principium is deter- \: mined in its evolution or creative activity by the efficacy of works, whereas in this system the principmm is the Lord not thus determined.</p>
+<p>In other institutes union re­ sults in isolation, &amp;c., while in these institutes it results in cessation of pains by attainment of the divine perfec­ tions.</p>
+<p>In other systems paradise and similar spheres involve a return to metempsychosis, but in this system they result in nearness to the Supreme Being, either followed or not followed by such return to transinlgta!ory experiences. Great, indeed, an opponent may say, is this aggregate of illusions, since if God’s causality be irrespective of the efficacy of works, then merits will be fruitless, and all created things will be simultaneously evolved (there being no reason why this should bo created at one time, and that at another), and thus there will emerge two difficulties. Think not so, replies the l^upata, for your supposition is baseless. If the Lord, irrespective of the efficacy of works, be the cause of all, and thus the efficacy of works be with­ out results, what follows ?</p>
+<p>If you rejoin that an absence of motives will follow, in whom, we ask, will this absence of motives follow ?</p>
+<p>If the efficacy of works be without result, will causality belong to the doer of the works as to the Lord ?</p>
+<p>It cannot belong to the doer of the works, for it is allowed that the efficacy of works is fruitful only when furthered by the will of the creator, and the efficacy so furthered may sometimes be fruitless, as in the case of the works of Yayati, and others.</p>
+<p>From this it will by no means follow that no one will engage in works, for they will engage in them as the husbandman engages in hus­ bandry, though the crop be uncertain.</p>
+<p>Again, sentient creatures engage in works because they depend on the will of the creator. Nor does the causality pertain to the Lord alone, for as all his desires arc already satisfied, he cannot be actuated by motives to be realised by works. As for your statement, continues the Pasupata, that all things will be simultaneously evolved, this is unreason­ able, inasmuch as we hold that causal efficiency resides in the unobstructed active power which conforms itself to the will of the Lord, whose power is inconceivable. It has accordingly been said by those versed in sacred tradition:—</p>
+<p>“ Since he, acting according to his will, is not actuated by the efficacy of works,</p>
+<p>“ For this reason is he in this system the cause of all causes.”</p>
+<p>d 'TV VV ' -V • iVVUV'T' ig :"V'"V',: " Some one may urge: In another system emancipation is attained through a knowledge of God, where does the difference lie?</p>
+<p>Say not so, replies the P&amp;Supata, for you will be caught in a trilermna.</p>
+<p>Is the mere knowledge of God the cause of emancipation, or the presentation, or the accurate characterisation, of God ?</p>
+<p>Not the mere know­ ledge, for then it would follow that the study of any system would be superfluous, inasmuch as without any institutional system one might, like the nninstructed, attain emancipation by the bare cognition that Mabadeva is the lord of the gods.</p>
+<p>Nor is presentation or intuition of the deity the cause of emancipation, for no intuition of the deity is competent to sentient creatures burdened with an accumulation of various impurities, and able to see only with the eyes of the flesh.</p>
+<p>On the third alternative, viz., that the cause of emancipation is an accurate characterisa­ tion of the deity, y ou will be obliged to consent to our doctrine, inasmuch as such accurate characterisation can­ not be realised apart from the system of the Pasupatas. Therefore it is that our great teacher has said :— “ If by mere knowledge, it is not according to any system, but intuition is unattainable; “ There is no accurate characterisation of principles otherwise than by the five categories.” Therefore those excellent persons who aspire to the highest end: of man must adopt the system of the Pasu­ patas, which undertakes the exposition of the five cate­ gories.</p>
+<p>A. E. G.</p>
+<p>CHAPTEE V II.</p>
+<p>THE 6AIVA.-DA.li6 A H'A. [The seventh system 'in Madliava’s Sarva-dar^ana-sah- • grata is the Saiva-daisana.</p>
+<p>This sect is very prevalent in the South of India, especially in the Tamil country; it is said to have arisen there about the eleventh century a/i&gt;. Several valuable contributions have been lately made to our knowledge of its tenets in the publications of the [lev. H. E, Hoisington and the Rev. I. Eoulkes.</p>
+<p>The former especially, by his excellent articles in the American Oriental Society’s Journal, lias performed a great service to the students of Hindu philosophy.</p>
+<p>He has there translated the Tartuva-Ivattalei, or law of the Tattwas, the Siva-Gnanapothain, or instruction in the knowledge of God, and the &amp;va-Pirakasam, or light of Siva, arid the three works shed immense light on the outline as given by Madhava.</p>
+<p>One great, use of the latter is to enable us to recognise the original Sanskrit names in their Tamil disguise, no easy matter occasionally, as and for anugraha and tidchei for dikskd may testify. The Saivas have considerable resemblance to the Theistic Sankhya ; they hold that God, souls, and matter axe from eternity distinct entities, and the object of philosophy is to disunite the soul from matter and gradually to unite it to God.</p>
+<p>Siva is the chief deity of the system, and the relation between the three is [quaintly expressed by the allegory of a beast, its fetters, and its owner.</p>
+<p>I’a^upati .is a well-known name of Siva, as the master or creator of all things.</p>
+<p>TJrere seem to be three different sets of so-called Saiva Mitres.</p>
+<p>One is ia five books, called by Colebrooke the Pafmpati-sastra, which is probably the work quoted by Madhava ia his account of the Nakubtea Pa^upatas; another is in three books, with a commentary by Kshemaraja, with its first sdtra, rhaitanymi dtmd.</p>
+<p>The third was commented on by Abhinava-gupta, and opens with the floka given in the Sarva-'Darlana-Safigraha, p. 91, lines</p>
+<p>The MS. which I consulted in Calcutta read the first words—</p>
+<p>KathafbcMd dsddya Mahesvarasya ddsyam, •None of these works, however, appear to be the autho­ rity of the present sect.</p>
+<p>They seem chiefly to have relied on the twenty-eight Agamns and some of the Purarms. A list, of the.Agamas is given in Mr, Foulkes’ “ Catechism of the Saiva Religion; ” and of these the Kirana and Karana are quoted in the following treatise,]</p>
+<p>THE SAIVA-BARSANA. Certain, however, of the Makes vara sect receiving the system of truth authoritatively laid down in the Saiva Agama,1 reject the foregoing opinion that “ the Supreme Being is a cause as independent of our actions, &amp; e . o n the ground of its being liable to the. imputation of partiality and cruelty.</p>
+<p>They, on the contrary, hold the opinion that “ the Supreme Being is a cause in dependence on our actions, &amp;e.;” and they maintain that there are three cate­ gories distinguished as the Lord, the soul, and the world (or literally “ the master,” “ the cattle,” and “ the fetter’"). As has been said by those well versed in the Tantra doctrines—<sup id="fnref:p138-1"><a class="footnote-ref" href="#fn:p138-1">2</a></sup></p>
+<p>siitra. khe great lantra, possessed of three categories and four feet, has again declared the same at fail length.” The meaning of this is as follows:— Its three, categories ate the three before mentioned , its four feet are learning, ceremonial action, meditation, and morality, hence it is called the great Tantra, possessed of three .categories anti four feet.</p>
+<p>Now the “ souls ” are not independent, .and the « fetters ” are unintelligent* hence the Lord, as being different from these, is first declared;- next follows the account of the souls as. they agree with him in possessing intelligence; lastly follow the “ fetters” or matter, su er.. is the order of the arrangement,1</p>
+<p>Since the ceremony oi initiation is the means to. the highest human end, and t . is cannot he accomplished without knowledge whicu es &gt;i - lialies the undoubted greatness of the hymns, the Lords ot the hymns, &amp;c„ and is a means for the ascertainment ot the real nature of the “ cattle,” the “ fetter, and tae * master,” we place as first the “ foot” of knowledge {j„ava) which makes known all this unto us,2 Next follows the “■foot ” of ceremonial action Qcriyd) which declares the ■various rules of initiation with the divers component parts thereof.</p>
+<p>Without meditation the end cannot be attained, hence the “ foot” of mediiatim (yoga) follows next, which declares the various kinds of yoga with their several parts. And as meditation is worthless without practice, ie., the fulfilling what is enjoined and the abstaining, from what is<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">3</a></sup><sup id="fnref:p139-2"><a class="footnote-ref" href="#fn:p139-2">4</a></sup> forbidden, lastly follows the fourth "‘foot” of practical duty {ckaryd), which includes all this,</p>
+<p>Now Siva is held to be the Lord (or master). Although participation in the divine nature of Siva belongs to liberated souls and to such beings as YidyeWara, &amp;c., yet these are not independent, since they depend on the Supreme Being; and the nature of an effect is recognised to belong to the worlds, &amp;c., which resemble him, from the very fact of the orderly arrangement of their, parts.</p>
+<p>And from their thus being effects we infer that they must have been caused by an intelligent, being.</p>
+<p>By the strength of this inference is the universal acknowledgment of a Supremo Being confirmed. “ But, may we not object that it is not proved that the body is thus.an effect? for certainly none has ever, at any time or place, seen a body being made by any one.” grant it: yet it. is not proper to .deny that a body has some maker on the ground that its being made has not been seen by any one, since this can be established from infer­ ence [if not from actual perception].</p>
+<p>Bodies, &amp;c., must be effects, because they possess an orderly arrangement of parts, or because they are destructible, as jars, &amp;e.; and from their being effects it is easy to infer that they must have been caused by an intelligent being.</p>
+<p>Thus the sub­ ject in the argument [sc. bodies, &amp;c.] must have had a maker, from the fact that it is an effect, like jars, &amp;o.; that which has the aforementioned middle term (sddhana) must have the aforementioned major (sddhyu) ; and that which lias not the former will not have the latter, as the soul, feed</p>
+<p>The argument which establishes the authority of the original inference to prove a Supreme Being has been given elsewhere, so we refrain from giving it at length here.</p>
+<p>In fact, that God is the universal agent, but not irrespective of the actions done by living beings, is proved by the current verse 1 2—<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">5</a></sup><sup id="fnref:p140-2"><a class="footnote-ref" href="#fn:p140-2">6</a></sup> 41 This ignorant- jivdtman, incapable of its own true pleasures or pains, if it were only under God’s direc­ tion [and its own merits not taken into account], would always go to heaven or always to hell. x Nor can you object that this opinion violates God’s independence, since it does not really violate an agent’s independence to allow that he does not act irrespectively of means; just as we say that the king’s bounty shows itself in gifts, but these are not irrespective of liis trea­ surer.</p>
+<p>As has been said by the Siddha Guru— “ lb belongs to independence to be uncontrolled and itself to employ means, &amp;c.; “ This is an agent’s true independence, and not the act­ ing irrespectively of works, &amp;e,”</p>
+<p>And thus we conclude that inference (as well as Sruti) establishes the existence of an agent who knows the various fruits [of action], their means, material causes, &amp;c„ accord­ ing to the laws of the various individual- merits.</p>
+<p>This has been thus declared by the venerable lirihaspati—</p>
+<p>“ He who knows the fruits to be enjoyed, their means and material causes,—</p>
+<p>“ Apart, from him this world knows not how the desert that resides in accumulated actions should ripen."—</p>
+<p>“ The universe is the subject of our argument, and it must have had an intelligent maker,</p>
+<p>“ This we maintain from its being an effect, just as we see in any other effect, as jars, Ac.”</p>
+<p>God’s omniscience also is proved from his being identical with everything, and also from the fact that an ignorant being cannot produce a thing.8</p>
+<p>This has been said by the illustrious Mrigendra8i Soil, if there were only one cause meaning of the passage; it occurs there would be only one invariable</p>
+<p>Mahdbharata, iii, 1 144 (of. Gautjaeffect. The w ry existence of various pdcla, S. Kdr. 61). effects proves that there must be<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">7</a></sup><sup id="fnref:p141-2"><a class="footnote-ref" href="#fn:p141-2">8</a></sup></p>
+<p>77/22 &#36;dWJ'W4JZ&amp;4W4».</p>
+<p>1x7 “ He is omniscient from his being the maker of all things: for it Is an established principle “ That he only can make a thing who knows it with its means, parts, and end.” “ Well,” our opponents may say, “ we concede that God is an independent maker, but then, he has no body.1 Now experience shows that all effects, as jars, &amp;e„, are produced by beings possessed of bodies, as potters, &amp;c.; but if God were possessed of a body, then he would be like us subject to trouble, and no longer be omniscient or omnipotent.”</p>
+<p>We, however, dlmy this, for we see that the incorporeal soul does still produce motion, &amp;c., in its associated body; moreover, even though we conceded that G-ocl did possess a body, we should still maintain that the alleged defects would not necessarily ensue. The Supreme Being, as he has no possible connection with the fetters of matter, such as mala,2 action, &amp;c., cannot have a material body, but only a body of pure energy (Sakta),8 since we know that his bod}'’ is composed of the five hymns which are forms of Sakti, according to the well-known text: “ The Supreme has the U&amp;na as his head, the Tatpv.ruska as his mouth, the Aghorct, as his heart, the Vdmediva as his secret parts, and the Sadyoj&amp;ta, as Iris feet,” 4 And this body, created according to his own will, is not like, our bodies, but is the cause of the five opera­ tions of the Supreme, which are respectively grace, obscura­ tion, destruction, preservation, and production.6 This has been said in the Srimat Mrigendra—<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">9</a></sup><sup id="fnref:p142-2"><a class="footnote-ref" href="#fn:p142-2">10</a></sup><sup id="fnref:p142-3"><a class="footnote-ref" href="#fn:p142-3">11</a></sup><sup id="fnref:p142-4"><a class="footnote-ref" href="#fn:p142-4">12</a></sup><sup id="fnref:p142-5"><a class="footnote-ref" href="#fn:p142-5">13</a></sup><sup id="fnref:p142-6"><a class="footnote-ref" href="#fn:p142-6">14</a></sup></p>
+<p>THE SARVA-DARSAtSlA-SANQRAHA, 118 " Froia the impossibility of its possessing mala, &amp;c., the body of the Supreme is of pure energy, and not like ours.” And it hag also been said elsewhere— “ His body is composed of the five mantras which, are subservient to the five operations, “ And his head, &amp;c., are formed out of the Isa, Tatpurusha, Aghora, Vama, and other hymns.” If you object to this view that “ such passages in the Agamaa as ‘ He is five-faced and fifteen-eyed,’ assert pro­ minently the fact that the Supreme Being is endowed with a body, organs, &amp;c.” we concede what you say, but we maintain that there is no contradiction in his assumingsuch forms to show his mercy to his devoted servants, since meditation, worship, &amp;c., are impossible towards a Being entirely destitute of form.</p>
+<p>This has been said in. the Paushkara— “ This form of his is mentioned for'the preservation of the devotee.” And similarly elsewhere— "Thou art to be worshipped according to rule as pos­ sessed of form; “ For the understanding cannot reach to a formless object.” Bhojar.ija1 has thus detailed the five operations— “ Fivefold are his operations, creation, preservation, destruction, and obscuration, “ And to these must be added the active grace of him who is eternally exalted.” Now these five operations, in the view of the pure Path, are held to be performed directly by Siva, but .in that of the toilsome Path they are ascribed to Ananta,2 as is declared in the &#36;rimat Kara r,a8—<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">15</a></sup><sup id="fnref:p143-2"><a class="footnote-ref" href="#fn:p143-2">16</a></sup><sup id="fnref:p143-3"><a class="footnote-ref" href="#fn:p143-3">17</a></sup></p>
+<p>“ In the Pure Path Siva is declared to he the onlyagent, but Ananta in that which is opposed to the</p>
+<p>One Supreme.” It most here be understood that the word Siva includes in its proper meaning “ the Lord," all those who have attained to the state of &#36;iva, as the Lords of the Mantras, Mahedwara, the emancipated souls who have become Sivas, and the inspired teachers (v&amp;chahis), together with all the various means, as initiation, &amp;c., for obtaining the state of &#36;iva.</p>
+<p>Thus has been explained the first category, the Lord (pati). We now proceed to explain the second category, the soul (pah).</p>
+<p>The individual soul which is also known toy such synonyms as the non-atomic,1 the Kshetrajna, or knower of the body,2 * &amp;c., is the Posit.</p>
+<p>For we must not say with the OLarvdkas that it is the same as the body, since on this view wo could not account for memory, as there is a proverb that one man cannot remember what another has seen.</p>
+<p>Nor may we say with the Naiyayikas that it is cognisable by perception,8 as this would involve an ad infinitum regressus. As has been said— “ If the soul were cognisable, there would need to ho again a second knower;i “ And this would require another still, if the second were itself to be known.” Nor must we hold it non-pervading with the Jainas, nor momentary with the Bauddhas, since it is not limited by space or time. As has been said— “ That object which is unlimited in its nature by space or time,<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">18</a></sup><sup id="fnref:p144-2"><a class="footnote-ref" href="#fn:p144-2">19</a></sup><sup id="fnref:p144-3"><a class="footnote-ref" href="#fn:p144-3">20</a></sup><sup id="fnref:p144-4"><a class="footnote-ref" href="#fn:p144-4">21</a></sup> NsV’5^'— Nor may we say with the Yeddntin that it is only one, since the apportionment of different fruits proves that* there are many individual souls; nor with the Sankhyas that it is devoid of action, since, ■when all the various “ fetters” are removed, Sruti informs us of a state of identity with Siva, which consists in intelligence in the form of an eternal and infinite vision and action..1</p>
+<p>This has been declared in the Srhnat Mrigendra— “ It is revealed that, identity with Siva insults when all fetters are removed.” And again—</p>
+<p>■‘ Intelligence consists in vision and action, and since m his soul</p>
+<p>“ This exists always and on every side, therefore, after liberation, Sruti calls it that which face? every way.” It is also said in the Tatt-va-prakasa—</p>
+<p>« The liberated souls are themselves Sivas, but these are liberated by his favour;</p>
+<p>“ He is to be known as the one eternally liberated, whose body is the five Mantras,"</p>
+<p>Now tha souls are threefold, as denominated mjftdndkaltih, pralaydkaldh, and sakaldhA</p>
+<p>(a.) The first are those who are under the influence of mala only, since their actions are cancelled by receiving their proper fruits, or<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">22</a></sup><sup id="fnref:p145-2"><a class="footnote-ref" href="#fn:p145-2">23</a></sup><sup id="fnref:p145-3"><a class="footnote-ref" href="#fn:p145-3">24</a></sup></p>
+<p>THE SAIVA-DARSANA»</p>
+<p>.1 21 -by abstraction, contemplation, and knowledge, and since they have no ** fetters ” in the form of enjoyments, such as kald, &amp;c. (which fetters would, however, be the cause of cancelling actions by bringing about their proper fruit). (b.) The second are those who are under the influence of mala and karman, since in . their case kald, &amp;o., are de­ stroyed by mundane destructions, hence their name pralay&amp;kala.</p>
+<p>(c.) The third are those who are bound in the three fetters of 'maid, mdy&amp;, and karman, hence their name sakala.</p>
+<p>The first class are again subdivided into samdptakalushdli and asam&amp;pta-katushdh, according as their in­ herent corruption is perfectly exhausted or not.</p>
+<p>The former,— having received the mature penalties of their corruptions,—-are now, as foremost of men and worthy of the privilege, raised by Siva’s favour to the rank of the Lords of Knowledge (the Vidye^varas), Ananta, and the rest. This ogdoad of the Lords of Knowledge is described in the Bahudaivatya-— “ Ananta, and Sukshma, and &#36;ivottama, “ Ekanetra, and again Ekarudra. and Trimurttika, " Srikantha and Sikhandin,—these are declared to he the Vidyelvaras.” The latter Siva, in his mercy, raises to the rank of the seventy million Mantras.1</p>
+<p>All this is explained in the Tattva-prakaia.2</p>
+<p>Similarly Soma-Sambhit has said— “ One class is named vijndndkala, the second pralay&amp;kala,<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">25</a></sup><sup id="fnref:p146-2"><a class="footnote-ref" href="#fn:p146-2">26</a></sup><sup id="fnref:p146-3"><a class="footnote-ref" href="#fn:p146-3">27</a></sup><sup id="fnref:p146-4"><a class="footnote-ref" href="#fn:p146-4">28</a></sup><sup id="fnref:p146-5"><a class="footnote-ref" href="#fn:p146-5">29</a></sup><sup id="fnref:p146-6"><a class="footnote-ref" href="#fn:p146-6">30</a></sup></p>
+<p>The Pralaydkaldh are also twofold, as being paJcvapdiadvaya or not, £&amp;, those in whom the two remaining fetters are matured, and those in whom they are not,</p>
+<p>The former attain liberation, but the latter, by the power of lcarman, are endowed with the puryashtakax body, and pass through various births.</p>
+<p>As has been said In the Tattva-prak.i&amp;i— •</p>
+<p>“ Those among the I’ralayakalas whose barman and mala, are immature,</p>
+<p>“ Go, united with the puryakhtaka body, into many births by the power of ktirman."</p>
+<p>The pun/ash faker is also thus described in the same work—-</p>
+<p>“ The 2&gt;*r!/asMaka is composed of the internal organ, thought (dh%), karman, and the instruments.”</p>
+<p>This is thus explained by Aghora Siva Acharya, “ the pv/n/ashfetka is a subtile body apportioned to each indi­ vidual soul, which continues from the creation until the close of the kalpa, or until liberation: it is composed of the thirty2 tattvas beginning with ‘ earth’ and ending with, bald."</p>
+<p>As has been said in the Tafctva-saugraha—</p>
+<p>“ This set of tattvas, commencing with ‘ earth ‘ and end­ ing with hold, is assigned to each soul,</p>
+<p>“ And wanders by the law of barman through all the bodies produced by the world.” The following is the full meaning of this passage Tire word “ internal organ,7’ which properly includes “ mind,” “ intelligence,” “ egoism,” and “reason,” 3 includes also the seven tattvas which enter into the production of enjoyment [or experience], viz., those called Jcald, time, fate, knowledge, concupiscence, nature, and quality;4 the<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">31</a></sup><sup id="fnref:p147-2"><a class="footnote-ref" href="#fn:p147-2">32</a></sup><sup id="fnref:p147-3"><a class="footnote-ref" href="#fn:p147-3">33</a></sup></p>
+<p>T / / E SAIVA-DARSANA.</p>
+<p>1 2 3 words “ thought’ (dhz) and harm an signify the five cog­ nisable gross elements, and their originators, the subtile rudiments. By the word “ instruments ” are comprehended the ten organs of sense and action.</p>
+<p>“ But is it not declared in the &#36;rfmat, Kalottara that ‘ The set of five, sound, touch, form, taste and smell, in­ telligence, mind and egoism, these constitute the pvr~ yashtaka i</p>
+<p>How, then, can any different account be maintained ? We grant this, and hence the venerable Kama Kanthahas explained that sutra in its literal meaning [i.e, as puryashtakci, is derived from ashta, “ eight”], so why should we be prolix in the discussion ?</p>
+<p>Still, if you ask how we can reconcile our account with the strict nominal definition of purgashpJca, we reply that there, is really no contradiction, as we maintain that it is composed of a set of eight in the following manner:— (i.) The five elements.; (2.) the five rudiments; (3.) the five organs of knowledge.; (4.) those of action; (5.) the fourfold internal organ; (6.) their in­ strument;1 (7,) nature [prakriti] ; and (S.) the class com­ posed of the five, beginning with kald, which form a kind of case.2 How in the case of some of those souls who are joined to the puryashfaka body, Mahesvara Ananta having com­ passionated them as possessed of peculiar merit, constitutes them here as lords of the world; as has been said— “ Mahesvara pities some and grants them to be lords of the world.” The class called sakala is also divided into two, as pakvakalusha and apakvakalusha.</p>
+<p>As for the former, the Supreme Being, in conformity with their maturity (pari-<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">34</a></sup><sup id="fnref:p148-2"><a class="footnote-ref" href="#fn:p148-2">35</a></sup><sup id="fnref:p148-3"><a class="footnote-ref" href="#fn:p148-3">36</a></sup></p>
+<p>pats forth a power agreeable thereto, and transfers thorn to the position of the hundred arid eighteen Lords of the Mantras, signified by the words AlaniJaH, &amp;c„ as has been said-- “ The rest are denominated saJcala, from their connection</p>
+<p>•with If aid, &amp; c., seized by time whose mouths are days; “ The Supreme of his own will makes one hundred and eighteen of these the Lords of the Mantras. “ Eight of these are called Mandolins; eight again are</p>
+<p>Krodha, &amp;c.; « Vfre^a, Srllcanflia, and the hundred Eudras,— these together are tire hundred and eighteen.” In their case again, the Supreme, having assumed the form of a teacher, stops the continued accession of maturity and contracts his manifested power, and ultimately grants to them liberation by the process of initiation; as has 'been said— • “ These creatures whose mala, is matured, by putting forth a healing power, “ He, assuming the form of a teacher, unites by initia­ tion to the highest principle,” It is also said .in the Srlmad Mrigendra— “ He removes from that infinitesimal soul all the bonds which previously exerted a contrary influence over it.” 1 All this has been explained at great length, by Hardyapa-Kantha, and there it is to be studied; but we are obliged to pass on through fear of prolixity.</p>
+<p>Rut as for the second class, or those called apakvaMlusha, the Supreme Being, as impelled by the desert of their respective actions, appoints them, as bound and endued with infinitesimal bodies, to enjoy the rewards of their previous actions.2</p>
+<p>As.has been said—-<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">37</a></sup> “ Tli'. other souls, bound [in their material bonds] he appoints to enjoy their various, deserts, ■‘ According to their respective actions; such are the various kinds of souls.” We now proceed, to describe the third category, matter (or f&amp;kt).</p>
+<p>This is fourfold, mala,1 kcmmn, mdyd, and rodJta-hJu 1}</p>
+<p>But it may be objected, “ Is it not said in the Saiva Agamas that the chief things- are the Lord, souls, and matter?</p>
+<p>Now the Lord has been shown to mean Siva,1 souls ’ mean atoms (or beings endowed with atomic bodies), and matter (or ‘ bond ’) is said to he the pentad,4 hence matter will be fivefold.</p>
+<p>How then is it now reckoned to he only fourfold?”</p>
+<p>To this we reply as follows:— Although the mndu or nasal dot, which is the germinal atom of mdyd, and is called a Siva-tafctva, may be well regarded as material in comparison with the highest liberation as defined by the attainment of the state of Siva, still it cannot really be considered as matter when we remember that it is a secondary kind of liberation as causing the attainment of the state of such deities as VidyeSvara, &amp;c.</p>
+<p>Thus we see ledge, action, the hiljdipanchaki, developed.</p>
+<p>From this atom are Ac.), is an exceedingly small body”</p>
+<p>developed the four sounds, the fifty-tl’oulkesV</p>
+<p>One. of the three mcdat one Sanskrit letters, the Vedas, is called (burnt, and is described as</p>
+<p>Mantras, Ac., the bodily, intellec­ t s source* of sin and suffering to tual, and external enjoyments of souls, the soul that have not attained to<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">38</a></sup></p>
+<p>THE SAR VA-D AR-SAm -SAN G RAH A. 126 there is no contradiction.</p>
+<p>Hence it1 has been said, in the Tattva-prakiUa—</p>
+<p>“ The bonds of matter will be fourfold.” And again in the Srunad Mrigendra—-</p>
+<p>“ The enveloper-eontrolkix</p>
+<p>{maid), the overpowerer</p>
+<p>(:rodha), action, and the work of Maya,</p>
+<p>“ These are the four ‘ bonds,’ and they are collectively called by the name of ‘ merit.’ ”</p>
+<p>The following is the meaning of this couplet:—</p>
+<p>(x.) “ Enveloping,’' because mala exceedingly obscures and veils the soul’s powers of vision and action; " con­ trolling,” because mala, a natural impurity, controls the soul by its independent influence.</p>
+<p>As has been said—</p>
+<p>“ Main, though itself one, by manifold influence inter­ rupts the soul’s vision and action;</p>
+<p>“ It is to be regarded as the husk in rice or rust on copper.”1</p>
+<p>(3.) The “ overpowerer ” is the obscuring power; this is called a “ bond” [or matter] in a metaphorical sense, since this energy of Siva obscures the soul by superintending matter [rather than by itself partaking of the nature of matter].</p>
+<p>Thus it has been, said—</p>
+<p>“ Of these I am the chief energy, and the gracious friend of all, “ I am metaphorically called fids®? because I follow, desert.”</p>
+<p>(3..) Action [or rather its consequences, /carman] as being performed by those who desire the fruit.</p>
+<p>It is in the form of merit or demerit, like the seed and shoot, and it is eternal in a , never-beginning series.</p>
+<p>As has been said in the Srfmat Kirana— “ As Mala has. no beginning, its least actions are begin­ ningless: “ If an eternal character is thus established, then what cause could produce any change therein ? ”<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">39</a></sup><sup id="fnref:p151-2"><a class="footnote-ref" href="#fn:p151-2">40</a></sup></p>
+<p>(4.) “ Mdyd,” because herein as an energy of the Divine Being all the world is potentially contained (mdti) at a mundane destruction, and again at a creation it all comes (ytiti) into manifestation, hence the derivation, of the name.</p>
+<p>This has been said in the Srfmat Saitrabhcya—</p>
+<p>“ The effects, as a form of the Divine energy, are absorbed therein at a mundane destruction,</p>
+<p>“ And again at a renovation it; is manifested anew in the form of effects as kald, &amp;c.” *</p>
+<p>Although much more might be added on this topic, yet we stop here through fear of extending this treatise too far.</p>
+<p>Thus have the three categories been declared,—-the Lord, the soul, and matter. A. different mode of treating the subject is found in the Jhauaratnavalf,’ &amp;c,, in such lines as— 41 The Lord, knowledge, ignorance, the soul, matter, and the cause “ Of the cessation thereof,— these are collectively the sis categories.” But our readers must seek for full information from the work itself.</p>
+<p>Thus our account of the system is complete.</p>
+<p>E. B. C.<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">41</a></sup></p>
+<p>C H A P T E R V I I I. THE MATY ABHIJNA-DARSAST A, OR REC0GR7TIVE SYSTEM. Other Mahe^varas are dissatisfied with the views set out in the &#36;aiva system as erroneous in attributing to motive­ less and insentient things causality (in regard to the bond­ age and liberation of transmigrating spirits).</p>
+<p>They there­ fore seek another system, and proclaim that the construction of the world (or-series of environments of those spirits) is by the mere will of the; Supreme Lord.</p>
+<p>They pronounce that this Supreme Lord, who is at once other than and the same with the several cognitions and -eognita, who is identical with the transcendent self posited by one’s own consciousness, by rational proof, and by revelation, and who possesses independence, that is, the power of witness­ ing all things without reference to aught ulterior, gives manifestation, in the mirror of one’s own soul, to all entities1 as if they were images reflected upon it.</p>
+<p>Thus looking upon recognition as b new method for the attain­ ment of ends and of the highest end, available to all men alike, without any the slightest trouble and exertion, such as external and internal worship, suppression of the breath, and the like, these, Mahe^varas set forth the system of recognition {pratj/abhijM).</p>
+<p>The extent of this system is thus described by one of their authorities— ■ “ The aphorisms, the commentary, the gloss, the two explications, the greater and the less,</p>
+<p>, 1 Read IfiAv&amp;n, for bhdvdt.</p>
+<p>five topics, and the expositions— such is the system of recognition.”</p>
+<p>.The first aphorism in their text-hook is. as follows1:—</p>
+<p>" Having reached somehow or other the condition of. a slave of Mahefsvara, and ■wishing also to help man­ kind,</p>
+<p>“ I set forth the recognition of MaheSvara, as the method of attaining all felicity.”</p>
+<p>(This aphorism may be developed as follows] :—</p>
+<p>“ Somehow or other,” by a propitiation, effected by God, of the lotus feet of a spiritual director identical with God, -“ having reached,” having fully attained,this condition, hav­ ing made it the unintercepted object of fruition to myself, Thus knowing that which has to he known, he is qualified to construct a system for others: otherwise the system would he a mere imposture.</p>
+<p>Mahf^vara is the reality of unintermitted -self-luminousness, beatitude, and independence, by portions of whose divine essence Vishnu, Virinchi, and other deities are deities, who, though they transcend the fictitious world, are yet implicated in the infinite illusion.</p>
+<p>The condition of being a slave to Mahel.vara is the being a recipient of that independence or absoluteness which is the essence of the divine nature, a slave being one to whom his lord grants all things according to his will and pleasure (i.c., ddsya, from da). The word mankind imports that there is no-restriction, of the doctrine to previously, qualified students. Whoever he may be to whom this exposition of the divine nature is made, he'reaps its highest reward, the emaiiatoty,principiu,m itself operating to the highest end of the transmigrating souls.</p>
+<p>It has been accordingly laid down in the &amp;iva~ drishti by that supreme guide the revered Somanaudanatha—<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">42</a></sup><sup id="fnref:p154-2"><a class="footnote-ref" href="#fn:p154-2">43</a></sup></p>
+<p>has been known with tenacious recognition, whether by proof or by instruction in the words of a spiritual director, “ There is no further need of doing aught, or of any further reflection. When he knows Suvarna (or</p>
+<p>Siva) a man may cease to act and to reflect,” The word also excludes the supposition that there is room in self which lias recognised the nature of Mahed vara, and which manifests to itself its own identity with him, and is therefore fully satisfied, for any other motive than felicity for others.</p>
+<p>The well-being of others is a motive, whatever may be said, for the definition Of a motive applies to it: for there is no such divine curse laid upon man that self-regard should be his sole motive to the exclusion of &amp; regard for others. Thus Aksh apada (i, 24) defines a motive;: A motive is that object towards which a man energises. The preposition %pa in upapddayami (I. set forth) in­ dicates proximity: the result is the bringing of mankind near unto God. Hence the word rdf in the phrase ike method of a ttaining all felicities.</p>
+<p>For when the nature of the Supreme Being is attained, all felicities, which are but the efflux thereof, are overtaken, as if a man acquired the mountain llohana (Adam’s Teak), he would acquire all the treasures it con­ tains.</p>
+<p>If a man acquire the divine nature, what else is there that he. can ask for?</p>
+<p>Accordingly Utpalacharya says—</p>
+<p>“ What more can they ask who are rich in the wealth of devotion ?</p>
+<p>What else can they ask who are poor in this?”</p>
+<p>We have thus explained the motive expressed in the words the method of attaining all felicities, on the supposi­ tion that the compound term is a Tat-purusha genilively constructed.</p>
+<p>Let it be taken as a Baiiuvrihi or relative compound. Then the recognition of MaheWara, the know­ ing him through vicarious idols, has for its motive the full attainment, the manifestation, of all felicities, of every external and in ternal permanent happiness in their proper nature.</p>
+<p>In the language of everyday life, recognition is a cognition relative to an object represented in memory: for example, This (perceived) is the same (as the remem­ bered) Ohaitra.</p>
+<p>In the recognition propounded in this system,'— there being a God whose omnipotence is learnt from the accredited legendaries, from accepted revelation, and from argumentation,— there arises in relation to my presented personal self the cognition that I am that very God,— in virtue of my recollection of the powers of that God. This same recognition I set forth.</p>
+<p>To set forth is to enforce,</p>
+<p>I establish this recognition by a stringent pro­ cess which renders it convincing.</p>
+<p>[Such is the articulate development of the first aphorism of the Itecognitive Institutes.] Here it may be asked: If soul is manifested only as consubstantial: with God, why this laboured effort to exhibit the recognition ? The answer is this:— The recog­ nition is thus exhibited, because though the soul is, as you contend, continually manifested as self-luminous (and therefore identical with God), it is nevertheless under the influence of the cosmothetic illusion manifested as partial, and therefore the recognition must be exhibited by an expansion of the cognitive and active powers in order to achieve the manifestation of the soul as total (the self being to the natural man a part, to the man of insight the whole, of the divine pleroma). Thus, then, the syllogism: This self must be God, because it possesses cognitive and active powers; for so far forth as any one is cognitive and active, to that extent he is a lord, like a lord in the world of everyday life, or like a king, therefore the soul is God.</p>
+<p>The live-inembered syllogism is here employed, because so long as we deal with the illusory order of things, the teaching of the .Naiyayikas may be accepted; It has thus been said by the son of Udayakara—</p>
+<p>What self-luminous self can affirm or deny that self-active and cognitive is Mahelvftra the primal being ? “ Such, recognition must be effected by an expansion of the powers, the self being cognised under illusion, and imperfectly discerned.” And again— “ The continuance of all living creatures in this transmigratory world lasts as long as their respiratory involucrum; knowledge and action are accounted the life of living creatures. “ Of these, knowledge is spontaneously developed, and action (or ritual), which, is best at IviSi, “ Is indicated by others also: different from these is real knowledge,” And also— “ The knowledge of these things follows the sequence of those things: “ The knower, whose essence is beatitude and knowledge without succession, is MaheSvara.” Somananda-natha also says— “ He always knows by identity with Siva: he always knows by identity with the real.” Again at the end of the section on knowledge— “ Unless there were this unity with Siva, cognitions could not exist as facts of daily life: “ Unity with God is proved by the unity of light.</p>
+<p>is the one knower (or illuminator of cognitions). “ He is Mahelvara, tire great Lord, by reason of the unbroken continuity of objects: . “ Pure knowledge and action are the playful activity of the deity.” The following is an explanation of Abhinava-gupta- The text, “ After that as it shines shines the all of things, by the light of that shines diversely this A ll,” teaches that God illumines the whole round of things by^ the glory of His luminous intelligence, and that the diver­ sity or plurality of the object world, whereby the light "•vmch irradiates objects is a blue, a yellow light, and the like, arises from diversity of tint cast upon the. light by the object.</p>
+<p>In reality, God is without plurality or difference, as transcending all limitations of space, time, and figure. He is pure intelligence, self-luminousness, the manifested; and thus we. may read in the &#36;aiva aphorisms, "Self is intelligence.”</p>
+<p>His synonymous titles are Intelligentiai Essence, Unintermitted Cognition, Irrespective Intuition, Existence as a mass of Beatitude, Supreme Domination. This self-same existing self is knowledge.</p>
+<p>By pure knowledge and action (in the passage of Somanandanatha cited above) are meant real or transcendent cognition and activity.</p>
+<p>Of these, the cognition is self-luminousnoss, the activity is energy constructive of the world or series of spheres of transmigratory experience. This is described in the section on activity—</p>
+<p>“ He by his power of bliss gives light unto these objects, through the efficacy of his w ill: this activity is cleativeness.” And at the close of the same section-—</p>
+<p>“ The mere will of God, when he wills to become the world under its forms of jar, of cloth, and other objects, is his activity worked out by motive and agent.</p>
+<p>“ This process of essence into emanation, whereby if this be that comes to be, cannot be attributed to motive­ less, insentient things.” According to these principles, causality nob pertaining either to the insentient or to the non-divine intelligence, the mere will of Mahe^vara, the absolute Lord, when he wills to emanate into thousands of forms, as this or that difference, this or that action, this or that modification of entity, of birth, continuance, and the like, .in the series of transmigratory environments,— his mere will is his pro­ gressively higher and higher activity, that is to say, his universal creativeness.</p>
+<p>•" 3TH£ .Si41?-F4-D^R5/I'iV.4-5/liVOj?j4'H^.</p>
+<p>H o w ie creates the world by.his will alone is clearly exhibited in tie following illustration—</p>
+<p>“ The tree or jar produced by the mere will of tliaumaturgists, without clay, without seed, continues to serve its proper purpose as tree or jar/’ If clay and similar materials were really the substantial cause of the jar and the rest, how could they be produced by the mere volition of the tiaumaturgist ?</p>
+<p>If you say Some jars and some plants are made of clay, and spring from seeds, while others arise from the hare volition of the thaumatvorgist; then we should inform you that it is a fact notorious to all the world that different, things must, emanate from different materials. As for those who say that a jar or the like cannot be made without materials to make it of, and that when a thaumaturgist makes one he does so by putting atoms in motion by his will, and so composing it : they may be informed that unless there is to be a palpable violation of the causal relation, all the co-efficients, without exception, must be desiderated; to make the jar there must be the clay, the potter’s staff, the potter’s wheel, and all the rest of it; to make a body there must be the congress of the male and female, and the successive results of that con­ gress.</p>
+<p>Now, if that be the case, the genesis of.a jar, a body, or the like, upon the mere volition of the thaumaturgist, would be hardly possible. On. the other hand, there is no difficulty in supposing that Mahddeva, amply free to remain within or to over­ step any limit whatever, the Lord, manifold in his operancy, the intelligent principle, thus operates.</p>
+<p>Thus it is that Vasuguptacharya .says— “ To him that painted this world-mature without materials, without appliances, without a Wall to paint it on,— to him be glory, to him resplendent with the lunar digit, to him that hears the trident.” It may be asked: If the supersensible self be no other A y V ) /</p>
+<p>THE FRA TYABHJJKA -DARSAXA. ihart God, 'how-comes this implication in successive trammigratory conditions ?</p>
+<p>The answer is given in the section treating of accredited institution— “ This agent of cognition, blinded by illusion, trans­ migrates through the fatality of works; “ Taught bis divine nature by science, as pure intelli­ gence., be is enfranchised.” It may be asked: If the subject and the object are identical, what, difference can there be between the self bound and the self liberated in regard to the objects cognisable by each ?</p>
+<p>The answer to this question is given in a section of the Tattvartha-Sarigraha— “ Sell li berated cognises all that is cognisable as identical</p>
+<p>•with itself, like Mahesvara free from bondage:</p>
+<p>the other (or unliberated) self has in it infinite plurality.” An objection may be raised: If the divine nature is essential to the soul, there can be, no occasion to seek for this recognition; for if all requisites be supplied, the seed does not fail to germinate because it is unrecognised. Why, then, this toilsome effort for the recognition of .the soul ?</p>
+<p>To such an objection .we reply : Only listen to the secret we shall tell you.</p>
+<p>All activity about objects is of two degrees, being either external, as the activity of the seed in developing the plant, or internal, as the activity which determines felicity, which consists in an intuition which terminates in the conscious self.</p>
+<p>The first degree of activity presupposes no such recognition as the system proposes, the second does presuppose it.</p>
+<p>In the liecoguitive System the peculiar activity is the exertion of the power of unifying personal and impersonal spirit, a power which is the 'attainment of the highest and of mediate ends, the activity consisting in the intuition I am God. To this activity a recognition of the essential nature of the Son! is a pre-requisite.</p>
+<p>It may be urged that peculiar activity terminating in the conscious self is observed independent of recog-</p>
+<p>THE SARVA-DA RSANA-SANGRAHA. jution.</p>
+<p>To this it is replied: A certain damsel, hearing of the many good qualities of a particular gallant, fell in love with him before she had seen him, and agitated by her passion and unable to suffer the pain of not seeing him, wrote to him a love-letter descriptive of her condition. He at once came to her, but when she saw him she did not recognise in him the qualities she had heard about; he appeared much the same as any other mao, and she found no gratification in his society.</p>
+<p>So soon, however, as she recognised those qualities in him as her companions now pointed them out, she was fully gratified.</p>
+<p>In like manner, though the personal self be manifested as identical with the universal soul, its manifestation effects no com­ plete satisfaction so long as there is no recognition of those attributes; but as soon as it is taught by a spiritual director to recognise in itself the perfections of Mahefivara, lus omniscience, omnipotence, and other attributes, it attains the whole pleroma of being.</p>
+<p>It is therefore said in the fourth section—</p>
+<p>“ As the gallant standing before the damsel is disdained as lilve all other men, so long as he is unrecognised, though lie humble himself before her with all manner of importunities: In like manner the per­ sonal self of mankind, though it be the universal soul, in which there is no perfection unrealised, attains not its own glorious nature; and therefore this recognition thereof must come into play.”</p>
+<p>This system has been treated in detail by Abhinava-gupta and other teachers, but as we have in hand a sum­ mary exposition of systems, we cannot extend the discus­ sion of it any further lest our work become too prolix. This then may suffice.1<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">44</a></sup></p>
+<p>( 137 )</p>
+<p>C H A P T E R IX,</p>
+<p>THE EA SFAVAR A-DABSa NA OK MERCURIAL SYSTEM.1 Other MaheiSvaras there are who, while they hold the identity of self with God, insist upon the tenet that the liberation in this life taught in all the systems depends upon the stability of the bodily frame, and therefore celebrate the virtues of mercury or quicksilver as a means of strengthening the system. Mercury is called pdrada, because it is a means of conveyance beyond the series of transmigratory states.</p>
+<p>Thus it has been said— “ It gives the farther shore of metempsychosis: it is called pdruda.” And again in the Easarnava— “ It is styled pdrada because it is employed for the<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">45</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">46</a></sup></p>
+<p>TiLE SVi k PA -£M ASA AA -S.4 NGRA HA. ^ y -g g K 138 “ Liberation is declared in the six systems to follow the death of the body. “ Such liberation is not cognised in perception like an emblie myrobalan fruit in the hand. “ Therefore a man should preserve that body by means of mercury and of medicaments.” Govmda-bhagavafc also says— “ Holding that the enjoyments of wealth and of the body are not permanent, one should strive “ After emancipation; but emancipation results from knowledge, knowledge from study, and study is only possible in a healthy body.” The body, some one may say, is seen to be perishable, how can its permanency be effected?</p>
+<p>Think not so, it is replied, for though the body, as a complexus of six sheaths or wrappers of the soul, is dissoluble, yet the body, as created by Hara and Gaurf under the names of, mercury and mica, may be perdurable.</p>
+<p>Thus it is said in the Ivasabridaya—</p>
+<p>They who, without quitting the body, have attained to a new body, the creation of Hara and Gaurf, “ They are to be lauded, perfected by mercury, at whose service is the aggregate of magic texts.” The ascetic, therefore, who aspires to liberation in this life should first make to himself a glorified body. And inasmuch as mercury is produced by the creative conjunc­ tion of Hara and Gaurf, and mica is produced from Gaurf, mercury and mica are severally identified with Hara and Gaurf in the verse— “ Mica is thy seed, and mercury is my seed; “ The combination of the two, 0 goddess, is destructive of death and poverty.” This is very little to say about the matter.</p>
+<p>In the Easesvarasiddhanta many among the gods, the Daityas, the Munis, and mankind, are declared to have attained to liberation in this life by acquiring a divine body through the efficacy of quicksilver.</p>
+<p>THE RASESVARA-DARSANA. . "Certain of the gods, M'ahe^a and others; certain</p>
+<p>Daityas, Sukra and others; “ Certain Munis, the Balakhilyas and others; certain kings, Some^vara and others; " Govinda-bhagavat, Govinda-nayaka, “ Charvati, lvapila, Vyali, Ivapali, Kaudalayana, “ These and many others proceed perfected, liberated while alive, “ Having attained to a mercurial body, and therewith identified.” The meaning of this, as explicated by Paramelvara to Paramelvarf, is as follows “ By the method of works is attained, 0 supreme of goddesses, the preservation of the body; “ And the method of works is said to be twofold, mer­ cury and air, “ Mercury and air swooning carry off diseases, dead they restore to life, “ Bound they give the power of flying about.” The swooning state of mercury is thus described— “ They say quicksilver to be swooning when it is per­ ceived, as characterised thus— “ Of various colours, and free from excessive volatility. “ A man should regard that quicksilver as dead, in which the following marks are seen— “ Wetness, thickness, brightness, heaviness, mobility.” The bound condition is described in another place as follows:— “ The. character of bound quicksilver is that it is— “ Continuous, fluent, luminous, pure, heavy, and that it parts asunder under friction.” Some one may urge: If the creation of mercury by Hara and Gauri were proved, it might be allowed that the body could he made permanent; hut how can that be proved ?</p>
+<p>The objection is not allowable, inasmuch as that can be proved by the eighteen modes of elaboration. Tiius it is stated by the authorities—</p>
+<p>THE SARVA-DARSANA-SANGEAHA. 1 4 0 “ Eighteen modes of elaboration are to be carefully discriminated, “ In the first place, as pure in every process, for perfect­ ing the adepts.” And these modes of elaboration are enumerated thus— “ Sweating, rubbing, swooning, fixing, dropping, coercion, restraining, “ Kindling, going, falling into globules, pulverising, covering, “ Internal flux, external flux, burning, colouring, and pouring, “ And eating it by parting and piercing it,— are the eighteen modes of treating quicksilver.” These treatments have been described at length by Govinda - bhagavat, Survajfia - rumesvara and the other ancient authorities, and are here omitted to avoid pro­ lixity. The mercurial system is not to he looked upon as merely eulogistic of the metal, it being immediately, through the conservation of the body, a means to the highest end, liberation.</p>
+<p>Thus it is said in the Rasarnava— “ Declare to me, 0 god, that supremely efficacious destruction of the blood, that destruction of the body, imparted by thee, whereby it attained the power of flying about in the sky.</p>
+<p>Goddess (he replied), quicksilver is to be applied both to the blood and to the body. This makes the appearance of body and blood alike.</p>
+<p>A man should first try it upon the blood, and then apply it to the body.” It will be asked: Why should we make this effort to acquire a celestial body, seeing that liberation is effected by the self-manifestation of the supreme principle, exist­ ence, intelligence, and beatitude ?</p>
+<p>We reply: This is no objection, such liberation being inaccessible unless we acquire a healthy body.</p>
+<p>Thus it is said in the Rasahridaya—<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">47</a></sup></p>
+<p>t h e RASESVARA-DARSANA, in winch a multitude of uncertainties are melted away, “ Though it manifest itself, what can it effect for beings whose bodies are nnglorified ?</p>
+<p>“ He who is worn out with decrepitude, though he be free from cough, from asthma, and similar in­ firmities, “ He is not qualified for meditation in whom the activi­ ties of the cognitive organs are obstructed, “ A youth of sixteen addicted to the last degree to the enjoyment of sensual pleasures, “ in old mail in his dotage, how should either of these attain to emancipation ? § Some one will object: It is the nature of the personal soul to pass through a series of embodiments, and to be liberated is to be extricated from that series of embodi­ ments ; how, then, can these two mutually exclusive con­ ditions pertain to the same bodily tenement ?</p>
+<p>The objec­ tion is invalid, as unable to stand before the following dilenimatic argument;— Is this extrication, as, to the nature of which all the founders of institutes are at one, to be held as cognisable or as incognisable ? If it is incognisable, it is a pure chimera; if it is cognisable, we cannot dispense with life, for that which is not alive cannot bo cognisant of</p>
+<p>Thus it is said in the Easasidclhanta— " The liberation of the personal soul is declared in the mercurial system, O subtile thinker. “ In the tenets of other schools which repose on a diversity of argument, “ Know that this knowledge and knowable is allowed in all sacred texts; “ One not living cannot know the knowable, and there­ fore there is and must he life.” And this is not to be supposed to be unprecedented, for the adherents of the doctrine of Vishnu-svamin main­ tain the eternity of the body of Vishnu half-man and half-lion.</p>
+<p>Thus it is said in the Sakara-siddhi— • 143</p>
+<p>TIIB SARVA-DARSANA -SANGRAHA. “ I glorify the man-lion- set forth by Vishnti-svilmm, “ Whose only body is existence, intelligence, and eternal and inconceivably perfect beatitude.” If the objection be raised that the body of the man-lion, which appears as composite and as coloured, is incompatible with real existence, it may be replied: How can the body of the man-lion be otherwise than really existent, proved .tts it is by three kinds of proof ; (1.) by the intuition of Banaka and others; (2.) by Yedic texts such as, A thousand heads has Parasha; and (3.) by Puranic texts such as, That wondrous child, lotus-eyed, four-armed, armed with the conch-shell, the club, and other weapons ?</p>
+<p>Beal exist­ ence and other like predicates are affirmed also by Srfkantamisra, the devoted adherent of Vishnu-svamm.</p>
+<p>Let, then, those who aspire to the highest end of personal souls be assured that the eternity of the body which we are setting forth is by no means a mere innovation.</p>
+<p>It. lias thus been said— “ What higher beatitude is there than a body undecay - ing, immortal, “ The repository of sciences, the root of merit, riches, pleasure, liberation ? ” It is mercury alone that can make the body undecaying and immortal, as it is said— “ Only this supreme medicament can make the body uudecaying and imperishable.” Why describe the efficacy of this metal ?</p>
+<p>Its value is proved even by seeing it, and by touching it, as it is said in the Itasarnava— “ From seeing it, from touching it, from eating it, from merely remembering it, “ From worshipping it, from tasting it, from imparting it, appear its six virtues. “ Equal merit accrues from seeing mercury as accrues from seeing all the phallic emblems “ On earth, those at Kedara, and all others whatso­ ever.”</p>
+<p>THE RASESVARA-DARSANA.</p>
+<p>143 In another place we read—i “ The adoration of the sacred quicksilver is more beatific than the worship of all the phallic emblems at</p>
+<p>Kaii and elsewhere, “ Inasmuch as there is attained thereby enjoyment, health, exemption from decay, and immortality.” The sin of disparaging mercury is also set. out— “ The adept on. hearing quicksilver heedlessly disparaged should recall quicksilver to mind. “ lie should at once shun the blasphemer, who is by his blasphemy for ever filled, with sin.” The attainment, then, of the highest end of the per­ sonal soul takes place by an intuition of the highest prin­ ciple by means of the practice of union (3w»&lt;m) after the acquisition of a divine body in the manner we have de­ scribed.</p>
+<p>Thereafter— " The light of pure intelligence shines forth unto certain men of holy vision, “ Which, seated* between the two eyebrows, illumines the universe, like fire, or lightning, or the sun: “ Perfect beatitude, unalloyed, absolute, the essence whereof is luminousness, undifierenced, “ Prom which all troubles are fallen away, knowable, tranquil, self-recognised:</p>
+<p>“ Fixing the internal organ upon that, seeing the whole universe manifested, made of pure intelligence,</p>
+<p>“ The aspirant even in this life attains to the absolute, his bondage to works annulled.”</p>
+<p>A Yedic text also declares: That is Kasa (mercury), having obtained this he becomes beatitude.</p>
+<p>Thu.% then, it has been shown that mercury alone is the means of passing beyond the burden of transmigratory pains.</p>
+<p>And conformably we have a verse which sets forth the identity between mercury and the supreme self—</p>
+<p>“ May that mercury, which is the very self, preserve us from dejection and from the terrors of metem­ psychosis, “ Which is naturally to be applied again and again by those that aspire to liberation from the enveloping illusion, “ Which perfected endures, which plays not again when the soul awakes,<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">48</a></sup></p>
+<p>k 7 A J</p>
+<p>C H A P T E R X.</p>
+<p>THE VAbiESlUKA OE A U LtlKYA PA R A N A ,1 Whoso wishes to escape the reality of pain, which is established by the consciousness of every soul through its being felt to be essentially contrary to every rational being, and wishes therefore to know the means of such escape,— learns that the knowledge of the Supreme Being is the true means thereof, from the authority of such pas­ sages as these (&#36;vetdfaatam Upan. vi, 20)— “ When men shall roll up the sky as a piece of leather, “ Then shall there be an end of pain without the know­ ledge of Siva.” Now the knowledge of the Supreme is to be gained by hearing (sravmia), thought (yuamna), and reflection (bhdmnd), as it has been said— “ By scripture, by inference, and by the force of repeated meditation,— “ By these three methods producing knowledge, he gains the highest union (yoga).” Here thought depends on inference, and inference de­ pends on the knowledge of the vydpti (or universal pro­ position), and the knowledge of the vydpti follows the right understanding of the categories,— hence the saint Kanada2 establishes the six categories in his tenfold<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">49</a></sup><sup id="fnref:p170-2"><a class="footnote-ref" href="#fn:p170-2">50</a></sup> treatise, commencing with the words, “ How, therefore, we shall explain duty.”</p>
+<p>In the first book, consisting of two daily lessons, he describes all the categories which are capable of intimate relation.</p>
+<p>In the first dhnika he defines those which pos­ sess “genus” ('jdtd), in the second “genus” (or “generality”) itself and “ particularity.” In the similarly divided second book ho discusses “ substance,” giving in the first dhnika the characteristics of the five elements, and in the second he establishes the existence of space and time.</p>
+<p>In the third hook he defines the soul and the internal sense, the former in the first dhnika, the latter in the second. the fourth book he discusses the body and its adjuncts, the latter in the first dhnika, and the former in the second. In the fifth book he investigates action; in the first dhnika he considers action as connected with the body, in the second as belonging to the mind.</p>
+<p>In the sixth book he examines merit and demerit as revealed in Sruti; in the first dhnika he discusses the merit of giving, receiving gifts, &amp;c., in the second the duties of the four periods of religious life.</p>
+<p>In the seventh book he discusses quality and intimate relation ; in the first dhnika he considers the qualities independent of thought, in the second those qualities which are related to it, and also intimate rela­ tion,</p>
+<p>In the eighth hook he examines “ indeterminate” and “ determinate ” perception, and means of proof. the ninth hook he discusses the characteristics of intellect. In the tenth hook he establishes the different kinds of inference.1</p>
+<p>The method of this system is said to he threefold, “enunciation,” “definition,” and “investigation.” 2</p>
+<p>“ But,” it may be objected, “ ought we not to include ‘ division,’<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">51</a></sup><sup id="fnref:p171-2"><a class="footnote-ref" href="#fn:p171-2">52</a></sup> ' andckb make the - method fourfold, not threefold ? ” demur to this, because "division” is really included, in a particular kind of enunciation.</p>
+<p>Tims when we declare that substance, quality, action, generality, particularity, and intimate relation are' the only six positive categories,— this is an example of enunciation.</p>
+<p>If yon ask “ "What is the reason for this definite order of the categories?” we answer as follows i— Since "substance” is the chief/as being the substratum of all the categories, we enounce this first; next "quality” since it resides in its generic character in all substances [though different substances have different qualities]; then "action,” as it agrees with "substance” and " quality ” in possessing, “ generality; ” 1 then “ gener­ ality” as residing in those three; then "particularity” inasmuch as it possesses " intimate r e l a t i o n 2 lastly, . " intimate relation ” itself; such is the principle of arrange­ ment.</p>
+<p>If yon ask, “ W by do you say that there are only six categories since ‘ non-existence ’ is also one!” we answer Because we wish to speak of the six as positive categories, ie., as being the objects of conceptions which do not involve a negative idea.</p>
+<p>“ Still, ' the objector may retort, “ how do you establish this definite number 1 only six'? for either horn of the alternative fails.</p>
+<p>Bor, we ask, is the thing to be thus excluded already thoroughly ascer­ tained or not ? If it is thoroughly ascertained, why do you exclude it,,? and still more so, if it is not thoroughly ascertained ? What sensible man, pray, spends bis strength in denying that a mouse has horns ?</p>
+<p>Thus your definite number ‘ only six ’ fails as being inapplicable.” This, how­ ever, we cannot admit; if darkness, &amp;c.t are allowed to form certainly a seventh category (as “ non-existence ), we thus (by our definite number) deny it to be one of the six positive categories,-—and if others attempt to include<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">53</a></sup><sup id="fnref:p172-2"><a class="footnote-ref" href="#fn:p172-2">54</a></sup> “ capacity/’. “ number,” &amp;c., which we allow to be certainly positive existences, we thus deny that they make a seventh category.</p>
+<p>'But enough of this long discussion. Substantiality, &amp;c. (dravyatvddi), i.e„ the genera of sub­ stance, quality, and action, are the definition of the triad substance, quality, and action respectively.</p>
+<p>The genus of substance (dravyatva) is that which, while it alike exists with intimate relation in the (eternal) sky and the (tran­ sitory) lotus, is itself eternal,1 and does not exist with intimate relation in smell.2 The genus of quality (yvncitva) is that which is imme­ diately subordinate to the genus existence, and exists with intimate relation in whatever is not an intimate or mediate cause.8</p>
+<p>The genus of action (karmatva;) is that which is immediately subordinate to the genus existence, and is not found with intimate relation in anything eternal.4 Generality (or genus, sdmdnya) is that which is found in many things with intimate relation, and can never he the counter-entity to emergent non-existence.6 Particularity 6 (viksha) exists with intimate relation, but it is destitute<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">55</a></sup><sup id="fnref:p173-2"><a class="footnote-ref" href="#fn:p173-2">56</a></sup><sup id="fnref:p173-3"><a class="footnote-ref" href="#fn:p173-3">57</a></sup><sup id="fnref:p173-4"><a class="footnote-ref" href="#fn:p173-4">58</a></sup><sup id="fnref:p173-5"><a class="footnote-ref" href="#fn:p173-5">59</a></sup><sup id="fnref:p173-6"><a class="footnote-ref" href="#fn:p173-6">60</a></sup></p>
+<p>V A I S E S H L K A OR A U L U K Y A B A R S AN A.</p>
+<p>149 of generality, which stops mutual non-existence.1 Intimate relation (samavdya) is that connection which itself has not intimate relation.2</p>
+<p>Such are the definitions of the six categories. Substance is ninefold,— earth, water, fire, air, ether, t ime, space, soul, and mind.</p>
+<p>The genera of earth, &amp;c. (prithivtiva), are the definitions of the first four. The genus of earth is that generality which is immediately subordinate to substance, and resides in the same subject with colour produced by baking.® The genus of water is that generality which is found with intimate relation in water, being also found in intimate relation in river and sea.</p>
+<p>The genus of fire is that gener­ ality which is found with intimate relation in fire, being also found with intimate relation in the moon and gold. The genus of air is that which is immediately subordinate to substance, and is found with intimate relation in the organ of the skin.4</p>
+<p>As ether, space, and time, from their being single, can­ not be subordinate genera, their several names stand respectively for their technical appellations.</p>
+<p>Ether is the abode of particularity, and is found in the same subject with the non-eternal (janga) special quality which is not produced by contact.0</p>
+<p>Time is that which, being a pervading substance, is the abode of the mediate .cause 6 of that idea of remoteness<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">61</a></sup><sup id="fnref:p174-2"><a class="footnote-ref" href="#fn:p174-2">62</a></sup><sup id="fnref:p174-3"><a class="footnote-ref" href="#fn:p174-3">63</a></sup><sup id="fnref:p174-4"><a class="footnote-ref" href="#fn:p174-4">64</a></sup><sup id="fnref:p174-5"><a class="footnote-ref" href="#fn:p174-5">65</a></sup><sup id="fnref:p174-6"><a class="footnote-ref" href="#fn:p174-6">66</a></sup><sup id="fnref:p174-7"><a class="footnote-ref" href="#fn:p174-7">67</a></sup><sup id="fnref:p174-8"><a class="footnote-ref" href="#fn:p174-8">68</a></sup></p>
+<p>T//E Sd</p>
+<p>-D/l RSA NA -SA KORA HA. (parntva) which is nob found with intimate relation in space ;1 while space is that pervading substance which pos­ sesses no special qualities and yet is not time.2 The general terms dtmatva and manastva are the respective definitions of soul (cUmctri) and mind(vicma&#36;% The general idea of soul .is that which is subordinate to substance, being also found withintimate relation in that which is without form* umtirtta). The general idea of mind is that which-is subordinate to substance, being also found existing with intimate rela­ tion in an atom, but [unlike other atoms] not the intimate cause of any substance.</p>
+<p>There' are twenty-four qualities; seventeen are mentioned directly in Kanada’s Sutras (i. 1,6), “ colour, taste, smell, touch, number, quantity, severally, conjunction, disjunction, remoteness, proximity, intelli­ gence, pleasure, pain, desire, aversion, and effort; ” and, besides these, seven others are understood in the word u and” viz., gravity, fluidity, viscidity, faculty, merit, demerit, and sound.</p>
+<p>Their respective genera (fApatva, &amp;e.) are their several definitions.</p>
+<p>The class or genus of “ colour ” is that which is subordinate to quality and exists with intimate relation in blue.</p>
+<p>In the same way maybe formed the definitions of the rest..</p>
+<p>“ Action ” is fivefold, according to the distinction of throwing upwards, throwing downwards, contracting, ex­ panding, and. going: revolution, evacuating, &amp;o., being included under “ going.”</p>
+<p>The genus of throwing upwards, &amp;c., will he their respective definitions.</p>
+<p>The genus of throwing upwards is a subordinate genus to action; it exists with intimate relation, and is to be known as the mediate cause of conjunction with a higher place. the same manner are to he made the definitions of throw­ ing downwards, &amp;e.</p>
+<p>Generality (or genus) is twofold, - extensive and nun-extensive; existence is extensive as found with intimate connection in substance and quality,<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">69</a></sup><sup id="fnref:p175-2"><a class="footnote-ref" href="#fn:p175-2">70</a></sup></p>
+<p>V A I S E S H I K A OR A U L U K Y A D A R S A N A. or in quality and action; substance, &amp;c., are non-extensive. The definition of generality has been given before.</p>
+<p>.Par­ ticularity and intimate relation cannot be divided,—in the former case in consequence of the infinite number of separate particularities, in the latter from intimate relation being but one; their definitions have been given before. There is a popular proverb— “ Duality, change produced by baking, and disjunction produced by disjunction,— he whose mind vacillates not in these three is the true VaiSeshika; ” and therefore we will now show the manner of the production of duality, &amp;c. There is here first the contact of the organ of sense with the object; thence there arises the knowledge of the genus unity; then the distinguishing perception apekahdbtiddki [by which we apprehend this is one,” “ this is one,” &amp;c.]; then the production of duality, dMtm (in the object);1 then the knowledge of the abstract genus of duality (dvitvatm); then the knowledge of the quality duality as it exists in the two things; then imagination2 ('saviskdra).8 But it may here be asked what is the proof of duality, &amp;e., being thus produced from apekshdbuddki ? The great doctor (Udayana) maintained that apeksh&amp;buddhi must be the producer of duality, &amp;c., because duality is never found separated from it, while, at the same time, we cannot hold apekshdbuddki as the cause only of its being known [and therefore it follows that it must be the cause of its being produced *], just as contact is with regard to sound.</p>
+<p>We, however, maintain the same opinion by a<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">71</a></sup><sup id="fnref:p176-2"><a class="footnote-ref" href="#fn:p176-2">72</a></sup><sup id="fnref:p176-3"><a class="footnote-ref" href="#fn:p176-3">73</a></sup><sup id="fnref:p176-4"><a class="footnote-ref" href="#fn:p176-4">74</a></sup> different argument; duality, &amp;e., cannot be held to 'be made known (jUdpi/a) l)y that non-eternal apprehension whose object is two or more individual unities (i.c., npeltshdlnddki), because these are qualities which reside in a plurality of subjects [and not in any one individual ^ just as “'seve­ ralty" does [and., therefore, as apekshdhuddhi is not their jndpaJM, it must be their jam-ha-]. Next we will describe the order of the successive destruc­ tions. From apekshdluddhi aria.ee, simultaneously with the production of duality (dvitva), the destruction of the know­ ledge of the. genus of un ity; next from the knowledge of the"genus of duality (dvitvatva) arises, .simultaneously with the knowledge of the quality duality, the destruction of apkshddmddM; next from the destruction of apekshdhuddhi arises, simultaneously with the knowledge of the two sub­ stances, the destruction of the duality; next from the knowledge of the two substances arises, simultaneously with the production of imagination (saprisJcdm), the destruc­ tion of the knowledge of the quality; and next from imagination arises the destruction of the knowledge of the substances.</p>
+<p>The evidence for the destruction of one kind of know­ ledge by another, and for the destruction of another know­ ledge by imagination, is to be found in the following argument; these knowledges themselves which are.the subjects of the discussion are successively destroyed by the rise of others produced from them, because knowledge, like sound, is a special quality of an all-pervading sub­ stance, and of momentary duration,3</p>
+<p>I may briefly add, that when you have the knowledge of the genus of unity simultaneously with an action in one of the two things themselves, producing that separation which, is the opposite<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">75</a></sup></p>
+<p><em>Scan pages 130–177 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Sarva-Darsana-Samgraha:_Or_Review_of_the_Di.../nid=240321">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p131-1">
+<p>^ s)*11 .W '1/</p>
+<p>I f f ’,l f i f i - ' y y y V V :..■ y&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-1">
+<p>The Guru of the world, having first condensed in one</p>
+<p>Colebroolce speaks of the i Jos«-</p>
+<p>to be twenty-eight (see their names pati-mlitra (Mahcimra-siddhA.nta or</p>
+<p>in the Rev.'T. fouikes’ “ Catechism Sm iyam a), as the text-book of the</p>
+<p>of the M ira Religion ” ). Ptfsupata sect, The Ag&amp;mas are said&#160;<a class="footnote-backref" href="#fnref:p138-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>"There must be three eternal&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-2">
+<p>These four feet are the fora? entities, Deity, soul, m a tter;” "a s</p>
+<p>stages of religioue life fsee J - A . O b. t he water is on-eternal with the sea</p>
+<p>iv. pp. I3 5&gt; 1K0), called m Tamil</p>
+<p>turithri, ldnka, yokum, andjwraam. ant) the salt with the water, so soul t no eternal with the Deity, and</p>
+<p>The first is the stage of practical Zlm is eternally co-existent with</p>
+<p>piety, and perfom .anee.&lt;rftheprc-</p>
+<p>,,r&gt; 67 SeV</p>
+<p>soriheil duties ami rites; tin; second Ii P (8 :w ffin d the M</p>
+<p>a of the</p>
+<p>is that of the ‘‘ confirmatory sa-cm- ? e&amp; nTa attacked.</p>
+<p>In p. 6 , it is</p>
+<p>merit ‘ aad the ^</p>
+<p>thp Rotil Is eternally en*</p>
+<p>volved in true puja, tne tniru l. tantlod in matter, and God carries</p>
+<p>that of the eight; observances of the on his five operations (see infra) to</p>
+<p>yogin 5 the fourth is that of knowdisentangle it. bringing out all that</p>
+<p>lodge which prepares. the soul for is required t o previous desert.</p>
+<p>intimate muon with bod.&#160;<a class="footnote-backref" href="#fnref:p139-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>Cf. Colebroolce, Essays (2d ed.), vol. I, p. 315.&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-2">
+<p>Nydyena may here mean “ argument/’&#160;<a class="footnote-backref" href="#fnref:p140-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>In p. 82, line 3, infra, X read other concurrent causes (as human</p>
+<p>Karari/tsambhavdchcha. actions) necessary.</p>
+<p>The argument&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-2">
+<p>This may be the same with the seems to me to require here this</p>
+<p>Meyhanda of the Tamil work in unnatural stress to be laid on mi.</p>
+<p>J. A . ft b.</p>
+<p>hlis poem was called but this is certainly not the original</p>
+<p>the Mrigendra (V), _&#160;<a class="footnote-backref" href="#fnref:p141-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>Should we read tdvad anakirtrah</p>
+<p>of Siva (see «T. A. O. S. iv. p. 101). in p. 83, line 2 ?</p>
+<p>These five mantra* are given in the&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-2">
+<p>I retain this word, see infra.</p>
+<p>inverse order in Taitt, Aranyaka, x.&#160;<a class="footnote-backref" href="#fnref:p142-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-3">
+<p>“ Mdyd (or Prakriti) is the mate-&#160;<a class="footnote-backref" href="#fnref:p142-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-4">
+<p>- 47 (ef. Nydyd-mdld-vist. p„ 3). rial, 6akti the instrumental, and&#160;<a class="footnote-backref" href="#fnref:p142-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-5">
+<p>These are the operations of the Deity the efficient cause” (J. A.Q. S.</p>
+<p>five manifestations of Siva (see iv. p. 55).</p>
+<p>J. A. O. S. iv. 8, 18) which in their&#160;<a class="footnote-backref" href="#fnref:p142-5" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-6">
+<p>These are the five first names of descending order are Sdthdlckiyam the eleven mantras which are in-</p>
+<p>(i.e., Saddkshaya ?) or Sadd-S'iva, who eluded in the five hdtin (J. A. 0 . S.</p>
+<p>is Siva and Sakti combined, and the iv. pp. 238-243). The ^ivalinga (the</p>
+<p>source of grace to all souls; Ichckuran visible object of worship for the en-</p>
+<p>or Mayesuran, the obscure ; Suttalightened) is composed of mantras,</p>
+<p>vittei (tfuddkavidyd) which is proand is to be regarded as the body</p>
+<p>perly the Hindu triad, Iiadra, Vishn it, and Brahma. They are respectively&#160;<a class="footnote-backref" href="#fnref:p142-6" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>Ananta is a name of Siva in the symbolised by the multi, irindu, m,</p>
+<p>Atharva-siias t.’panishad (see In­ ti, and a of Oin.</p>
+<p>dische Stud. i. 385).&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-2">
+<p>In Wilson's Mackenzie Cat, j.&#160;<a class="footnote-backref" href="#fnref:p143-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-3">
+<p>Thp is the fourth of the twenty, p. 138, we find a Tifntrik work, the eight Agamaa (see Fotiikes’ Cate- Xarupati-jat/a-ehalyil, ascribed to chiton), Bhoja the king of I&gt;Mr.&#160;<a class="footnote-backref" href="#fnref:p143-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>They hold to be eternal and pervading,— hence the</p>
+<p>soul’s all-pervadingness and eternity.”&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-2">
+<p>A nu! “ The soul, when clothed</p>
+<p>- See Ind. Studien, i. 301. with these primary things (desire,&#160;<a class="footnote-backref" href="#fnref:p144-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-3">
+<p>The mind or internal sense perknowledge, action, &amp;o.), is an exceed-</p>
+<p>ceives soul (see Bhiishd Parichingly small body” (Foulkee). Ananu</p>
+<p>chheda, sloka 49). is used as an epithet of Brahman in&#160;<a class="footnote-backref" href="#fnref:p144-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-4">
+<p>* * Dele the iti in p. 84, line «, lirihad Ar. Up. iii. 8. 8.</p>
+<p>infra.&#160;<a class="footnote-backref" href="#fnref:p144-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>Cf the NnktilMo PiWupatae, p.</p>
+<p>where it is said that the five vidi/d-&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-2">
+<p>4 (supra, p. 103).</p>
+<p>tatttat [kala, vidyd, rdga, myati, and a P ot these</p>
+<p>three classes</p>
+<p>see</p>
+<p>haU) and the twenty-four dtm/ij yv 0 . 8. Iv. pp. 87, 137.</p>
+<p>They</p>
+<p>tattvas («;. the gross taxi subtile are there described as being respee-</p>
+<p>&lt;! :•«,e.nts,_ and organs of sense and lively under the influence of dnamw-</p>
+<p>action, with the intellectual faculties m/dam only, or this with lean-mam</p>
+<p>mcmas, buddlu, ahaifiM faam M ma/am, or these with mayei malaml.</p>
+<p>are all .developed from mdyd. The liuavam is described as original</p>
+<p>exactly agree-' with _ the quotation sin or that source of evil which was</p>
+<p>from Soma Sainton, infra We may always attached to the soul; lean-</p>
+<p>compare with it what Mfidhava says, m ainis. that, fate which inheres in</p>
+<p>p. 77, in his account ofthe ISakuhsa the soul’s organism and metes out</p>
+<p>PlMopatas, where he describes fc&lt;m its deserts; mayd is matter in its</p>
+<p>as unintelligent, and composed of obscuring or entangling power, the</p>
+<p>the five elements, the live tamuitms, source of the senses.</p>
+<p>.Tvfitdhava uses</p>
+<p>and the ten organs, with OucMat,&#160;<a class="footnote-backref" href="#fnref:p145-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-3">
+<p>Icald," &amp;o., for m-dt/d.</p>
+<p>The reason ahamMra and manat.- is to be found in J. A . 0 S. p, 70,&#160;<a class="footnote-backref" href="#fnref:p145-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>The third sakala,— these are the three whom the</p>
+<p>&#36;astra regards as objects of mercy.&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-2">
+<p>The first is united to mala alone, the second to mala</p>
+<p>and karma,&#160;<a class="footnote-backref" href="#fnref:p146-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-3">
+<p>The third are united to all the tattvas beginning with</p>
+<p>kald and ending with “ earth.” 3 *&#160;<a class="footnote-backref" href="#fnref:p146-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-4">
+<p>Seed. A. O. S. iv. p. 137. I read</p>
+<p>rijiuina-Tcevcda, jpm'laya-Jcei-ato, and anugrahalcarandt in p. 86, line 3.</p>
+<p>sakala.&#160;<a class="footnote-backref" href="#fnref:p146-4" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-5">
+<p>I omit the quotation, as it only&#160;<a class="footnote-backref" href="#fnref:p146-5" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-6">
+<p>/.•?., thus including five 0? the repeats the preceding.</p>
+<p>It, how-</p>
+<p>vidydtattim and all the twenty-four ever, names the three classes as</p>
+<p>dtmalaltms. . * This term seems to be derived pralriti, andgiind. Hoisfngton, howfrom purl,. “ body” (of. m -ribyo tor ever, pats purtUhan “ the principle jntruskiLi Bj-ihad Ar, Up. ii. 5, r&#36;), of life,” instead oiguna, which seems ami asnta/ca (of. also the S-inkhya 'better, as the threegunas are included&#160;<a class="footnote-backref" href="#fnref:p146-6" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>ravaeliana BMshya, p. 135).</p>
+<p>in prakriti,</p>
+<p>.He translates EM by \: 9 ? rather thirty-one ?&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-2">
+<p>contimmcy,” and • describe* It as</p>
+<p>Mams, buaam, ahamkdra, ehitta.&#160;<a class="footnote-backref" href="#fnref:p147-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-3">
+<p>the power by which the senses are</p>
+<p>these are the seven vuiyd tattoo*,</p>
+<p>subdued ami the carnal self brought</p>
+<p>x'Ma, nvjati (fate), vid&gt;/d, rdga,</p>
+<p>into subjection,”&#160;<a class="footnote-backref" href="#fnref:p147-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>This&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-2">
+<p>instrument ”</p>
+<p>(iarmia)&#160;<a class="footnote-backref" href="#fnref:p148-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-3">
+<p>The thirty one latf/ros are as seems to mean what Hoisington calls</p>
+<p>follow 1— Twenty-four dtma-tattvas, puruskan or “ the principle of life</p>
+<p>five elements, five .tmmdtrat, ten which establishes or supports the</p>
+<p>organs of sense and action, four whole system in its operation ; ” he</p>
+<p>organs of the antahkiu atfa, and seven makes it one of the seven vidya-</p>
+<p>vulyatattms as enumerated above. tattvas.</p>
+<p>According to Madhava, it</p>
+<p>(See J. A. O. S. iv. pp. 16-17.) should be what he calls guifa. l I take nnu in this verse as the rndyd-mala, the second dmti-a-mda, soul, but it may moan the second the third hanmM-mala ( k r w * ). kind o! mala mentioned by lloising-&#160;<a class="footnote-backref" href="#fnref:p148-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>“ The soul, when clothed with toil,</p>
+<p>The first kind, of main is the</p>
+<p>these primary things (desire, know-&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>The first three are the three</p>
+<p>spiritual knowledge at the end of kinds of mala in the &lt;T. A. 0 . S., viz.,</p>
+<p>each period of the world’s existence, diuivam, k'mmxtm, and mdyei, the last</p>
+<p>and have been swept away by the is the “ obscuring ” power of M ove-</p>
+<p>waters</p>
+<p>the world - destroying suran (of. vol. iv. pp. i 4 14.</p>
+<p>’fh e</p>
+<p>deluge ; after these, the three stages Suivas hold that Pasa, like the Site-</p>
+<p>of heavenly happiness arc developed, khya Prakfiti, is in 'itself eternal,</p>
+<p>to he enjoyed by the souls that have although its connection with any</p>
+<p>a favourable balance of meritorious particular soul is temporary (sot;</p>
+<p>deeds, or have devoted themselves J. A. O. S. iv. p. 228).</p>
+<p>to the service .'of God or the abstract - These are the five, lindu, mala,</p>
+<p>contemplation of the .Deity, viz., Jcarmun, mili/A, and ■■■'Xlhamkti. Vinda</p>
+<p>( I.) the enjoyment of the abode of is described in. PoulUes1 translation</p>
+<p>Siva; (2,) that of near approach to of the Siva - praktfsa ■ patalai t “ A</p>
+<p>him ; (3.) that of union with him.” sound proceeds out of the mystical</p>
+<p>Vind-ti is similarly described, J. A. syllable om; . . . and in that"sound</p>
+<p>0. 8. iv. pp. 152, 153 (cf. also Weber, a rudimentary atom of matter is</p>
+<p>Mmatdyanyla V p pp. 312—315)-&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>See the same illustrations in &lt;7. A. 0 . S. iv. p. 150.&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-2">
+<p>Some forced deri vation seems here intended as of pdm from paschaL&#160;<a class="footnote-backref" href="#fnref:p151-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>In p. 00, line 2, rend td kdi-yma.&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>When once the nature of [Skt.] that resides in all things&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-2">
+<p>Of. supra, p. 113.</p>
+<p>Mitdbava</p>
+<p>in the beginning of the eleventh here condenses Abhinava Gupta’s</p>
+<p>century (see Bithler’a Tour in CasheOHiineritaiy. Abhinava Gupta lived</p>
+<p>mere, pp. 66, .80).&#160;<a class="footnote-backref" href="#fnref:p154-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>A. E. G. p I have seen in Calcutta a short</p>
+<p>the non of Udayilkara (of. pp. 130, Comm, on the Siva sfi.tva3 by Utpala,</p>
+<p>131).— E. B. C .j highest end by the best votaries.&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>Since this in sleep identical with me, goddess, arises</p>
+<p>from my members, and is the exudation of my</p>
+<p>body, it is called ram.”</p>
+<p>It may be urged that the literal interpretation of these words is incorrect, the liberation in this life being expli­ cable in another maimer.</p>
+<p>This objection is not allowable, liberation being set out in the six systems as subsequent to the death of the body, and upon this there can be no reliance, and consequently no activity to attain to it free from misgivings.</p>
+<p>This is also laid down in the same treatise—&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>Of. Marco Polo’s account of the</p>
+<p>the practices of the Si&lt;Mhop;isakas Indian yogis in Colonel Yule’s edit,</p>
+<p>in the Ainkara-d igvijaya, [Skt.] 49, to to! ii. p. 300. JPdmda-pdmia oneqf</p>
+<p>obviate apamrityu, akdlamptyu, &amp;c,&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>That intelligence and bliss set forth in all the systems&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>Which, when it arises, pains no other soul, which</p>
+<p>shines forth by itself from itself.”</p>
+<p>A. E. G.&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>ThoVaiseshikas are called Aulu-</p>
+<p>1. 23), Akahapada, Karuida, Ulfika, k/ifli iu Hemachandra’s Abhidhdna-</p>
+<p>and Vatsa are called the sons of Si v a. chintdmani ; in the Vt'iyupimina&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-2">
+<p>He is here called by hi* synonym tquoted in Aufrecht’s Catal. p. 53 b,</p>
+<p>Kanabhaksha.</p>
+<p>b ib&#160;<a class="footnote-backref" href="#fnref:p170-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>It is singular that this is in-</p>
+<p>difference of the qualities of the accurate.</p>
+<p>The ninth book treats of soul, and the three causes, that perception which arises from&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-2">
+<p>For this extract from the old supersensible contact, &amp; c, and infer-</p>
+<p>Ihdshya of Vitsydyane, see Coleence. The tenth treats of the mutual</p>
+<p>brooke’s Essays (new edition), vol. i.</p>
+<p>p. 2S5.&#160;<a class="footnote-backref" href="#fnref:p171-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>Cf. MiUhd-parklichheda, Soka</p>
+<p>by “ intimate rotation” to the eter-</p>
+<p>nal atoms, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-2">
+<p>“ Particularity ■’? ( vikska) resides&#160;<a class="footnote-backref" href="#fnref:p172-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>This clause is added, as other-</p>
+<p>the MS. in the Calcutta Sanskrit wise the definition would apply to</p>
+<p>College Library,&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-2">
+<p>duality” and “ conjunction.”&#160;<a class="footnote-backref" href="#fnref:p173-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-3">
+<p>Le„, it can never be destroyed. a This is added, as otherwise the</p>
+<p>Indestructibility, however, is found definition would apply to “ exist-</p>
+<p>in time,space, S o.; to exclude these, once” (sattd), which is the mmmum</p>
+<p>therefore, the former olause of the genm, to which substance, quality,</p>
+<p>definition is added, and action are immediately sub-&#160;<a class="footnote-backref" href="#fnref:p173-3" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-4">
+<p>“ Particularity ”</p>
+<p>(whence</p>
+<p>the ordinate.</p>
+<p>name Vaweshika) is not “ individn-&#160;<a class="footnote-backref" href="#fnref:p173-4" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-5">
+<p>-Existence (mttd) U the genus of</p>
+<p>aiity, as of this particular flash of fJrav’/a, ffuna, and briyd.</p>
+<p>Dravya</p>
+<p>lightning,"— but it is the individualone can be the intimate cause of</p>
+<p>aiity either of those eternal sub-anything ; and all actions are the</p>
+<p>stances which, being single, have no mediate (or non-intimate) cause of</p>
+<p>genus, as ether, time, and space; conjunction and disjunction.</p>
+<p>Some</p>
+<p>or of the different atomic minds ; or qualities</p>
+<p>saijiyoga, rtipa, &amp;e.)</p>
+<p>of the atoms of the four remaining may be mediate causes, but this is</p>
+<p>substances, earth, water, fire, and accidental and does not belong to</p>
+<p>air, these atoms being supposed to be the essence of gum, as many gum s</p>
+<p>the neplm ultra, and as they have can never be mediate causes.</p>
+<p>no parts, they are what they are by&#160;<a class="footnote-backref" href="#fnref:p173-5" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-6">
+<p>Aa all karmas are transitory,</p>
+<p>their own indivisible nature. Ballanharmatm is only found in the anitya.</p>
+<p>tyne translated viksha as “ ultimate I correct in p. 105, line 20, mtyd-</p>
+<p>difference.”</p>
+<p>I am not sure whether tcanavehUva; this is the reading of</p>
+<p>the individual soul has viseaha.&#160;<a class="footnote-backref" href="#fnref:p173-6" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>Mutual non-existence (anyonyd,-&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-2">
+<p>The organ of touch is an aerial bhma) exists between two notions integument.— CW«»rooAu which have no property in common,&#160;<a class="footnote-backref" href="#fnref:p174-2" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-3">
+<p>Sound is twofold,— produced as a “ pot is not cloth;” but the from contact,' aB the first sound, and g e n u s ii the same in two pots, both&#160;<a class="footnote-backref" href="#fnref:p174-3" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-4">
+<p>produced from sound,</p>
+<p>as the alike being pots.</p>
+<p>m m L,</p>
+<p>*Med to exclude&#160;<a class="footnote-backref" href="#fnref:p174-4" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-5">
+<p>“ SammdyammbanddbhdrM m-</p>
+<p>Hod’s knowledge, while mfyoyawmho na jdti/fP Siddh,</p>
+<p>Mukt. janya excludes the soul s which is {Sairwga being a r/unu has yunntm produced by contact, as of the soul existing in it with intimate rela-</p>
+<p>and mind, mmd and the senses, &amp;«. tju[l, b&#160;<a class="footnote-backref" href="#fnref:p174-5" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-6">
+<p>The mediate cause itself is the&#160;<a class="footnote-backref" href="#fnref:p174-6" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-7">
+<p>The feel or touch of earth is said</p>
+<p>conjunction of time with some body, to be “ neither hot nor cold, and its &amp;c., existing in time,— this latter is colour, taste, smell, and touch are the intimate cause, while the knowchanged by union with fire” (Bfad- ledge of the revolutions of the sun shikiaricbohheda, d. 103, 1.04).&#160;<a class="footnote-backref" href="#fnref:p174-7" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-8">
+<p>the instrumental cause.</p>
+<p>In p.</p>
+<p>106, line 12, read aalnkarunam.&#160;<a class="footnote-backref" href="#fnref:p174-8" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>Puratra being of two kinds,</p>
+<p>ever, is not pervading but atomic. daisibt and hilika.&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-2">
+<p>The three other puddi that, best io - Time, space, and mind have</p>
+<p>soul, which are am iirtta,— time, ether, no special qualities; the last, how-</p>
+<p>and space,— are not genera.&#160;<a class="footnote-backref" href="#fnref:p175-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>All numbers, from duality up- material previously supplied to it by wards, are artificial, i.e., they are the. senses and the internal organ or made by our minds; unity alone mind.</p>
+<p>(Of. the tables in p. 153.) exists in things themselves—each&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-2">
+<p>Here and elsewhere 1 omit the being one; and they Only become metrical summary of the original, as two, 'tea., by our choosing to regard it adds nothing new to the previous them so, and thus joining them in prose. thought.&#160;<a class="footnote-backref" href="#fnref:p176-2" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-3">
+<p>* Every cause must be either&#160;<a class="footnote-backref" href="#fnref:p176-3" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-4">
+<p>SanuMra is here the idea con- jiidpaka or jemaka; apekihdbuddhi, ceived by the mind — created, in not being the former, must be the fact, by its own energies out of the latter. apprehends “ this pervading substance, but the in­ is [Skt.] “ this is one," &amp;c. j but dividual portions of each have differduality, for instance, does not reside ent special qualities ; hence one man in either of these, but in bath toknows What another is ignorant of, j-cthor. and one portion of ether has sound&#160;<a class="footnote-backref" href="#fnref:p176-4" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>s The Vaiseshikas held that the</p>
+<p>when another portion has not. jlvitm an and space are each an all-</p>
+<p>Boar, in his version of the Bh(Sah:t&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-ramanuja-system.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. THE RAMANUJA SYSTEM">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. THE RAMANUJA SYSTEM
+</div>
+</div>
+</a>
+<a href="the-vaisesiika-or-aulukya-darsana.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. THE VAISESIIKA OR AULUKYA DARSANA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. THE VAISESIIKA OR AULUKYA DARSANA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

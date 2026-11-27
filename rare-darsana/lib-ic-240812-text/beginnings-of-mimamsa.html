@@ -1,0 +1,735 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240812-text/beginnings-of-mimamsa.html">
+<link rel="prev" href="list-of-contents.html">
+<link rel="next" href="explanation-of-niyoga-question.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. BEGINNINGS OF MIMAMSA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-beginnings-of-mimamsa" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. BEGINNINGS OF MIMAMSA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Prabhakara School of Purva Mimamsa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. BEGINNINGS OF MIMAMSA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="beginnings-of-mimamsa.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. BEGINNINGS OF MIMAMSA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-beginnings-of-mimamsa" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 BEGINNINGS OF MIMAMSA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="explanation-of-niyoga-question.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. EXPLANATION OF 'NIYOGA' QUESTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presumption.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PRESUMPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="things-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THINGS OF THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-isub-section-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECTION I—SUB-SECTION (1)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="principle-of-syntactical-split.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PRINCIPLE OF SYNTACTICAL SPLIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authority-of-smriti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. AUTHORITY OF SMRITI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authority-of-smaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. AUTHORITY OF SMARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="words-denote-classes.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. WORDS DENOTE CLASSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apurva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. APURVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mutual-subserviency-among-actions.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MUTUAL SUBSERVIENCY AMONG ACTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="means-of-ascertaining-what-is-subsidiary-to-what.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MEANS OF ASCERTAINING WHAT IS 'SUBSIDIARY' TO WHAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-motive-of-actions.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MOTIVE OF ACTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-matters.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MISCELLANEOUS MATTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suspension-of-details.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SUSPENSION OF DETAILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-agnistoma.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE AGNISTOMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trita-mimamsa-shastra-in-hindu-legal-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRITA MIMAMSA-SHASTRA IN HINDU LEGAL LITERATURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-beginnings-of-mimamsa" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 BEGINNINGS OF MIMAMSA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-beginnings-of-mimamsa">Chapter 1: BEGINNINGS OF MIMAMSA<a class="headerlink" href="#chapter-1-beginnings-of-mimamsa" title="Permanent link">&para;</a></h1>
+<h2 id="11-beginnings-of-mimamsa">1.1 BEGINNINGS OF MIMAMSA<a class="headerlink" href="#11-beginnings-of-mimamsa" title="Permanent link">&para;</a></h2>
+<p>(mentioned by the Nymjaratnakara and Kashi/ea on verse 10, and believed' by my honoured teacher, Mabamahop, sldhy5ya Pandit Chitradhars Mishra to be the oldest commentator on the Sutras)— (2) Bhavadasa (mentioned by Kumarila in' the Shlokavartika,</p>
+<p>Hari</p>
+<p>(referred in tihe Shastradlpika X —i.i—&gt;59,60),—and (4) Upavarsa, referred'</p>
+<p>Bhasya,</p>
+<p>4 Bhagavan</p>
+<p>Upavarsah ’</p>
+<p>the</p>
+<p>(page line 8);</p>
+<p>and then much later date by Shabam, whose work is known as the * Bhasya. ’ He is believed by the Pandits to have lived about 57 b.o., being described as the father of King Vikramaditya, as also of Varahamihira and Bhartrihari; this fact is believed upon the authority of the follo wing verse current among Pandits; among whom he is also known as having for his real name, Adityadeva, the name ‘ Shabara ’ being only due to his having disguised himself as a forester for fear of Jaina persecu­ tion :—</p>
+<p>I tppG</p>
+<p>*isr^rfafj|3re*TT?wr: it*</p>
+<p>It was this Bhasya that formed the basis and starting point for all later Mlmamsa works; it was at this stage also that there came about the well-known bifurcation of the system into two schools: One of these was headed by Kumarila Bhatta, believed to have been the senior contempor­ ary of the Great Shaukara, also known as ‘ Bhattaand * BhaUapada ’—who wrote an extensive commentary upon<sup id="fnref:p19-1"><a class="footnote-ref" href="#fn:p19-1">1</a></sup><sup id="fnref:p19-2"><a class="footnote-ref" href="#fn:p19-2">2</a></sup> first chapter;—the second called the Tantravartilm, dealing with th,e rest of chapter I, and also with chapters II and ILL [Both o f these have been translated by the present, writer, and areimcourse of publication by the Asiatic Society of Bengal;} third called the Tuptiha,. which contains only brief notes itrpon the remaining nine adhyayas. Ivumarila came to be known as the ‘ Vartikakara ’ by a host of followers and comment* ators, chief: among whom are Mandana Mishra (the author the</p>
+<p>Vidhlrivehi and MimamscmiikramaM and also commentary the fantravartihi, mentioned the</p>
+<p>ShastracUpikii</p>
+<p>II— i— 1), Parfchasarathi</p>
+<p>Mishra (the author of the'8ha8&#36;ra4 fyik®&gt; the tfmtraratna, the Nyayaraimlcara, and the Nyayaratnamalti), Sucharita Mishra (author of the Kashilcd) and Soraoshvara (author of the Nydyasudha, also known as * Rdnaka’). The other school had for its founder a lit: writer whose work has not yet come to light, who is referred to by Prabhakara and Ms followers as * VUrtihaketrapadUhS That this * VUrtilcalidra' is different from Kumarila is shown by the fact that the quotations referred to him are not to be found in any of Kumarila's works; and that Kumarila if referred to by these writers only as * Yathdhuh)&gt; without any appellation e Vartikakara/ honour.</p>
+<p>Following upon this latter Prabhakara Mishra wrote his Brihatl, 41 a commentary upon Shabara’s Bhasya; and this again has an extensive commen­ tary, the MjuvimaMt by Shalikanatha Mishra, who also wrote a digest of the Prabhakara system, called * Prakammpan-</p>
+<p>In course of time as Vedic sacrifices began to fall into disuse, the study of Mlmamsa lost its hold upon the popu­ lar mind, and gave way to the study of the ^antra and other allied subjects. The principles however that had been evolved<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">3</a></sup> by the Mlmamsaka continued to influence all literature, liturgioal, philosophical and legal. In fact, whenever any question arose as to the interpretation of certain texts, the aid inv vri - ably called ui was that of the principles enunciated by Jaihun.i and his followers. At the present day , apart from the intrins­ ic merits of the Mmutmsa^hastra itself, the chief interest of the Shastra lies in its bearing upon the whole Hindu legal, literature; and for this reason, towards the close of our pre­ sent study, we shall devote a short chapter where we shall show in what manner MlmamsU principles have been used to settle legal difficulties.</p>
+<p>Prabhakara,—or Guru, as he is generally Spoken of in later Sanskrit philosophical literature—-isfound to be referred to by later writers on MimSmsa as ‘ NilimdhanaMmfyS ' the writer of a great work,’ apparently the * Brihati’ mentioned above. {Sue dhastTadipihii II—i— 1st adhik. where a passage froift the BrihoM is quoted.)</p>
+<p>From this it would seem that Wibandhana was another name for the Brihati.</p>
+<p>In the only manuscript of this work, that has been found in the library of theAsiatic Society of Bengal, we find the following at the end of the chapters:— the end of pada ii of Adhyaya II.</p>
+<p>0 ) ’Hfn at the end of pcida vii of Adhyaya III.</p>
+<p>the end of AdhyUyct III,</p>
+<p>The- name &lt; Guru’ is not found in any of the colophons j it would appear to have been a later title given to him, perhaps as deprecatory of his elaborate or complicated {guru) views; though tradition assigns a different reason for this title.</p>
+<p>That</p>
+<p>Prabhakara’s views were regarded too elaborate or complicated— without much justification however,— is also shown by the following Shloka current in South India: —</p>
+<p>WITWIT cfTWPTHT^If &#36;f?T ^m f^T</p>
+<p>SPTfcreft FffTftf tjfNfT ffW r ^Rt^rT^anr^</p>
+<p>^WcTffiiyTT^ fg^TwT'Jj;</p>
+<p>srjr s jfg r ^ s k m</p>
+<p>As regards the time and place where PrabhSkara rose wo have not been able to obtain any information, except certain traditional stories current among Pandits.</p>
+<p>According to these, PrabhSkara, along with Mandarin Misbra, was a pupil of Ku narila.</p>
+<p>From the very beginning of his studies, he evinced great independence of thought and opinion, and many a story is bold in exemplification of his independent spirit.</p>
+<p>On a certain point connected with the after-death rites, Prabhakara happened to hold with, characteristic tenacity to a certain opinion diametrically opposed to that h id by his teacher.</p>
+<p>Having failed to win the pupil to his views, by reasonings, the teacher had recourse to a trick one morning it was suddenly discovered that the teacher had died ; and there arose among the pupils a discussion as to the exact manner in which his after-death rites were to be performed; when the question was referred to Prabhakara, as the exponent of one view, he declared that the view held by his teacher was the right one, and that he had put forward another view simply for purposes of exciting discussion.</p>
+<p>On hearing this the teacher, who had feigned illness only for obtaining this confession, sat up and expressed satisfaction at Prabhakara having at last been won over to his views ; thereupon Prabhakara said— ‘ Yes, you won me to your views, but not while yon were living.’</p>
+<p>Another story tells us how acquired the title of * Grunt from his teacher :— In course of their studios, they came across the sentence— * Atrahmokta/ntatraphioktamifidviru!dam&gt;; this apparently meant—‘ this has not been mentioned there, nor has it been mentioned here, thus it has been mentioned twice,’ an apparent absurdity. The teacher could not .find a satisfactory explanation, and ultimately gave it up and went to attend to his evening prayers.</p>
+<p>When the class assembled again, Prabhakara suggested that the sentence in question admitted of the construction— ' atra tuna uktam tatra apina uktam, dviruktam,)* the meaning being 8 what is mentioned there by means of the particle tu is again mentioned here by the particle apt, and thus it has been mentioned twice.’</p>
+<p>The teacher was so pleased at the ingenuity of his pupil that he thereupon conferred upon him the title</p>
+<p>‘ Guru’ or * Teacher.*</p>
+<p>That the tradition bearing upon the relation of Prabhakara to Kumariia is not a mere lipstory is proved by the following extract from an old Ms. of the Sarvasiddhantarahasya by Shesa, commented upon by his son Govinda, a pupil of the great Madhusiidanaf :—<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">4</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">5</a></sup><sup id="fnref:p23-3"><a class="footnote-ref" href="#fn:p23-3">6</a></sup></p>
+<p>Prabhakara’s philosophy had to pay a heavy price for its innovating spirit ; it never gained a solid footing; and until the publication of Shalikanatha’s PraharanapancJnJca in the ‘ Pandit,’ the philosophy was known only under the misrepresentations of its opponents.</p>
+<p>It is however inter­ esting to note that the author of the Mitaksara (p. 181) quotes an entire passage out of the BrihaM of Prabhakara.</p>
+<p>Even on the publication of the above-mentioned work, the system was not studied; it shared the fate of the whole Mim.mnm, Shastra which, by a strange irony of fate, has not found a place in the curriculum of modem Pathashalds.</p>
+<p>In regard to the relation between</p>
+<p>Prabhakara and Kumarila as indicated by the above tradition, it may be noted, that this is not borne out by the internal evidence avail­ able in the writings of these authors,</p>
+<p>(A ) Prabhakara’s Brihu.fi is a ‘ comment,’ in. the strict, sense of the word, upon Shabara’s Bhasya; it does not, in any place, differ from the original, which it always tries to sup­ port ; nor does it attack any opinions of the original; in fact as a rule, it attacks no opinions except those of the avowed Purvapalcsa.</p>
+<p>K umarila on the other hand, in many places' in the Tmtravartika, rejects the interpretation of Shabara’ and offers an entirely different interpretation of his own. We will note a few of these instances here :—</p>
+<p>(a) I —ii— Adhi (1) {Tantravartika, translation, page 82).</p>
+<p>(b) I— iii.— Adhi (1) (page 116.)</p>
+<p>(c) I— hi— Adhi (4)— (p. 178.)</p>
+<p>(d) I— iii—Adhi (5)— (p. 207.)</p>
+<p>(e) I— iii...Adhi (7)— (p. 2 2 7— where more than two interpretations are given).</p>
+<p>( / ) I—iii— Adhi (10)-—(p. 347).</p>
+<p>(g) I —iv—Adhi (1)— (p. 373).</p>
+<p>If Prabhakara bad been an innovator, or reformer, or improver of the Bhatta' system, he would naturally have taken up every one of these deviations from the Bhasya and tried, to demolish it with his wonted verve and vigour. As a matter of fact, however, we find that the Brihatl takes no notice of any of the new interpretations proposed by Kumarila.</p>
+<p>This would perhaps indicate that was Kumarila, and not Prabhakara, who was an innovator or reformer.</p>
+<p>This view is confirmed by the fact that while Prabhakara does not criticise any of the strikingly original interpretations of Kumarila, the latter in many places, takes great pains to demolish certain views, a few of which we find put forward by Prabhakara in the Brihatl. append a few of these :—</p>
+<p>(a) 1—ii— Su 31— (Tantmmrtika, Translation,</p>
+<p>Kumarila objects to the question of the Adhikarana being put in the form</p>
+<p>* are mantras meaningless or not ? ’—- the form in which it has been stated in the Brihatl (Ms, p. 31a.)</p>
+<p>(b) I—fit—2— (Tantravdrtilca, Trans, p. 112.)</p>
+<p>According to Prabhakara (Ms. p. 316)</p>
+<p>the Vedic texts in corroboration of injunctions found in the Srnriti are to be inferred.</p>
+<p>This is objected to by Kum­ arila.</p>
+<p>X__iv—-1— As regards the connection of pada iv with the subject-matter of the whole adhyaya</p>
+<p>Prabhakara, agreement with the</p>
+<p>Bhasya, puts forward the question in the form— c Are the words (udbhid and the like) expressive of materials or of names sacrifices ? ’— this question bearing ij.poa the authority of JDharma</p>
+<p>(.Brihati, p. 38 «■),</p>
+<p>This is objected to by</p>
+<p>Kuinarila (,Tantramrtilca, Trans. 373).</p>
+<p>(d) 1— iv— 1— On the same Adkikaram, the BhUpja} and the Brihati with it, takes supra (i) as the</p>
+<p>‘Purvapaksa’ and su. (2) as the *Siddhantaf;</p>
+<p>while Kuinarila takes the two sutras as embodying two distinct Adhikaranas i and objects to the other interpretation (Tantravdrtika, Trans, p. 373).</p>
+<p>’the only point where we have found Frabhilkara com batting a view propounded by Kumarila is under IV —i— 2 ( Brihati, Ms. p. 646, line 9 et. seq.).</p>
+<p>But in this connection also, it is noteworthy that the words in which the view combatted is expressed— which are apparently a quotation—• are very different from those employed by Kumarila (iv— i— 2). The words of the latter are —‘Kratvarthu drayarjam kratuvightijafy syal'i w hile those used by Prabhakara are—‘ Kratvar- Ihatve sattvanzeva, na I'havatlli yaga eva na samvartate and this is combatted by Prabhakara in the words— 1 pralapitanddafikenapl arjanam safpuannapUdayatUi pratisiddham.'' The difference in the words shows that ‘ kenapi’ of Prabhakara must refer to some one entirely different from Kumarila. is Prabhakara’s very words in'this connection that have been quoted by the Mitakkira with approval, (see below, chap. Y.)</p>
+<p>(B) In point of style also, the Brihati shows distinct signs of being older than the Tankrtioarilka.</p>
+<p>The style of the former is very similar to that of the Bhapja of Shabara, possessing the same natural grace, simplicity and directness; while that of Kumarila becomes rather involved and inch, very much li ke that of the Sliarlrakcibhapja, of the Great Shankara.</p>
+<p>The contrast is best shown by presenting here side by side a lew fcypifcal pasa&amp;gGS chosen &amp;t raudoftt from the trip w o rk s:—</p>
+<p>Briho H.</p>
+<p>Tantravartiha.</p>
+<p>^ g r ^ n f F ^ -</p>
+<p>?pm F*4f^*jf|rcTTFTFfa fm - f%?tT^Ff^nsFfei t t &#36;sr fSrf^FT n rf««H ^ n fa r^ r^ w * W T ^ - m ^ ^ n t m ~ ^ i<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">7</a></sup></p>
+<p>(d) m t n ^ T W J tn irw w fS r - vst wi&#36; f^ R fe jir P s Y ft ft r fc -</p>
+<p>4 fcm w ; irers w : ^ rro jf-</p>
+<p>U 'fa ^ ft</p>
+<p>«nrnTf?i i</p>
+<p>’ffer w w ^ite^T^sit^tre ??rf tr^TRcfirra% fir^T ^^® rf^R 3R ^ ^ - s r tw r r</p>
+<p>?r*f?r c?^f?T nf f^ r - iw t w tw vm t m m ^ f^ ix ^ r r -</p>
+<p>4t»r^^Ti&lt;(RT-</p>
+<p>^ ^ h r a n J w if^ r</p>
+<p>^ fw r f* i i</p>
+<p>The above extract"</p>
+<p>1 *■ while Kumarila employs very long onesmore than tw o;</p>
+<p>Another feature of Prabhakara’s style pointing to the same conclusion is that his work abounds in many of those flashy retorts which one meets with in the older works, and which become rattier rare as we descend to the later artificial period of Sanskrit literary style.</p>
+<p>We shall quote a few of these, chosen from the Brihatl</p>
+<p>(306 1. 2).</p>
+<p>v i m (32, 1. 8).</p>
+<p>(326, l. 2).</p>
+<p>ib 32,6 1. ()).</p>
+<p>(326, 1. 8).</p>
+<p>(f) sre p sj#</p>
+<p>(366,1. 9). k'd' A-’;. i » ' life ddd'' 'd;</p>
+<p>dA,6</p>
+<p>CHAPTER II.</p>
+<p>PSYCHOLOGY— METAPPIYSICS.</p>
+<p>B ooks Consulted :—</p>
+<p>Jairami’s SBfnu I - i _</p>
+<p>1 m iiothica Jndica.</p>
+<p>Bhasya of bhabara I— i j</p>
+<p>Shlohimrlika of Kumarila— Text</p>
+<p>(Chaukhambha</p>
+<p>5.5. Benares) English Translation (Biblio-lnd).</p>
+<p>Nymyaratnakara of Partkasfirathi— Commentary on</p>
+<p>(Chankh. S.S. Benares).</p>
+<p>KasliikU of Sucharita Mishra — Commentary on (8)</p>
+<p>MS. with MM. P. Chi trad hara Mishra of Dar* bhanga.</p>
+<p>P rih.tl o f Prabh&amp;kara.</p>
+<p>(MS. with present writer and in the Library of the Asiatic Society of</p>
+<p>Bengal.)</p>
+<p>.RijupimalU— Commentary on (6) by Shaliknatka—</p>
+<p>I— i. (MS. with present writer).</p>
+<p>PrakarampanchikU by Shalikanatha (Chank. S.S.</p>
+<p>Benares).</p>
+<p>NyUyamUlTtvisfara (Anand. S.S. Poona).</p>
+<p>Shastradl’pilca (‘ Pandit’ Benares), I— i.</p>
+<p>Prashastapada’s Bhasya on Yaishesika-Sutras (Viz:</p>
+<p>5.5. Benares).</p>
+<p>Nyayamuktavail of Vishvanafha (Benares).</p>
+<p>Section (1).</p>
+<p>Nature of Cognition.</p>
+<p>‘ Cognition* or ‘ Knowledge ’ has been divided by Prabkakara into the two broad classes of ‘ Valid’ and ‘ Invalid’ Cognitions.</p>
+<p>Under ‘ Valid Cognition* he includes all those cognitions that bear directly upon their object; and under ‘ Invalid Cognition * those that hear upon their object only indirectly.</p>
+<p>the outset, this classification corresponds to the two broad divisions of «AnubkEti5 (Appro* tension) and ‘ fimriti ’ (Remembrance) pub forward by the Logicians,</p>
+<p>Irabhakara regarding all</p>
+<p>Remembrance as * invalid,!</p>
+<p>agreeing in this with the Logician,— and all Apprehension as f valid’,—herein differing from the Logician who divides Apprehensions into valid and invalid, pramd and apiama, while Prabhakara identifies all * Apprehensionr with ‘ pramd! This view, that all Apprehensions are valid, appears, ai first sight, to be too revolutionary; but Prabhakara and Lis followers have made their case strong by the reasons that they have put forward in support of it.</p>
+<p>In accordance with the practice of all writers on the trdbhdkava begins with an account of Philosophy, * Prdmdna!</p>
+<p>The starting point of the enquiry is—What is PramUna ?</p>
+<p>The word</p>
+<p>‘ pramdrm ’</p>
+<p>has been taken by Prabhakara in this connection to mean ‘ valid cognition/ and not the means of valid cognition.</p>
+<p>What then is this * valid cognition’ according to</p>
+<p>Prabhakara P"</p>
+<p>The answer given in the following verso:— smTW</p>
+<p>[Pra/caranccpanchika, p. 42.*]</p>
+<p>That is say, ‘valid cognition ’ is Apprehension it is something totally different from membranca which is not valid, inasmuch as it stands in need of a previous cognition, being, as it is, a cognition produced only by the impressions left by a previous cognition.. This definition</p>
+<p>Remembrance does not apply</p>
+<p>JPratyabhigna, Recognition this latter not fn this connection we find the Pra-paJicki, quoting a number of verses arid l&gt;asi.Dj» explanation upon them,—Whose verses these are, it is not .dear; they appear to be by the ‘ farfUcakOm1 of the Prabhakara, School, whom Shttlikanatha frequently quotes. produced only by impressions left by previous cognitions. Thus Remembrance cannot be regarded as valid, because it bears upon its object, not directly, but only indirectly, through the agency of previous cognitions of that object.</p>
+<p>* Even though * valid cognition has been defined as Apprehension, * any wrong cognition,— e.g., the cognition of silver in the shell— cannot be regarded as valid; not indeed because there is anything inherently invalid in it,— it •would not be an ( apprehension ’ at all if it were so,— but because, as a matter of fact, the judgment or idea resulting from that cognition, ‘ this is silver’, when referring to the shell, contains not one, but two, cognitions,— one pertaining to ‘ silver’ and the other to * this and oi these two the idea of ‘ silver5 is mere Remembrance ; and as such not being e ap­ prehension, it cannot be regarded as valid; the other factor in the idea—the idea of * this’—is of the nature of * appre­ hension,’ and as such, must be regarded as valid.</p>
+<p>Thus we find that the wrongness of the judgment ‘ this is silver lies in the idea of ‘ silver/ which is remembrance j and this also is regarded as wrong, simply because it is not found to agree with the real state of things, when the agent proceeds to act up to the judgment, and picks up the piece.</p>
+<p>Even those who regard the judgment * this is silver as contain­ ing a single idea, and as wrong, base the wrongness upon the fact of the judgment being one that is found to be subse­ quently sublated—and not upon anything in the nature of the cognition itself.</p>
+<p>But these people also cannot regard as xvrong that factor of the judgment which pertains to ‘ this as the notion o f ‘ this’ is not found to he sublated, being retained in the sublating judgment also, which latter is in the form ‘ this is not silver, but shell/</p>
+<p>The other typical instance of wrong cognition, ‘ the conch is yeiiow , differs<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">8</a></sup> from the judgment * this is silver,’ in that the former does not contain any element of Remembrance, both factorsyellowness and conch— being perceived by the eye; and as such it is regarded to be similar to the judgment * water is hot,’ where though the heat belongs to the fire-particiea enter­ ing into the water, and not to the water itself, yet the judgment is not rejected as altogether wrong; inasmuch as in actual experience the judgment is found to be in agree­ ment with the real state of things,—the water feeling really h o t; in the same manner, when we have the idea ‘ the conch is yellow,’— if on picking up the conch it is actually found to be yellow,— it must be accepted as valid; even though the yellowness perceived belongs to the bile in our eyes, and nob to the conch; just as the validity of the judgment ‘ the water is h ot’ is not denied, so also that of the judgment ‘ the conch is yellow’ cannot be denied. Thus we find that all cognitions, per se, must be ‘ valid; this inherent validity can be denied only if the cognition is found to be not in agreement with the real, state of things. This view is briefly put by Prabhakara thus*—** It is strange indeed how a cognition can be said to apprehend an object, and yet be invalid; ’— and is also supported by Kumarila who has declared! that-—</p>
+<p>‘ the validity of the cognition must consist in its being an apprehension; this validity can be set side only by such discrepancies as the disagreement of the real state of things and so forth.’</p>
+<p>Though this view of ‘ valid cognition’ is supported by the above declaration of Kumarila, his followers,— Farthai sarathi Mishra among others,—have put forward^ the defini­ tion of ‘ valid cognition’ as that which, being free from<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">9</a></sup> discrepancies, apprehends things not already apprehended; and they do not accept die definition given by Frabhakara. These later writers appear to have missed the very point of the dictum of the ‘ svatahpnPmUnya ’ of cognitions; if the validity of cognitions depends, not upon its own nature., but upon such extraneous circumstances as the absence of discrepancies and the previous nomtpprehemion of the object,— then where would be its * svata.h prUmanya ’ or self-validity ’?</p>
+<p>The above definition of Pramana presupposes the s mtah - pro, mftnya of cognitions; ‘ Valid cognition ■ can be defined as apprehension only if each and every apprehension wore intrinsically valid.</p>
+<p>This ‘ smtah-prumwnya ’ of cogni­ tions forms the very keystone of Mlmamsa : Both the Bhatta and the Brabhakam * are agreed on this point.</p>
+<p>If all cog­ nitions were not valid, whence could we have any confidence in our own cognitions?</p>
+<p>As a matter of fact, even when the cognition may not be found to be in agreement with the real state of things, the cognition, as cognition, cannot but be accepted as valid; oven though, the thing cognised may not be there, the c ' ration is there all right.</p>
+<p>If the character of being in agree... M with Us object or otherwise, belonged to the cognition, then the cognition would be something with a shape, each cognition having the shape of its object,—an absurdity 1</p>
+<p>Nor again can there be any cause for the appear­ ance of any such cognition as is not valid, as cognition; because what, is regarded as the cause or origin of invalid cognitions is the presence of discrepancies in the cognitive agency; bat upon examination we find that these discrepan­ cies are totally devoid of creative energy, and as such, cannot produce any thing; all that they can do is merely to put obstacles in the way of the cognition of things as they are; and thus the wrongness would pertain to the thing<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">10</a></sup></p>
+<p>The objection generally raised against the self-ev idential or self-illuminative character of the cognition is that,—inas­ much as no ‘manifestation’ or ‘illumination’ is possible, unless that which is manifested has some sort of form , the soUillumination ’ of cognition would presuppose some form for it ; specially as unless each cognition has a distinctive form of its own, there could be no distinction among the cognitions themselves ; and this ‘ form ’ cannot but be the same as that which belongs to the object of that cognition ; as the only thing that differentiates one cognition from another is its object; and as no cognition is ever actually felt to bo distinct from its object, there must bo an. absolute identity between the cognition and the thing cognised ; and so the form of the thing must be the form of the cognition also.</p>
+<p>I d answer to the above it is argued that if there were an absolute identity between the cognition and the thing it apprehends, then the latter could not be said to be apprehended by the former,— the one could not be called the ‘ cognised’ and another the ‘ cognition. ’ Nor again, is it absolutely necessary to postulate a form for Cognitions, in order to serve as the basis for differentiating one cognition from another ; because by the ‘ samvedana ’ (cognition or knowledge) of a person we mean only the manifestation of a special kind of his dharnia or merit, which favours his active operation in connection with a certain object; and even though this * manifestation * or cognition is self-illumined, that does not render its differentia­ tion impossible; as it is called the cognition of that object with regard to which it favours the activity of the cogniser; and as each cognition tends active operation connection with a distinct object, this would afford all the basis that is necessary for its differentiation.</p>
+<p>Then again, we must pause to consider what is meant by saying that, if tlxe cognition were formless there could be</p>
+<p>Formlessness certainly cannot mean no illumination of it. absence qf character, as even apart from its object, the cogni­ tion is possessed of the cognilional character.</p>
+<p>Nor can any stress be laid on the fact that the cognition is devoid of snbh forms as the blue and the like.</p>
+<p>Because it is not necessary that it is only such things as are endowed with the blue and other forms that can be * illumined. ’</p>
+<p>In regard to everything, it must be admitted that it is possessed of the form in which it is manifested ; no other criterion is possible and as all cognitions are manifested simply as ‘ cognition’; ‘ cognition’ can be the only form that can belong to, them.</p>
+<p>Another argument in favour of Cognitions having the same form as their object is based’upon Dreams, wherein, it is argued, even though there is no real object concerned, yet the cognition that one has is in the form of some external object.</p>
+<p>Against this it is argued that, as a matter of fact, during dreams also what the cognition renders cognisable is some object of the external w orld; which, even though not bodily present before the cogniser at that time, is yet one that has been cognised directly at some previous time, and presents itself to consciousness through impressions left upon the mind, which is aroused for the occasion.</p>
+<p>So during dreams also, it is the external thing that is cognised. Says ■Kumariia*;—</p>
+<p>‘ In dream-cognition also, the basis of the external object cannot bo denied; in all cognitions the ultimate basis must lie in some external object,— only in certain cases, qualified by wrong connections of time and place (when alone the cognition is regarded as wrong).’</p>
+<p>The explanation of the fact that during dreams we do not cognise the thing as something perceived before and remembered,— but as something actually cognised at the time,— lies in the fact that during dreams the cognition that<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">11</a></sup> ■we have must be accepted as being of the nature of Remem­ brance, for the simple reason that it is brought about by an arousing of existing impressions ; this arousing of the impres­ sion being due to the Unseen Agency conducive to the happiness or unhappiness of the agent.</p>
+<p>It is for this reason, that only that much of the previously cognised thing is remembered, during dreams, as would cause that happiness or unhappiness to the agent for which the Unseen Agency of his Karma would be ripe for operation at that moment. This also explains the fact why dream-cognition is not always of the same precise kind as an ordinary waking remembrance.</p>
+<p>The above explanation of Dreams serves to set aside the stock argument of the Idealist— * All cognitions must be regarded as having no counterpart reality in the external world,—because they are cognitions,— like</p>
+<p>Dream-cog­ nitions/— because, as Prabhakara* points out,—</p>
+<p>* We are justified only in assuming, from a well-known effect, a cause that would make the effect possible,— and not one that would destroy it ; what we find in a dream is that there is a cognition of an external object; this effect can justify us in assuming,—not indeed the absolute non­ existence of the external object— but the real existence of such an object; as without this the cognition would be an impossibility ; as a general law wo know it to b.</p>
+<p>true that that without which something else is not possible, is the cause of this latter; from this it follows that the cause of Dream-cognition is some object in the external world.’</p>
+<p>The Idealistic argument is thus found to be untenable; because the corrobcrrative instance of ‘ Dream-cognition* does not support the desired conclusion; as it has been shown above that</p>
+<p>Dream-cognitions are not entirely devoid of real counterparts in the external world.</p>
+<p>*J3rihafi—MS. page 5 b.</p>
+<p>We have seen that Cognitions are self-illumined; the question now arises— what is that ‘ illumination’ cognitions ?</p>
+<p>The explanation given by some people is that the cognition is itself cognised by another cognition, ■which latter is of the nature of Sensuous Perception, brought about by the agency- of the organ of ‘ Mind’, just in the same manner as the perceptions of pleasure and pain.</p>
+<p>This view of the perceptibility of Cognition has been put forward by the Idealists; and it is thus explained by the Rijxwimala (pp. 54-55):—</p>
+<p>' The cognition is perceptible; no perception is possible without form or colour; hence the form of blue, &amp;c. that are perceived must belong to the cognition, and not to any external object.’</p>
+<p>This view has been repulsed by Prabhakara and his followers.*</p>
+<p>Cognitions, says Prabhakara, can never be perceptible; this is what the Bhasya means by the passage— * Art hammy a hi pratyaksabvddhih, na buddhivimya’ (page 9, line 6); which means that it is the object that is perceived, and not the cognition;— it is not the Perception that is perceived, but the object.</p>
+<p>By this it is not meant that Cognition is not cognised or known; it is cognised certainly, but cognised 'only as cognition, not as something cognised—samvittayawa hi sarnvit mmvedyB samvedyataya, says Prabhakara; if it were cognisable as something cognised, then with each individual cognition we would have to postulate Cognitions ad infinitum.</p>
+<p>That is to say, the Cognition, even though cognised, cannot itself form the phala (effect, object) of another act of cognition— tasydm karmabhavo na ynktah; because if it were an object of another act of cognition, it would nob be ‘ self-illumined.’</p>
+<p>Wo cannot regard the cogni­ tion as altogether unknown, as it is only when the cognition is known, that the cognition of things becomes possible. What<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">12</a></sup> therefore, we must admit is that the Cognition is something that is self-cognised, and has its presence known by means of Inference; what we apprehend by means of Inference is not any object, bnfc only the presence of an object,— e. g., fire :— vidpyammidndd rupagrahanam, 8ctnma,tragrahyanurnanambha* vetti, says Prabhakara.</p>
+<p>So in the case in question, ah the in­ formation provided by Inference is that the Cognition is there, and not that it is cognised; the inference being thus formally stated— ‘ the Cognition exists, because we have the apprehention of its object.’</p>
+<p>In this manner, Cognition does come within the purview of Inference, which is one of the * means of right knowledge and thus it is that Cognition is held to be prameya; but this does not make it mmvedya.</p>
+<p>Prabh: -</p>
+<p>‘ prameya1 and kara draws a subtle distinction between « same edged ; the ‘ samvedya ’ is that where the form or shape of the object is manifested and apprehended; and this can occur only in the case of objects percei ved by the senses; in the case of ‘ prameya,' on the other hand, it is not necessary for a form or shape to be present in consciousness ; thus as having no form or shape, Cognition cannot be ‘ samvedya * (and hence also it cannot be perceptible) ; but as having its presence apprehended by means of Inference, which is one of the 1 pramUms;— it has to be regarded as pra.meya.</p>
+<p>The above view has been accepted, to a certain extent, by Kumarila and his followers also. The ShUsiradlpika (p. 37) explains— (1) that the Perception of a certain thing ends not in a further cognition of that perception, but in the aparoksya or prakatata, direct apprehensibility, of that thing; and (2) that every act of Perception involves a certain relationship between the perceiver and the perceived,—the former being the agent, and the latter the object that act; this agent-and-object relationship is not pos­ sible without some activity on the part of the agent; hence M e presence of this relationship leads to the inference of its invariable concomitant,— viz.,'the action of the agent; and it is this action that, in the case of knowledge, is known as ‘ cognition’ ; and it has been shown inferable from the relationship between the cognising self and t he cognised object,— * Manampratyakmgarnyor ’ thena sahUtmanah mmbandho jhUnahkalpayalUi m manly am' says the Skosp'adif.lka (pp. 37-38),</p>
+<p>If all Apprehensions are valid, then there arises the quest son— How to account for doubtful and wrong cognitions ? These certainly, it U argued, are not valid ; and yet they are cognitions.</p>
+<p>(1) In answer to the above, it is pointed out that the object of a cognition is that same thing which is presented to consciousness by it; and thus in the stock • example of the wrong cognition—•* this is silver’— what is presented to consciousness is the silver, and it is this that is the object of the cognition,— and not the shell, which does not enter into the cognition at 5,11; for this reason the judgment in question is not found to fulfil the conditions of the wrong cognition, which has been defined as ‘ the cognition of a thing in something that is not that thing’— * at as min tadbuddhih * (Prashistapacja p. 177), * ta.dabhavd.vati tatprakarakam jnan am* (Nyayamu/ctavcdl); because in the case in question we find that it is not the shell that is cognised as silver ; but as a matter of fact, the shell is not cognised at all; what is cognised is the silver.</p>
+<p>This sounds rather subtle; but its truth cannot be denied; to say that it is the shell that is cognised would not be true to fact.</p>
+<p>What happens in the case is that, though the object present before the eye is the shell, yet, inasmuch as the perceiver fails to notice the distinctive features peculiar to the shell, and notices only those features that are common to the shell and the silver, he fails to apprehend the difference between these two things ; and this gives rise to his cognition of silver,— this</p>
+<p><em>Scan pages 19–40 of the <a href="https://www.indianculture.gov.in/rare-books/title=Prabhakara_School_of_Purva_Mimamsa/nid=240812">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p19-1">
+<p>the Bhasya; this is a work in three parts :— the first called the Shlokavartika, dealing with the first, or polemical, part of the&#160;<a class="footnote-backref" href="#fnref:p19-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p19-2">
+<p>But Vidyapat Thakkura, a writer of the 15th—16th Century A. C., speaks of him, in the rurusaparlkga as the ‘Guru ’ or ‘ teachei’ of Vikrama.</p>
+<p>Frabhd 7*&#160;<a class="footnote-backref" href="#fnref:p19-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>Mentioned on p. 375 of Aufrncht’s Calalogm Gatdlogorvm.</p>
+<p>f Of this work, the earliest Ms. hitherto discovered is one belonging to the eiitesnth centary.</p>
+<p>Prahlm 8,&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>m u r</p>
+<p>friar:</p>
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>r r o &lt; ^ w r tr o fito tT O v&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-3">
+<p>The modern reader of well-edited texts has to bear in mind that in old [Skt.] we do not find the system of ‘padachheda’ ; and thus there would be no such difference in writing as—waufind^r (according to the interpretation of Prabhakara) and ?mrfw</p>
+<p>which gave the former absurd meaning),</p>
+<p>f Now published at Madras, Edited by Prof. Pangacharya.</p>
+<p>Prabhd 11.&#160;<a class="footnote-backref" href="#fnref:p23-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>t i ^ w i</p>
+<p>zMnn i</p>
+<p>Sis*- (°) « r ^ 5 T W * iw n r o &#36; * 3* -</p>
+<p>i V f H R p ^ ’flWsrat, ?«”</p>
+<p>TT7fF??nrt « ? in i-</p>
+<p>•^FT^SEfTFTfr</p>
+<p>tr^TFHf^rtrseveral reasor kara alwav' that w1 part ti ■ ' jlV.I. ' 4 '&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>e for further discussion bearing on the nature of the so-called 1 wrong cognitions, *e« below, [Skt.] 8.</p>
+<p>IPrabhct. 20.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Brihaii—MS. p. 3. Of. alio Bhanya-—1 vipratidddhanndamuehyaie bravltx vitathamhefi’ "f Balnknvartika—Su 2, Shi. 53. [Skt.] 23.</p>
+<p>FrabhU. 21. cognised, and not to the cognition.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>Prakarauapafiihikd, pp. 32-38 ; ShlokavO,Hika, 8a. 2, Shi. 33-61.</p>
+<p>JPrabhU. 22.&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Shtvkavirtika—‘ NiralambanAvatfa,’ Shi. 107—8.</p>
+<p>jPrabha, 24.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>B rihati—MS. pp. 7 it )eq ; RijuvinmlC, pp. 54 61 ; PrakaraQapaftchikO, p. 63,</p>
+<p>FrabhU. 26.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="list-of-contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: LIST OF CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+LIST OF CONTENTS
+</div>
+</div>
+</a>
+<a href="explanation-of-niyoga-question.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. EXPLANATION OF &#39;NIYOGA&#39; QUESTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. EXPLANATION OF 'NIYOGA' QUESTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

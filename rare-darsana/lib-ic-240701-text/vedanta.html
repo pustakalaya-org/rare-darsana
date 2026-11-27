@@ -1,0 +1,893 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240701-text/vedanta.html">
+<link rel="prev" href="the-upanishads.html">
+<link rel="next" href="sankhya.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. Vedanta - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. Vedanta
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Thought (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-thought-past-and-present.html" class="md-nav__link">
+<span class="md-ellipsis">
+Indian Thought Past and Present
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Vedas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahmanas.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Brahmanas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-upanishads.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Upanishads
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. Vedanta
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. Vedanta
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Vedanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sankhya.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Sankhya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vaiseshika-and-nyaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Vaiseshika and Nyaya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="yoga.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Yoga
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buddhism.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Buddhism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hinduism.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Hinduism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="position-of-woman-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Position of Woman in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="present-indian-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Present Indian Thought
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 Vedanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-vedanta">Chapter 4: Vedanta<a class="headerlink" href="#chapter-4-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="41-vedanta">4.1 Vedanta<a class="headerlink" href="#41-vedanta" title="Permanent link">&para;</a></h2>
+<p>might be expanded by teachers, or gurus (aoaryas), who held traditional expositions from previous teachers. In India definite philosophical systems were not worked out by any single individual.</p>
+<p>They are the outcome of discussions and arguments carried on from generation to generation by ascetic sages learned in one or other school of Vedic tradition.</p>
+<p>From teacher to disciple definite traditional lines of thought were handed on and preserved.</p>
+<p>These teachings in course of time had to encounter opposition, and it is not until every possible argument of opponents had been controverted that the teachings assume the form of a system of philo­ sophic thought.</p>
+<p>Some gifted teachers or the leading disciples system assembled together, then systematized the teachings into short sentences, strings, or sutras, to form a text-book to which the name of some more or less mythical founder of the system of philosophy is given.</p>
+<p>The Vedanta Sutras have attached to them the name of Vyasa (compiler) and Badarayana, and are known as the Vedanta System of Indian philosophy.</p>
+<p>When they were first formulated is un­ known. Professor A. Berriedale Keith1 holds that</p>
+<p>“ the date of Badarayana is admittedly doubtful, but it is becoming more and more probable that he cannot be dated after the Christian era.</p>
+<p>Biihler pointed out that Apastamba seems to have known some exposition of a Vedanta doctrine in sutras which may even have been<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">1</a></sup> the Brahma Sutras, and Apastamba can hardly be dated later than the third century b.c.”</p>
+<p>It has, however, been held that the Vedanta, as well as the Nyaya system, could not have been composed earlier than *200 to 450 A.D.1</p>
+<p>The Vedanta system naturally carries on the continuity of Vedic and Upanishad thought.</p>
+<p>Therefore, as Max Muller said,3 for those “ who care only for the gro with of philosophic thought on the ancient soil of India the Vedanta is clearly the first growth, and the question whether Kapila lived before Badarayana, or whether the systematic teaching of the Sankhya took place before that of the Vedanta, can hardly arise.”</p>
+<p>Professor Garbe holds that the Sankhya system takes precedence in priority of time over the Vedanta. holds 3 that the well-known references to the Vedanta in the Bhagavad Gita (especially Brahma siltra padani, xiii, 4) are all late additions grafted on to an early monotheistic deification of Krishna, as the Bhagavat or Adorable Lord, who became worshipped as early as the third or fourth century b.c. On the rise of the Gupta dynasty to power, during the fifth century of our era, Brahmanism once again asserted its spiritual supremacy over the people who had drifted from the early ideals of Buddhism to the. worship of idols of Buddha and his incarnations.</p>
+<p>The<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">2</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">3</a></sup><sup id="fnref:p87-3"><a class="footnote-ref" href="#fn:p87-3">4</a></sup> indigenous faiths and beliefs of the people and their worship of local deities received Brahmanic sanction. Temples arose for the worship of these gods.</p>
+<p>Puranas were written, under Brahmanic guidance, telling of the Yedic lineage of the gods, and magnifying the traditions of every indigenous shrine and deity worshipped therein, A new Hinduism arose, for which Brahmanism had to establish a philosophic basis.</p>
+<p>In order to do this, the whole philosophic reasoning on which Buddhism was established had to be refuted.</p>
+<p>A reformed Hindu theism had to find its source in Vedic and Upanishad teachings, so that it might receive the stamp of Brahrnanic orthodoxy.</p>
+<p>The Vedanta Sutras were traditionally held to contain the very essence of all Vedic and Upanishad teachings in their 555 mnemonic sentences. Commentator after commentator on these sutras arose, each essaying to explain their full meaning and endeavouring to prove that his own interpretation was the only valid one which was consistent with the true meaning of Vedic tradition.</p>
+<p>Some commentators held that the Vedanta was a revelation, from before all time, of One Supreme Spiritual Being which alone existed, and could not be evolved into anything but the Spiritual.</p>
+<p>Such a universe could have no taint in it of matter or reality.</p>
+<p>The world was spiritual, and all appearances of reality were illusions.</p>
+<p>Other commentators held that the whole past thought of India had been to teach theism wherein the world was real and created by a beneficent Creator knowable to the faith and devotion of His wor­ shippers.</p>
+<p>Hinduism of to-day accepts and rests on these inter­ pretations of the Vedanta.</p>
+<p>Irreconcilable as the two views may seem to be, the first a Spiritual monism, the second a more or less modified theism or pantheism, they both supply the philosophic basis which Hinduism justifies itself.</p>
+<p>The transcendental Spiritual monism of the universe was taught by S'ankaraearya, a Brahman of South India, born about ,800 a.d.</p>
+<p>With Brahmanic keenness of genius he saw that Buddhism could only be defeated on traditional lines of Indian thought.</p>
+<p>Once Hinduism and Brahmanism could prove that Buddhism was based on metaphysical reasoning opposed to the whole current of Indian thought from Vedic times, it inevitably followed that the fate of Buddhism was sealed among all reasoning minds in. India.</p>
+<p>S'ankara therefore undertook the task of proving that the doctrines of Buddhism were opposed to the entire revelation of Vedic scriptures, and afforded no basis for a metaphysical conception of the universe. Buddhism had taught as its highest ideal a Nirvana or freedom from the potentiality of Karma, or action, which necessitated the continuation of existence which was full of suffering and sorrow, of birth, old age, and death.</p>
+<p>S'ankaraearya taught that all these sufferings and sorrows of Buddhism were delusions.</p>
+<p>The Vedic scriptures had revealed God as Supreme Soul of the universe.</p>
+<p>The soul of man could free itself from all</p>
+<p>/^ g ir t * . j t<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">5</a></sup></p>
+<p>Vedanta sorrow and suffering, not • in the Buddhist -ideal of cessation from action, but in the knowledge that all life was an illusion, in the higher knowledge that God as Spiritual could never evolve out of the Spiritual anything pertaining to the non-spiritual. as its' highest ideal, aspired to a Nirvana wherein neither Spiritual nor real persists to arouse mankind to hopes, aspirations, or actions.</p>
+<p>S’ankaracarya refuted Buddhism by teaching that only the Spiritual, exists, wherein all reality and actions become sublimated in a Nirvana of Spiritual oneness of all things. close do the two. ideals of Buddhism and Spiritual monism assimilate themselves one to the other, that S'anka,racarya</p>
+<p>Was often denounced crypto or disguised Buddhist.</p>
+<p>8'ankaracarya in his search towards a Why and Wherefore of the universe, started from the same standpoint as Hegel in later days, which held that “ if we saw the universe whole, as we may suppose God sees it, space and time and matter and evil and all striving and struggling would dis­ appear, and we should see instead an eternal, perfect, unchanging spiritual entity.” 1 Similarly, S'ankara in his Commentary,® says that true knowledge would destroy -this apparent world, which is founded only in ignorance, from which all actions and agents and result of actions arise. support or this he quotes the Upanishad declaring 3<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">6</a></sup><sup id="fnref:p91-2"><a class="footnote-ref" href="#fn:p91-2">7</a></sup> that all this ignorance passes away when there remains only one Self or “Soul of all things.</p>
+<p>Again,1 he repeats that the. whole apparent diversity of the world of reality exists only in our ignorance,</p>
+<p>There can only be Ohe sole unity, and when this is recognized as the only true knowledge, the ordinary world of experience vanishes.</p>
+<p>This fundamental Spiritual monism is in­ sisted on over and over again by S'ankara.</p>
+<p>In one passage 2 he says, “ You are to dissolve by true know­ ledge the universe of effects, which Is the mere product of ignorance” ; and again3 he says, “ It is impossible when one has gained true knowledge to pass again into the world of phenomena.”</p>
+<p>Here there is a monism in which the One becomes only knowledge (plana) with­ out any knower (jnata), or anything knowable (jneya).</p>
+<p>S'ankara carried the teachings of Yajnavalkya—that Brahman was the sole reality absolutely identical with the universe—to their logical conclusion, and taught that the universe was an illusion.</p>
+<p>.Like Giordano Bruno in his efforts to explain the nature of God and His relation to the world, S'ankara reduced “ the idea of God to a meaningless and barren abstraction and the finite world to evanescence and unreality.” 4 S'ankara the absolute principle of unity was an abstract consciousness void of all objectivity.</p>
+<p>To S'ankara there was no relative knowledge, in which things appear as phenomena.<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">8</a></sup><sup id="fnref:p92-2"><a class="footnote-ref" href="#fn:p92-2">9</a></sup><sup id="fnref:p92-3"><a class="footnote-ref" href="#fn:p92-3">10</a></sup><sup id="fnref:p92-4"><a class="footnote-ref" href="#fn:p92-4">11</a></sup></p>
+<p>Vedanta,</p>
+<p>The universe was swept away as1‘illusory, as were all actions, good or evil, all transmigrations of the soul, all .ideas of an abiding personality here or hereafter. Dr. Thibaut, in his exhaustive notes attached to his translation of the Vedanta and S'ankara’s Commentary thereon, says1 that “ although this form of doctrine has ever since S'ankara’s time been the one most generally accepted by Brah manic students of philosophy, it has never had any wide-reaching influence on the .masses of India.”</p>
+<p>S'ankara knew that his metaphysical speculations could have no influence on the mass of the people. excluded the mass of the people from any participation in such a transcendental knowledge.</p>
+<p>It was a know­ ledge that presupposed a long course of mental and moral discipline.</p>
+<p>S'ankara taught that a necessary preliminary to any such knowledge mast be a clear recognition of the difference between the spiritual and the temporal.</p>
+<p>There must be a previous discipline of renunciation, resignation, concentration of thought and belief.</p>
+<p>These in themselves excluded the mass of the people from any hope of ever arriving at the higher knowledge of Brahman.</p>
+<p>S'ankara even went farther: he closed the gates to higher knowledge against the mass of the people seeking to throw, down the heavy burden of their evil deeds and to find salvation in a path of knowledge.. In this world both women and Sudras, and the mass of the people, have been born<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">12</a></sup> thus in consequence of evil deeds of the past; there­ fore their ears must remain for ever closed to hearing the sacred words of the Scriptures which alone teach the higher knowledge of Brahman.</p>
+<p>S'ankara, like every other idealistic philosopher, however, recognized that there was a real world of ordinary opinion.</p>
+<p>Thus in arguing1 against the Buddhists (vijnanavadms) who maintained the sole existence of thought, he says : “ The non-existence of external things cannot be maintained, because we are conscious of external things.</p>
+<p>In every act of perception we are conscious of some external thing corresponding to the idea.”</p>
+<p>Therefore he says,2 “ as long as true knowledge does not present itself, there is no reason why the ordinary course of secular and religious activity should not hold on undisturbed.” His object was to defeat Buddhism on its own line of metaphysical reasoning and at the same time to establish Hinduism and the worship of a personal God as the ordinary faith of the mass of the people.</p>
+<p>To S'ankara the world of ordinary opinion and belief was very real; it was a world worth winning back, by all the force of his subtle reasoning, from Buddhism to Brahmanism.</p>
+<p>So real was this world to S'ankara, that for those who could not rise to the metaphysical reasonings of a transcendental knowledge of a higher Brahman, S'ankara founded monasteries to win them from Buddhism, and he incessantly laboured for the restoration and pre-</p>
+<p>* ii. 2. 28.</p>
+<p>4 »i-1- 14. Or, as it has been further asked, is it possible to harmonize the conceptions of God ?—“ who must be conceived as the negation of finite thought and being, yot who expresses, or reveals, Himself in nature and in the human mind.”</p>
+<p>S'ankara taught that God is abstract subjective Self, beyond which there is no objectivity nor reality.</p>
+<p>His Commentary also accepts the leading statement of the Vedanta that God is an intelligent Creator from whom proceeds “ the origin, subsistence, and dissolution of this universe.” 1</p>
+<p>The whole of the religious beliefs of Hindu India of to-day are divided into sectarian differences owing to contending opinions as to the true and full meaning of this scriptural passage.</p>
+<p>Ramanuja, who wrote an able and voluminous Commentary on the Vedanta Sutras, maintained that the clear meaning and entire purport of the passage was to declare that God as highest Spirit had intelligence as His highest attribute.</p>
+<p>Therefore Rama­ nuja held that all scripture culminates in teaching a God who has in His own nature all possibilities of self-realization in the objective reality of t he world.</p>
+<p>I his fundamental doctrine is accepted, in more or less modified forms, by all teachers of orthodox theism or of pantheism. S'ankara, on the other hand, maintained that the passage refers only to a lower knowledge of a qualified Lord as an object of worship.</p>
+<p>He held that this “ scriptural<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">13</a></sup></p>
+<p>Vedanta by name and form, the figments of ignorance.” 1</p>
+<p>There­ fore, for S'ankara, there were two different knowledges taught in the Vedanta.</p>
+<p>There was, first, a higher, metaphysical knowledge of an unconditioned Brahman, and secondly, a lower, or exoteric, knowledge of a Lord as a source of Creation.</p>
+<p>The higher Brahman is pure subject of thought, or abstract consciousness.</p>
+<p>According to this higher conception of Brahman, the Supreme is pure knowledge without any outside object of knowledge. Therefore there can be no duality existent in the world. For S'ankara, and for the many Brahman thinkers in India to-day who follow his teachings, all in this world is non-duality (a-dvaitam).</p>
+<p>Brahman alone exists as “ One only and no Second” (ekam eva a-dvitiyam).</p>
+<p>All pheno­ mena, all appearances of reality, are therefore unreal, they are mere illusions, conceived, in ignorance, to be existing as objects of experience.</p>
+<p>These illusive appear­ ances not only veil the true Unity of the universe, making it appear as diversity, they also veil the spiritual Unity of Brahman, which the ignorant view as a personal Creator or Lord. This doctrine of a higher and lower knowledge is held to be further supported by the scriptural statement that “ two Brahmans are to be known, the word Brahman and the highest Brahman; he who is perfect in the word Brahman attains the highest Brahman.” 2 Another late Upanishad also states that the Vedas are the lower knowledge and the higher knowledge</p>
+<p>‘ 2.1. 33.<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">14</a></sup> is that by which the absolute Brahman is appre­ hended.1 This higher knowledge of Brahman, as taught by S'ankara, sends back the inquirer after a first Cause to an infinite regression where the mind reaches a denial of everything except a mental abstraction of subjectivity void of any possibility of objectivity.</p>
+<p>Here Brahman transcends all thought: it is Being without cause or effect.</p>
+<p>Any conception the mind can frame regarding this higher Brahman can only be refuted by the ever-repeated “ No ; it is not such.”</p>
+<p>Brahman, in the higher knowledge, is as unthinkable as was the Being of Parmenides, from which it is impossible to pass over into the world of Becoming.</p>
+<p>The Being of Parmenides, it is true, was “ universal matter and universal spirit at once, but the matter is sterile because capable of no expansion and the spirit powerless because capable of no action.” 2 In the higher knowledge, as set forth by S'ankara, there can be no possible knowledge of any individual person­ ality, such as Ego or Self, no more than there can be of any reality in the world of appearances.</p>
+<p>This meta­ physical refusal to accept the evidence of the senses regarding external objects, and of the mind regarding personal existence, has been held to arise from the fact that if “ the metaphysicians of’ ancient and modern times, dissatisfied with empirical knowledge, went on to<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">15</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">16</a></sup> and knowledge amounts in the end only to a great deception grounded in the nature of our knowing faculties, to open oar eyes to which is the task of metaphysics.” 1 Knowledge of things-teen in the universe is founded, according to Kant, on sensations regulated by mental faculties. S'ankara held the very contrary.</p>
+<p>He held that no empirical investigation, or sensations, combined with any principles of the human intellect, could give any know­ ledge. To S'ankara, .in true knowledge, all sensations are illusions.</p>
+<p>The human intellect has no principles, or functions, of any sort, simply because it is pure subject of thought without objectivity.</p>
+<p>He says in the intro­ duction to his Commentary that subject and object are as much opposed to each other as light is opposed to darkness.</p>
+<p>The only knowable for S'ankara was Brahman as the Self of everyone.</p>
+<p>The existence of Brahman is knowable because it is revealed in the scriptures, and because “ the existence of Brahman is known on the ground of its being the Self of everyone.” 2 This Self, of higher knowledge, of man, is not the migra­ tory Soul of ordinary opinion, according- to S'ankara. It is not a Self arising from any duality, or from any reality of individual existence, for, as S'ankara says, “ individual existence is apparent only, the product of Nescience.” 3 For S'ankara the Self of man, in unison with the Self of the universe, remained One only, and<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">17</a></sup><sup id="fnref:p98-2"><a class="footnote-ref" href="#fn:p98-2">18</a></sup> all idea of duality was the result of ignorance of this knowledge.</p>
+<p>This unreality of all empirical knowledge is not based, according to S'ankara, on the human faculties or understanding.</p>
+<p>It arises from the potency of an all-pervading principle of cosmic ignorance.</p>
+<p>This idea of cosmic ignorance, acting on the mind and everywhere in the universe, stands aloof from any phases of ancient or modern Western thought.</p>
+<p>It springs naturally from the past thought of India, and only carries that thought to a logical conclusion.</p>
+<p>The early Vedic period had closed, about 800 B.o., in the virtual spiritualizing of the cosmos.</p>
+<p>In the Brahmana period the conception developed that the universe and the gods were swayed and ruled by the spiritual power of the priest and sacrifice.</p>
+<p>The prayer, or Brahman, transfused itself as an active agency throughout all things.</p>
+<p>A Lord of Prayer,</p>
+<p>Brahmanas-pati, became the</p>
+<p>Supreme Spirit, as manifest throughout the universe.</p>
+<p>This spiritualizing of the universe included the spiritualizing of man, whose Self or Soul was merged in oneness with the Self or Soul of the universe. Thought had followed the spiritual until it had lost sight of the real.</p>
+<p>The natural result was that all that was real, all appearances things and the universe, were viewed as spiritual.</p>
+<p>There was only one Soul or Spirit, into which all things were sublimated as into a dream of mystic rapture.</p>
+<p>Reality had faded away into the mists of a spiritual monism, wherein no current of in^jJ— S'lVA AND PARVATl. unrest.- could arise to disturb the mind of the dreamer. All appearances of reality, in such a dream, were caused by ignorance.</p>
+<p>If this ignorance, as a cause, produced this effect, it must, according to Indian thought of the period, be conceived as an agency, or potency, persisting in the effect.</p>
+<p>Ignorance, in itself, was abstract idea.</p>
+<p>Abstract ideas such as Faith, Anger, Desire, or Love had been personified, in early Vedic times, as agencies or deities.</p>
+<p>Speech had been personified as Vac, which was a female deity, or Srakti, or potency associated in the Beginning with a creative</p>
+<p>Lord.</p>
+<p>This idea of a female principle being associated with a creative god or deity is one of the early conceptions of Indo-Germanic thought. In one of the earliest Upanishads it is stated that “ in the Beginning there was Self only. . . . He then made this Seif fall in two, and thence arose man and wife.” 1 I he same account then says that it was this female principle which went forth throughout the universe as the abiding force of the Creator in the world, so that “ verily in the Beginning this was Brahman, from it all this sprang.” 2 The ignorance which, in the teaching of S’ankara, pervades the universe and makes things appear as if they were real, is a creative principle.</p>
+<p>This cosmic ignorance is personified as a feminine abstract principle called Maya, or Illusion, just as Vac was personified as a female principle of speech in early Vedic times.</p>
+<p>■ Brih. Up. l. 4. s.<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">19</a></sup> It is this Maya, this all-pervading principle of ignorance, in. the world, which deludes the mind and makes it imagine the appearances it sees to be realities.</p>
+<p>Maya weaves a veil before man, through which few see the eternal unison of One in All, in which knowledge all realities fade away as unrealities and the Soul rests in a sea of unconscious bliss.</p>
+<p>This doctrine of Maya eliminates even the certainty held by .Descartes: “ I think, therefore I arn, or, Gogito, ergo sum,"' would eliminate even the converse: “ I am, therefore I think.”</p>
+<p>Still the doctrine, other respects, approaches close to a doctrine of illusion as held possible by Descartes, who “ gradually became convinced that the only existence of which he could be quite certain was his own.</p>
+<p>He imagined a deceitful demon, who presented unreal things to his senses in perpetual phantasmagoria; it might be very improbable that such a demon existed, but still it was possible, and, therefore, doubt concerning things perceived by the senses was possible.” 1</p>
+<p>This “ deceitful demon ” was known from the earliest times in Indian thought.</p>
+<p>In the Big 'Veda it appears as Mitya, and “ the divine dominion of Vanina and Mitra is often referred to with the word Maya.</p>
+<p>This term signifies occidt power, appli­ cable in a good sense to gods or in a bad sense to demons.” 2</p>
+<p>At a later period it is taught that all appearances of reality arise from the</p>
+<p>Lord being<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">20</a></sup></p>
+<p>Vedanta associated with Maya, “ from which the Maker (MSyin) sends forth all the prayers, the sacrifices, the past cind the future and all the Vedas.” *</p>
+<p>S'ankaracarya taught that Maya as a cosmic principle of ignorance, in some indescribable (anirvachamya) manner, veils the true non-duality of Brahman, making Brahman appear, to ordinary opinion, as a creative Lord or Ruler, Is'vara.</p>
+<p>Maya further draws the veil of ignorance over the Soul of man and makes it appear as a limited individual Soul, separate from Brahman, in a universe of seeming reality of objects denoted by names and forms.</p>
+<p>Brahman remains unchanged and unchangeable by the potency of Maya throughout the universe.</p>
+<p>Brahman is the sole entity in the universe, which universe is a mere turning aside (vivaria) of Brahman.</p>
+<p>The world is woven out in name and form, to the ignorant, fey a magic vesture of diversity which emanates from Brahman as though he were a magician, through his association with the s'akti, or deluding influence,</p>
+<p>Maya.</p>
+<p>S'ankara in his Commentary says that “ the magician is not affected by the illusion produced by himself, because the illusion is unreal, so the Brahman as highest Self is not affected by the illusion of a world.” This action of Maya can only be explained by assuming that Maya, or illusion, is as unreal as is the whole apparent world of reality.</p>
+<p>S'ankara teaches that the whole world of name and form, of ordinary<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">21</a></sup> opinion, arises from Brahman being fictitiously con­ nected with Maya (a vidya prati npasthapita n5ma rupa maya).</p>
+<p>From this connection of Maya with Brahman, a real world of ordinary opinion remains for mankind to accept as a manifestation, or turning aside, of. Brahman.</p>
+<p>S'ankara therefore held that, accepting things as real, according to ordinary opinion, though higher knowledge knows all things to be One, the creation of the universe occurs because there are “ belonging to the Self, as it were, of the omniscient Lord, name and form (figments of non-knowledge). These names and forms are, however, not to be defined as Brahman, or as different from Brahman.”</p>
+<p>They are “ the germs of the entire expanse of the phenomenal world.” In support of this teaching the scriptures and Manu are quoted by S'ankara as declaring that: “ In the Beginning the Lord shaped from the words of the Vedas the names and forms of all beings and the procedure of all actions.” 1</p>
+<p>He further says that from the eternal Words of the Vedas the definite species, as opposed to the genus, of all things were produced.</p>
+<p>Also that, before the Creation, the words of the Vedas became manifest to the Creator, and that all things were created to corre­ spond to these words.</p>
+<p>Here a definite ideal, or norm, is set forth, according to which a real world of ordinary opinion was created.</p>
+<p>The words are not the material cause of the world,3 hut things were created to corre-</p>
+<p>1 1. 3. 28.</p>
+<p>- Ibid.</p>
+<p>V edan ta. spond with the ideas conveyed by the words.</p>
+<p>Here the teaching of the Vedanta comes close to the theory of Ideas of Plato.</p>
+<p>The Idea of Plato was, however, not a mere form or norm, as is usually held, but a power or force.1</p>
+<p>To Plato the world was appearance, not reality, but by the force of the Idea “ the excellence or beauty of every structure, animate or inanimate, and of every action of man, is relative to the use to which nature or the artist has intended it.” * In the Vedanta the world was fashioned forth by the eternal words of the Vedas, which foreshadowed, in the mind of the Creator, the ideas on which things were created,</p>
+<p>When true knowledge arises and the Spiritual One­ ness of all things is apparent, then these names and forms are said not to be “ not absolute non-existence, but to be only a different quality or state, the state of name and form being unevolved,”</p>
+<p>In this undeveloped condition name and form are said to be “ identical with the cause.”</p>
+<p>Therefore it is declared, by S'ankara, that when the higher knowledge arises “ tie creative! quality of Brahman vanishes at once.” 3 S'ankara in the passage! already quoted says “ that before the Creation the Vedic words became manifest m the mind of the Creator, and after that He created the things corresponding to those words.’</p>
+<p>Not only does this passage make the word of the Veda real and eternal, but S'ankara bases the whole of the doctrine<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">22</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">23</a></sup> o£ the unreality of the world on the eternal verity of the Vedie scriptures.</p>
+<p>The monistic doctrine of the unity of all in One here rests on "Vedie revelation. S'ankara in his</p>
+<p>Commentary1 declares that</p>
+<p>“ the fact of everything having its Self in Brahman cannot be grasped without the aid of the scriptural passage: Thou art That.” It would seem here as if S'ankara established the whole of his doctrine of illusion on evidence which is in itself illusion.</p>
+<p>S'ankara meets this objection by replying2 : “ Nor do we mind your objection that if perception, etc., ceases to be valid, scripture itself ceases to be so, for this conclusion is just what we assume.” In support of this he quotes scripture,3 which declares that, when true knowledge arises, “ Then a father is not a father, a mother not a mother, the worlds not. worlds, the gods not gods, the Vedas not Vedas.” Nevertheless, so long as man does not attain to the highest spiritual knowledge of Brahman the world is real.</p>
+<p>If the world be real, then there must be some explanation forthcoming as to how the evil and sorrows and sufferings of the world arose.</p>
+<p>S'ankara held that no Creation could be considered “ essential goodness” if it was designedly created full of pain and regrets. He says of the Lord, that “ as the infliction of pain and the final destruction of all creatures would then form part of His dispensation, He would have to be taxed with great cruelty, a quality abhorred by low people<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">24</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">25</a></sup></p>
+<p>Vedanta even/’ *</p>
+<p>S'anltara, in his doctrine of a higher knowledge in which the whole world was illusion, had opposed toe Buddhist doctrine that the world was a ceaseless dux of momentary consciousnesses.</p>
+<p>In his doctrine of a lower knowledge of a creative Lord he had sought to re-establish Hinduism in its worship of gods as gods, and the v7edas as Vedas, as beliefs on which all orthodox religious duties and beliefs should be based.</p>
+<p>In opposing the Buddhist doctrine of suffering and sorrow in the world being due to ignorance of the Pour Noble Truths and as arising from the chain of causation, he fell oack on the almost universally believed doctrine of the Transmigration of Souls as a reward or punishment for good or evil deeds.</p>
+<p>He therefore holds that the Creator in .His Creation is bound to allot good and evil according to the merit or demerit of individuals in previous rebirths in the great periods (kalpas) of creation.</p>
+<p>The opponent of this doctrine naturally asks how the Creator was justified in the beginning of all Creation, when there was neither merit nor demerit of individual souls to condition the Lord, “ who knows and loves Himself in His creatures with an infinite intellectual love.” C/Oiild not the Creator, then, in the infinite Beginning, have created a world free from all sorrow and suffering ? S'ankara replies that such an argument brings those who urge it into an antinomy of thought, for “ without merit and demerit nobody can come into existence, and, again, without a body merit and demerit cannot be formed;</p>
+<p>1 ii. l . 34. so that on the doctrine of the world having a beginning, we are led into a logical see-saw.” 1 S'ankara therefore holds that the world, as viewed in ordinary opinion as a real world, must have existed from before all time without a beginning.</p>
+<p>The Vedanta Sutra2 is relied on by S'ankara as conclusive assurance on this doctrine of Hinduism, as it states that “ the Beginninglessness of the world recommends itself to reason, and is as such revealed in the scriptures.” S'ankara, in his commentary on this passage of the Vedanta, says that reason supports the conclusion that the world had no Beginning, because it cannot be conceived aa having a Beginning, for in such a case “ there would exist no determining cause of the unequal dispensation of pleasure and pain, and we should have to acquiesce in the doctrine of rewards and punishments being allotted without reference to good or bad deeds.” Prom the dawn of thought in India the abiding faith of the people has been this one firm and assured belief that it is only through good deeds that a man can be born, or can become, good, and that by bad deeds he becomes bad.</p>
+<p>Buddhism had held that the influence of good and evil deeds could only be annihilated by the renunciation of all action.</p>
+<p>The Vedanta and S'ankara, and, even before S'ankara, Kumarila Bhatta, called on the people to believe that in a blameless life, worshipping the gods of their forefathers and performing all duly ordained religious rites and ceremonies, they could lay up</p>
+<p>■ ii. 1. 36.</p>
+<p>’ Ib‘d-</p>
+<p>Vedanta for themselves a treasure of good deeds, the full fruit of which would be reaped throughout countless generations. When the doctrine of the undying potency of Karma dr actions first arose in India, it was whispered in secret as overriding the pretensions of priests and priestcraft to spiritual dominion over the people.</p>
+<p>In one of the earliest TJpanishads, if not the earliest, the sage Yajnavalkya was asked what became of a man when he died.</p>
+<p>He replied: “ ‘ Let not this question be dis­ cussed in public.’</p>
+<p>Then the two went out and argued, and what they said was Karma (deed) and what they praised was Karma, which is to say, that a man becomes good by good deeds and bad by bad deeds.” 1 S'ankaracarya taught as the highest ideal for India, that man, beyond all the appearances of reality, should seek the Spiritual.</p>
+<p>In this spiritual all reality would fade away into an eternal rest of idealistic monism.</p>
+<p>This spiritual idealism was essentially Indian.</p>
+<p>It was far removed in thought from the idealism of Leibnitz, or even of Berkeley, which would not deny that our sense data are signs of something which exists independently of our private sensations.2 Kant held that if it were not for our perceptions of things, they would remain as unreal abstractions, and time and space and all would end in illusion.</p>
+<p>Absolute time and space, there­ fore, for Western thought, would seem to remain as mere indefinitely extended forms of our perceptions of finite time and space. According to S'ankara, time and a Bussell, op. cit. p. 5S.<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">26</a></sup> space, in the higher knowledge, are not transcendental ideals; they do not exist, they are illusions fashioned forth by cosmic ignorance.</p>
+<p>In the lower knowledge, of ordinary opinion, S'ankara held that, time and space exist in themselves.</p>
+<p>He held in opposition to the Buddhists that “ with regard to space it cannot be maintained that it is not definable, since substantiality can be established in the case of space no less than in the case of the two so-called nonentities, time and cause.” 1</p>
+<p>Here S'ankara approaches close* to the views of modern thought than did Kant,for: “ Upon the view put forward by Riemann and adopted by Clifford, the essential properties of space have to be regarded as things still unknown, which we may one day hope to find out by closer observation and more patient reflection, and not as anxious to be accepted on the authority of universal experience or of the .inner consciousness.” 2 It has further been recently pointed out that “ the reasons for regarding space and time as unreal have become inoperative.” 3</p>
+<p>K ;/ III. The: W oehd as Magio—IvIaya To many it might appear that the teachings of S'ankara were inconsistent, because they taught a higher knowledge of a higher Brahman, wherein the world was illusion,<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">27</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">28</a></sup></p>
+<p>V edanta and also taught a lower knowledge of a conditioned Lord, wherein the world is real, Parmenides, however, held, much as S'ankara did, that cense perceptions are illusory; nevertheless he also held that the world, 80, far as there were sense perceptions, in ordinary opinion, required an explanation. .Parmenides took for granted th e ordinary beliefs and opinions of men</p>
+<p>He accepted them “ with the specific warning not to yield to them unquestioning credence; he spoke of the misleading structure of his theory, and called hlS expositions Fusible or acceptable in contrast with the convincing force of truth which belongs to ideal reason.</p>
+<p>Similarly Kant’s doctrine that “ only the itself ” possessed objective reality, need not thing have prevented his derivation of the solar system from a Pr,meva] J16buIa‘I Ankara in a similar manner says that “ the entire complex of phenomenal exigtence is considered as true as long as the knowledge of Brahman being the self of all has not arisen, just as the phantoms of a dream are considered to be true until the sleeper Wakes.”* Further, in the same connation he says: “ Hence as long as true knowledge does not present itself, there is no reason why the ordinary course of secular and religious activity should not hold on undisturbed.” Again, in arguing, against .he class of Buddhists who assert that thought only is real (Vijnanavadins), and against those who assert t iat everything is a void and that nothing is real<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">29</a></sup><sup id="fnref:p111-2"><a class="footnote-ref" href="#fn:p111-2">30</a></sup> (MSdhyamikas), he says: “ The non-existence of external things cannot be maintained, because we are conscious of external things.”</p>
+<p>Therefore, so long as a man does not realize the ultimate truth, of non-duality the world remains real. This reality is not an erroneous truth (Samvriti satya of Nagarjuna), like that of the MahSySna Buddhist; it is truth until and up to the arising of a truer 'knowledge of universal Unity. So long as the world is held to be as it appears, so long man must remain under the influence of actions which lead to transmigrations of the Soul. S'ankara says that “ the highest Lord may, when he pleases, assume a bodily shape formed of Maya in order to gratify thereby his devout worshippers.” 1 This Euler, although he creates, in association with Maya, a world of names and forms, for those plunged in ignorance of the Lord’s higher unqualified nature, remains himself omniscient and omnipotent, unaffected by the evolution of a world. These worlds are evolved again and again in great periods of time (kalpas), so that there is an endless series of evolutions, preservations of . the world, and retractions. The Lord should therefore be worshipped as a deity possessing attributes, who has woven over the unity of Brahman the appearance of a phenomenal world wherein individual souls gain experi­ ences through the senses, ffrom the Lord, who is Brahman, conjoined with the potency of ’Maya, issue the subtle elements or essences, the “ things in themselves,”</p>
+<p>1 i. 1. 20.</p>
+<p>TOO ether, fire, air, water, earth.</p>
+<p>As each essence emanates from the preceding essence, the Universal Self, Brahman, enters each in turn and becomes the Self of that essence or element.</p>
+<p>So Brahman is immanent in the Universe from the beginning of all things.</p>
+<p>It is this entering of Brahman into the elements which enables them to enter on their activity.1</p>
+<p>From Brahman there come eleven vital airs, which are minute in size, being the subtle essences, faculties, or functions.</p>
+<p>These subtle faculties are five of the senses, five of action, and the Mind, which has many functions and is designated in various ways (manas, mind; buddhi, intellect; ahamkara, egoism; citta, thought).</p>
+<p>This mind is said to be “ the abode of the energy which acts through the means of right know­ ledge.” 2 Above all presides the chief vital air or breath, with its functions of aspiration, inspiration, restrain­ ing, ascending, and all pervading.</p>
+<p>This chief vita) air, together with the other vital airs, and Mind, form a subtle body or ghost in which the Soul is enclosed. The Self, or the Soul of man, is a sentient principle which “ rules the body and is connected with the fruit of actions.” 3</p>
+<p>It is eternal, self-existent, and is not like the other elements making up the body, which, are mere products.</p>
+<p>It is in itself Brahman, the Atman.</p>
+<p>So long as the world of illusion is viewed as real the Soul remains enclosed in a subtle ghost body, surrounded by a world of phenomena, and therefore partakes in actions and is liable to transmigrations.</p>
+<p>The Soul, surrounded by its</p>
+<p>1 ii. 8. 18.</p>
+<p>2 Ii. 3, 7. •</p>
+<p>3 ii. 8. 17.</p>
+<p>101 subtle body, or ghost, resides in the heart, and from there it presides over the entire body.</p>
+<p>The Soul is, in its freed and essential nature, eternal.</p>
+<p>It does not emanate from the Universal Self or Lord. The associated', subtle or ghost body is the product of Illusion, and the Soul, because of its being surrounded by the subtle body, takes part in the activities of the world as created through Maya.</p>
+<p>True knowledge can alone enable the Soul to free itself from its surrounding bondage of the subtle body and to recognize the whole world as an illusion.</p>
+<p>Not only men, but the gods, not only animals, but plants, possess souls, for into their bodies the transmigrating Soul of man may pass so long as its subtle body clings to it.</p>
+<p>Thus it is said that the Soul can be reborn “ in a dog, or a hog, or in an outcast.” The lower knowledge of Brahman as a Lord associated with Maya, from which the world of ordinary opinion emanates, may enable the Soul to do good deeds and thus effect the cessation of its transmigrations.</p>
+<p>The Soul which has done good deeds and has gained the lower knowledge of the Lord passes on death out of the body. Then the Soul, surrounded by its subtle body, its still abiding ignorance of the higher knowledge, its good and evil deeds, joined with the impress of' the. deeds done in former births, is led by the chief up-breathing vital air to the abode of the gods.</p>
+<p>The passing of the Soul from the body, with its surrounding subtle body, is said to be by way of the 101st artery, which is in the head.</p>
+<p>The Soul thence passes beyond the days, beyond</p>
+<p>102 the moon and the sun, till it is received by “ the guardians of the path of the gods,” or by “ a man .who. is not: a man.”</p>
+<p>It is then "led to the Lord in the heaven of Indra, Vanma, or Prajapati.</p>
+<p>Here the Soul, abides in power and majesty for all time. It does not return to this world, but by the favour of Brahman it gains, in time, the higher knowledge of non-duality and rests in the annihilation of individuality.</p>
+<p>The souls of those who fail to gain this lower knowledge, but who still perform religions sacrifices, do good deeds and practise charity, pass on death, through the hundred arteries of the body, to the moon.</p>
+<p>Here they gain companion­ ship with the gods, the impress of part of their deeds fades away, but enough remains stamped on the soul to necessitate a rebirth.</p>
+<p>So the subtle body has again to bear the soul through the ether, wind, smoke, mist, and rain, whence it finds its way through plant life into the embryo, -to become again associated with a body as a man and if its deeds were meritorious even as a Brahman.</p>
+<p>Those who gain no knowledge, who perform no religious rites, who are evil, descend into one of the seven hells of death there to suffer torment.</p>
+<p>From these hells they descend again to the earth through the rain, their subtle body bearing the soul into plant life, which when devoured by man passes, in some unexplained way, into a new human body. All Vedantic thought culminates in mystic raptures over the tranquillity of rest which lies before those who gain the higher knowledge of the Higher Brahman</p>
+<p>103</p>
+<p>Indian I nought</p>
+<p>To gain this haven, oi rest and pierce the veil of Maya. no religious rites, no vain strivings to tread the thorny path of morality, are necessary.</p>
+<p>These avail nothing to guide the pilgrim one iota, even the size of a mustard seed, nearer his longed-for trance.</p>
+<p>No mental activity, no endeavouring after, or avoiding, the knowledge that man is caught in the snares of delusion, can bring nearer the eternal peace of Nirvana.</p>
+<p>Strenuous meditation endows the soul with supernatural powers and insight. Supreme knowledge of the identity of Self with the Self of the universe, and the awakening from the dream of an empirical world, can only flow from the favour of the .Lord “ with a view.to former actions.”</p>
+<p>The knowledge is held by S'ankara to be completely revealed in the Vedio scriptures; it can, however, be borne in on the soul by the favour of the deity.</p>
+<p>When the knowledge is thus gained, the knowledge itself illuminates the whole mystery of delusion, and ignorance passes away like the empty imagery of a dream.</p>
+<p>Unless the knowledge be thus revealed to the soul, it may strive eternally to know Brahman, to know the emptiness of the figment of a world; it can never do either one or the other.</p>
+<p>When the Soul becomes conscious that there can be no abiding principle of duality in the world, then no evidence of the scriptures or any methods of knowledge are valid. They can no longer remain valid when the power of Maya is dissolved, and nothing remains but objectless Self of the universe.</p>
+<p>The dreamer may dream dreams and imagine the visions seen therein are ro4 true, but to the soul, when, it reaches the full knowledge of Brahman, the whole of phenomenal existence is untrue. The Commentary of S'ankara on the Badaraya.ua Sutras states that just as rivers lose their identity and individuality on passing into the sea, so the soul loses its individuality on its becoming merged info Brahman.</p>
+<p>The crown aM chief, glory of the Vedanta is said to be that as soon as full knowledge is reached all duties come to an end and actions have no farther meaning or result.</p>
+<p>One verse of the early Upanishads1 taught that if the. Soul of man recognizes that it is Brahman, desiring what or for the love of whom should it weary itself?</p>
+<p>In Buddhism the doctrine of Nirvana was the death-knell of all . action.</p>
+<p>Still the individual who gained Nirvana remained associated with a body for a time.</p>
+<p>In the Vedanta, in conformity with the teaching of the Bhagavad Gita, true knowledge is indifferent to acts.</p>
+<p>The sublime ecstasy of the soul when it gains the divine vision of the pure light of Unity with Brahman sublates into nothing the body and its actsh Then the soul lays aside .its endless questionings and all duty is over and all work is ended.</p>
+<p>The body may indeed persist, for a time, to bear its burden of results of past and present deeds, just as the potter’s Wheel continues to revolve under the impetus that first set it in motion.</p>
+<p>Soon this potentiality runs down and the body decays.</p>
+<p>The result of all past good and evil deeds is dissipated.<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">31</a></sup> Those relations who were loved receive the result of the good deeds the Son! may have participated in, those who were not loved obtain the result of the bad deeds. The Sold has gained the Highest Knowledge of Spiritual Oneness of all things.</p>
+<p>It &amp; a knowledge wherein there is nothing to know and no knower. is a knowledge which brings ecstasy where there is nothing to be ecstatic over.</p>
+<p>The mind has reached a condition where it finds only an abstract notional subject of thought.</p>
+<p>The higher knowledge, or esoteric teaching, of S'ankara is based on the doctrine of non-causation, which ends in the effect being the same as the cause.</p>
+<p>Brahman can undergo no change.</p>
+<p>The universe can only be a turning aside (vivaria) of Brahman, ordinary opinion holds that there is diversity and reality in the seeming world of appearance, this opinion can only arise through some universal principle of ignorance which pervades all things and the mind of man.</p>
+<p>This ignorance can only be Maya or Illusion. Maya is not Being, for Brahman connotes all that is Being, beyond which there is no possibility of an Existent.</p>
+<p>On the other hand, it is not non-Being, for to the ignorant it produces a world of phenomena which remains a real world of ordinary experience and belief until it becomes sublimated in the higher spiritual knowledge of the Oneness of all things, a</p>
+<p>106 belief which rings through India of to-day in the incessant cry, “ Brahman is true, the World is false. There is One only and no Second.”</p>
+<p>S'ankaracarya’S doctrine of Maya and his interpreta­ tion of the Vedanta Sutras of Biidarayana have been ably summed follows:</p>
+<p>“ There are two doctrines indicative of the relation of God to the world, the so-called Parraamavada and the Vivartavada.</p>
+<p>The former implies real development and the latter an illusive development.</p>
+<p>This last is the doctrine of S'ankamcarya, wherefore his system should be called Singularism rather than Spiritual monism ; while the first is that clearly held by the author of the Sutras. This .is evident from his very definition of Brahman as that from which everything originates, in which everything lives, and into which everything resolves itself in the end. . . , S'ankaracarya himself acknow­ ledges . . . that the author of the Sutras follows the Parinama doctrine, though to save his theory he imagines, without any grounds, that Badarayana has in view the ordinary or illusory condition of things doing</p>
+<p>S'ankarSc&amp;rya’s</p>
+<p>"Vivartavada was which the later schools of Vaishnavism and S’aivism contended against; for even according to him it leaves no scope for the relation of the ruler and the ruled, i.e. God and the devotee, in the condition of reality when all illusion is dispelled and one spirit alone exists.” 1<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">32</a></sup></p>
+<p>IV. QUENCHING THE FlBE-BlUND</p>
+<p>S'ankaracarya had sent his message throughout India, for after ages to ponder over, when he taught that this world was unreal, the mere figment of a passing dream, delusive the tricks conjured up by a magician, and that the only truth our limited experience could give us was that</p>
+<p>“ The eloud-capp’d towers, the gorgeous palaces,</p>
+<p>The solemn temples, the great globe itself,</p>
+<p>Yea, all which it inherit, shall dissolve,</p>
+<p>And, like this insubstantial pageant faded,</p>
+<p>Leave not a rack behind. W e are such stuff</p>
+<p>As dreams are made of, and our little life</p>
+<p>Is rounded with a sleep.”</p>
+<p>The task which S'ankaracarya had set before himself was to defeat Buddhism on its own chosen ground and to re-establish Brahmanism on an incontrovertible basis.</p>
+<p>Buddhism had declared that existence was only momentary flashpoints of consciousness.</p>
+<p>The Buddhists (vijfianavadins) had held that life was like the glowing end of a torch, which, when whirled round, gave the appearance of continuity, but that in reality there was only a circle of continuing momentary sparks. S'ankaracarya’s answer was that if the torch is held at rest, the Buddhist theory of life vanishes.</p>
+<p>The Buddhist illustration of life as a circle of never-abiding consciousnesses merely means that the Buddhist con-</p>
+<p>108 MAITREYA. THE FUTURE BUDDHA. eeption of life amounts to its being a pure illusion, just as much as the fiery circle of the burning torch is produced by the trick of moving the torch quickly in a circle or along a straight line.</p>
+<p>The age in which S'ankaracarya lived was an age bitter and vehement opposition to Orthodox sacerdotal Brahmanism had found a chain­ pion in Rumania Bhatta, who about 700 A.D. resuscitated the doctrine of works by his Commentary on the philosophy the sacrifice, and was followed about 800 a.d. by S'ankaracarya, who led the attack on Buddhism by striving to undermine the philosophic principles on which Buddhism then rested.</p>
+<p>The whole of India was alive, during these centuries, with opposition to Buddhism.</p>
+<p>The whole trend of the times was back to Brahmanism and to a revived worship of the ancient deities of India, Vishnu and S'iva.</p>
+<p>S'an­ karacarya came to his task ably equipped in philo­ sophic subtleties.</p>
+<p>His spiritual preceptor had been one Govinda, whose spiritual preceptor was Gaudapada. The latter had written a treatise of two hundred stanzas or Kankas, which have been well described as “ one of the most remarkable products of Indian philosophy.” 1 S'ankaracarya wrote a short, commentary on these stanzas, which are considered so authoritative as to be termed a Upanishad,</p>
+<p>The stanzas art divided into four chapters.</p>
+<p>The stanzas of Gaudapada are full of quaint<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">33</a></sup> conceits.</p>
+<p>Philosophic arguments are supported analogies drawn, from, the most unexpected sources. These analogies, at times, would almost seem to indicate that the doctrine of Maya, and of the world being merely illusively conjured forth by a magician, may have originated from observing the tricks of illusion of conjurors, which se,em to have been believed in, during the eighth century, when Gaudapada lived, and to have excited as much wonder as they do to-day.</p>
+<p>The trick of suspending a rope in the sky and descending thereby is only to be explained as an illusion.</p>
+<p>Gaudapada says in one of his many analogies1 that, for anyone to hold the world to be a real appearance would be the same as calling a magic elephant (mays, hasti) a real elephant.</p>
+<p>This trick of making to appear a magic elephant does not seem to be performed in India of to-day.</p>
+<p>S'ankarae&amp;rya in his Commentary shows that the trick was well known at the beginning of the ninth century.</p>
+<p>He says that for anyone to believe this unreal world to be real would be similar to believing the elephant of illusion (Maya) to be a real elephant.</p>
+<p>People knew the magic world and magic elephant as real, and, he continues, so real does the magic elephant appear that people tie it up and mount on it. . In another stanza Gaudapada says that all things in the world are produced by illusion (maya), just as from magic (maya) seeds are produced magic (maya)<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">34</a></sup> spw.it,-:&gt;,</p>
+<p>111i,s illostration clearly refers fo the' well-kn0WU mang0 kick-</p>
+<p>John Fryer, who travelled in tne East from 1672 to 1681, tells that in India he saw a conjuror produce “ a mock creation of a mangbtree arising from the stone in a short space, with xmt green and ripe; so that a man must stretch his fmCy t0 imagine lt witchcraft; though the common sort think no less." *</p>
+<p>The significance of the trick, as aQ 1,lustration of</p>
+<p>« mays, is seldom noted by Europeans tod would be lost if performed in this</p>
+<p>The conjuror's object is not to perform the country.</p>
+<p>Ck as one of ^eight-oi'-hand, but to arouse the idea, that the whole appearance of the mango-tree is an illusion.</p>
+<p>For this purpose the trick is usually, ancf oest, performed in a part of the country where the mango-tree is not in blossom or bearing fruit; the conjuror, however, manages somehow to produce from distant places the dower and fruit of the mango-tree.</p>
+<p>Fins doctrine of illusion is again illustrated by the reflection seen in a mirror.</p>
+<p>An individual, seeing this reflection, imagines that it is himself; but when the mirror is broken it is seen that the reflection gave only</p>
+<p>In the same manner the self an illusion of duality. o: man disappears in the absolute abstract Self of all things when ignorance is destroyed.</p>
+<p>There abides no more reality in the world than there is in a, dream, " m a t0Wn m (;he air or mirage* (gandharva nagaram).<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">35</a></sup><sup id="fnref:p124-2"><a class="footnote-ref" href="#fn:p124-2">36</a></sup> soul is neither a part nor a production of the Soul of the universe, no more than space confined in a jar is a production of space.1</p>
+<p>To seek for causation would be “ expecting to find a footprint in the sky</p>
+<p>(paa'yanfi ye jatim sve vai pas'yanti te padam).2 The doctrine that to those who gained true know­ ledge the world was seen to be an illusion did not mean for Gaudapada, no more than it did for S'ankara, that there did not remain a very real world of ordinary opinion until true knowledge arose, Gaudapada teaches 3 that so long as man rests in ignorance, the world is real.</p>
+<p>In this real world devotion to God and good deeds are enjoined by the scriptures, out of the pure grace of God, so that the Soul may become contem­ plative and pierce through unreality to absolute truth. When the Soul gains true knowledge of the absolute Brahman, then “ one should abide in it and rest in it, and not, like those of less intelligence, in the objects of the senses.” 4</p>
+<p>Gaudapada teaches that &gt;1 it were not for the mind of man there would be no appearance of duality in the world.</p>
+<p>S'ankara, in his commentary on this teaching, states that it is sellevident that all duality is mental (dvaitam Bar ram manas). S'ankara argues that if any one imagines an absence of mind, then there could be no duality and everything would be an illusion.</p>
+<p>Again, when the mind is asleep there is no object for thought and consequently no i 2, 7,</p>
+<p>2 4. 28.</p>
+<p>* 3. 16.</p>
+<p>112 duality.</p>
+<p>S'ankaracarya therefore holds that those Buddhists (vijnanavadins) who say that the mind is a production and full of sorrow and moroentarinefcS (kshanikatvam) are talking in vain. If they (Madhyan-ika Buddhists) teach that all is a void, they might as well teach that they can hold the heavens in the palm of their hand.</p>
+<p>Gaudapada holds, as against the Buddhists, that the idea of momentary consciousness is a pure illusion.</p>
+<p>It is the effect of Maya, universal ignorance, which produces the illusions of change, of birth or production. The whole of the delusion is mental, arising in some unaccountable way.</p>
+<p>S'ankaracarya asserts, in his Commentary on Gauda­ pada,1 that the Buddhists have no more valid grounds for believing in passing phases of the mind’s momentary consciousness than they would have for asserting the mind’s non-existence.</p>
+<p>When the fire-brand is at rest after it has been whirled round, the fiery circle is quenched and known to have been unreal, an illusion. Therefore the Upanishad * is quoted to prove that when the Self pierces through Maya and is freed from ignorance, it sees not an unreal fiery circle, of continuing sparks of fire or consciousnesses, “ it sees Brahman, where there is unity and no duality, flashing like a wheel on fire, and having seen Brahman, obtains immortality.”</p>
+<p>i * 4. 28.<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">37</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0090.jpg" alt="Page 90 of the scan: a picture, a plate or a page with little text." loading="lazy" width="495" height="870">
+<figcaption><strong>Scan page 90.</strong> Page 90 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0100.jpg" alt="Page 100 of the scan: a picture, a plate or a page with little text." loading="lazy" width="550" height="835">
+<figcaption><strong>Scan page 100.</strong> Page 100 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0121.jpg" alt="Page 121 of the scan: a picture, a plate or a page with little text." loading="lazy" width="486" height="841">
+<figcaption><strong>Scan page 121.</strong> Page 121 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 86–126 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Thought:_Past_and_Present/nid=240701">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p86-1">
+<p>J.H.A.S., 1907, p. 492,&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>Jacobi, J.A.O.S., vol. 81, p. 29.&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>“ Six Systems of Indian Philosophy,” p. 151.&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-3">
+<p>“ Bhagavad Gits,” 1905.&#160;<a class="footnote-backref" href="#fnref:p87-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>iB^nM V I V ' V V ^ V W ' g</p>
+<p>iJ p* ■ JR?-</p>
+<p>BUDDHA TEACHING.</p>
+<p>To face p. 78.&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>“ Problems of Philosophy,” Russell, p. 228. *. hi. 4. 16,&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-2">
+<p>Brih. Up. iv. 5. 15.&#160;<a class="footnote-backref" href="#fnref:p91-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>Commentary, 1. 2. 20.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-2">
+<p>Ibid, 1. 3. .1.&#160;<a class="footnote-backref" href="#fnref:p92-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-3">
+<p>Ibid. 3. 2. 9.&#160;<a class="footnote-backref" href="#fnref:p92-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-4">
+<p>Caird, “ Spinoaa,” p. 82,&#160;<a class="footnote-backref" href="#fnref:p92-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>S.B.E., voL 34, p. cxxvii.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>doctrine of Creation does not refer to the highest reality; it refers to the apparent world only, which is characterized&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Maifc. Up. vi. 22. metaphysics!, this step is only to be explained by a more or less clear consciousness that all empirical investigation&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>Mtmdaka Up. 1. 1. v.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>Gomperz, “ Greek Thinkers,” p. 179.&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Deussen, “ Vedanta/’ p. 47.</p>
+<p>a 1. 1- X.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-2">
+<p>Ibid.&#160;<a class="footnote-backref" href="#fnref:p98-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>ibid. l. 4. 10.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>Bussell, “ Problems of Philosophy,” p. 28. a Macdonell, “ Vedio Mythology,” p. 24.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>S'vet. Up. iv, 9.&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>See Kallem on Bergson, Mind, 1914, vo!. xxiii. p. 108&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>“ Bepublio,” oh. 10.</p>
+<p>a a. L 22-&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>Brih. Up. iv, 3. 22.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>iv, 1. 3.&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>Brih. Up. iii. 2. 13.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>ii. 2. 24.&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>Tucker, “ Mathematical Papers by Clifford," p. xl a Bussell, “ Problems of Philosophy,” p.229.&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>Gomperz, op. oit. p. 180.</p>
+<p>. ii. i, 14.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-2">
+<p>iL a. 18_&#160;<a class="footnote-backref" href="#fnref:p111-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>See ante, p. 59.</p>
+<p>105&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Bhandarkar, op. pit. p. 180.</p>
+<p>107&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>Macdcmell, “ Sanskrit Literature,” p. 241.</p>
+<p>109&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>Dvivedi, Bombay, 1894, 4. 44.&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>ere is no birth, no production (ajati).</p>
+<p>The individual&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-2">
+<p>Hakluyt Society, vol. xx., p. 105,</p>
+<p>, a&gt; 81</p>
+<p>III&#160;<a class="footnote-backref" href="#fnref:p124-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>Meat Up. vi. 26.</p>
+<p>113&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-upanishads.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. The Upanishads">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. The Upanishads
+</div>
+</div>
+</a>
+<a href="sankhya.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Sankhya">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Sankhya
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

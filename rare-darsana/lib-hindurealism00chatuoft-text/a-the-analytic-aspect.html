@@ -1,0 +1,892 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-hindurealism00chatuoft-text/a-the-analytic-aspect.html">
+<link rel="prev" href="the-hindu-realism-2.html">
+<link rel="next" href="r-the-synthetic-aspect.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. A — THE ANALYTIC ASPECT - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-a-the-analytic-aspect" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. A — THE ANALYTIC ASPECT
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Hindu realism; being an introd. to the metaphysics of the Nyâya-Vaisheshika system of philosophy (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindu-realism.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE HINDU REALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-authorities-and-sources.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF AUTHORITIES AND SOURCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="key-to-the-pronunciation.html" class="md-nav__link">
+<span class="md-ellipsis">
+KEY TO THE PRONUNCIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hindu-realism-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE HINDU REALISM (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. A — THE ANALYTIC ASPECT
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="a-the-analytic-aspect.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. A — THE ANALYTIC ASPECT
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-a-the-analytic-aspect" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 A — THE ANALYTIC ASPECT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="r-the-synthetic-aspect.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. R— THE SYNTHETIC ASPECT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-a.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX A
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-b.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX B
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX C
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-a-the-analytic-aspect" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 A — THE ANALYTIC ASPECT
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-a-the-analytic-aspect">Chapter 2: A — THE ANALYTIC ASPECT<a class="headerlink" href="#chapter-2-a-the-analytic-aspect" title="Permanent link">&para;</a></h1>
+<h2 id="21-a-the-analytic-aspect">2.1 A — THE ANALYTIC ASPECT<a class="headerlink" href="#21-a-the-analytic-aspect" title="Permanent link">&para;</a></h2>
+<p>REALISM.</p>
+<p>A — THE ANALYTIC ASPECT.</p>
+<p>The Nine Realities.</p>
+<p>From the Creationist standpoint, that which we call the Universe consists, as stated before, of nine classes of ultimate factors, with their various properties and relations. In Vaisheshika they are called Dravyas. We may translate the term by Realities or Entities,0 but not by Substances, as has hitherto been done. The names of the nine classes of Realities are as follow :—</p>
+<p>(1) Four classes of minima of those things which are discrete and are perceived by the Enumeration o f t h e prinei- senses. Each or these minima is an ples* eternal and changeless Reality! which has absolutely no magnitude whatever and is called an Ami, a Parimandala, or a Paramanu.t We shall refer to these minima as Paramanus.§</p>
+<p>Paramanus have been translated as atoms, which is most misleading.!! For atoms as conceived by Western chemistry are things with some magnitude, while Para manus are absolutely without any magnitude whatever and non-spatial.</p>
+<p>(2) An all-pervading Continuum, called Akasha, which may perhaps be translated as Ether ;^[ although, from the Creationist point of view, it does not possess</p>
+<p>* Infra. } Infra.<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">1</a></sup> exactly the same properties as the Ether of which modern Western Science speaks.</p>
+<p>(3) A Reality, Power or Force,":::' having universal scope and operation ; it relates things in regard to their activity, movement and change, as well as brings them into existence, urges them on, changes them, and finally destroys them. As it thus works change in things, it gives rise, in their percipients, to the notions of past, present, and future, of old and new. It is called Kala in Sanskrit.</p>
+<p>(4) A Realit}7, Power, or Force, having equally universal scope and operation, and holding things in their relative positions even while they are being driven on — in Sanskrit, Dik.|</p>
+<p>(5) An infinite number of Realities in general touch, and with possibilities of a special relation, with every thing in the Universe. £ Each of these serves as the basis of consciousness and experience in an experiencing being. In Sanskrit these are called Atmans. We may perhaps translate the term as Self-Ulti mates (not Souls).</p>
+<p>(6) An infinite number of Realities, which are all without any magnitude whatever,§ and serve as the means by which the Atmans are brought into special relations with what the latter experience in succession. The technical name for one of these is Manas. There is no English word that I know of, which can express the exact technical meaning of this term. We might perhaps<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">2</a></sup> therefore, leave the word untranslated. What it really and exactly means will he seen when we come to discuss the arguments that are advanced in support of its existence.</p>
+<p>The Realistic standard supports the Reasoning- in existence of these Realities by its own support of the .. principles. line of reasoning; which will now be explained.</p>
+<p>The Paramanus.</p>
+<p>First, as regards the Param&amp;nus.</p>
+<p>There are certain facts which, as farts, are undisputed. Reality of the People may dispute as to their ultimate nature, but not their existence as facts of experience. Of these, we experience some by means of the senses. These may, therefore, be called sensible experiences. Now, as such sensible experiences do undoubtedly exist, so there are and must be, other than and outside of ourselves as individual experiencers, things by which such experiences are produced. If we call these things collectively the sensible world or sensible matter, on account of our experiencing them by means of the senses, then such a sensible world does and must exist independently, and outside, of us as experienc ing individuals. That such a world seems to exist nobody can doubt ; for we all perceive it so. Only, some may, indeed do, imagine that this world as existing outside is a mere seeming. They hold that what really exists are only our own ideas and impressions, that is to say, purely subjective things ; and that it is these alone which appear as the sensible world, which, therefore, has no independ ent existence whatever, as something apart from and other than our own experience — our own ideas and im pressions. This cannot be true. There is, and must be, a sensible world which exists as something different from, and outside, our own experiences as individuals, and by which the sensible experiences we have are produced. That this is so we must admit for the following reasons :—</p>
+<p>(a) It exists outside us as individuals, because,* if it did not, then the experiences of waking life would be of exactly the same nature as those dreams which are purely subjective.!</p>
+<p>For such dreams are experiences which have, outside them, no objects to which they cor respond ; and of which they are experiences had by the experiencer. That purely sub jective dreams are without outside objects nobody will deny. But how do we know that there are no outside objects correspond ing to subjective dreams ? It is obvious we know this because we do not perceive them again on waking. But if our reason for be lieving that objects experienced in subjec tive dreams do not exist apart from our experience of them, is because they are not perceived as objects in waking, then it follows that what is experienced in waking does exist apart from our experiences. We can say that A does not exist, because not perceived as B, only if we know that what<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">3</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">4</a></sup></p>
+<p>In other words, we deny the existence of things per ceived in subjective dreams, because we are certain of the existence of things experienced in waking, that is, by means of the senses. This being so, it is absurd to deny their existence again.</p>
+<p>(b) If the sensible did not exist, subjective dreams themselves would be impossible. * Because they, like memories and imaginings, are nothing but repetitions, in various forms, of things already experienced as existing out side.</p>
+<p>(c) Then again, if the sensible things did not exist apart from our ideas and experiences of them, there is no reason why we should riot see them at will and continuously, just as we can have our own ideas at will and for as long as we like.| But in regard to sensible things, we find, that we perceive them only so long as they remain in relation with us.</p>
+<p>This is so only because they exist independently of us.</p>
+<p>(d) Then, there are, in regard to sensible things, what we call right perceptions and experi ences as distinguished from mistaken ones and hallucinations.^ This would be impossible if the sensible things did not exist. For we call that experience of a sensible thing right, which corresponds to<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">5</a></sup></p>
+<p>what exists in its true nature as an externally existing tiling, and, wrong and imaginary, that which does not so correspond.</p>
+<p>For all these reasons, and others which might be adduced,0 there exists a sensible world, which is inde pendent of, and apart from, the subjective ideas and experiences of individual percipients.</p>
+<p>And if it exists, it must be composed of Paramanus, i.e., super-sensible Realities without any magnitude whatever.</p>
+<p>Unlike many, if not most, schools of Realism in the</p>
+<p>West, there is no Hindu system of real- Difference be- . ,. ,, , , i • i i iiTi tween Hindu ]stic thought, which has ever held that the essential basis of the sensible world is a something or somethings which must have magnitude and extension. This idea, that the essences of the sensible world are extended things, has no doubt found great support, until recently, in the chemical theory of atoms regarded as "hard and solid" and absolutely simple factors. But with the gradual passing away of this theory, as it is said to be doing in consequence of the investigations of Prof. J. J. Thomson and others, perhaps there will be, in the West, many more now who will see how it is possible to be a thorough-going realist and yet maintain, as the Hindu Realists of all shades have always maintained, that the ultimate constituents of sensible things are indeed real, self-subsisting, and independent of all percipients, but they are not solid, hard particles with any magnitude, however small. A view, to be classed as Realism, need<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">6</a></sup> perhaps have no more in it, than the simple admission that the sensible world should have some real and eternal basis or bases, producing and upholding what we perceive by the senses, and existing independently of the percipient. These bases may be any independent Realities, with or without magnitude. They might even be mere stimuli producing the sensible, if the stimuli could be things which existed by themselves, eternally and independently of all perceiving entities or of any thing else. This being so, the Hindu Realist maintains, that the ultimate bases of the sensible world, and the originators of the sensible qualities are neither matter, which must have magnitude or extension like the atoms as formerly conceived by chemistry, nor even stimuli as generally understood in the West, but Realities — things that might be as well called real and independently exist ing Powers or Forces — which are without any magnitude whatever. And he does so for the following reasons : — *</p>
+<p>What we have called sensible things or the sensible world may be divided into two classes, th^SensTb5!!8 °f the visible an(1 the invisible- the invisi ble being the vast aerial atmosphere, with whatever else it may contain in it in an invisible form ; and the visible, everything else.</p>
+<p>Now, all these sensible things, visible or invisible, are of limited extent, and, as such, are^iserete! discrete ; that is to say, being of limited extent, they consist of parts which are separable from one another. That the visible things are discrete needs no argument. That the invisible aerial<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">7</a></sup> atmosphere also is limited in extent, and consists of discrete parts, is now well-known in the West.</p>
+<p>The Hindus established this idea by pointing to the fact that there are movements in the air, whirlwinds and so on.* These phenomena would not be possible, if the aerial atmosphere were an all-filling Reality, that is, an absolute Continuum, and were not composed of discrete parts. If a thing be an all-filling Continuum, no parts of it can possibly move away from their places nor can other parts come in from some other quarter. Nor can it have expansion, contraction or undulation or any other form of motion, all of which phenomena imply displacement of parts. If, therefore, the aerial atmosphere were an all-filling Continuum, that is to say, if it were not composed of movable parts, there could be no commotion in it. But we know there are such commotions of the atmosphere, as in storms, cyclones and so on. Therefore it must also be of limited magnitude and composed of parts.</p>
+<p>Thus, all sensible things are of limited extent, and as such discrete, that is, consisting of parts. On account of this fact, it may be laid down as a general principle^ that—</p>
+<p>Things of limited extent must consist of parts. How things of ^ne next P°int to consider is, that a limited majni- discrete thing of limited magnitude can tude are produc ed, be produced in three different ways :| —</p>
+<p>(a) By the addition of things having magnitudes.<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">8</a></sup></p>
+<p>(I) By the expansion or contraction of a thing of another magnitude ; and finally</p>
+<p>(c) By a number of things standing, not contigu ously, but at suitable distances from one another, and then entering into a combina tion of unification, so as to form a single unit, which, as a whole, may behave as one individual, and in which the originat ing parts are no longer entirely independent of the whole. In this case the originating parts or factors need not have any magni tude whatever.</p>
+<p>As for examples of the first two cases, they are quite obvious. But in regard to the third, some explanation is needed.</p>
+<p>First of all, we must admit that there is a great Secondary units difference between a mere aggregate, who^fAvaVa- as that of a number of atoms of Hyvins). drogen and Oxygen, or of a number of living cells put together anyhow, and a unified whole such as the atoms of Hydrogen and Oxygen make when combined as water, or a single living organism like some animal body.* The unified wholes, which we may call secondary or produced units or individuals, behave as a single thing ; but this cannot be said to be the case in a mere aggregate of atoms or of cells. The secondary unit is a new thing, quite other than, and different from, the mere aggregate. We cannot deny the existence of such secondary units or produced in dividuals (Avayavins).<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">9</a></sup></p>
+<p>Secondly, we know, that sensible things of limited Porosity of the magnifcude are never absolutely solid.* discrete sen- On the contrary, they are and must be, porous ; otherwise ' they could not be operated upon by heat,'| which, in order to transform a thing completely as it can do, must enter into every part of it. This entire transformation of a thing would be impossible if there were any parts of the thing, as that thing, which were absolutely solid, as such a part would resist penetration by heat.</p>
+<p>We also know that things can be compressed.</p>
+<p>This again would be impossible if they were abso lutely solid.</p>
+<p>We must, therefore, admit that sensible things are porous. That is to say, they are composed of ultimate parts which are not absolutely contiguous, but have spaces between them.</p>
+<p>These facts, then, may be laid down as two of the v e^/ng the m°St fundamental principles in regard structure of the to the composition of sensible things secondary unit c r ., , ., or Avayavin. ot limited magnitude, namely : —</p>
+<p>(1) A number of separate things can produce a single unit or a secondary individual which is other than, and different from, a mere aggregate. And they do it by a process of unification which is and must be different from that of mere combination ; and,</p>
+<p>(2) The ultimate particles of any thing, so produc ed, as particles of that thing, stand, not contiguously, but apart from one another.<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">10</a></sup></p>
+<p>Applying these principles, we can see how things of no magnitude can produce a single thing, i.e., a secondary unit, of limited magnitude.</p>
+<p>First,* we can see how a thing, which is a single Production of m}^ having magnitude, that is to say, magnitude by some length, breadth and thickness, howmag-nitud°e. ever ™i»ute, can be produced by a num ber, which must not be less than three, of other things of the nature of pure lines, that is, having only length.</p>
+<p>Let three *hings of the nature of lines stand, not contiguously, in which case they will produce only a line, nor in the same plane, but apart from one another, and on two planes, say as —</p>
+<p>Then let them combine by the process of unification. They will then produce the single unit, that is to say, the prism A, which will be a thing with magnitude.</p>
+<p>Next we can see how each of the lines producing the prism A can itself, as a single unit, be produced, in the same way, by a number, not less than two, of things of the nature of pure points, that is to say, without any magnitude whatever — without any length, breadth or thickness.0</p>
+<p>Let two things of the nature of points stand, not contiguously, in which case they will produce only a point, but apart from one another, as — and then let them combine by the process of unification.</p>
+<p>As a result of this combination we shall get the single unit which, as a single unit, will be a thing of the nature of a pure line.</p>
+<p>Thus, we find how things of the nature of pure points can produce things of the nature of pure lines ; and these latter again, things having magnitude. That is to say, we see how things of no magnitude can produce things with magnitudes.</p>
+<p>And this is the third way of producing things having magnitude.</p>
+<p>The other two ways, as we have seen, are processes whereby things with magnitude are produced by things already having magnitude.</p>
+<p>Finally, as things of no magnitude, i.e., of the nature Thins-s like °^ Pom^s' are the simplest and cannot points as the be conceived as consisting of any cornsi m p 1 e s t of factors. These ponent parts, we must hold that they are Paramftnus. cannot be prodaced Therefore, if they exist, they must exist eternally ; for, being unproduced, they cannot be destroyed either, destruction meaning<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">11</a></sup> division into component; parts.* These things are called Paramanus.</p>
+<p>We have said that, if they exist, then Paramanus must be eternal, as they cannot be con- How Parama- .. nus must exist ceived as being produced, and, therefore, mdtrVohnestitu- as capable of destruction.! The next ents of the dis- p0int we have to consider is that they crete sensible.</p>
+<p>do and must exist ; and that they alone are the bases and originating ingredients of all sensible things which are discrete.</p>
+<p>For we have seen that all sensible things which are discrete are composed of parts ; and as they are composed of parts, these parts must ultimately be no other than the Paramanus. For there is no reason to suppose that the ultimate parts must be things of some magnitude, however minute — of some length, breadth and thickness. It would indeed be necessary to stop at parts having some magnitude, however minute, and regard them as ultimate, if we saw no way of things with magnitude being produced by things without magnitude. But we have shown IIOAV things with magnitude can be produced from things with no magnitude. We might also stop at the smallest things having magnitude, if the production of these, from things without magnitude, were in violation of any of the principles which rule the production of other single units. But we have seen, that not only is there no violation of such principles, but it is by virtue of those very principles that things without magnitude can possibly produce things with magni tude.</p>
+<p>* See Note 13. t &amp;ee Note 13.</p>
+<p>On the contrary, if there is any violation of princi ples, and arbitrariness, even inconsistency, anywhere, it is to be found, not in the idea of Paramanus, but in the view which regards the ultimate constituents of the sensible and discrete things as particles with magnitude.</p>
+<p>Such particles are a violation of a principle, inasmuch as they, being of limited magnitude, are yet considered unbreakable into simpler parts ; while all other sensible things having also limited magnitude are recognised as produced and capable of being broken up into simpler components. *</p>
+<p>Then, they cannot be considered to be the simplest things, as they consist of surfaces, lines and points.</p>
+<p>Finally, if the ultimate constituents of sensible things were composed of solid, hard and extended particles with magnitude, however small, then Akasha or Ether could not really be all-pervading as we shall see it must be.|</p>
+<p>For all these reasons, we must conclude that the ultimate factors of the discrete things of sense-per ception are of the measure of pure points, without any magnitude whatever, that is, without any length, breadth or thickness. They are in other words Paramanus.</p>
+<p>As they are without any magnitude whatever, the Paramanus are Paramanus, as such, can never be persuper-sensible. ceived by the senses.J They are, there fore, super-sensible or transcendental (Atindriya). They are super-sensible, not in the sense that, while they are<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">12</a></sup> too small to be perceived by the unassisted senses, or with the aid of any instruments which have been so far invented, they could be perceived by the senses if we had, let us say, ideally perfect instruments to aid us in our sense-observation. They are super-sensible, rather, in the sense, that they can never be perceived by the senses, not even with the aid of the most perfect instruments imaginable. That is to say, they lie altoge ther beyond the range of the senses and are transcenden tal. They are beyond the range of the senses in the same sense as colour is beyond the range of hearing, or sound, of sight. They can be conceived only by the Mind.*</p>
+<p>As Realities without any magnitude, the Paramanus Paramanus are must also be non-spatial. That is to non-spatial. gav^ t}iey themselves cannot occupy space or localised position (Pradeshatita).</p>
+<p>Being super-sensible and non-spatial entities, they No distinction are incapable of any distinction from in Paramanus in e another in regard to size, shape, regard to mea-. sure of any weight, density or any other torm ot measure. They can, therefore, never fled- be classified with reference to any of these standards. But they are not incapable of classifica tion. They can be classified with reference to certain qualities which they produce in the different forms of sensible things that are themselves the products of Paramanus.</p>
+<p>If all sensible things of limited magnitude are pro duced by the Paramanus, as they must be, then it<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">13</a></sup> is obvious that the properties, which sensible things possess, are also produced by them, and are inherent in the things themselves.</p>
+<p>For, if external things exist, as they must exist, in- Qualities inner- dependency of the percipient,* then it ent in things. js unreasonable to say, that their pro perties do not inhere in them but in the percipients; or that only some of the properties are inherent in them, while others are purely subjective.! For, it can be shown that the very arguments, which will prove that some of the properties are objective, will also prove that the rest are equally so. Granting that the external and sensible world exists, we cannot consistently maintain that any of its properties are subjective.^: At best we can say that our perceptions of the properties are mere copies, perhaps very imperfect copies. But copies always imply originals. Therefore, we must admit that if the sensible world exists independently of the percipient, it has also properties which are inherent in it.</p>
+<p>Of these properties, there are some which are never General quali- absent from anyone of the sensible ties of matter. things— impenetrability, for instance. It is impossible to conceive any of the perceptible things as entirely devoid of these, unless they be hallucinations, and therefore entirely subjective. These may be and are, indeed, called the ' general properties' (Samanya Gunas) of sensible things. One distinguishing feature<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">14</a></sup> they all have in common is, that they can be perceived by more senses than one. Also, in regard to masses of things, they differ only in degree but not in kind. One mass is more impenetrable than another, more easily ponderable than another, softer or harder than another, and so on. They correspond to a certain extent to what are called, in modern European Philosophy, since the days of Locke, the Primary qualities of matter. We shall refer to them simpty as ' general qualities.'</p>
+<p>As distinguished from these, there are certain other Special quali- properties, which can each be perceived ties of matter. j^ a single sense only ;* and they differ, in masses of things, not in degree only, but in kind. That is to sny, they are essentially different from one another. They form part of those qualities which are called the 'special qualities' in the Vaisheshika, and correspond to some of the secondary qualities mentioned in Western Philosophy. They are only four in number, namel}7 : —</p>
+<p>(1) Odour,</p>
+<p>(2) Flavour,</p>
+<p>(3) Luminosity (colour), and</p>
+<p>(4) Temperature (Sparsha).|</p>
+<p>It will be noticed that one quality, namely Sound, which is also perceived by a single and special sense, has been left out of consideration here. For reasons to be explained later,J Sound cannot be regarded as a property of the discrete sensible things. For our<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">15</a></sup> present purpose it will be quite sufficient to say that there is no discrete sensible thing from which Sound cannot be entirely eliminated ; that is to say, which cannot be conceived as absolutely silent. Sound can no doubt be produced by means of every one of the sensible forms of things, and may, for this reason and in this sense, be said to be common to them all ; but at the same time there is no sensible thing, which cannot exist without it.</p>
+<p>However this may be, there is one feature wnich is common to Sound as well as to the four properties named above, namely, that they are each perceived by a single and special sense only. They, in this respect, differ from the above-mentioned general or primary properties, and may, as distinguished from the latter, be, and indeed they are, called the ' special properties ' of the sensible. They correspond, it is obvious, to the secondary qualities of Locke and modern European Philosophy. We shall refer to them as Special Qualities.</p>
+<p>Of the five special qualities belonging to the sensible world, Sound, for the reason just hinted at, need not be taken into consideration now. In regard to the remaining four, it is obvious that they are all es sentially different from one another. We cannot speak of flavour as being only a higher or lower degree of odour ; of odour as only colour in a different degree; or of temperature as colour in a varying grade.</p>
+<p>Nor will it do to say that these qualities are purely subjective,* that is, they exist in the percipient only</p>
+<p>* Infra. and not in the things perceived, and that the primary qualities alone are inherent in matter. For, as stated before, this position is untenable, If some are regarded as objective, the rest can also be shown to be exactly on the same footing, and by the same line of reasoning; or if some are thought to be subjective, the rest must also share the same fate for exactly the same reasons.4 This latter position, however, of regarding every pro perty of the sensible world, as subjective, can be held only by an Idealist Philosopher, because he denies the existence of an external world, independent of, and apart from, thoughts and ideas which are regarded as part and parcel of an experiencing subject or subjects. But as, for reasons stated before, this view of an ex ternal and sensible world not existing independently nf and apart from an experience!' or experiences, cannot be accepted as valid, and, as an alternative, we must admit the existence of the sensible, we must also admit that the secondary or special qualities are as objective as the primary or general ones. The four qualities, therefore, mentioned above must be held as objective, and inherent in the things perceived.</p>
+<p>Of these two classes of properties of sensible things, the Paramaiius can be classified, only of th?1 Pa^a^na" with reference to the four special quali- 4nceWto?heesfpe- ties which differ from one another 11Ot cial properties merely in degree but essentially; and of matter. ...</p>
+<p>which, unlike the general qualities, are not all present in everything sensible. And the way<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">16</a></sup> to classify the Paramanus with reference to these quali ties is as follows : —</p>
+<p>It is well known that there are many things from can never be eliminated Classification ofsensible as long as they exist as those things and matter.</p>
+<p>do not change into some other things which are essentially different* It belongs to their very essence. While, as a distinctive quality, it is inalienable from this class of things, it is not essential to many others, from which it can be easily eliminated. We might take our example of this class of things indifferently from what are called chemical elements or from other 'compounds.' For from the standpoint of Hindu Philosophy they are all compounds — both the chemical elements as well as what are regarded as pro ducts of the latter. For chemical atoms of elements, as well as other things, are of limited magnitude. And nothing that has any magnitude whatever, excepting infinite magnitude, can be simple. Thus while we might point to anything having inalienable odour as an example of this class, I shall simply mention such a thing as ' musk.' This substance can never be imagined as with out odour, as long as it remains * musk,' while the pure aerial atmosphere, or absolutely pure water, need not have any odour at all.</p>
+<p>Then again, there are things from which flavour can never be absolutely eliminated,! (so long as they remain as those things in regard to their essential formation), while it is not so inalienable in the case of many others. There are, for instance, many juicy things which are</p>
+<p>* Laksh. on Prithivi, p. 1. t See Note 17. never without flavour, while the pure air of our previous example is flavourless.</p>
+<p>Similarly, it is inconceivable that the substance of the sun and the stars can be absolutely without luminosity, unless it undergoes complete change and transformation.0 Luminosity or colour is of the very essence of such sub stances, while there are many other things which have no such inalienable self-luminous property.</p>
+<p>Finally, while odour, flavour and luminosity are each inalienable in one or other form of matter, they are entirely accidental to pure air. While pure air can be easily divested of odour and flavour, and is colourless, that is, without self-luminosity, it is inconceivable without temperature.! Temperature belongs to its very essence.</p>
+<p>There is, as stated before, no form of sensible matter with which Sound is for ever and inalienably present. Sound can no doubt be produced by all forms of sensible matter. But it is not inalienably, and always, present with am% as the four other qualities are.</p>
+<p>Thus we find that all sensible and compound matter, with reference to the four inalienable qualities, can be divided into four great classes.</p>
+<p>(1) That form of sensible and compound matter from which all other special qualities, such as odour, flavour and colour can be eliminated, but not temperature, which is essential to it.</p>
+<p>(2) That from which luminosity can never be elimi nated and to which it is essential.</p>
+<p>(3) That from which flavour cannot be eliminated, and to which it is essential.<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">17</a></sup></p>
+<p>(4) That from which odour can never be eliminated and to which it is essential.</p>
+<p>Of course, this does not mean that compounds of succeeding classes do not possess the essential and inalienable qualities of the preceding ones.* They may, and indeed do, possess them. Thus, for instance, things of the fourth class have always some temperature while they can certainly be visible, i.e., can have colour or luminosity, and can be tasted under suitable conditions. What is meant by classifying them in the above fashion is, that in each class there is only one special quality which is inalienable, and that the class possesses it, either as the sole special quality (as in the first), or as a quality which, being inalienable, is also peculiar to the class (as in the remaining three).</p>
+<p>Of these four classes, the first is to be found most abundantly, as is evident, in the atmos- Teehnieal and J ' symbolical phere of pure air. This class of sensible names °elasge| matter (compound and produced matter, of sensible mat- of course, and not a chemical element) tep.</p>
+<p>is therefore technically and symbolically called Air (Vayu), meaning thereby only a form of matter from which all other sensible special qualities can be eliminated, but not temperature.</p>
+<p>The second class is met with most abundantly in the fiery substance of the sun and stars. It is therefore technically and symbolically called Fire (Tejah).</p>
+<p>As the flavour of a really objective thing is had only when it is dissolved into a liquid or watery form, — if<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">18</a></sup> it is not already BO, — the third class of sensible matter is technically and symbolically called Water (Ap.)</p>
+<p>Finally, the solid earth, with all its various flowers, fruits, vapours and so on, being a great storehouse of things to which odour is both essential and distinctive, the fourth class is technically and symbolically called Earth (Prithivi).</p>
+<p>We may perhaps retain the original Sanskrit terms for these four classes of sensible matter. But if their English equivalents must be used, then they may perhaps be translated as follows : —</p>
+<p>(1) Thermal matter;</p>
+<p>(2) Self-luminous matter;</p>
+<p>(3) Flavoury matter ; and</p>
+<p>(4) Odoriferous matter.</p>
+<p>As there has been much misunderstanding in the Misunderstand- West as to the exact notion which the ing in regard Hindus have in regard to these four to Hindu con ception of sen- classes of extended matter, (the misunsible matter. ,. , . ,, derstandmg being greatly due to the mistranslation, by the word elements, of the general name which is given to them, namely, Bhutas), it may be well to emphasise here that they are all compound and produced forms of matter. The Hindus never looked upon any of these as an indivisible substance, or as elements in the Western chemical sense of the word. The Paramanus are the only indivisible ele ments, if elements they must be called, by which the four classes of discrete sensible matter, having limited magnitude, are produced.</p>
+<p>And, as these are the only forms of sensible matter How Parama- of limited magnitude, and as there are be8 o1? Stf oauSr no otners&gt; which can be distinguished classes. froni them by any other special and essentially different characteristic which is peculiar to itself, it must be held that the Paramanus themselves, out of which the four classes of sensible matter are pro duced, are also of four, and only four, classes.*</p>
+<p>How this is so can perhaps be illustrated as follows Suppose there are only four spectra of colours. Of these, let us suppose again, the first three, in addition to other colours, contain respectively bands of black, of red and of blue as their essential and distinctive features, and the fourth contains nothing but yellow. Then suppose, that these four are colours which are essentially different from one another, so that none can be derived from the others ; and finally, that there are no other kinds of essentially different colours in any of the four spectra. Such a group of spectra can be possi ble, only if there are four essentially different classes or types of factors, (vibrations or stimuli as they would be called in this case), which can originate such essentially different colours. Similarly, it must be admitted that the Paramanus, which produce the four special and essential ly different qualities in sensible matter, are and can be of four classes only. They may be named as follows : —</p>
+<p>(1) The Paramanus producing inalienable tempera ture but no other special qualities.</p>
+<p>(2) Paramanus producing inalienable colour, or luminosity, (with some temperature, of course, because<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">19</a></sup> all luminous things must have some sort of tempera ture).</p>
+<p>(3) Paramanus producing inalienable flavour (with some temperature, and colour, i.e. visibility under suitable conditions).</p>
+<p>(4) Paramanus producing inalienable odour (with some temperature and colour and flavour, i.e., visibility and tastability under suitable conditions).</p>
+<p>Or, with reference to the particular classes of sen sible things themselves, they are spoken of as :—</p>
+<p>(1) The Vayu-Paramanus, which enter into the composition of, and originate temperature in Vayu or the aerial atmosphere.</p>
+<p>(2) The Tejah-Paramanus, which originate luminos ity in all self-luminous things.</p>
+<p>(3) The Ap-Paramanus, which originate flavour in all compounds which have only flavour but no odour.</p>
+<p>(4) The Prithivi-Paramanus, which originate odour in compounds having odour.</p>
+<p>These different classes of Paramanus are different What is really from one another, it may be repeated, diffe r e n t i n J different class- not in weight or any other measure, es of Parama- .. mis. but only in their capacity to produce the four special qualities in those various sensible things which are of limited magnitude and which, as such, are themselves but Paramanus in compound forms. In fact the four classes of Paramanus are even what may be called Forces, Powers or Stimuli which produce all that affects our senses as things of limited magnitude possessing, among others, the four special properties of temperature, and so on. Only, the Paramanus are things which are real because they are self-subsisting and cannot be conceived as originating from something else. They are real and self-subsisting Forces or Stimuli — if one may call, them so. It may also be repeated that while, as compounds, the Paramanus produce things of limited magnitude and their qualities affecting our senses, they themselves, i e., as simple and uncompounded factors, are for ever super-sensible, as they must be, on account of their having no magnitude whatever.</p>
+<p>It might perhaps be said here that, if the Paramanus can be divided into four classes with re-in^Paramanus868 ference to tne four special qualities they originate,"* they can also be considered as having a much larger variety on account of the varieties which there are in each of the four special qualities themselves.! This would indeed be so, if the varieties of a special quality were different essentially from one another. But they are riot. Indeed, that they are but varieties of one special quality, points to the fact that they must all have a single common basis, just as the varieties of colour in the solar spectrum have one common source which is the light of the sun. Moreover, we see that the same temperature, colour, flavour and odour may appear as a different shade or variety, either to the same person under different conditions, or to different persons under the same conditions. But a colour can never lose its character as colour to be perceived as temperature or as flavour. And this is so, because while temperature, colour, flavour and odour are different from one another<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">20</a></sup> in essence, different shades or varieties of one and the same special quality are but the results of one and the same kind of essential factors, that is, Paramanus.</p>
+<p>There are, therefore, only four classes of Paramanus; and each of the four classes is, in itself, entirely without any other variety. Each of them may be said to be the general form of all the varieties of a single class. There are, in other words, no minor divisions or classes in a general class of Paramanus.</p>
+<p>Finally, each of the four classes of Paiamanus, as the How Pfvram&amp;n- origin of a special quality perceived by a correspond ing single special sense, is also the origin of senses. the particular sense itself. * That is to say, the four classes of Paramfinus prod uce respectively : —</p>
+<p>(i) The Temperature-Sense,!</p>
+<p>(ii) Sight,</p>
+<p>(iii) Taste, and</p>
+<p>(iv) Smell.</p>
+<p>That they do so may be supported by the following arguments : —</p>
+<p>Each of the special senses reveals to us only a single quality and none other. J And it reveals to us only that quality which it can itself produce, that is to say, which it possesses as a capacity and in a pre-eminent degree. That a special sense, revealing a single quality, has that quality as a capacity in abundance, or, which is the same thing, has the capacity of producing that quality, can be very easily ascertained by exciting the various sense-organs. Thus, for instance, excitations of the optic<sup id="fnref:p75-1"><a class="footnote-ref" href="#fn:p75-1">21</a></sup> nerve by artificial means will produce colour, that is to say, a form of luminosity. But the capacity to produce a particular special quality on the part of a thing, simply means that the latter is made up of Paramanus of a particular kind. For it is only the Paramanus of a particular class which alone, as we have seen, constitute the capacity to produce a special quality of a particular kind. Therefore, a special sense, having the capacity to produce a single special quality, and thus revealing exclusively that quality, must be made up of Paramanus which alone constitute such a capacity.</p>
+<p>Thus it is established that the four senses, namely,</p>
+<p>(i) The Temperature-sense,</p>
+<p>(ii) Sight,</p>
+<p>(iii) Taste, and</p>
+<p>(iv) Smell, are made up respectively of Paramanns producing in the sensible</p>
+<p>(i) Temperature,</p>
+<p>(ii) Luminosity,</p>
+<p>(iii) Flavour, and</p>
+<p>(iv) Odour.</p>
+<p>The above argument is given almost in the very words of the old Nyaya and Vaisheshika works. But the idea is really very simple. It is only this: —</p>
+<p>The special senses are essentially of the same nature as the essential ingredients or originators of the qualities themselves. And the truth and justice of this idea will be at once apparent, if we substitute for Paramanus, special kinds of stimuli ; and regard them as real facts of nature, corresponding to the excitations in ourselves, If it is true that there are different kinds of stimuli in nature for the different sensations produced in us, and that these sensations are so produced by corresponding excitations of our nervous system, there is also truth in the Nyaya-Vaisheshika idea that the senses in man are essentially of the same nature as the essential ingredients or originators of the qualities which are perceived by means of them.</p>
+<p>Thus, we find, that all objects of limited magnitude P a P a m &amp;n us in the sensible world, with their various produce the dis crete sensible. qualities, as well as the four special senses by which we perceive them, are produced by the Paramanus, which are the essential Realities in them.</p>
+<p>The sense of hearing by which sound is perceived and the faculties of touching and handling and so on, which constitute the other characteristics of living bodies, have been left out of consideration here. What they are and how they are produced, according to the Nyaya-Vaisheshika, will be seen later on.</p>
+<p>So far, then, with regard to the Paramanus, or the first four classes of ultimate Realities, which are taught by the Realistic system.</p>
+<p>The Akdsha.</p>
+<p>The existence of the fifth Reality (Akasha) is main tained on the following grounds® : —</p>
+<p>The Param&amp;nus are like pure points- We have seen that they produce things of limited A medium of . , , . , .„ connection be- magnitude ; but they cannot do so if they actually touch one another. For in that case they can only produce<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">22</a></sup> points. They produce things by standing away from one another and yet being joined. That is to say, they unite not contiguously but mediately. And as they are joined together mediately, there must be some Reality which, being in touch with different Paramanus which are otherwise separate from one another, serves as a medium for their union. *</p>
+<p>This medium of union must be a non-discrete Reality or a Continuum which is in touch with The medium ;. must be a eon- all discrete things ; in other words, is Akasha. all-pervading. For if it be not such, it must ultimately consist of Paramanus like all other dis crete things ;f and these Paramanus must be conceived as producing it only by standing at certain distances from one another .&#36; But if it be produced in this way, then we shall be under the necessity of assuming that there must be some other thing, besides itself, which serves as a medium for the union of its Parama nus. In that case, this latter substance will be the all-pervading continuum. That there must be an all-pervad ing continuum, to serve as a medium for the union of discrete things, cannot very well be doubted. And as there is no proof of the existence of, and no reason to suppose that there exists, any other discrete form of things besides the four we have already named, we must admit that the Reality, which serves as a medium for the union of the Paramanus of the four sensible forms, is itself a continuum. This all-pervading continuum and universal medium of union of discrete things<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">23</a></sup> is called Akasha. And, as suggested before, we may perhaps translate it as Ether, bearing in mind that, from the standpoint of Hindu Realism, it does not possess exactly the same properties as those ascribed to Ether by modern Western Science.</p>
+<p>That Akasha exists, we must admit, says the Vaisheshika, for another reason also.</p>
+<p>We have seen, in a general way, that the quality of Sound is not a sound cannot be said to inhere in any of dfserft^ sens*- the four forms of sensible lnatter vve ble. have named.* It is, no doubt, produced by the movements of one or other of the four classes of sensible matter, and they may even be needed to communicate it to a perceiving being like ourselves. The Hindu says they may be needed for this purpose, because nobody has ever yet entered a vacuum and tried to find out whether or not sound could be com municated to us without them.t While thus the move ments of the four forms of matter are necessary for its production, and perhaps for its communication, sound cannot be said to inhere in any of them : because a quality, which can be said to inhere in a discrete thing of a particular type, has the following characteristics : — Characteristics (a) lt endures as long as the thing of special quali ties inherent in endures in that particular the disc r e t e ( + sensible. form.;</p>
+<p>(b) It can never be separated from the thing unless the latter undergoes some radical or chemical change. §<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">24</a></sup></p>
+<p>(c) It reappears in any combination, with other things, of the thing in which it inheres, — such a combination being of the nature in which its different factors can be distinguish ed from one another, as for instance, a mosaic.*</p>
+<p>None of these conditions holds good of sound in its relation to any sensible matter. (a) ing1 in sound. Inere is nothing in which the sound lasts as long as the thing lasts in that condition, for all sensible things can be conceived as being perfectly silent, that is, soundless.! (&amp;) There is nothing from which sound cannot be entirely elimi nated. I (c) And, finally, the sound produced by a thing, which is itself produced by the combination of a number of things still distinguishable from one another in the combination, is never exactly the same as the combined sounds of the parts of which the thing is com posed^ For instance, the sound produced by a violin, is absolutely different (i) from that produced by any of the separate parts of which the violin is a combination and which are still distinguished from one another in their combination as the violin ; or (ii) from that which may be conceived as the combination of the separate sounds produced by the separate parts.</p>
+<p>For all these reasons it must be admitted that sound does not inhere like temperature, colour, flavour or odour in any form of discrete sensible matter.<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">25</a></sup></p>
+<p>Yet it is a quality, and as such must inhere in some</p>
+<p>Reality. For, as a quality, it can have Quality must . f ., inhere in reali- no independent existence ot its own. subject?? 1 "it Thei&lt;e is "° example whatever of a quainheres in Aka- ]'ity having such an independent exist ence, and sound cannot be an exception to this universal rule.* Nor can it be said that it is purely subjective and inheres in the perceiving entity. For, if it were subjective and inherent in the percipient, then one would feel it to be part and parcel of oneself as, say, pain or pleasure, or a thought and an idea. But nobody feels in this way when a bell rings and he hears the sound. He does not think or feel that it is his sound. He rather feels that the sound proceeds from where the bell rings. Therefore, it cannot be said to inhere in the perceiving being. Moreover, all the reasons which support us in our idea that the qualities perceived by the other special senses belong, not to the percipient being, but to things other than the percipient, apply also in the case of sound. If those qualities are not inherent in the percipient, neither is sound. In this way, it can be shown that there is nothing among the otherwise known things in which sound inheres. We must, therefore, con clude that, in addition to everything else which is known otherwise, there must be some other Reality in which sound inheres ; and it is this Reality which is Akasha. In Akasha all discrete things move and as they move they produce sounds not in themselves, that is, as a pro perty inherent in themselves, but in the medium in which<sup id="fnref:p81-1"><a class="footnote-ref" href="#fn:p81-1">26</a></sup> they move.* And it is obvious that this medium is Akasha which connects all discrete things.</p>
+<p>Thus we find that Akasha exists, and we have al- Akasha is eter- ready seen that it is and must be an all-nal* pervading continuum ; and being a con tinuum,! it must also be eternal, un produced and indes tructible. For, as mentioned before, production and destruction of a thing can only mean the bringing together of parts in a certain way, and their separation or re-arrangement, — things which are both impossible in the case of a continuum. Therefore it is eternal.</p>
+<p>It is also absolutely motionless.! For, being a con- Akasha is mo- tinuum, it cannot be conceived as movtionless. jng from one p]ace to another, nor can it contract and expand, which can mean only the bring ing closer together, or throwing farther apart, of parts or particles — things which are possible only in discrete substances. Neither is there any undulatory movement in it, for that even means displacement of parts, namely, their moving up and down or back and forth.</p>
+<p>Finally, Akasha is super-sensible, as it neither is, nor can ever be, perceived by the sen see. §</p>
+<p>' ^or everything that is perceived by the senses is so perceived by means of some contrast. Contrast, again, means some sort of distinc tion and isolation, neither of which is possible in regard to Akasha. Being a uniform continuum, (i.e., not being aneka-dravya-vat), there can be no distinction made<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">27</a></sup> between different parts of itself. Similarly, being all-pervading, it can never be isolated from other things so as to enable us to distinguish it from them. Thus Akfisha is, and must be, super-sensible.</p>
+<p>But although itself super-sensible, its special pro perty, sound, is perceived by means of a special sense.</p>
+<p>This special sense, that is, hearing, therefore, must be essentially of the same nature as hearing1 is only Akfisha itself ; and this for the same condi" reasons which led us to conclude that the four other special senses are essen tially of the same nature as the Paramanus which pro duce the qualities that the special senses severally reveal to us.* Only, in the case of hearing, we have to admit that it is produced not by any part of Akasha being actually separated off or built into something else, — for such things are impossible in the case of a continuum, —but by its being only conditioned in particular ways, by means of the peculiar structure of the ear. This struc ture, being interfered with, may make alterations in the particular conditioning of Akasha, and thus only can it be said that hearing is destroyed.</p>
+<p>So far, then, we find five classes of entities as eternal The Bhutas OP R6^^68* and therefore ultimate consti- Matter. tuents of the Universe, namely :—</p>
+<p>(1) Prithivi Paramanus, or odorous minima,</p>
+<p>(2) A p Paramanus, or flavour producing minima,</p>
+<p>(3j Tejah Paramanus, or luminous minima,</p>
+<p>(4) Vayu Paramanus, or thermal minima, and</p>
+<p>(5) Akasha, ethereal continuum, or simply Ether.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">28</a></sup></p>
+<p>They are all super-sensible. Only their products are sensible. That is to say, it is only the four forms of perceptible matter, with their various qualities, produced by the four classes of Paramanus in their various com binations, and the various sounds produced in Akasha, which are sensible.</p>
+<p>These five classes are collectively called the Bhutas.* We may translate the term as Matter, which, as Para manus and Akasha, is, of course, absolutely simple and uncompounded.</p>
+<p>Kola and Dik.</p>
+<p>As to the next two Realities, Kala and Dik, as taught by Hindu Realism, there has been much Misconceptions misconception, owing as much to conabout Kala and ... 3. Dik. fusion in regard to their real import as to the rendering, by Substance, of the word Dravya, which is given as the general name to all the nine classes of Realities. Dravya means a some thing that is independently real and is self -subsisting. Thus a Force even may be a Dravya if it can be shown to have an independent existence. xnd there is no reason why Kala and Dik should not be Dravyas in this sense. f</p>
+<p>That Kala exists as a Reality or as an independently existing Force, is maintained by the fol lowing reasoning :—</p>
+<p>All perceptible things are perceived as moving, chang ing, coming into existence and passing out of it.J They<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">29</a></sup> are produced and destroyed. There must be some Force or Power which thus brings them into existence and moves them oil.° The things themselves cannot do it. If the discrete things had the power of self-origination and self-movement, then, there is no reason why there should be that mutual relation between things which persists even when they are all moving and changing or why there should be that orderly movement which there is in the Universe that we perceive. In the Universe things are all moving in a regular and orderly fashion; they come into existence also in order, and in seasons. There must, therefore, be something which makes this orderly movement and seasonable origination and de struction of things possible.</p>
+<p>And if it exists, it must also be conceived as having full scope and operation over all discrete things, be cause all discrete things are moving and changing. Aknsha might have been this Power inasmuch as it is in touch with all discrete things; but it cannot be so, because, as we saw, Akasha is also the basis of a special property, namely, sound, which is produced in it the moment it comes into a special relation with discrete things.</p>
+<p>Now, anything which manifests a special quality Things with can a^ect' or ^e affected by, other speeialproperty things, only when it comes into special can affect OP be affected by relation with them, and not by a merely others only i i *• 4.1 i, through spe- general relation,— that is to say, by cial relations. mere aggregation or even by mere<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">30</a></sup> contact.* Paramanus, for instance, are things which manifest the four special qualities named above. But they cannot do this by merely coining together, that is, by forming mere aggregates. When, however, they enter into special relations with one another and form compounded wholes, i.e., secondary units (chemical or biological), then only do the special qualities appear. But as they can appear only when the Paramanus producing the secondary units affect one another, the appearance of the special qualities under the aboTe conditions also means that the Paramanus as the bases of the special qualities can so affect or be affected only when they enter into special relations, one with the other, but not by mere aggregation."!</p>
+<p>Similarly, we shall seej that Atmans, which have also special qualities of their own, can never affect or be affected by things, unless they come into special re lations with the latter ; and this is so in spite of the fact that, being all-pervading entities, they are always in touch, i.e., in general relation, with all things. But the moment the Itmans enter into special relations with things and thus affect or are affected by them, there at once arise the special qualities which belong to them. It is no doubt true that some Atmans can affect and be affected by all things. But that is so not because they are in mere touch with all things, but because they have that special and intimate relation with all things which other Atmans have only with a few things. §<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">31</a></sup></p>
+<p>Thus we find, first, that there is nothing which has a special quality and can yet affect or be affected by other things without entering into special relations with them. Secondly, as soon as things having special quali ties enter into the various special relations with other things and thus affect or are affected by them, there at once appear, in them, those special qualities which are their own.</p>
+<p>This being so, Akasha, which has a special quality of its own, cannot possibly affect all things equally by mere contact. To do so it must enter into special relations with them, and thereby have at once sound produced in it.</p>
+<p>Therefore, if Akasha were that Power and Reality which affects and thereby moves on everything that is movable, it would have, in the first place, to enter into that special and intimate relation with all things, which it has now with one thing and now with another, according as the one or the other produces sound in it. Secondly, it must have this universally special relation (if such a phrase can be used) with all things, not only occasionally, but always ; for all things, capable of movement, are moving always. Thirdly, as they move, all movements of theirs would be always producing sound. But this is never the case.</p>
+<p>We must, therefore, conclude that, that Reality which moves all things by having a general relation with all, is something other than Akasha.</p>
+<p>For similar reasons it cannot be identified with any other all-pervading Reality which has special properties is thus capable of coming into special relations, We must, therefore, recognise that there must be a general principle of movement, which has only a general relation with every thing that moves, comes into being, changes and passes out of existence. It is this some thing, this Power or Force, which is Kala.</p>
+<p>As it moves and changes things, it gives rise in the percipient to the notions, with regard to xi o w ana in what sense Kala those things, of past, present and future;</p>
+<p>of old and new.0 That is to say, it produces all those relations which are termed temporal and is in this sense only Time.</p>
+<p>It must be conceived as a Realityf because it cannot be shown to be dependent for its existence upon any thing ; rather it is upon Kala that all moving and dis crete things depend, in so far as they have movements and change.</p>
+<p>It must be also a Reality which pervades the whole Universe ; that is to say, has relation with all things that are moving and changing.^ In fact it is a Reality which relates things together in regard to their movements and changes, and thus enables a perci pient, as suggested above, to speak of some things as old, and of others as young, with reference to one another.</p>
+<p>The existence of the next Reality as recognised by</p>
+<p>Dik Realism, namely, Dik or the Power,</p>
+<p>Force or Principle of relative position,<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">32</a></sup> which discrete things hold, is maintained in the follow ing way* :—</p>
+<p>Things are not only moving and changing, but they hold relative positions,! that is, stand at relative dis tances from one another at all moments of time. They are held together in these positions. f That is to say, they must be conceived as being acted upon by another Power or Force, which acts in a direction, opposite (viparita) to that in which Kala operates, § and thus acting in opposition to Kala, makes the relative position of things at any given moment of time possible. Here again the things themselves cannot thus maintain their relative positions. || For they are discrete and separated from one another ; and unless there be some thing else to hold them together, there is no reason why or how they should thus retain their respective positions and positional relations to one another, while all things are moving on by virtue of Kala. Nor can Ak&amp;sha, although all-pervading, be the Power which keeps things in their relative positions, for exactly the same reasons for which it cannot be the all-moving Power. That is to say, it is incapable of affecting or operating on things without entering into special relations, and without thereby having sound produced in it. But the Power that can hold all things to gether at relative distances from one another, at any given moment of time, and can thus enable them all to retain their mutual positional relations, must be<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">33</a></sup> a thing which has only a general relation with all, and yet, by virtue of that relation alone, operates on them all, as it must, to keep them in positional order. Nor can Kala be this Reality ; because, as already said, the Power we are considering is a Power which acts in a way which is exactly contrary to that in which Kala operates ; and operating in opposition to Kala makes relative position possible. We must, therefore, recog nise the existence of a separate principle as the upholder of positional relations and order on the part of discrete things. This something, this Reality, Power or Force, is called Dik.</p>
+<p>As it upholds relative positions among things, it gives rise in their percipients to the notions° of1 sp^,- notions of far and near ; in this direcbut is 8 tion or in that direction 5 of east and west ; and so on.* That is to say, it pro duces relations among things of the nature of what may be called spatial directions. But Dik cannot be called space itself, if that means place, locality or room. This latter is really Akasha. It is in Akasha as space, i.e., place or room, and as a Reality, that Dik holds things in different positions.</p>
+<p>The difference between Akasha as space, or place, and Dik, is much the same as that be-<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">34</a></sup> positions in the space so supplied. This is a point which should be clearly borne in mind as otherwise there will be, as indeed there has been, much confu sion made in regard to the meanings of Akasha and Dik.*</p>
+<p>Dik is a Reality because it cannot be shown to be dependent on anything else for its existence.! It must be conceived as all-pervading, that is, having relations with all things, inasmuch as all discrete things exist in rela tive positions in the Universe.</p>
+<p>KAla and Dik are thus Realities which hold together Kala and Dik the sensible Universe as, in the infinite in 6 Ak&amp;- space of Akasha, it ever moves on in verse ^ sha as space. well-regulated and seasoned cycles, and yet maintains that positional order which, for ever, obtains between its various members. J</p>
+<p>The Atman.</p>
+<p>The question- of the existence of Atman, that is to say, Atman recog-- tne eighth class of Realities, has been nised by all the treated most elaborately. But as the systems.</p>
+<p>Vaisheshika doctrine in this respect has been fairly correctly represented in the West, I shall give here only a few of the most characteristic arguments which are adduced in its support. And 1 shall give these not only from the Nyaya- Vaisheshika, but from the other systems as well ; because while the various schools have had different teachings as to the nature of<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">35</a></sup> the Atman, they all have alike taught its existence as an independent, eternal, and infinite Reality, lying, so to say, at the background of every experiencing entity.</p>
+<p>In regard to the nature of the Atman, the Creationist standard shows it to be that Reality in which conscious ness or experience is only sustained, but of which ex perience is not an essential, an absolutely inalienable characteristic ; while the Sankhya reasons out that the Atman is Feeling Intelligence itself, but teaches, in agree ment with the Realistic System, that Atmans are infinite in number- Finally, the Vedanta establishes that the Atman is not only Intelligence itself, but it is one and the same in all experiencing beings. For these reasons, arguments in support of the Atman, in so far as only its existence as an eternal and infinite, i.e., all-reaching Reality is concerned, can be adduced from all the Stand ards. We may, however, begin with the following, which is perhaps the most characteristic of the Nyaya- Vaisheshika arguments. etru s'e^e (fn- ^n eac^ exPei'iencing being there seiousnessor is and must be an Atman which is an experience as . , , _ ,., property must independent Reality and different from Reality.111 *°m* the bod3r&gt; because :~</p>
+<p>(a) Consciousness, i.e., Experience in general, is a property* — consciousness, namely, of things, thoughts and ideas; of feelings, pleasure, pain and so on.</p>
+<p>(b) As a property it can have no independent existence of its own.f<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">36</a></sup></p>
+<p>There is nothing which is a property and yet has an independent existence, apart from that of which it is a property. A property must inhere in and belong to some Reality. Consciousness, as a property, must also belong to and inhere in some Reality.</p>
+<p>(c) The materialist says it inheres in and belongs to the body. But this, for the reasons to be mentioned immediately, is impossible.</p>
+<p>Therefore, there must be some other Reality in which it inheres ; and that to which it belongs is the At man.*</p>
+<p>If it be held that consciousness is not a property, and If conscious- that it is a Reality which has an indetyfthen^tTis it- pendent existence, then there is hardly self the Atman. anv neec[ for further argument. For in that case the difference would be one of name only. In reality it will be the very thing which is called Atman by the Hindu.! Consciousness But if it be regarded as a pro- SSJertyrfthe Perty» then ifc cannot Le the property of body. the body, for the following reasons :—</p>
+<p>Because, if it were a property of the body, it would exist also in the various parts of the body and ulti mately in the ingredients, i.e., the Bhutas, of which it is composed, even when these were separated from one another and the body divided up. We find in a combined whole no property which cannot also be found in the<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">37</a></sup> parts and ingredients of which the whole is made np and into which it can be divided. But this is never the case with any part of the body nor with its ingredients, the Bhutas. And there being no consciousness in the parts and ingredients of the body, consciousness cannot be the property of the body.</p>
+<p>If, as an exception to this rule, it be pointed out that intoxicating power is produced by combination of ingredients which severally do not possess it, the objec tion can be met by saying that this is not quite a proper analogy. For the contention is not that there may not develop in a compound a new or hitherto unobserved pro perty which has not been present in the ingredients, but that when such a compound and therewith a new property are produced, the newly produced property is always found, in howsoever small a degree, even in the smallest part, as still a compound, of the compounded whole. Thus, taking the very example of the objector, if intoxicating power is produced in a cask of whisky, not only was such ' power ' present, though it might not have been observ ed, in each of the fermented grains of which the whisky was made but it is not quite lacking in any portion of the whole quantity of the whisky even when such a por tion is quite separated and taken away from the whole in the cask. But is consciousness ever found, say, in an arm of the body, or in the solid or liquid matter which consti tute the ingredients of the arm, whether before they had been built into or when they are detached from the body ?*<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">38</a></sup></p>
+<p>Nor can it be maintained that, although conscious ness may not be the property of the cannot6 be^due material ingredients of which the body th embody °Pm °f is composed, it is produced by a com bination of them in a particular way. That is to say, it belongs to, or inheres in, the parti cular form which they produce by their combination. For, consciousness as a property cannot inhere in any thing but in some real entity ; and a form cannot be said to be a real entity, inasmuch as it has no independ ent existence of its own.</p>
+<p>Moreover, if it be held that there is consciousness C9nseiousness in the various ingredients of the body, being a pro- t}ien jt wjn follow that the consciouspeny or tne body, individual ness of an individual really is the comconsciou sne s s ... , ,. would be only bi nation of an immense number 01 of eoiffe i o^us - separate consciousnesses. But nobody nesses. feejs himself as such, that is to say, as many. We all feel ourselves as one and the same individual.</p>
+<p>Not only does an individual not feel himself as many, but if really many consciousnesses formed one individual consciousness, then the body would often be either torn to pieces or absolutely inactive. For, it is comparatively a very rare thing to find a large number of conscious entities acting together absolutely with one will and purpose. They generally have different wills and purposes of their own, and if the different members and parts of the body had each a separate consciousness of its own, and at the same time were not subordinate to some other and central consciousness, it is pretty certain that they would often disagree and try to carry out their different wills and purposes ; and the result would be a complete disintegration of the body. Or, if the body did not disintegrate, there would be an absolute deadlock of activity, inasmuch as the varying wills and purposes of the different parts of the body would neutralise one another. But as neither this kind of disintegration nor stagnation is ever observed, we must conclude that it is not the separate conscious nesses of the different parts of the body which produce the one individual consciousness.</p>
+<p>Perhaps it may be said, that in the event of dis agreement, the functions of the body would be carried on by the agreement of the majority. This may often happen. But it is also possible that sometimes the division may be equal and in such circumstances the body is sure to be divided into two parts. No such case, however, is ever known.</p>
+<p>Finally, it would be equally futile to urge that the If consciousness wil1 and pm'P°Se °f the difTerent men&gt; were a proper- bers of the body, would be controlled then* thteh e°r e and overruled by the will of the body s°s as a wlwle' For' on the theory that the of the body as individual consciousness of a man is a whole. 1 PImerely an aggregate of the conscious nesses of parts, there can be no meaning of the will of the body as a wlwle, except the aggregate of the wills of its different constituents. For, if it be held that the body as a whole can have its own consciousness and will, as distinguished from, and independent of, the aggregate of the consciousnesses of its various factors, then, such consciousness can be either essential or accidental. For, it cannot be anything else, as there is not a third alternative.</p>
+<p>But it' it were essential to the body, then there would be no death at all, for death is not poscannot0^11 6eSs- sible unless consciousness is gone from sential to the t]ie body ; and it could not leave the body if it were an essential property of the hitter. That which is an essential property of a thing cannot possibly leave it ; as, for instance, impene trability, which, as an essential property of matter, can never be absent from it. If it were essential to the body it would be, say, like colour which, being essential, is always with the body as long as it is. Colour is never absent from the body, because it is essential to the body; but this cannot be said of consciousness. It does not endure as long as the body does. Bodies can be found without consciousness, not only after death, but also in a trance or swoon. Therefore consciousness cannot be essential to the body.</p>
+<p>Of course, here it may be urged that, although there is no absolute want of colour in the body, there is, at any rate, change of colour. A man, for instance, having white leprosy, will change his colour altogether. Yet, in spite of this change, colour cannot be said to be the property of anything but the body itself. Similarly, what we call consciousness and unconsciousness are merely two properties of the body, one alternating with the other, just as one colour can change into an other. This argument would indeed be valid, if it could be proved, that unconsciousness were really a positive property, which could be contrasted with con sciousness as one colour can be contrasted with another. But unconsciousness is not such a positive quality. It means only the absolute want of consciousness. That is to say, unconsciousness in a body, as at death, means not the production of a new property, similar in nature, as one colour is similar to another, but the absolute elimination of consciousness. There is no such absolute elimination of colour from the body as long as it lasts. It is true that one colour may succeed another. But there is always some colour in the body, as long as the latter is. This cannot be said of conscious ness. It is, therefore, not the essential property of the body.</p>
+<p>But if it is not its essential property, then it must be</p>
+<p>Consciousness admitted to be accidental to the body, accidental for, as stated above, there can be no third alternative. And if it is accident al, it is evident that the body alone is not the cause or basis of consciousness. There must be something else, some other power or substance, which must come in, so to say, and in some way be related with the body before consciousness is produced in the latter.</p>
+<p>And this can be done in two ways, as may be illus trated by two examples ; namely, (a) the reduction, say, of solid gold or silver into a liquid or molten state ; and (b} the lighting up of a room, say, with a candle or some other source of light. In the first example, that is, in the reduction of solid gold to a liquid state ; the liquidity is the property of the gold itself, although it is produced by means of some other agency, which is introduced, so to say, from outside. In the second example, the illumination of the room cannot be said to be the property of the room itself, the light belonging to the source from which it proceeds. Now the ques tion is : Is consciousness, produced in the body, of the nature of the liquidity produced in solid gold, i.e., be longing to the body itself, although produced by means of some other agency ; or, is it the property of the out side agency itself, as the light in the room is of the source of light, which is other than the room itself ?</p>
+<p>A little reflection will show that consciousness, pro duced in the body, cannot be the property of the body itself. For consciousness implies, as ever}rone knows, a relation, namely, between that which is conscious and that of which it is conscious. And it must be admitted that, whether they be essentially one or different — and we shall see that they are differentthese two, things are quite distinct from one another at the time when the one is conscious of the other. And if this is admitted, it will further be conceded that of the two it is the first to which consciousness belongs, or, of which it is a property. Let us put the matter a little more concretely. Whether it be absolutely fixed and unchangeable, or ever varying, there is what may be called an "I-ness" in me, and when I am conscious of something, then whatever constitutes my " I-ness" at the moment is, and must be, distinct from this something of which I am conscious. Further, the consciousness at that moment belongs to me, that is to say, what constitutes my " I-ness " at the time. Therefore, it is the property of this " I-ness " in me, and not of that of which I am conscious. This fact, expressed in general terms, means that consciousness is not the property of that of which one is conscious, but of that which is conscious. In other words, it is not the property of the object of consciousness. But body is an object of consciousness ; the latter, therefore, cannot be its pro perty.</p>
+<p>In any case, whether consciousness be produced in Being aeei- the body like liquidity in solid sold, or dental to the ; . &amp; body, conscious- like light in a dark room, it it be adness need not -^ . i necessarily be a nutted, as it must be, that consciousness hepenttyin the is accidental to the body&gt; and that&gt; for body. its production in the body, there is, and must be, the need of some other agency, then the theory that consciousness is dependent entirely and exclusively upon the body falls to the ground. For, it has to be ad mitted that consciousness is produced by the combination of the body and something else. This being admitted, it is unreasonable to maintain, as the materialist does, that consciousness is the property of the body only, when it may be equally claimed to be the property of that some other agency, which must come into relation with the body before consciousness can be produced. As a matter of fact, for the reasons stated above, and for others to be mentioned now, it will be found more rational to hold that consciousness belongs to, and is the property of, this other agency rather than that of the body. Consciousness That consciousness cannot be the and will must belong to the property of the body will be seen from bu™ewillRetnnoi the following further considerations. belong to the Jt ^^ ^ admitte(i tnat a desire or will is caused by consciousness. One cannot desire a thing or have any will to act with reference to a thing, unless one is conscious of the thing. Will, in other words, is a phase of consciousness itself. This being so, consciousness must belong to the same thing to which will belongs. Now, if it can be shown that the will does not belong to the body, it will follow that con sciousness does not belong to it either. That will does not belong to the body, is clear from the fact that will is different from that which it moves. ;' The will of the carpenter moves his tools. The will of the warrior moves his sword. And the will of the boy moves his ball."':; In other words, we all move material things by our wills and we know we are different from these material things. And if other material things are moved by wills which are different from them, it must be admitted that the will which moves the body itself, as it does move, must be different from the body, because the body is also a material thing. That is to say, it must belong to, and be the property of, something else than the body. Hence, as will and consciousness are inseparable, consciousness must also belong to that something else to which will belongs and not to the body.</p>
+<p>Moreover, if consciousness were a property of the</p>
+<p>Consciousness body, it would be perceived by others S?nfhoPrbPoe?y than the owner of the body. For proe^ved by6 ot^p Perties of material tllinSs are perceived bodies. by all who are provided with the neces sary senses. But the consciousness of A can never be<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">39</a></sup> perceived by B. Therefore it cannot be the property of the body which is a material thing.</p>
+<p>Again, we find that all made-up things are so made Consciousness UP by, and for the use of, others than makefus^o'fthe the tllinSs themselves, A house is a body- made-up thing, and it is made up by and exists for the use of a man, that is to say, a something other than the house itself. This will be found true of all made-up things. And the body is a made-up thing. It must, therefore, belong to something else other than the body by which it is used. But it can be used only by a something that has consciousness ; that is to say, the consciousness belongs not to the body but to that which uses it for its own purposes.</p>
+<p>Then again, there is the universal feeling of the body be?on!s°to Vhat being a Possession&gt; and a possession imbethe possessor* plleS a Possessor- Tllis possessor shows of the body. itself in a general way every time a man says : ' It is my body.1 But it shows itself most strongly and clearly when a man has, let us say, a dis eased arm or leg amputated, and he says or feels : ' I, as possessor of the body, have given up a part of it.' And if there is a possessor of the body, it is clear that con sciousness belongs to that possessor and not to the body.</p>
+<p>Moreover, if consciousness were the property of the There would be body, there could be no consciousness at £essGanSaeil °« f' all. For the body, like any other material were a property thing, is an object of consciousness. of the body. ».'.»•*</p>
+<p>And it consciousness were a property of the body then that would mean that the property of a thing had the thing itself as its object, which would be tantamount to saying that a thing acted on itself. This is impossible. One might as well say that fire can burn itself. And as a thing cannot act on itself, that is to say, cannot have the thing itself as the object of its operation, and as consciousness of the body must have the body as its object of operation, there could be no consciousness whatever if it were a property of the body.</p>
+<p>Then again, our inability to realise consciousness Inability to re- apart from the body is hardly conclusive alise conscious- f c , , , . ., ness apart from proof of the theory that experience is the n't nece^ny PTOPerty of the b°dy-* We ca» illdeed prove it to be a be certain of the existence of consciousproperty of the .. body. ness and all that it implies as long as the body exists in a living state, but we cannot be so cer tain of its complete non-existence when the body does not exist. For it is equally as possible that even after the body lias died, the consciousness should continue to exist in some other state, as that it may altogether cease. And should consciousness persist, after the death of the body, it cannot surely be the property of the latter. In any case this very doubt is enough to prevent our accepting as truth the theory that consciousness is a property of the body.</p>
+<p>Moreover, if it is concluded that consciousness is a pro- Body may be a Perty of the body because it takes place mere auxiliary. where there ig a bof]y and doeg not take place where there is none, we may as well conclude that visual perception is a property of light because it takes place where there is light and does not take place where light is absent. But as we can never accept this second con clusion as valid there is no reason why we should accept</p>
+<p>*SMr. lihash., III. iii.54. the first. For who can say that the body is not a mere auxiliary to consciousness as light is to visual perception ?</p>
+<p>Finally, it is not true that the body is absolutely Consciousness re^lu^re^ as an auxiliary of consciousness, can be had with- as we shall see later on.* While thus out the body. , , . „, the ehiei argument in favour or the contention that consciousness is a property of the body is not conclusive, that theory cannot be accepted, for rea sons given above, even as a possibility.</p>
+<p>And if consciousness cannot be a property of the body Consciousness as a whole, neither can it be a mere funcfyTfuneuTof tion of the brain. This brain theory of the brain. consciousness was never advanced in ancient India ; but it has been treated by a modern Hindu philosopher of a genuinely Hindu school and education.^ It has been shown by him that the brain theory of consciousness is open to exactly the same objec tions as the one which maintains that consciousness is a property of the body as a whole. Brain may be indeed needed as an instrument for the expression of conscious ness, as the body as a whole is needed. But it is not a question of an instrument of consciousness that we are now considering. The point at issue is one of the basis in which consciousness inheres as a property. The argument that when the brain is in order there is consciousness, and when it is out of order consciousness vanishes, can only prove that brain is needed for the expression of consciousness ; but not that consciousness is inherent in the brain or that it is a property of the same. It might as well be said that vision is inherent<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">40</a></sup> in the eye ; because if a man Las his eye in good order he has good vision and if it is out of order he sees badly. All that such a fact can prove is that the eye is merely an instrument of vision, but not that vision is inherent in the eye. In the same way the brain may be merely an instrument of consciousness but there is no fact Ivnown which can prove that it is the basis in which consciousness is inherent as a property.</p>
+<p>Thus, as consciousness cannot be the property of Atman is that the body or brain, it must belong ^to in which eon- an(j ilinere in something— some Reality seiousness in- , . -,, heres. which is other than and independent of the body. This Reality is called Atman or the ulti mate self of an experiencing being.</p>
+<p>That such an Atman exists in each experiencing being will also be evident by a consi- '^an'there eln deration of the problem of memory. be no memory. ^ there were no Atman independent of and other than the body, there could be no memory of the experiences we have had through our bodies. For the body of a man, like that of any other living entity, is at no time a mere aggregate of the parts and particles of which it is composed. It is, on the contrary, a secondary unit or an organic whole (Safighata* or Avayavin) which is very different from, and something other than, a mere aggregate. If the body were a mere aggregate of particles, then the experiences which a man as an individual has through, and by means of, his body would be merely an aggregate of the experiences ""TB^lhUMii^ ai^g^th^rs, Vivaranopa., pp. 100 to 109. which the different parts and particles have as separate, independent and independently conscious entities. But this is a position which we have seen cannot be sustained. No one can possibly conceive of himself, it may be re peated, as any but an individual and individually whole experiencer or conscious entity, and not a mere aggregate of a number of separate ones.</p>
+<p>This being so, we must regard the body as an Body is an orga- organic whole, that is, a something a^seleo^id'a'ry w^ic^ is&gt; perhaps more, and certainly unit. other, than a mere aggregate.</p>
+<p>And if it is an organic whole, and if there be no other individual and no Atman beyond the body, then the impressions and memory of experiences which a man has as an individual must be retained in the body as a wlwle and not specially in any parts or particles of it as separate entities.</p>
+<p>But if it is true that the body is not a mere aggre gate of particles but an organic whole, and that ex periences are had, and impressions thereof retained, in only the body as such a whole, then, in the life of, and as, an individual, these impressions cannot possibly be transmitted from the body of infancy to those of youth and manhood and from the bodies of youth and man hood to that of old age.</p>
+<p>For these bodies as wholes are not one but entirely different from one another, and impres- Body as an or~ game whole is sions inherent in one whole cannot entirely differ- .. . . . •. ent at different possibly migrate into some other and stages of life. separate whole.* ^<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">41</a></sup></p>
+<p>The point may perhaps be made clearer in the following way : —</p>
+<p>Let a, b, c, d, e, f, etc., be particles of matter which come into, and compose, the body at different stages of life; and let the body in youth be composed of a, b, c, and d. Then, for reasons stated above, the body of youth will be not merely the aggregate of (a + b + c + d), but an organic whole, composed no doubt of these parti cles, but, as an organic whole, a different entity altogether and quite distinct from the mere aggregate of the components. Let this new entity be called a.</p>
+<p>Now a, but not the mere aggregate (a+b+c+d), being the body of youth, the impressions of that age are, for reasons given above, inherent not in the mere aggregate of the components but in the new entity a.</p>
+<p>Now suppose some of the particles pass out and others come in, some to take the places of the particles that are gone, others to add greater magnitude to the body ; that is to say, let the body pass from youth to manhood. At this stage let its component factors be :—</p>
+<p>6+1+0+ d+g+h namely, e and f as substitutes for the old particles a and b, and g and h as additional ones. Here again the body, as an organic whole, is not the mere aggregate of the components, nor even an entity representing but a totally new entity /3. It cannot be simply for two reasons. First, this would mean that this new body of manhood is a mere aggregate of components which in this case would no doubt bo the new particles coming in as particles, joined together with a as a whole minus some of its original factors. But we have seen that a body is not, and cannot be, a mere aggregate of components and therefore it cannot be merely</p>
+<p>Secondly, when 0 is produced there exists no a at all, so that as a it could enter into the composition of 3. For a was an organic whole consisting of certain definite factors ; and when some of those factors were removed, a as a ceased to exist ; and what remained behind was not {a— (a + b)}, but merely the particles c and d. These latter, together with the other and newly added particles produced a new organic whole, a new entity 0, which must be totally different from a, — as different as x is from y, or a from b.</p>
+<p>This being so, there is absolutely no connection between a and 3. Therefore the impressions inherent in a cannot possibly pass on to 0. And as they cannot pass from a to 3 and from 3 to 7, that is, from the body of one stage to that of another, there can be no memory of youth in manhood, or of manhood in old age. But such memory exists. We must, therefore, conclude that there must be some other entity above and beyond the body in which impressions of experiences inhere and which does not change with the changing body, but remains with them all, connecting a with 0 and 3 with 7. And because it remains with them all, it carries on the impressions of one age to another and thus makes me mory of different ages possible. This entity is the Atman.</p>
+<p>It has been suggested that, as the body does not change at once, impressions could be retained as the shape and form is retained in fossils. This argument would be valid if the body were a mere aggregate ; but we have seen it cannot be so. It not being a mere aggregate, the organic whole changes every moment, as a whole, but not bit by bit as the dead body of an animal or plant changes into a fossil.</p>
+<p>Finally, it may perhaps be argued : —</p>
+<p>We know that particles change ; we also know that Dogmatic asser- impressions persist and memory is a tions passed as reasoning-. The tact. We must, therefore, suppose that tion^onede" impressions are somehow transferred nying- Atman. from old particles to the new ones ; but we need not suppose that they are retained in something else, which is other than the particles themselves.</p>
+<p>We might, indeed, argue like this, if we could posi tively prove that there realty is nothing beyond the body; and the argument in those circumstances would be quite valid. But nobody has so far positively proved that there is no Atman. In the absence of any such proof, the above style of argument is only another name for merely dogmatic assertions. And it is the more objec tionable, because the weight of evidence distinctly points to the existence of something beyond the body, of which consciousness is the property and in which impressions inhere. If, in spite of all the evidences in its support and of their reasonableness, we do not admit the exist ence of the Atman, we are driven to invent explanations which are either merely dogmatic assertions, only thinly veiled as in the line of argument just referred to, or so absurd and chimerical that it is difficult to see how people can accept tkem and yet refuse the doctrine of the Atman which, as a matter of fact, is the simplest.* If we admit that an independent Atman exists, we explain things in the simplest way and we see at once how it is possible to remember experiences even when the body is completely changed.</p>
+<p>That there is, in each sentient being, an Atman which is independent of the body, is proves Ttman. a^so evident from the feeling of self-identity. For not only does a man remember the experiences of childhood in manhood, and of manhood in old age, but he feels himself really to be one and the same being at these different stages. He never thinks of himself as many in the same way as he does of his bodies. He feels and can say : * I who saw in my childhood my parents, I, the same being, now in my old age, see my children and my grandchildren.'! This is the universal experience. From this, it must be concluded, that the entity which feels itself as thus being present and associated with all these ever-changing and mutually exclusive bodies, is different from them all. For, it may be laid down as a principle that, " if a thing remains the same in the midst of a number of changing or mutually exclusive things, then the thing existing with and accompanying them all, is different from the changing and mutually exclusive things. For instance, if, in the midst of a large number of flowers which are different from one another and mutually exclusive, we find a thread that runs through them all and makes a garland possible, then it is certain<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">42</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">43</a></sup> although the body of childhood, youth and old age are mutually exclusive, there runs through them the thread of that something which perceives itself as the T, and therefore, this something must be different from, and other than, these different bodies. And because it is different from the different and changing bodies, and because it is with every one of them all the time, while they are changing, it is possible for man to remember the experiences of his childhood and youth in old age. If it were not so there could be no memory of childhood or youth in old age.</p>
+<p>As stated before, the theory that consciousness is only a function of the brain was never</p>
+<p>Brain-self- advanced in ancient India. The above arguments are directed against the theory that consciousness or experience is the property generally of the body, and that there is no Atman above and beyond such a body. But they can be used equally against the modern European " theory of Brain-selfhood" as it has been called in Sanskrit (Mastishkatmavada).0</p>
+<p>That there is an Atman, independent of the body in each of us, would be still more 'Psychical pheno men a' as evident, if we could take into consiproofs of Atman. fleration gome of those factfl&gt; which are now being investigated by the ' Society for Psychical Research.' But these are facts which are not yet generally recognised as such in the West. The labours of the Society for Psychical Research may, in time, prove them to be facts for the scientific West, The Hindus think they know them to be facts, and bring<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">44</a></sup> them forward as evidence of the existence of the inde pendent Atman. But in view of the general Western attitude in regard to these facts, I shall omit the argu ments which are based on them.*</p>
+<p>Further, it could be shown that, if consciousness were Without Atman the Pr°Perty of the bod^ and if beyond there can be no the body, there existed nothing else, that moral law. . - , . , . 11 is, no Atman, which is not produced or destroyed with the body, then there could be really no moral law in the Universe, and there could be no justice whatever.! If it be admitted that there is justice in the Universe, then it will also have to be admitted, as will be shown later on, that man's consciousness is not the property of his body, but that there is a something else in him which is different from the body and which has lasted from all eternity and will last for ever.</p>
+<p>But even without any reference to the moral bearing of the question at issue, perhaps enough AtmaV.3 "Ot "^ ]ias already been said to show that consciousness is not the property of the body, and that there is an Atman which is independent of the body and in which consciousness inheres.</p>
+<p>And if consciousness is not the property of the Atman can body, and, therefore, the body is not the t fn^d b Vi tnh Atman, neither is consciousness the prosenses, vitality perty of, and one with, those powers and or mind. J ; . „ / faculties of man which are known as</p>
+<p>(a) the powers of sensation, or sense-perception, that is, the senses;<sup id="fnref:p112-1"><a class="footnote-ref" href="#fn:p112-1">45</a></sup></p>
+<p>(I) vitality (Pr a La) ; and</p>
+<p>(c) what may be called the Mind (Manas).</p>
+<p>And therefore none of them is Atman, the sustainer of consciousness, in an experiencing entitj7.</p>
+<p>The Atman in which consciousness inheres and which, therefore, is the real experience!', Why Atman cannot be the cannot be any ot the senses because a same as senses. ,. . , , . -, man sees a thing with his eyes, and feels it to be hot or cold with his temperature-sense and then he relates the two things together and says ' It is one and the same thing that I have felt and seen.' This could not be possible if the experience!* or Atman were not different, both from the eye and from the tem perature-sense. The eye cannot feel the temperature of a thing, nor can the temperature-sense have visions. Nor can the eye say ' I who am seeing now have also felt the temperatures of something,' any more than the tem perature-sense can feel : ' It is I who have both the feeling of temperature as well as vision.' Therefore it must be admitted that there is beyond, and different from, them both a something which relates the expe riences that are received by means of both. This some thing is the Atman which cannot, therefore, be the same as the senses.</p>
+<p>Then again, we are aware of the senses as organs, that is, instruments by means of which things are experienced. But instruments, being used, always imply an agent which uses them, and without which they cannot be used. Therefore the senses being used as instruments there must be some agent which uses them. This agent is the Atman ; and, as agent, it cannot be the same as the instruments used.</p>
+<p>Finally, senses are, as we have seen, things produced by Paramanus and Akasha and as such belong to matter; and matter, as we have also seen, cannot have con sciousness as its property.</p>
+<p>Nor can the Atman be the same as vitality. For, vitality cannot possibly have any other meaning than merely the special relation of an Atman with a certain form of matter which, by this relation, the Atman organises and builds up, as a means of having experience.* And as long as this special relation lasts, all the processes of life, such as breathing and moving, handling and so on, are going on.</p>
+<p>Finally, Atman cannot be the same as the mind. If by mind we mean merely thoughts, ideas&gt; and feelinSs&gt; ^ ™ obvious Atman cannot be any of these. For all these are continually changing, and they are known and expe rienced as such changing things in much the same way as the body and its changes are known and experienced. And being so experienced, they can no more be the Atman than the body can.</p>
+<p>But if by mind is meant a changeless something, by which all these thoughts and ideas are experienced, as much as the changing body and sensible objects are experienced, then, it is obvious, it must be different from the experiencer who experiences things by its means-, that is to say, who uses it as an instrument. For, being<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">46</a></sup> used as an instrument of experience, it can no more be the same as the experience!' than the eye or the ear can.</p>
+<p>Finally, if by mind is meant that something which knows and experiences thoughts and ideas, as much as it experiences the changes in the body, then, that would be merely another name for Atman. For, as their experiencer, it will have to be distinguished, on the one hand, from the thoughts, ideas and feelings of which it is aware, and, on the other, from any instrument, by means of which it may be aware of them. And if the experiencer is so distinguished from both of these latter classes of things which are generally called mind, then it matters little by what name it is called. One may call it mind, if one likes. But in reality it will be the same thing as the Atman. Thus it will be a difference of name only. The fact that the experiencer, whether it be called Atman or Mind, will have to be distinguished from thoughts, ideas and feelings, which are commonly called mind in the West, and from any instruments by means of which these may be experienced by the experiencer cannot be denied. And if one prefers to call the former mind he will have to find a different name for the two latter classes of things. That is all.</p>
+<p>Thus we find that there exists the Atman which is independent of and different from the body, senses, vitality and mind, and as such constitutes the eighth Reality taught by the Realistic standard.</p>
+<p>This Atman exists in each conscious being, and is, how it is produced, what it is that occasions its pro duction, or what the material is out of which it is produced. If it be said that it is produced with the body, then that will involve all those objections which have been urged against the theory that consciousness is one with the body. And if it is not produced with the body, it cannot be shown to be produced in any other way either. And, if a thing is such that its origin cannot be shown, then it must be held that it also per sists for ever. That is to say, as it cannot be shown that Atman is produced from something else, it must be held that it is eternal.</p>
+<p>Being eternal, it must also be infinite, that is to say, Atman is infi- all-pervading or in touch with all things. n.te, i.e., all- For, it cannot be like a mathematical pervading1, OP in touch with point without any magnitude. And a thing to be eternal, must either be a point without magnitude, or must be all-pervading. * Anything between these two, that is to say, anything of measurable magnitude, must consist of parts. And con sisting of parts, it must be divisible ; being divisible it cannot be eternal. Therefore, the Atman, being eternal, cannot be conceived as of measurable magnitude. Nor, as just said, can it be like a point without magnitude. If it were, the Atman would not feel itself, as most people do, one with the whole body which is extended. Therefore the Atman is infinite, that is, all-pervading.</p>
+<p>We shall see later on, that the whole universe is moulded into shape by the acts of Atmans. This would be impossible, if they were not in touch with all<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">47</a></sup> things. We shall also see that while the different parts of the Universe constitute spheres of experience for the different Atmans, there must at least be one Atman which has the Universe as a whole for its sphere of ex perience.* This means, that this Atman is in intimate relation with, and has control over, all things.")" This is possible only because that Atman is all-pervading, i.e., in touch with all things. And if one Atman is all-pervading, all other Atmans must also be the same. For, there is no reason to suppose that in essence they are in any way different from one another. The only difference which there can be between the different Atmans is, that while they are all in general touch with all things, they have intimate and special relations which are different, i.e., more or less extensive, in different cases.</p>
+<p>Then again, there is an infinite number of Atmans, as many as there are or can be living and An infinite. number of At- conscious entities.!}: It there were not, everybody would be conscious of the feelings and thoughts of everybody else.</p>
+<p>Finally, the Atman in each is undoubtedly the</p>
+<p>Reality in which all consciousness in- Atman only } r&gt;, sustains eon- heres. But consciousness or experience</p>
+<p>" d is not its essential characteristic^ These are produced, and inhere, in it, in the same way as sound is produced, and inheres, in Akasha. How they are produced will be seen when we come to deal with what I have called the Synthetic aspect.<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">48</a></sup></p>
+<p>The Manas.</p>
+<p>The existence of the next and final class of Realities, namely, Manas, is supported in the following way.*</p>
+<p>We have seen that the Atman is the basis of con- Evid e n e e of sciousuess and experience. It is in that, Manas' that consciousness inheres. But the Atman is all-pervading, and therefore it is always pre sent everywhere, always in contact with every sense. The senses again come into special relations with sense-objects, which are then perceived by the Atman. But it is observed that the Atman does not always perceive an external object, even when the latter is in relation with a sense, or senses, by which it is perceived. The Atman is there, because it is present everywhere, and always; and the object may also be there, and its relation to the sense, by means of which it is perceived, may be there too ; and still the perception does not take place. This happens not only when one is deeply absorbed ii? one thing to the exclusion of others, but under ordinary conditions. What is the reason of this ? The only way in which it can be explained is this :— For the percep tion of things the Atman requires not only the senses, but something else as well, which being absent, the object in question cannot be perceived, even when it is in re lation with the senses by means of which the Atman can perceive it. When this something, the missing link, is supplied between, so to say, the Atman and the senses, and thereby a special relation is established between the Atman and the object, then at once perception takes place. It must be there, otherwise there is no reason<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">49</a></sup> why there should not be any knowledge and any per ception, even when the senses are in relation with the sense-objects. This something is called Manas.</p>
+<p>That the Manas exists, is also seen from the fact Succession in that we can know things in succession, experience.,,,/; , . ,, proves Manas. 1 he Atman being present always and everywhere, there is no reason why things should be known in succession. This succession of knowledge can be explained by the fact that knowledge is got by the movement of Manas, which now connects with this thing, and now with that ; and this enables the Atman to know things one after the other.</p>
+<p>Then again it is observed that the Atman, which is Manas is needed the Ollly exPeriencer&gt; is conscious of as an organ for the sensible objects, such as colour, experien c i n g f ^ thoughts, feel- odour, and so on, by means of the senseing-s and so on. organs. We never know a sense-object without the use of an organ. But these are not the only objects of which the Atman is conscious. It is conscious of such things as pleasure and pain, that is to say, of the objects of the nature of feeling. And, if in the case of every one of the sense-objects, the Atman has to use an organ, an instrument, by means of which alone, it can perceive its object, it is only reasonable to infer that, in the case of the objects of other classes also, of which the Atman is conscious, it has to use an organ.</p>
+<p>Then there are those objects of consciousness which the Reeoileetion of Atman knows as thoughts and ideas, and te^afso^rov^s wuicn are sometimes present as actual Manas. objects of consciousness, and sometimes disappear, to be remembered again when the occasion or need arises. Both for the knowledge, for the first time, of these thoughts and ideas, as well as for calling them back to memory, when they are for the time being forgotten, or at any rate, are not prominently before the Atman as conscious objects, an organ is needed.</p>
+<p>Nor can it be said, that while the organs are certain- Organ is needed ly needed for the perception of the sensefng- thXQPu gifts °bJects&gt; no such instrument is required and feeling's. for the avareness of pleasure, pain, thoughts, ideas, and so on, because they are purely sub jective or internal. For, the fact that thoughts and ideas are sometimes known, and sometimes forgotten, shows that there must be an instrument which makes such a phenomenon possible. It cannot be said that the ideas that are now forgotten, but can be remembered with some effort, are absolutely absent from the Atman. They are somewhere in the Atman. How is it then that they are not always remembered? The only explanation is that there must be some organ, without the use of which the Atman cannot be aware of things, which are retained even in itself ; and that in order to be aware of, i.e., to remem ber, any one of them, the Atman has to direct this organ towards that thing or object, when it rises up, so to say, in consciousness again ; that is to say, is remembered. And this something which may be directed by the Atman to this or that object of thought or idea, which may have been forgotten, but is remembered now, is Manas.</p>
+<p>This Manas, in each sentient being, is only one, not many, as indicated by the fact that</p>
+<p>Manas we can be conscious of things in suc cession, If there were more than one Manas in a man, there would be simultaneous percep tion of many objects even when succession was desired. For, there is no reason why, when a man fixed one Manas to one thing, the other Manases should not be bringing about perception in regard to other things.</p>
+<p>It might perhaps be said here that although there may not be more than one Manas, as there are more senses than one, for the perception of variety of objects, yet there may be a plurality of mental organs. For, if the perception of sense-objects requires the sense-organs as well as the Manas, the awareness of mental objects should require the Manas plus something else. This would undoubtedly be the case, if the mental objects were, even when in relation with the Manas, sometimes known and sometimes unknown, as the sense-objects are even when they are in relation with the senses. But that is not the case. There is, therefore, no need to suppose that there may be some other organ behind the Manas. There is, therefore, only one Manas in each, not many.</p>
+<p>Manas is also eternal. For it cannot be conceived as being produced, as there are no simpler Manas is eter- factors or parts out of which it could be nal.</p>
+<p>produced. And if it is not produced, it must be indestructible and therefore eternal.</p>
+<p>Being eternal, it is without any magnitude. For, as said before, an eternal Reality must Manas has no ..'-«•• •. i vi ± magnitude either be of infinite magnitude, like the whatever. Atman, or without any magnitude.* All others, being of limited or measurable magnitude,<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">50</a></sup><sup id="fnref:p121-2"><a class="footnote-ref" href="#fn:p121-2">51</a></sup> therefore perishable. But as eternal Manas cannot be of infinite magnitude, it must be without any magnitude whatever. It cannot be of infinite magnitude, because if it were, there could not be any succession of percep tion or forgetfulness and calling back to memory. For, Manas has no special and specific qualities of its own, such as odour, flavour, luminosity, temperature, or sound or consciousness : therefore it cannot be considered as having any special relation with anything. Being with out special qualities, and therefore without special relations, if Manas were also of infinite magnitude like Kala and Dik, it would be equally and generally related with everything at the same time ; and, as a conse quence, there would be an equal and simultaneous knowledge of everything on the part of the Atman. In fact, in that case, there would be no necessity for a Manas. Atman by itself would experience all things all at onca. But Manas is wanted to enable the Atman to have experience, not simultaneously of all things at once but in succession. We must, therefore, regard Manas as not of infinite magnitude. And not being of infinite magnitude and yet being eternal, it must be without any magnitude whatever.</p>
+<p>Being without magnitude, it must be conceived as a Manas moves thing wllich is caPable of extremely extremely quick movement. For, otherwise, there could not be those perceptions of things which seem simultaneous.</p>
+<p>Such a Manas, it is obvious, is quite different from Manas and At- tae ^fcrnan which must be conceived as man. Of infinite magnitude and as the basis of experience, whereas the Manas is only an instrument of experience.</p>
+<p>Finally, there must be an infinite number of Manases, An infinite num- as there are an infinite number of ber of Manases. At mans, one in each experiencing entity.</p>
+<p>The Principles Summarised.</p>
+<p>These, then, are the Realities which are found to constitute the world, when the same is examined from the Creationist or Realistic standpoint. There is nothing else which can be called absolutely real, that is to say, self-subsisting ; and all the infinite variety of things in the Universe, all facts of experience, can be explained by these factors, and their attributes. And the recogni tion of these factors of the Universe may be called, as suggested before, the analytic aspect of the Universe from the Creationist standpoint.</p>
+<p>Before we pass on to an exposition of what may be called the synthetic aspect of the Universe from the same standpoint, and see how all phenomena can be explained by means of these factors, let us first, for the sake of convenience, recapitulate the principles.</p>
+<p>These are : —</p>
+<p>(1-4) Four classes of Paramanus, which are without any magnitude, but are self-subsisting and super-sensible Realities. They are the forces, stimuli or things, which produce the perceptible objects having temperature, colour, flavour and odour, as their special qualities, besides others which constitute their general qualities;</p>
+<p>(5) The Akfisha, Ether or Ethereal Space, which is an all-pervading Reality of infinite magnitude. It provides the expanse, room or space in which all discrete things move and serves as the medium of connection between discrete and separated things. It is also the background in which sound as an intangible and ethereal quality inheres;</p>
+<p>(6) Kala, or the principle or force of universal move ment, which urges things onward ; and by bringing them into existence, changing and finally carrying them out of existence, gives rise to the notions, in the per cipient, of past, present arid future, of old and new;</p>
+<p>(7) Dik, or the principle or force which holds things together in their various relative positions even while they are being driven on by Kala ; and thus gives rise, in the percipient, to the notions of 'here and there,' or ' near and far ;'</p>
+<p>(8) The Atmans, which are the bases of consciousness and experience in all experiencing entities and are eternal and infinite. Being of infinite magnitude, they are, every one of them, in general touch with everything, bat they come into special relation with one or other object as its experience!' by means of the Manas and senses ; and</p>
+<p>(9) The Manases, of which there is only one in each experiencing entity. This Manas in each is the force or power, which is the direct instrument of knowledge and experience. Manas is without any magnitude whatever and therefore non-spatial.</p>
+<p>Of these, the four classes of Paramanus and Manases are without any magnitude whatever and are discrete and infinite in number, and Akasha, Ktila and Dik are each a single reality having universal scope and opera tion ; while the Atmans are Realities which have each equally universal scope, but are infinite in number.</p>
+<p><em>Scan pages 49–124 of the <a href="https://archive.org/details/hindurealism00chatuoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p49-1">
+<p>J Ny&amp;. Sfl., IV. ii. 16. Vaish. Sfl., V. i. 13. ; VII. i. 20. NyS.-Bhash., IV. ii. 23.; IV. ii. 14. [Skt.] See Note 8. Ii See Note 8. ^ Infra. render it by Mind, but it would not be exact. I shall,&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>On the use of the word Power or Force (Shakti) in this connec tion, see Note 9.</p>
+<p>Infra. J Infra. [Skt.] Infra.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>is perceived as B does exist.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>Nya. Su., IV. ii. 33, 34. ; Nya. Bhash. and Nya. Var. on above, •f See Note 10.&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>Nya. Sti., IV. ii. 33 ., with Bhash. and Var. Nya. Vri., IV. 99, (i.e., IV. ii. 33.) I Nya. Sfl. with Bhash. ana Var., IV. ii. 37, generally,&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>For instance, Brah. Su, with Shar. Bhash., Shri-Bhash, &amp;c., II. ii, 28t&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>See Note 11.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Vaish. SO., II. i. 14. t Nya. Var., III. i. 33.; Upask., VII. ii. 9.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Ny&amp;. Sfi., II. L; Ny£. Bhash., 34-36; Nya. Var., IV. ii. 3-14 (generally).&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>N. V. T. T., p. 355, lines 3 et seq. Nya. Manj., p. 438 (lines 6 et seq., from bottom). Sea Note 11. j See Note 12.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>See Note 12.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>Nya. Var., II. i. 33, p. 234, line 3, &amp;c. ; N. V; T. T., p. 272, lines 3, 4. Sap tap. Mit., p. 14, lines 1-3. Ki. Va. on Prithivi, showing how Trasareuu cannot be final. See Note 14.</p>
+<p>See Note 15. &#36; Nya. Su., Nya, Bhash., Nya. Var.— IV. ii. 14.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>N. V. T, T., p. 271, Hue 7 (from bottom.) Nya. Var., IV. ii. 25. (p. 522, line 3) ; Shar. Bluish., II. ii. 13.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>Vaish. Su., II. ii.26.</p>
+<p>Prashasta, p. 58, on sound as an objective quality. But this argument applies to all qualities of matter. Prashasta, p. 96.</p>
+<p>Bradley, App. and R., pp. 15-17, together with infra, p. 36.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Nya. Bluish., III. i, 56 and 57. f Prashasta, p. 106. Kiindali on same, See Note 16, j Infra.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>Bradley, App. and JR., pp. 15-17.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>Laksh. on Tejah, pt 4. f Laksh. on Vayu, p. 6.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>Vaish. Sft., II. i.l-4 ; Nya. Su., III. i. 61 and 62,&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>See N'ote 18.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>Nya. Var., III. i. 4, &lt;p. 855, lines 2 et seq. j N. V. T. T., pp. 254, 355 beginning line 3 from bottom of p. 354.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p75-1">
+<p>Vaish. Sfl., VIII. ii. 5 and 6. Nyfi. Su., I. i. 14 ; 111. i. 60, 68, 69 and 70. Upask., VIII. ii. 5. See Note 19, f tipask., VIII. (II. 5, p. 371, line 5).&#160;<a class="footnote-backref" href="#fnref:p75-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-1">
+<p>See- Note 20.&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>Nya. Bhash., IV. ii. 21, line 15. j Nya. Sii. Nya., Bhash., IV. II. 21 ; Vaish. Sti.,VIII. i. 22 ; Prashasta,</p>
+<p>p. 58, line 16. Kandali p. 62, line 15, &amp;ct See Note 21,&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Cha. Ka., Vol. I, pp. 159 and 172-173. t Ibid. { Vaish. Sfi., II. i 24, 25 and 26 (implied). [Skt.] 1'rashasta, p. 58, lines 8-10.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>Yivr., p. 487, lines et seq (implied) t Vaish. Bu., II. i. 24-26. i Prashasta, p. 58, Jines 8-10. [Skt.] V vr., p. 437, lines et seq.&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p81-1">
+<p>Vivr., p. 437, lines 1, 2, 3 ; Vaish. SO., II. i. 26 ; Prashasta, p. 58,</p>
+<p>lines 10-12.&#160;<a class="footnote-backref" href="#fnref:p81-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-1">
+<p>Vaish. Su., II. i. 27 ; Prashasta, p. 58 ; lines 13 and 14. t Vaish, Su., II. i. 28 ; Prashasta, p. 68, lines 17-19. Vaish. Su., V. ii. 21. [Skt.] Vaish. Su., IV. i. 6. ; VIII. i. 6 and 7.&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>Nya. Var., III. ii. 72, p. 400. Nya. Bhash., III. ii. 78,</p>
+<p>J&gt; rashasta, pp. 58, 59.&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Nya. 80. or Nya. Bhash., 1. i. 13. Prashasta, p. 22. t See Note 22. Vaish. SO., II, ii. 9 ; VII. i. 25. Prashasta, p. 25, line 10.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>See Note 23. Kandali, p. 68, lines 10 et seq.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>N. V, T. T., p. 280, line last but one. Ki. Va., p. 114. t See Note 24. &#36; Infra. [Skt.] Infra, pp. 86, 87 and 123 et seq. and Note 48.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>Vaish. Su., Upask., and Vivr., II. ii. 6. Nya. Var., II. i. 36;</p>
+<p>N. V. T. T., p. 280, &amp;c. Vaish. Su., II. ii. 7; N. V. T, T., p. 280, last line, Vaish. Su., VII. i. 25.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>See Note 25. t Vaish. Su., II. ii. 10. J/H/m. [Skt.] Ya., p. 144.</p>
+<p>[Skt.] Kandali, p. 67, lines 19 et seq. Differenee be- n -, • -, -, i tween Akasha tween, say, a wall on which, and cords as space and ^y whicn) pictures may be hung. The wall is or supplies the space, place or room, and the cords hold the pictures in different&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Bhasha Par., 45.</p>
+<p>See Notes 20 and 25; Prashasta, p. 22, line 11; Randall, p. 22, line 17,&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Trans. Tarkas., p. 133., para. 2 Vaish. Su., II. ii. 11; N. V. T. T., p. 280, last line. t Prashasta, p. 22.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>Nya. Su., Nya. Bhash., Nya. Var., I. i. 10. Prashasta, p. 99, lines 9 et seq. Kandali on above.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>See Note 26 for full references to authorities on the whole of this section on Atman. Kandali, p. 71, lines 17 et seq. Sid. Cha., leaf 12 (seoondside).&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>Sankh. Su., iii 20 and 22 with Vijnana and Ani. on them. I have interpreted the Sutras slightly differently according to what I believe to be their original import.</p>
+<p>See also Cha. Ka., Vol. II., p. 139.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>Cha. Ka., Vol. II., p. 152,&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>Infra, p. 149. See Note 27. J Cha. Ka., Vol. II, pp. 174 et seq.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>See Note 28.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>that the thread is different from the flowers. "J Similar^,&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>Cha. Ka., Vol. II, p. Bhamati, Intro. J Bhamati, pp. 2 and 3.&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>Cha. Ka., Vol. II, p. 175.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p112-1">
+<p>For instances of such arguments see Bhamati, Introduction, p. 3. t Nya. Bhash., III. i. 4 (implied).&#160;<a class="footnote-backref" href="#fnref:p112-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>Kandali, p. 263, line 20. Atman is eter- anc^ must be, eternal. For it cannot nal. either be produced or destroyed. It it be held that it is a thing produced, then we must be told&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>Kaiidali, p. 92, lines 20 and 2i. j Sid Cha., leaf 12 (1st side).&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>Kandali, p. 88, lines It et seq. Infra, p. 123, et seq. t See Note 29. [Skt.] Sec Note 20.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>For full reference on this section, see Note 30.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>are divisible into component parts or factors, and&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-2">
+<p>Kandali p. 92, lines 20 and 21.&#160;<a class="footnote-backref" href="#fnref:p121-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-hindu-realism-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THE HINDU REALISM (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THE HINDU REALISM (2)
+</div>
+</div>
+</a>
+<a href="r-the-synthetic-aspect.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. R— THE SYNTHETIC ASPECT">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. R— THE SYNTHETIC ASPECT
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

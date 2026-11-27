@@ -1,0 +1,787 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240812-text/miscellaneous-matters.html">
+<link rel="prev" href="the-motive-of-actions.html">
+<link rel="next" href="suspension-of-details.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. MISCELLANEOUS MATTERS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-miscellaneous-matters" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. MISCELLANEOUS MATTERS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Prabhakara School of Purva Mimamsa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beginnings-of-mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BEGINNINGS OF MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="explanation-of-niyoga-question.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. EXPLANATION OF 'NIYOGA' QUESTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="presumption.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PRESUMPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="things-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THINGS OF THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-isub-section-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECTION I—SUB-SECTION (1)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="principle-of-syntactical-split.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PRINCIPLE OF SYNTACTICAL SPLIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authority-of-smriti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. AUTHORITY OF SMRITI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authority-of-smaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. AUTHORITY OF SMARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="words-denote-classes.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. WORDS DENOTE CLASSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apurva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. APURVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mutual-subserviency-among-actions.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MUTUAL SUBSERVIENCY AMONG ACTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="means-of-ascertaining-what-is-subsidiary-to-what.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MEANS OF ASCERTAINING WHAT IS 'SUBSIDIARY' TO WHAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-motive-of-actions.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MOTIVE OF ACTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. MISCELLANEOUS MATTERS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="miscellaneous-matters.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. MISCELLANEOUS MATTERS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-miscellaneous-matters" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 MISCELLANEOUS MATTERS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="suspension-of-details.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SUSPENSION OF DETAILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-agnistoma.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE AGNISTOMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trita-mimamsa-shastra-in-hindu-legal-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRITA MIMAMSA-SHASTRA IN HINDU LEGAL LITERATURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-miscellaneous-matters" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 MISCELLANEOUS MATTERS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-miscellaneous-matters">Chapter 15: MISCELLANEOUS MATTERS<a class="headerlink" href="#chapter-15-miscellaneous-matters" title="Permanent link">&para;</a></h1>
+<h2 id="151-miscellaneous-matters">15.1 MISCELLANEOUS MATTERS<a class="headerlink" href="#151-miscellaneous-matters" title="Permanent link">&para;</a></h2>
+<p>Then there arises the question as to whether or not such collective performance is possible in the case of the well-known sacrifices of the parskapurnaniMsa and the like.</p>
+<p>The text laying down the JOarshapurmmUsa uses the injunctive verb in the singular number— ‘ yajeta hence the conclusion is that these sacrifices must be performed by a single Sacrificer.</p>
+<p>(VI— ii— 3 to 12).</p>
+<p>In regard to the Sacrifices laid down as bringing about visible results— cattle, rain &amp;o.,— when the Sacrifice has been once begun, it must be carried to its end, even if the result f desired should happen to be accomplished before its comple­ tion; as the</p>
+<p>Veda deprecates all unfinished acts, and prescribes expiatory rites for leaving sacrifices incomplete; and also because learned men decry men who begin a certain act and do not carry it to its end.*</p>
+<p>(V I— ii— 13 to 15). But this rule does not apply to such purely worldly acts as the building of a house ; because the aforesaid deprecation of unfinished acts is based upon the consideration that when a sacrificial performance has been begun, an expectation of receiving offerings has been raised in the mind of the deities concerned; so if the prescribed offerings were not made, it would be a breach of promise.</p>
+<p>Such is not the case with purely worldly acts;</p>
+<p>specially as the aforesaid depre­ cation is based upon the fact that the Veda prescribes expiatory rites for unfinished sacrifices— which could not</p>
+<p>(V I— ii— lfi to .18) (Brihatl p. apply to the worldly acts. 113 b).</p>
+<p>With regard to the prohibited acts,— such as the dating of K dairy a,—-there arises the question as to whether or not the prohibition—•* one should nor eat the Kalanja ’— is to be regarded as a positive injunction of taking a vow never to eat the Kalanja, just like the vow of the Brahtnacharin nob to look at the rising sun,— thereby making this<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">1</a></sup> action of the taking of the vow, a dharma leading to Heaven under Mim. Su.</p>
+<p>the</p>
+<p>‘ Viahvajit</p>
+<p>Law’</p>
+<p>enunciated JV— iii— 10).</p>
+<p>‘ The reason in favour of the view that the sentence should be taken in the sense of prescribing positive action, is that, all injunctive verbs laying down actions for the fulfilment of something desirable for the agent, the prohibitive sentences also,— which are in the form of injunctions,— must be regarded as laying down something to be done,— a mere avoidance in this ease,— which would fulfill some desirable end’ ,— says</p>
+<p>Prabhakara. * The final conclusion however is that such prohibitions can not be treated on the same level as the prohibition of the looking on the rising sun, &amp;c., the reason given being that in the prohibition— ‘ na kalanjambhaksnyef,— the negative word must be taken as enjoining the negation or cessation of that act jof eating,— and not any positive act; all injunctions of positive acts lay down something to be done; but the sentence in question does not prescribe any thing to be done; therefore it can not be regarded as the injunction of a positive act.</p>
+<p>Nor would such a prohibition be entirely purposeless; as it would serve the useful purpose of saving men from the troubles of hell which would be their lot if they ato the Kuhmja.</p>
+<p>This interpretation saves us from the necessity of assuming a result for the avoidance (by the ‘ Viahvajit Law ’); it is one who fears hell that is entitled to the cessation from the eating of Kalahja, and not one who desires heaven.</p>
+<p>For these reasons, Prohibitions can not be regarded as leading to any desirable results; they 'must be regarded only as saving from undesirable ones and from this it follows, as a necessary corrollary,That that which is prohibited leads to undesirable results.</p>
+<p>It may be argued, here that the syntactical argument, based upon the connection of the negative particle with the Verbal<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">2</a></sup> should not look at the rising sun’ ; and yet these latter have been taken (IV — i— 3 to H) as laying down the positive act of taking the vow not to do the act mentioned— such vow leading to a desirable result.</p>
+<p>There ia however a great difference between the two cases.</p>
+<p>These latter prohibitions are found to be prefaced by the words ‘atha vratam’— ‘ now J then a-few observances to be kept by the PnihmachanV, •—and then follow the prohibitions of certain acts ; these prefatory words distinctly show that the prohibitions are not prohibitions of acts leading to undesirable results, but they lay down the desisting from certain specified actions,— this desisting constituting an observance, bringing about dasiraht results; they say nothing as to any undesirable results pro coedingfrom the prohibited acts; specially so because the looking an the sun is nowhere spoken of in the Veda as sinful, and as such leading to undesirable results.</p>
+<p>In * Y case of the prohibition of the eating of KalU-nja, on the other* hftn l, we do not find any such prefatory words; hone- the prohibition necessarily implies that what is prohibited is so because it brings about undesirable results.</p>
+<p>As for the duties laid down for the Brahmachqrin,— such as approaching the Preceptor, studying under him and so forth,— the conclusion is that these duties become binding, not upon all men, but only upon those of the higher castes who are entitled to Vedie Study ; and upon these also, not as soon as they are born, but only when their Upanaycina has been performed (VI —ii— 2 1 , 2 2 );</p>
+<p>and those duties continue binding, not indeed throughout life, but only dimug the time specified for the purpose {lirih.it' p, 113).</p>
+<p>The performance of the Agnihotru being laid down as lifelong,— the question arises as to whether this means thidj throughout his life,— at all points of time, from morn till eve— the man is to bo performing the Agnikotra, and hence doing nothing else; or that the performance is to be only at stated times ,— e. g. some offerings in the morning, and in the evening. The conclusion is that the pcrformamco is not be continued incessantly through clay and night; became in connection with the acts laid down as making up the Apiihutra, it is distinctly declared that some are to be performed ‘ in the morning ’ and some ‘ in the evening.’</p>
+<p>expression ‘ throughout life ’— ‘yavajjivam ’— Hence the must mean on oil mornings and evenings during one’s earthly existence.</p>
+<p>(V I— ii— 23</p>
+<p>Similarly with the J)arshapurtmmftsa, these also are laid down as ‘ lifelong’; but the offerings are to be made only on the New Moon and the Full Moon days.</p>
+<p>Three duties have been laid down as calculated to pay off the three kinds of debts the performance of sacrifices whereby debts owing to the Gods are paid; (2) Vedio Study— paying off debts owing to ■ the JRisik ; and (3) the begetting of children— whereby debts o the Htris are paid.</p>
+<p>These acts may be supposed— on the basis oFthe ‘ Visbfiajit</p>
+<p>L aw ’— to be prescribed as leading to certain desirable results ; and as such the idea would be that only those persons are to perform these actions who may be desirous of attaining that result; and of these also* only Brdhmanas; inasmuch as the actions are prescribed along with such others as the Soma and other Sacrifices which are meant for JBrahmUnas only.</p>
+<p>But the conclusion is that all I hesa actions are necessary duties and as such, to be performed by all persons of the three higher castes— irrespect­ ive of any desire for results. (V l-ii— 31).</p>
+<p>In Paid via, we have certain minor sacrifices dealt</p>
+<p>In regard to the Ohaturhotra Roma, it is stated that with. only such persons are entitled to its performance as are not AgnihMrins; for such persons therefore the * sacrificial fire’ could not be the regular Agnihotra fire; it must only be that fire in which have been poured the libations in connec­ tion with the Upamyana.</p>
+<p>(V I— via— II to 19). ' Similarly the sacrifice performed by the Risuda chief must be offered in the ordinary fire; as in his case, there is neither the Agnihotm nor the Upanayana fire (Su-20— 21).</p>
+<p>So also the ulvakirnl, offering is to be made in the ordinary fire; as this is an offering that is to be made by the Brahmach'&amp;rin, for whom the regular Agnihotra fire is not possible ; as this can be ' laid ’ only by * the husband and wife ’ together, and the JBrahmacharin has no wife.</p>
+<p>All religious performances, connected with the Gods, — such as the QhudUJcarana, the Upanayana and the like,— should be performed during the ( Northern Solstice ’ of the Sun ; and then also only during the brighter half of the mouth.</p>
+<p>(Sit. 23, 24).</p>
+<p>In connection with the KTyotistoma, the Payovrata (living upon milk) by the Sacrifice!" and his wife should be kept in all cases, and not only when milk is the material</p>
+<p>Agni-Soma offered.</p>
+<p>(8 u. 28).</p>
+<p>For the only animal that can be offered is the goat. (StL 30— 42.)</p>
+<p>Section (6)—Bub-section (3.) *</p>
+<p>Capability of Sacrificers.</p>
+<p>The question as to whether or not a person is entitled to the performance of Sacrifices naturally leads to the enquiry as to whether or not he is able to perform them ; and in course of this we have to consider the chances of a man completing the undertaken Sacrifice under difficulties of sorts, and so forth.</p>
+<p>In regard to the JDarsharMrnam'isa, the Agnihotra and other such necessary and life-long performances, it is held that, in case one is nob capable of performing all their<sup id="fnref:p227-1"><a class="footnote-ref" href="#fn:p227-1">3</a></sup> detailed subsidiaries, be need perform only the Principal Saorifi.se in full, and omit the minor subsidiaries but only incase he is absolutely and really incapable, beyond all help. (V I— iii— 1 to 7).</p>
+<p>This however applies only to the case of the necessary (nitya)</p>
+<p>actions; in the ease of Kamya actions —those performed with a view to certain entire procedure has to be gone desirable results,....the through scrupulously;</p>
+<p>even the slightest omission would weaken the force of the action, which, would be so far incapacitated to bring about the desired result. iii— 8 to 10 ).</p>
+<p>W ith regard to the materials of the Sacrifice, it some­ times happens that the substance that has been prepared and got ready for the offering gets spoilt or spilt or otherwise rendered unfit for use;</p>
+<p>and in such cases, even in the middle the performance, if one of the prescribed substitutes of the substance is. available, and is used in the remaining offerings,— that does not spoil the sacrifice in any way (V I— iii— 11 to 17).</p>
+<p>But the substitute must be some thing similar to the original; for instance, the yarn, for the vrlhi (Su. 27.)</p>
+<p>however another supply of the ori­ ginal substance is available, this must have preference over all substitutes</p>
+<p>(Su 05.)</p>
+<p>But no ease can wo substitute a substance the use of which, is prohibited,— such sub,stances for instance, as the mam, the chanaha and such other substances, called * ayajmya,' ‘ unfit for sacrifices.’ Ia the cose of the offering of cakes, if in the baking, it should get spoil: or burnt, another cake is permitted to be used, but only after certain expiatory rites have been performed (V I— i-— 17 to 2 1 ).</p>
+<p>If the fire is extinguished, it should be kindled again, with all the due rites of the Agnyadhana. (V I— iv— 26, 27).</p>
+<p>Though substitutes are allowable in the case of sub-ta-ices, it is not so on the case of Deities or Mantras, if these happen to be wrongly named or recited, that performance is</p>
+<p>J?r&amp;bha. 216. spoilt, and Cannot be remedied.</p>
+<p>(V I— iii— 18, 19).</p>
+<p>Lastly, as regards the Sacrificer, if anything happens to him that disables him from taking part, in the performance, then the action fails entirely, no substitute being allowable for the</p>
+<p>In the case of Sutras how­ Sacrificer (V I— iii— 21). ever, where there are a number of Sacrifice's, if one happens to be disabled, his place can be taken by another; the reason for this is that in the case of Satras, all Sacrificers take part in the performance, nob only as ‘ sacrificers’ or ‘masters, 1 but also as ‘priests’ (there being no other officiating priests at the Saira) ; and as even during the performance, a change of priests is permissible, the Sacrificer, who has been also acting as a ‘ priest,’ can, that account, replaced</p>
+<p>But such a substitute can regarded as a<sup id="fnref:p229-1"><a class="footnote-ref" href="#fn:p229-1">4</a></sup><sup id="fnref:p229-2"><a class="footnote-ref" href="#fn:p229-2">5</a></sup><sup id="fnref:p229-3"><a class="footnote-ref" href="#fn:p229-3">6</a></sup> should not be thrown away, it should bo eaten,— this * eating of the remnant* being regarded os a e pm tipattikarm-m the question arising as to who should eat it, the conclusion is that the priests should do it (V I— iv— 4 to 9),— those who have taken part in the offerings and libations, as well as those who have helped in the extract ing of the Soma-juice (Su.</p>
+<p>But the Soma-juice can be eaten by the Brahmana 24, 25).</p>
+<p>all priests must only; for which the principal reason is that be .Brahmapas (X II— iv— 42 to 4 7 ); and every eater must eat out of the cup named after himself (III— v— 22); it naturally follows that a Brahmana alone can eat it.</p>
+<p>The Sacrifider also being entitled to the eating of remnants, it he is a Brahmana, there is no difficulty; but if, as in the case of the Soma sacrifices, he happens to be a Ksattriya, instead of the remnant of the Soma-juice, they give him in its place, a preparation of Vata-seeds mixed with curds (III— v But in case the remnant gets spoilt, or rendered inedible, it should be thrown into water (VI— v*— 48).</p>
+<p>If» after the priest has eaten it, he should vomit it, he has to make an the Somendra-charu, offering expiatory rite (III— iv— 38).</p>
+<p>JPadci 5 deals with certain mishaps.</p>
+<p>For instance, the JDa-rsha sacrifices are to be performed on the clay that the moon is entirely invisible; if, however, by miscalculation of dates, the sacrifices are commenced on a wrong day,— and the moon becomes visible after the materials have been duly prepared,— then, these materials need not be thrown away, but they should be offered to some deity other than those prescribed for the D irsha; and the details of the Darsha itself begun over again ou the proper date (V I —v— 1 to 9).</p>
+<p>From S u tra 28 onwards, the subject of Initiation iDarshapurnamasa is taken up.</p>
+<p>In connection with the the number of initiations prescribed are various— 1, 2; 3, 4, and<sup id="fnref:p230-1"><a class="footnote-ref" href="#fn:p230-1">7</a></sup> Rumania, the exact number depends upon the option of the Sacrifieer, so far as the 'B%rsh.apnrnamasa itself is concerned; but at the Bvitdashaha Sacrifice, they must be 12. v— 28).</p>
+<p>From the day that the Initiation for the Soma Sacrifice begins, either on the fifth or the seventh or the eighth day, there is the extraction of the juice * *— this day being on that account called the * Sutyaha.’</p>
+<p>On the same day there is also the * bath but if for some reason the bath is post­</p>
+<p>Initiate,— such e.g. as the poned, then the duties of the making of no gifts— continue to be incumbent on him, until the bath has been performed , as it is the bath that forms the concluding item in the</p>
+<p>Initiation.</p>
+<p>(V I— v— 38, 39).</p>
+<p>The rest of pada V deals with mishaps in connection with the moving of the priests out of the Havirdhana. It is laid down that they should go out in a fixed order, each holding the end of the cloth worn by one in his front f.</p>
+<p>If this order happens to be broken, certain expiatory rites have to he performed (V I - v— 49 to 56).</p>
+<p>S ection 6—Sub-section 4.</p>
+<p>The Vishvajit Sacrifice.</p>
+<p>The whole of pada vii is devoted to, the considera­ the Vishvajit tion of certain details in connection with Sacrifice.</p>
+<p>This sacrifice can be performed only by such nersons as can afford to give 1200 gold pieces, which is the least that can be meant by the ‘ sarvasva ’ (all one’s belongings) which is the prescribed * fee ’ in connection with th's sacrifice (Sfi. 18— 20).</p>
+<p>In this connection, it is further laid down that when the Veda enjoins the giving away of all one's belongings at this sacrifice— by ‘ all belongings ’ h ire are meant only the riohes of the Sacrificer, and not such things as his parents, for instance (Su. 1 -2 ); but of the ‘ riches ’<sup id="fnref:p231-1"><a class="footnote-ref" href="#fn:p231-1">8</a></sup> also no landed property is to be given (Sfi. 3), nor horses (Su. 9), nor such slaves as may be actually in attendance upon the master (Su. 6).</p>
+<p>Where the</p>
+<p>Veda speaks of the giving of ‘ immeasurable riches’, any number beyond 1000 (of gold pieces, presumably) is intended</p>
+<p>(Su. 23-25), Similarly, where * 1000 years ’ are spoken of as ‘ the period of the Vislwajit *, it is 1000 days that are meant.</p>
+<p>(Su. 31-</p>
+<p>S ection (?).*</p>
+<p>Transference or Extended Application- of Details.</p>
+<p>The first six adhynyas have dealt with what has been called ‘ Opadeshx'— the Direct Mention, or Indirect Implica­ tion, of wluit is required to be done, in connection with Pharma. The seven!./, adhyaya takes up the subject of ‘ Atiifexha *— Transference, or Extended Application, of certain details from one action to the other.</p>
+<p>There are many sacrifices with regard to which the Veda does not prescribe all the necessary details; but lays down simply that ‘ such and such a sacri­ fice is to be performed in a manner similar to such and such another’;—re. g. with regard to the Isa Sacrifice, after having mentioned what is peculiar to it, the texts declare— * the rest is like the tSth-y-pia sacrifice.’</p>
+<p>In such cases the Shyena would be called the ‘ Prakrit i-ylya,’ the Archetype, '‘ original .Sacri­ fice,’ and the Isw&gt; the correspond ing * Vi/iHti ’ or * Modifica­ tion’ or the Bctype. The transference then, of the details of the * Archetype ’ .to the ‘ Ectype ’ is what is called ‘ Atilesha —■ defined as ‘ that, by which the details of performance are transferred, or extended, from one archetype to other sacri­ fices similar to it’ ...(quoted in the MimamsUnyamalaristara, p. 374); the definition given by the Drakarampan-chikU (p. 227) is that it is ‘ that through which the Ectype becomes connected with the details of the Archetypal Sacrifice<sup id="fnref:p232-1"><a class="footnote-ref" href="#fn:p232-1">9</a></sup> goes on to add that ‘ the extension of the details of one sacrifice to another ,— when there is no incongruity in such extension— is called Atidesha.</p>
+<p>Before proceeding with the main subject Transference, Jaiiuini pauses to consider a question, upon the consideration whereof the enquiry into</p>
+<p>Transference de­</p>
+<p>'Che FrayTtja Sacrifices which are mentioned pends;— viz. as the ‘ subsidiary details * of the JDttrshapumamasa,— are these ‘ subsidiaries’ laid down for this latter sacrifice only, or for all Sacrifices ?</p>
+<p>This enquiry becomes necessary at this stage, because if the details laid down in one section are intended bv the Veda for all Sacrifices, then those details belong as much to one Sacrifice as to the other; that is to say, the details laid down in the Shyena section belong as much to the hu Sacrifice as to the Shyena ; and thus the details belonging equally to all sacrifices, by Direct Declara­ tion, there would be no need for any ‘ transference’; in fact there would be no such thing as ‘ transference’; but in case the details mentioned in connection with one sacrifice are intended by the Veda to belong to only a few sacrifices, then those sacrifices to whioh they do not belong, and which have no details of their own, would bo wanting in those details ; and for the supplying of this want they would be dependent upon those sacrifices to which the details belong directly; and in this case alone, the former would be the ‘eoti/pe ’ of the latter; and then alone would there be an occasion for considering the question of ‘ transference’ of with under adhyayas V II and V III), as also details (dealt those of Uha (A.dh. IX ) and Badha (Adh. X ).</p>
+<p>The question of the details of the Bar snap it rnama m belonging to all sacrifices or to only a few, turns upon the question as to whether the performance of the details is simply for the sake of accomplishing sacrifices, or for that of bringing about an apurva ; because, in the former case, as all sacrifices are equally ‘ sacrifice/ what are mentioned ‘ for accomplishing</p>
+<p>PrI bhI kaba MuiXwbX.</p>
+<p>to all Sacrifices; sacrifices’</p>
+<p>would related equally while in the latter case, they would be related to only one definite apurm; and this one apurna could not but be the one mentioned as following from the Sacrifices in whose connec­ tion. the details are mentioned ; as it is only of such Buorifiees that the details are * aiiga’ or * subsidiary ’— as explained in adhyaya III; and thus the details would belong directly only to these sacrifices, and could connected with other sacrifices only by ‘ transference.’</p>
+<p>The. conclusion on this point is that the details are related to the apilrva;— (1 ) because between the opttrva ami the sacrifice in general, it is the former that is the predominant factor, inasmuch as it leads directly something desirable, while the mere ‘ Sacrifice’ in general does not, independently by itself, bring about anything desirable ; and (2 ) because it is only by such interpretation that the requirements of ‘ Context ’ are fulfilled,— the details being connected with that sacrifice in whose ‘ Context’ they are mentioned.</p>
+<p>In the other case, no significance could attach to * Context.’</p>
+<p>(V II— i— 1 to 12).<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">10</a></sup><sup id="fnref:p234-2"><a class="footnote-ref" href="#fn:p234-2">11</a></sup><sup id="fnref:p234-3"><a class="footnote-ref" href="#fn:p234-3">12</a></sup><sup id="fnref:p234-4"><a class="footnote-ref" href="#fn:p234-4">13</a></sup> N fcjd g tX</p>
+<p>T R A N SfiaiSO B OF D lTAILS, is that all those details and accessories for the performance of the Jm, which are not directly laid down specifically as to be employed at it, are to be brought in from the Shyena. It is true, as the PrakamnupanekiM, remarks - (p. 226) that the first of the details that come up for Iran*/&gt;’rence are the procedure; but that is not a ll; if the o fating material is not ■ laid clown, we have to bring in that material; and so also any accessory that may be found wanting.</p>
+<p>Nor does this in any way militate against the first adlnfcarana pf adhyUya X ; as there we have the denial of the ‘ transference ’ of only such details of the archetypal sacrifice as' have had their purposes entirely fulfilled, and which, on that account, could serve no useful purpose in the ectyoe ; similarly under V— i-— 19, we have an instance of the details of the archetype not being transferred to its ectype, in virtue of Direct Declaration, whose authority is above everything, -a lso above the general law with regard to the transference of the details of the archetype to the retype.</p>
+<p>Thus then, the ‘ Transference’ being due to the needs of the sacrifice, the &lt; end or motive that; prompts this ‘ transference’ may lie either hi some trap seen* dentil result expected out of what is transferred, or in some pure ly visible result, expected to be accomplished better by what is transferred than by any other means. {P rakurampan* chilea p. 227, sld. 18).</p>
+<p>The question then that we have to deal with here is— in what cases is this ‘ transference’ possible or desirable ? and in what cases is it not so ?</p>
+<p>It is on this question chat the whole of the second part of .Taiinini 3 Sutras (Adh. V II— X IT ) turn; f that is why it is taken up here.<sup id="fnref:p235-1"><a class="footnote-ref" href="#fn:p235-1">14</a></sup></p>
+<p>PRA.BH1.KARA MiMiMSA. ‘ Transference y that winch occupies the * position’ of the ■P"vata or Deity at the original sacrifice is to take the same ‘ place’ when transferred to the other sacrifice; what appears in the’ former as the ofering material is to be used in the same capacity at the latter also.</p>
+<p>In cases where the mention of the Deity indicates the ‘ transference ’ of the properties of one substance, while the nature of the offering material ■ points to the properties of another,— preference is given to tha latter.</p>
+<p>For instance, in the injunction ‘ for Indra one should prepare the one-pan substance’, the deity ‘ Indra’ indicates the * transference’, to this baking or preparing of the take, of the properties of the Sciunayya (mixture of milk and curd) whiph is specially sacred to Indra; while the nature of the substance ‘ that which is baked upon one pan’ points to the ‘ transference’ of the properties of the Gake; and it this latter * transference’ that is accepted</p>
+<p>(V III— i— 32 to 34).</p>
+<p>There are primarily four kinds of</p>
+<p>Transference—- ( 1 ) T ransference by Direct Injunction,— e.g. with regard the lsu sacrifice, we have the direct injunction ‘ the rest is to be done in the same manner as the Shyena', which lays down the trnnsf'erence of certain details from the Shyena to the Im sacrifice.</p>
+<p>(VIC— i— 18 to 16).</p>
+<p>Trans­ ference by inferred or presumed injunction,— e.g. In connec­ tion with the Saurya sacrifice we find no accessory details laid down ; we know at the same time that no sacrifice can be performed without certain details; knowing also that the Saurya bears a close relationship to ,,’ne dparshapurnamasa, we are led to the natural preemption that the details necessary for the performance 0[ the S a u r y h ave‘ to be transfer, ed to it from the jpj,rshapurnaniufa;</p>
+<p>an(j</p>
+<p>(his presnwiujjftn leads us to the inference of SZi injunction laying fiown such traf/erencf, ■' ' v I— iv - **)•</p>
+<p>(3) Transference</p>
+<p>The Masagnihotra has not l!y the name of sacV.a'n V3 allits details mentioned j connection with itself; these</p>
+<p>PmbhU. 224. details hare to be transferred to it from among these of the Ordinary Agnihotra, —siihply because the name * Agnihofm is common to both.* (VII—in—1 to 4). Transference by the name of mm skdfm ,—*&gt;,g, iri connection with the Vctrurnpraffhilsa sacrifice, we find the ‘ Avabhritha. bath enjoined; this * Avabhritha' which, in this connection, is only a fc'nms- Jcara or purification, leads to the to the travyereMe bath of the Varunapraglulsa, of the details of the bath in connection with Agnistoma sacrifice,—to which latter bath the name * avabhritha * specifically belongs. (VII iii-—12 to 15). In this connection we may note that some writers have a third kind of name,—the ‘ name’ applying to the sacrifice in its literal signification,—the literal signification of the names of sacrifices being, according to these writers, a guide as to the transference of details to it ; but this is denied by the older writers, specially by Kumarila, who saysf— ‘ yavgikam natideshaham,’ ‘ no name, in its literal significa­ tion, can indicate transference.’ £</p>
+<p>7. * Transference by presumed injunction * is of three kinds—(a) the Transference of injunction,—an osample of this we have already cited under (2) above.</p>
+<p>(b) Trans­ ference of substrate,—an instance of this is found under IIii—25, 26, wherein it is shown that the sentence—‘one should make an offering of curds if the sacrificer be desirous of acquiring efficient sense organs ’—enjoins only a particular substance, ‘curds’ ; as to what; action or sacrifice is to be the substrate of an offiering of that substance—t. e., ‘ the sacrifice at which the curds could be offered ’—this is got at by trans­ ference; the Agnihotra being such a sacrifice, (c) Trans­ ference of substitutes—an instance, of this has been mentioned under III—v—47 to 51.<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">15</a></sup><sup id="fnref:p237-2"><a class="footnote-ref" href="#fn:p237-2">16</a></sup> being performed by the Ksatlnya or the Vaishya, it is laid do wo. that v-hen these people, as ‘ Sacrifieers ’ wish to eat tliq ‘ remnant/ they are to be given, not the ‘ remnant of the soma-juice,’ but a decoction of Vatu-seeds and enrds; from this injunction of the *'Substitute of Soma-juice,’ it is inferred that the decoction ia to be substituted, not for th e' eating only, but also for the offering; that is to say, in ease of the saor&gt; floe-being performed by -a Kmttriya or a Vaishya, the offer­ ings also are to-be of the same decoction, in the place of the offerings of Soma-juice.</p>
+<p>In a case where only a portion of the details of the .archetype is intended to be transferred to the ectype, it is the first o f . these details that are to be transferred; for the Agveya instance, for sacrifice</p>
+<p>‘ eight pans’</p>
+<p>are prescribed j while for the offering to ‘ J)yavnprithivifi~-which is an ectype of the AgntSya —we need only one pan; the particular pan used at the latter has to be the first of the eight pans used at the Agneya.</p>
+<p>( X — v— 1 to 6).</p>
+<p>Section 8 . *</p>
+<p>Uha or Modification.</p>
+<p>In the last section we dealt with cases where the details of one sacrifice are ‘ transferred ’ to another ; this ‘ transference’, we have seen, is not of actions only, but also of mantras-, in connection with the latter however, it may so happen that the exact details— e.g. the words of the mantra,— as used at the Archetype are not quite applicable to the conditions of the ectype to which it comes by</p>
+<p>‘ trans­ ference ;’ and in such a case certain alterations in the mantra, — in vir tue of the altered conditions of the sacrifice,— would seem to be called for.</p>
+<p>It is the subject of this alteration or modification of transferred mantras that we proceed to consider now.<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">17</a></sup></p>
+<p>In this connection it becomes necessary to consider what particular detail is related to, and regulated what particular factor of the sacrifice; and it is only after wo have ascertained this that we can be in a position to judge whether or not a certain transferred detail is in keeping with the factors of the ectype.</p>
+<p>Jahnini has laid down the following correlations:— (1 ) all the details of the Agmhotra "are meant to be related to the apurva (IX -’— i So also is the washing of the Sacrificial imp; nnent. 2 Id and also 11— 89).</p>
+<p>(3) The loudness or otherwise of the recitation of the mantra- is related to t he f inal apurva</p>
+<p>(4) The details connected with the Result and the Deity are controlled by, and related to, the Apurva</p>
+<p>(5) The details are nob dependent upon the nature of the Deity</p>
+<p>(Sit. 0— 10).<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">18</a></sup> Agni, and the mantra used is ‘ Agnaye tvajmtam niroapilmi ........vrihinftm metfha sumanasyamiinSh ( V'ajas. mm. 1. 13); this Agnrya is the ‘ Archetype ’ of which the Saury a is an «Betype ’ ; but at this latter, the com used is the nluara; and the offerings made to Surya ; in virtue of these facts some in the mantra also is found to be necessary; alteration consequently, even though no such alteration is laid down id the Veda, we infer the necessary injunction and read the mantra as sitrytiya IvU Justam nirvapUmi........nivarandm medha sumanasyiimanah (IX — dii— 1,2).</p>
+<p>(b) Vha of Saman, — e . f f for the Vaishyastoma, the Kanvarathantara Saman is prescribed; while in the original sacrifice as performed by the Brahmanas, of which the Vaishyastoma is an ectype, the samans used are the Brihat and the JZathantara.</p>
+<p>The the saman at question then arises as to whether the Vaishyastoma is to bo sung in the manner of both the samans of the archetype, or of one of these two only ; in the answer to this question, there is a marked difference between Bhabara and KumSrila: according to Shabara, it has to be sung in the manner of both;— there being an option only with regard to such details of singing in which the Brihat, is directly opposite to the JZathantara ; as for instance, while the Brihat is to be sung loudly, the JZathantara is not sung loudly; according to Kutnarila, on the other hand, there is an option, with regard to all the details of singing; that is to say, when singing the Kanvarathantara at the Vaishyas­ toma, one should sing it either wholly like the Brihat, or whol­ ly like the JZathantara, (IX — ii— 48). (c) Uha of samsketra, — For the Vajajwya sacrifice, the niv&amp;ra corn is prescribed, used is the vrlhi, while its<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">19</a></sup></p>
+<p>USA Olt MOBIFIOATION. corn would not be fife for «se afc any sacrifice.</p>
+<p>(IX — ii—</p>
+<p>The Uha of mantra again is of various kinds; the MfmrmsabalaprahUsha notes the following ten:— (1 ) altera­ tion of the basic noun,— 0. g., the change of « agnayii tvU' into ‘ smydya tva;— (2 ) of the gender,—e. g. the mantra<sup id="fnref:p241-1"><a class="footnote-ref" href="#fn:p241-1">20</a></sup></p>
+<p>PsIBHAXABA MtMAMSA. the strict sense, oven though they serve the purposes of the mantra; they are regarded as mere ‘ auxiliaries’ to the mcmtra; the reason for this is that the learned do not regard the altered mantra as ‘ mantra*; and it is upon the usage of the learned that it depends whether or not a certain passage</p>
+<p>‘ mantra .’ (Brihatl on I I — i.. 84 page is to be regarded is 50 b).</p>
+<p>S ection 9.</p>
+<p>Annulment or Suspension of Details.</p>
+<p>‘ Alteration having been dealt with in the foregoing section, we proceed to consider the question of ‘ Btidha’ or * Annulment ’ or ‘ Suspension i.e. the question,— ‘ in what cases are the details and accessories of Sacrifices, as indicated by a general rule or by ‘ transference’, to be suspended in certain performances, at which they may not be found to be permissible ?’</p>
+<p>There are two kinds of</p>
+<p>‘ Praptabadha ’ or ‘ Trarmeyapathis ‘ Suspension’ : * hara’ (as railed by Parfchasarathi Mishra),— i.e, the Suspen­ sion of the alteration that is indicated by Transference this Suspension being due to the alteration being such as, by its</p>
+<p>(2 ) ‘ Aprapkthddha’ or very nature, cannot be allowed. *MUlochchheda,’— i.e. Suspension of an alteration not indicated by any of the valid forms of ‘ Transference ’; which</p>
+<p>The 4Praptabadha’ is by its very nature, not allowable. again divided into two kinds :— (a) Suspension or Annulment by the six ordinary ‘ means of right knowledge,’ and (b) Annulment by * Scripture.’</p>
+<p>Of these latter again there are many subdivisions.</p>
+<p>For example,— (1) that which is laid down as to be done always (nitya) is annulled by what is laid down as to be done by reason of some special circumstances (mimttika) j e. g. fifteen samidhem verses ace laid down as to be recited at the JDarsha sacrifice ;f but when the sacrifice is performed by a Vaishya, the number * fifteen’ is suspended<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">21</a></sup> in favour of ‘ seventeen,’ which is the number laid (low:: for the VaUhyct.</p>
+<p>(2) That which is enjoined as merely helping in the accomplishment of the sacrifice is annulled by that enjoined as accomplishing something desirable for the agent; g. g. with regard to the samidheru verses, it is laid down that in case the Sacrifice!' is desirous of acqui ring ‘ fame’ or ‘ honour,’ the number of verses should be 2 1 ; this number thus annulling the 15 and 17 spoken of above. That which goes before is annulled by what comes after it; in connection with the going out of the priests from the Ilavirdhdna, it is laid down— ‘ if the Udgatri priest breaks the line, the Sacrifice must be finished without any sacrificial fee........if the Pratihartri breaks it, the Sacrificer should give away all his ‘ belongings;’ now if it so happen that the. line is broken by both these priests, the Saerificer has to give away all his belongings; the later enactment annulling the earlier.</p>
+<p>In connection with the corn to be used at the JDarslio,pwrnamasa sacrifices, the V eda lays down certain acts as to be done with a view to remove the chaff from the grain; for the Prajapatya sacrifice, which is one bf the ‘ ectypes’ of the T)cirshdpuvnwmnsa, wo find that instead of the * vrihi corn, grains of gold* are laid down for uso; now in accordance with general law that ‘ the ectype has to b® performed in the same manner as the Archetype,’ it would be necessary to go through all the acts laid down for the removing of the chaff of the vrihi corn, in connection with the golden grains also; but all these acts are annulled in view of the fact that they would entirely useless, there being no chaff to be removed; and the only purpose served by those acts is the visible one of removing the chaff,— there being no transcendental apurva spoken of as following ftom<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">22</a></sup> t.hem.</p>
+<p>(X — i— 1 to 3).</p>
+<p>But this does not set aside the necessity of the golden grains having to undergo the pro­ cess of ‘cooking’ or ‘baking’: it is directly enjoined that ‘ the golden grains have to be cooked in ghee’; and this shows that, even though the ‘cooking’ cannot produce any visible effect in the grains, yet, as enjoined, it must serve some other transcendental purpose</p>
+<p>(X — ii— 1 , 2); similarly in connection with these grains gold the</p>
+<p>‘ eating of the remnant’ has to be done, as laid down in the Veda (k.— ii— 13 to 16),</p>
+<p>In the same manner, when the charu is the material offered, all those acts of kneading the dough, &amp;cthat wore necessary in connection with Cake, are annulled in favour of those acts that are necessary for the preparation, of the charu (X —-i— 45 to 58).</p>
+<p>(5) Some details that are ‘transferable’ from the Archetype to the Eotype are found to be annulled by the Direct Assertion of the Veda itself particular details ; e. g. the negativing the use of those ‘ appointment’ of the ffotri priest is negatived in connection with the Paitrl sacrifice.</p>
+<p>(6) A substance transferable from the Archetype is set aside by the direct injunction of another substance for the same purpose ; e. g. at the Shyena sacrifice, Kusha is set aside in favour of the ‘reeds’; and for the Agnyadhana, the ‘ fee ’ prescribed is the cow, but at its Ectypes,— all subsequent Agnyadhanas,— the fee consists of an old cart duly repaired,— the former being set aside by this latter (X — iii— 80 to 33).</p>
+<p>Similarly in a case where the acceptance of both is not possible— one being totally incompatible with the other,— we have the annulment of the ectypal details in favour of the archetypal; but where the two are compatible with each other, we have the ‘ combina­ tion o; both; i.e. both are to be used at the'Ectype; the third pacla of A&lt;jh. X deals with particular cases of such ‘ incompatibility.’</p>
+<p>(7) What is laid down l by the general rule is annulied by that laid down by the special rule; e,g. 1</p>
+<p>Varunopraghasa, connection with the we find substance specially laid down, the shape</p>
+<p><em>Scan pages 223–244 of the <a href="https://www.indianculture.gov.in/rare-books/title=Prabhakara_School_of_Purva_Mimamsa/nid=240812">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p223-1">
+<p>B r i h a t l p. 113b.</p>
+<p>jprabhit. 211. root, applies with equal force to such prohibitions as ‘ one&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>Brih&amp;ti—p.—113 b.</p>
+<p>PrabhU. 212.&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p227-1">
+<p>Including p&amp;dax iv and v also. The duly MS. of the Brihat - that has been available closes with Adh. VI, pada ii ; consequently henceforward we shall not bo in a position to give any references to Prabhakara’s own work—and as to what is pu forward here is the actual ‘ Prabhakara ’ view, the sole authority that we have is an indirect one : as Prabhakara, as a rule, agrees with the Bhasya in its apparentt interpretation ; all points where there is the slightest difference are noted in the Af tmiiinsniiyityamiUdoistura. On some points however we have the direct authority of the Prakaranapafmhika.</p>
+<p>PrUbhU. 215.&#160;<a class="footnote-backref" href="#fnref:p227-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-1">
+<p>Sacrificer’ only for the purpose of making up the prescribed number ‘ Seventeen ’; and he does not partake in the result. (Sih 23).</p>
+<p>The real reason for this exception to the</p>
+<p>non-replacement</p>
+<p>of Sacrificers general principle</p>
+<p>the appears to lie in expediency; in the case of a single Sacrificer, his incapacity spoiling the performance,</p>
+<p>this</p>
+<p>failure as pertaining to himself would be easily allowed ; but in the case of Satras, there being seventeen ‘ Sacrificers,’ if only one of them happens to be disabled during the performance, the other sixteen would not bo willing to forego the elaborate Sacrifice and its much coveted result; anti further, as there was a greater likelihood of one out of the 17 being disabled, some latitude had to be allowed in this case.</p>
+<p>In case any one of the persons taking part in a sacrifice should wish to go away after the performance has been begun, he may do so ; but be should have to perfom the flshm jit sacrifice in expiation of his failure.</p>
+<p>(V I— v— 25 to 27).</p>
+<p>In pada iv, we find two adhikaranas devoted to the&#160;<a class="footnote-backref" href="#fnref:p229-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-2">
+<p>Eating of Remnants.’</p>
+<p>It having been laid down that of the substances offered,</p>
+<p>something</p>
+<p>left,</p>
+<p>the</p>
+<p>remnant&#160;<a class="footnote-backref" href="#fnref:p229-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p229-3">
+<p>Seo Chap.</p>
+<p>F ra llta , 217.&#160;<a class="footnote-backref" href="#fnref:p229-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p230-1">
+<p>2 ; and the conclusion according to Sliabara is that in all eases there should be 12</p>
+<p>initiations;</p>
+<p>but</p>
+<p>according to</p>
+<p>iPrabhS, 218.&#160;<a class="footnote-backref" href="#fnref:p230-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p231-1">
+<p>Chapter IV, 670 el. tea.</p>
+<p>f Ch. IV, [Skt.]</p>
+<p>Prabha. 219,&#160;<a class="footnote-backref" href="#fnref:p231-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p232-1">
+<p>Intruding adhy&amp;y.'t VII and VIII.</p>
+<p>ErUbhU. 200.&#160;<a class="footnote-backref" href="#fnref:p232-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>Before taking up the special cases of ' Transference/' we shall offer a few observations on the general character of&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-2">
+<p>Transference’.</p>
+<p>At the very outset, it has to be noted that we have Transference, not only of actions or procedure of action, but also of other sacrificial details,materials and so forth; says the Tr&lt;,karnapauchi/ca&#160;<a class="footnote-backref" href="#fnref:p234-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-3">
+<p>Atideshah prakaasya [Skt.] iva yujyatS'— ‘ there is transference of the procedure of action as also of the accessory details’— (p. 227, sill. 13); it is only of the result that there is no transference</p>
+<p>The only rule in regard to transfer­ (V III— i— 20 to 22). ence is ‘ the ectype, is to bo performed</p>
+<p>in the same man­ ner as the original archetype,’-— e. g. the * Sim, yd sacrifice is to performed in the manner of the • Agneyaf the ‘ 1m ’&#160;<a class="footnote-backref" href="#fnref:p234-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-4">
+<p>Shyena,’ and so forth; what is meant by this like</p>
+<p>the</p>
+<p>JPrttbhS. 222.&#160;<a class="footnote-backref" href="#fnref:p234-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p235-1">
+<p>Tra nsferonce’ is refulated and controlled</p>
+<p>by— (1 ) Prakanm Context), and (2) SthUm (Position). For instance, — (11 a certain S;icrificG will have ita defcails transferred another only if th-</p>
+<p>two are f0lund (&gt;njomod hUo V</p>
+<p>'one</p>
+<p>*■- details ,f the Shyena context; this is the reast are transferred to the Isu, anu no</p>
+<p>t 0 Saurya- '2 ) In tins</p>
+<p>PrabhS. 228.&#160;<a class="footnote-backref" href="#fnref:p235-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>In the case of sacrifices&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-2">
+<p>That the Mdsar/nihotra is entirely different from the Agnihotra has been shown under II—iii—24. f. Tuptihl VII—i—S, page 356. X MimdsabalaprdMsha, pp. 118—19.</p>
+<p>Prdbhil. 225,&#160;<a class="footnote-backref" href="#fnref:p237-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>Corresponding to Adh IX.</p>
+<p>Prahhdt. 226.&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-1">
+<p>his is the</p>
+<p>DevaiSdhikarana’ ; and herein we meet with the pronounced opinion of the Mimamsaka against all idea of the Deities having a cor­</p>
+<p>The ‘ Upamshutva enjoined poreal form, Ac., Ac., &amp;c.</p>
+<p>with the Jyotisloma is dependent upon the in connection intervening minor apurva (Sit. 20— 2-&gt;).</p>
+<p>The greater part of padas i and ii of Adh. X is devoted to distinctions drawn between the simple ‘Jlik mantra, that has only to he recited, and the same mantra set to music and called 'Smart'. W e have already explained this distinc­ tion above (in section I, sub-sec. 1 , [Skt.] 10 et. seq.)</p>
+<p>Vha or Modification is of two kinds:— (1) one that is directly laid down; as. when it is declared that a certain corn in the ectype has to be thumped only once, ami not as many times as may be necessary for the removal of the chaff— as is done in the Archetype’, and the mantra accompany­ ing the thumping has to be recited only once.</p>
+<p>(2) 1 hat which has to be inferred or reasoned out.</p>
+<p>This latter is of three kinds— («) the Vha of Mantras,-—e.g., In tbo Agneya sacrifice, Vrihi is the material offered, and the offering is made to</p>
+<p>VrabhZ. 227.&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>archetype’</p>
+<p>the</p>
+<p>com</p>
+<p>washing,</p>
+<p>thumping and such in connection</p>
+<p>with</p>
+<p>which other * purifications ’ are laid</p>
+<p>down;</p>
+<p>though</p>
+<p>such</p>
+<p>for the Ntoara, yet purifications are</p>
+<p>directly proscribed they have to ba done in connection with this latter also; for the simple reason that without such * purification</p>
+<p>the</p>
+<p>JPrabhn. 228.&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p241-1">
+<p>f asiyasi ruclrasi’ (Vdjas. Sam. [Skt.] — 2 1 ) addressed to the lioifer is changed to ‘ Vascasi rudrosV when addressed to</p>
+<p>of number,—e. g. the mantra, ‘ChhUgasya the calf;— (3) vupttya medhasah, &amp;o.’ is changed into * Chhdganam, &amp;c.’ at the Prajdpatya sacrifice, where there are many goats; -(4) of the basic noun and gender,— e. g. the</p>
+<p>change of ‘ agnayS jmtam, * into ‘ adityai justam’;— (5) of the basic noun and number,—e. g. of * agnaye jmtam ’ into ‘ vishvebhyo devdbhyo justam1;__(G)</p>
+<p>of number and gender,— 0, g.</p>
+<p>in * Prosmai aginm bharata', the masculine singular * asmai * is changed</p>
+<p>feminine plural ‘ Ubhyah';—(7) of the basic noun into the gender and num ber,— e, g. for the consecration of water for</p>
+<p>the com we have the mantra ‘ cpodeink the washing of shuddhdh sthah1 where ‘ apodeolh, &amp;c.’ is feminine plural; this sam &amp; mantra, when used for the consecration of ghee, is read as ‘ GhritadSba shnddhamasi';— (8) the alteration in the form of repeating the whole of the original twice over,— e. g. in the cutting</p>
+<p>of the skin, the mantra is ‘ Skadh fd, when there are two skins, the same mantra is « SkadhU^ka^ha,' (IX — iii 29 to 31);— (9) alteration of a taddhita word,— e. g. the mantra, *ilfitrctvrunau tva nttaratah, &amp;q. (d ajas-S« m, I£*o) is changed into ‘ Mitravarunau tva purastat, &amp;c.’;</p>
+<p>(10 ) of indecUrtables,— e. g. the</p>
+<p>mantra ‘ agnim grlhnami.......shvo* yajnyaya ramatam&gt; is changed into1...... .adya, &amp;c.</p>
+<p>whore for Hhvah1 in the original we have ‘ adya ’ in</p>
+<p>the modifica­ tion.</p>
+<p>It has to be noted in this connection that the manjras in their altered form are no longer regarded as</p>
+<p>mantra</p>
+<p>Prabhet. 229.&#160;<a class="footnote-backref" href="#fnref:p241-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>See MimamG.bd.Uipra.kmha—p. 131 e&lt; sey. t Shatapatiia. 1, 3,5,7.</p>
+<p>JPrttbhd, 230.&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>Each of these grains o£ gold—called ‘ Krifnala—has- to bo one third of a Karsdiu weight. ( Vyavaharahhanda of Para■ karamadhava, p. 116.)</p>
+<p>Pram . 231.&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-motive-of-actions.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. THE MOTIVE OF ACTIONS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. THE MOTIVE OF ACTIONS
+</div>
+</div>
+</a>
+<a href="suspension-of-details.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. SUSPENSION OF DETAILS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. SUSPENSION OF DETAILS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

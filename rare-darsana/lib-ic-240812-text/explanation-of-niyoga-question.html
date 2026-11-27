@@ -1,0 +1,803 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-240812-text/explanation-of-niyoga-question.html">
+<link rel="prev" href="beginnings-of-mimamsa.html">
+<link rel="next" href="presumption.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. EXPLANATION OF 'NIYOGA' QUESTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-explanation-of-niyoga-question" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. EXPLANATION OF 'NIYOGA' QUESTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Prabhakara School of Purva Mimamsa (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+LIST OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beginnings-of-mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. BEGINNINGS OF MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. EXPLANATION OF 'NIYOGA' QUESTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="explanation-of-niyoga-question.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. EXPLANATION OF 'NIYOGA' QUESTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-explanation-of-niyoga-question" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 EXPLANATION OF 'NIYOGA' QUESTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="presumption.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PRESUMPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="things-of-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THINGS OF THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="section-isub-section-1.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SECTION I—SUB-SECTION (1)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mimamsa.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. MIMAMSA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="principle-of-syntactical-split.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. PRINCIPLE OF SYNTACTICAL SPLIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authority-of-smriti.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. AUTHORITY OF SMRITI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="authority-of-smaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. AUTHORITY OF SMARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="words-denote-classes.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. WORDS DENOTE CLASSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="apurva.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. APURVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mutual-subserviency-among-actions.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. MUTUAL SUBSERVIENCY AMONG ACTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="means-of-ascertaining-what-is-subsidiary-to-what.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. MEANS OF ASCERTAINING WHAT IS 'SUBSIDIARY' TO WHAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-motive-of-actions.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MOTIVE OF ACTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-matters.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. MISCELLANEOUS MATTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suspension-of-details.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. SUSPENSION OF DETAILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-agnistoma.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE AGNISTOMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="trita-mimamsa-shastra-in-hindu-legal-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRITA MIMAMSA-SHASTRA IN HINDU LEGAL LITERATURE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-explanation-of-niyoga-question" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 EXPLANATION OF 'NIYOGA' QUESTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-explanation-of-niyoga-question">Chapter 2: EXPLANATION OF 'NIYOGA' QUESTION<a class="headerlink" href="#chapter-2-explanation-of-niyoga-question" title="Permanent link">&para;</a></h1>
+<h2 id="21-explanation-of-niyoga-question">2.1 EXPLANATION OF 'NIYOGA' QUESTION<a class="headerlink" href="#21-explanation-of-niyoga-question" title="Permanent link">&para;</a></h2>
+<p>cognition thus being due to the non-apprehension of the difference between silver and the object before the eyes, The idea of silver also, comes to his mind by the force of memory, which is aroused by the perception of the properties common to the shell and silver; though the silver is remembered, it is not remembered as * that *— something perceived in the past—which would have sufficed to differentiate the * that silver’ of the past from the £ this thing ’ before the eyes, *—the non-perception of ‘ that* being due to a certain weakness of the m ind; thus then the apprehension silver in the judgment.‘ this is silver ’ cannot but be regarded</p>
+<p>The silver not being actually before as an act of memory. the eyes, cannot be regarded as perceived; nor are there any factors available to bring about inferential or other kinds of cognition of it.</p>
+<p>Though the judgment in question is thus found to partake of the dual character of remembrance and direct apprehension, and as such, differs from the ordinary valid cognition of silver (which is wholly apprehension),— yot in actual experience, it is not cognised as so different-; and this for the simple reason that, just as in the case of real silver, the thing perceived is not cognised as different from ‘ silver,’ so in the case in question also.</p>
+<p>Thus in actual experience, there is found to be no difference between the * right ’ and the ‘ wrong’ cognition of silver ; specially as both equally give rise to the same kind of activity the part of the agent,—-in both cases he stoops to pick up the thing.</p>
+<p>The Bhatta view * on this point is not different :— in so far as the judgment ‘ this is silver ’ involves a cognition per se, it is valid,— it is quite valid for the cogniser at the time that he has the cognition; that it is sublated or rejected by subse­ quent experience is another matter; the subsequent perience must be regarded as destroying the validity that</p>
+<p>•See ShS'jkamrtiku—Sutra 2. Shi. 53 et. teq. helonged to the cognition as cognised-; says the ShastradlpikU (page .15, 1.16).—</p>
+<p>Tasmut smtahprfma-nyam prUptam arthanyat1uitva/caraiui~ dosajhanUbhy'cimrpodyate Uyavashyam dhglkartavyam ;—</p>
+<p>And again on p. 31, 1, 6.—</p>
+<p>Ya.tr- i prayatnenanciyyamdm Imramdoso badhakajmmam vil nopaiabhyate tat pramUmm itarachchaprcmumavi.</p>
+<p>In the case of the cognition of conch as yellow, what occurs is this</p>
+<p>-There is a real yellowness that is perceived,— that belonging to the bile affecting the eye; the whiteness of the conch fails to be noticed on account of the disease iu the eye; so what is perceived is the conch 'without any colour, and also the yellowness without the object to which it belongs; and thus a colourless object and an objectless colour being perceived at the same time— both these perceptions being quite valid and correct so far,—• what more natural than that the two perceptions should coalesce, and present to consciousness the yellow conch?</p>
+<p>And even when picked the conch found to be yellow; and thus in. this cognition we find nothing that could make it a wrong cognition ; in fact the man himself can regard the apprehension as wrong only when he knows of the disease in his eye (the c Jcaranadosa ’ of the Shast rad I pi Tea).</p>
+<p>Iu the same manner, when a person suffering- from bile feels sugar to be bitter, what happens is that ho fails to feel the sweetness of the sugar, which he feels to be tasteless; but he feels the bitterness of the bile in his mouth; the two coalescing present to him the sugar as bitten</p>
+<p>In the case of a person seeing f two moons/ the rays of light issue from the two eyes, at different times, and of different kinds; and so it is only natural that two images of the moon are imprinted on the retina, and hence present­ ed to the man's consciousness.</p>
+<p>Thus in this case also, there are two distinct perceptions ; but as the interval of dmo between the two is subtle, the two coalesce and give the idea of * two moons</p>
+<p>Where we mistake one direction for the other, the real direction is not seen; and the other quarter is renumbered ; and hero also the wrongness lies in this remem­ brance, and not in the apprehension; as there is no apprehen­ sion at all.</p>
+<p>(6) In Dream-cognition also, even though things are only remembered, yet they appear as if they were actually apprehend­ ed, at the time ; and what occurs is that tko factor of haring been apprehended at some previous time is lost sight of; and it is this last, factor only that differentiates what is remembered from what is apprehended; then as regards the agency than Cxcites or energises the impression,— the energising of which is needed for all Remembrance,—this is supplied by some * Unseen Agency’ which guides the percipient or dreaming souls in their earthly ’sojourn.</p>
+<p>If the time during w hich the man sleeps is one at which he is destined to experience pleasure, the unseen agency of his destiny awakens the impressions that bring to his mind pleasant memories; and so for pain also.</p>
+<p>This accounts for the fact that dreams are sometimes pleasurable, and sometimes painful; this pleasure or pain, so for as the actual feeling is concerned, is as teal as any that is experienced during waking consciousness.</p>
+<p>This view of</p>
+<p>Dream-cognition is thus supported by the Shastradigrika (p. 39, 1. 10 et seq.) :—</p>
+<p>‘ In dreams also, what is cognised is the external object? perceived elsewhere, and presented to consciousness during sleep by an Unseen Agency ; the cognition is quite valid, so far as the object is concerned; the-wrongness or inmuditg</p>
+<p>Prabhii. IS. oomes in only when it is regarded as something actually apprehended at the time, and not as only remembered; and the cause of this lies in such discrepancies as are due to sleep; thus the invalidity pertains only to the accessory details; and not to the cognition per sed</p>
+<p>Thus then, we find that wherever we have actual apprehemion or cognition, there is nothing ‘ wrong/ and that the mistake comes in only when some factor of Remembrance creeps into the Cognition ; consequently none of the so-called * wrong ’ Cognitions militate against the self-validity of Cog­ nitions.</p>
+<p>As regards Doubtful Cognitions— s. g. * Is this a pillar or a man? — what is actually perceived is some ob­ ject endowed with the quality of tallness; and this is quite valid so far; this perception of tallness then reminds the man of a number of tall things,— the pillar, the man, the tree, and so forth; then it is that there comes the doubt as to whether it ia this or that particular thing; thus in all Doubt­ ful Cognitions there are two remembrances involved; there is not only one act of apprehension; so this also leaves untouched the ‘ self-validity ’ of Cognition.</p>
+<p>Section (2),</p>
+<p>Different Kinds of Valid Cognition.</p>
+<p>Sub-section (1)— Perception.</p>
+<p>Valid</p>
+<p>Cognitions’</p>
+<p>have been divided into five classes.</p>
+<p>(1) ‘Pratyaksa*, Sensuous, (2) *Anumd,na* Inferential, (2) ‘ ShUstra; Scriptural, (4) ‘ Vpamana Analogical, and (5) Arthdpaftij</p>
+<p>Presumptive.</p>
+<p>Prabhakara does not accept<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">1</a></sup> the apprehending person and to the apprehension itself; that is to say, in each act of Perception the idea of each of these three enters as its constituent factor. This distinctive view of called the ‘ THpntlpratyaksavadad Prabhakara has been Wo shall take up each of these three factors separately.</p>
+<p>(a) Direct Apprehension pertaining to the apprehen. ded object proceeds directly from sense-contact.</p>
+<p>Of sense* organs, these are six, according to Prabhakara,* and also according to Kumarilaf. These are:— the Nose for the scenting of smell, the Eye for seeing colour and form, the Tongue for perceiving tastes, the Skin for sensing touch, the Ear for apprehending sound, and the Internal Organ or Mind, for the perceiving of such purely mental states as those of pleasure, pain, and the like.</p>
+<p>In connection with, the Sense-organs the Prabhakara, raisesf some interesting questions— How do you prove the existence of these organs ? What reasons are there for postulating the number as six only?</p>
+<p>In course of this enquiry, we have a highly interesting and closely reasoned analytical proof of the existence and number of Sense-organs. As a matter of ordinary experience, it is found tjxat our cognitions of things are not everlasting,— but appear at only certain times; being ephemeral, they must have some cause; every effect has two kinds of causes,— the material cause to which it owes its material composition, and the immaterial cause, which, in most cases, takes the form of certain circum­ stances or qualities, which, in proximity with, and through, the material cause, help in the bringing about of the effect; for instance, the material cause of the jar consists of the earthenware particles that compose it ; and the conjunction constitutes its immaterial cause. of these particles</p>
+<p>The<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">2</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">3</a></sup> immaterial causes of an effect may subsist either in its material cause, or in the material causa of that material cause; e. g., in the case of a new form of smell being produced in a substance by fire-contact, this contact, which is the immaterial cause of the smell, subsists in that substance itself which, is put in the fire, and in which the smell is produced; whereas in the case of the colouring of a white piece of cloth, the colour of the yarns, which is the cause of the colour in the cloth, subsists in the yarns which form the material came of the cloth.</p>
+<p>Now then, in the case of Perceptions, wo have the cognising soul as the material cause j and wo have to find its immaterial cause; this latter cause cannot subsist in the cause of the soul; as the soul, being eternal has no cause; hence it. must subsist in the soul itself ; further, as it is only a quality that can subsist in substances, it follows that the immaterial cause of perception must be a quality.</p>
+<p>Then again, we know that Perception, which is a particular kind of Cognition, is a ‘ specific’ quality of the Soul, and also that, for such a quality belonging to eternal substances, the immaterial cause must be in the form, of contact with some other substance, 0. g.t the colour pro­ duced in the eirtli-atom has, for its immaterial cause, the contact with fire; from this it follows that</p>
+<p>Cognition must have for its immaterial cause, its contact with some other substance now; and inasmuch as we have nothing to show that this other substance is something inhering in yet another substance, we conclude that the substance whose contact would be the immaterial cause of Cognition must bo one that has an existence independent of other substances. such independent substances, there are two kinds :— (1) those that are all-pervading in their character, 0. g., Time, Space, Sec., and (2) atom. It is a well-known fact that no contact (which by its very nature must be ephemeral) with an all-pervading substance is possible; as these substances are in permanent contact with all things; and hence they cannot be said to coma into contact with anything; nor can their eternal contact be the cause of anything ; as being eternal it could bring about only eternal effects, which is a contradiction in terms.</p>
+<p>From all this it follows that the contact which, is the immaterial cause of Cognition must be one that subsists in something atomic;</p>
+<p>the contact of atomic substances is brought about by the action—motion of the atoms them­ selves; they can move up to one or more substances, thereby creating so many contacts for themselves, one after the other. This atomic substance again must reside in the body ensouled by the cognising soul, as none other could contain the substratum of the immaterial cause of the cognition of which that soul is the material cause.</p>
+<p>The action of this atomic substance in the body— tending to bring about the contact— is due to its coming into contact with the soul which (in every act of cognition) puts forth an effort towards the cognition.</p>
+<p>, The only atomic substance that fui ds all these conditions is the manas or mind.</p>
+<p>This memos, alone by itself, brings about such effects as cognitions, pleasure, pam, desire, aversion, effort, and so forth ; it brings about tetm.ni brance when aided by impressions left-by past cognitions. Thus then we have arrived at the conclusion that the manas, or mind, is an organ whereby the Soul obtains such cognitions as those of pleasure, pain, &amp;o.</p>
+<p>The mind howe ver by, it md, is found to be devoid of any such qualities as colour, smelly &amp;o.; and as such it cannot lead the soul to experience or cog­ nise these qualities ; hence for this it stands in need of such other organs as may be characterised by these qualities ; for the cognition of colour the mind will need the aid of. an organ of which colour is the distinguishing quality; for the cognition of smell, the help of an odorous organ ; and so on with the cognition of touch, sound and taste.</p>
+<p>-Now then iPrahhU. 38. we know that the organ which has colour for its distinctive quality must be one composed of fejas or</p>
+<p>; as colour is a feature of light; and this proves the existence of the luminous organ— the Bye,—for the cognition of colour; similarly the organ with smell as its distinctive quality must be composed of earth; as it is to the earth that smell belongs ; and this proves the existence of the earthy organ— the Nose— lor the cognition of smell; the organ qualified by taste must be of the water, as it is to the water that taste belongs ; this proves the existence of the aqueous organ— the Tongue— for the cognition of taste; the organ qualified by Sound must be composed of the akasha, as it is to the Ukasha that sound belongs; this proves the existence of the cikashia organ— the Ear— for the cognition of sound; and lastly, the organ qualified by touch, must be of the air, to which touch belongs; and this proves the existence of the airy organ— the Skinfor the cognition of touch.</p>
+<p>The contact of the Mind is regarded as a necessary factor in the perceptions by means of all these sense-organs; because of the fact that even when the object to be perceived is in close contact with the organ concerned, it fails to be perceived, if at the same time the organ also is not in contact with the mind,— i.e., if we are absent-minded.</p>
+<p>Thus in the case of all these there are four contacts necessary— (1) that of the object with the sense-organ, (2) that of the distinctive qualities of the object with the sense-organ, (8) of the sense-organ with the mind, and (4) of the mind with the soul. In the perception of pleasure and such other purely mental states, on the other hand, only two contacts are necessary,— that of the pleasure with the mind, and that of the mind with the soul.</p>
+<p>As regards the object apprehended by perception, it has been classed under three heads :— (I) Substances, (2) Jati or Class, and (3) Qualities,</p>
+<p>To the first category belong only such substances as arc tangible and of sufficiently largo dimen­ sions,— [substances other than those being imperceptible],—- partaking of the nature of Earth, .Fire, Water, and Air. the third category of ‘Qualities’ belong such qualities as Colour, Taste, Smell, Touch,Number, Dimension, Separateness, Conjunction,Disjunction, Priority, Posteriority, Pleasure, Pain, Desire, Aversion and Effort,— all of which are perceptible. How the Class is perceptible we shall explain later on. (Sec­ tion 4, para. 7.)</p>
+<p>As regards the third factor entering into Perception, — that is the Apprehension itself,— it has been divided into two classes :— (1) Samkalpaka, determinate or concrete, which pertains to, and lias for its object, the thing along with its distinctive properties ; and (2) Nirvikolpaka, non-determinate or abstract, which pertains to, and Das for its object, the thing-in-itr if, in its pure unqualified form.</p>
+<p>As a matter of common experience, we find that when an object is first perceived,— be it a substance, a quality, or a class—it is per­ ceived in its own pure form, free from all distinctive natures that it may possess ; our own experience is the sole criterion and authority for the view that whenever an object comes within the range of one of our sense-organs, and our mind is not absent, we perceive the object itself alone, entirely apart from all such characteristics as differentiate it from other objects.</p>
+<p>This view is supported by Kumarila also, who says*—</p>
+<p>‘ The cognition that appears first is a mere alochmict or simple perception, called no ^determinate— pertaining to the object itself pure and simple, and resembling the cognitions that the new-born infant has of things around himself.’</p>
+<p>But with regard to the exact nature of the object perceived by the non-determinate Perception, Prabhakara’s<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">4</a></sup> view somewhat different.</p>
+<p>He does not accept the JBmddha view that it is the mere ' Smlakmm* or 4 specific individuality’ of the thing that is apprehended by i t ; and his reason for rejecting this view is that, as a matter of fact, into the Non-determinate Perception there does enter the factor that pertains to the ‘germs’ or * class’ to which the object belongs.</p>
+<p>Herein also lies the chief difference of the JPrabhuJeara from the Bhatta view, according which latter,— ‘ in this</p>
+<p>Cognition neither the genus nor the differentia is presented to consciousness; all that is present there is the Individual wherein those two subsist.’*</p>
+<p>Nor does</p>
+<p>Prabhakara accept the view that it is only the class-character that is apprehended; because he finds that after all, the object is apprehended as an individual, and not merely as belonging to a class.</p>
+<p>Having rejected these two extremes, Prabhakara strikes the ‘ golden mean’ and holds that what is apprehended in the first, or non-determinate, stage of perception is both the class-character and the specific individuality,— but with this difference that, inas­ much as no other object has as yet entered into the apprehension, the thing is npt apprehended as actually being an individual belonging to a definite class; because a tiling can be cognised as an ‘ individual’ only in comparison with other things from which it differs in certain well-defined characters; and it can be app rehended as * belonging to a class’ only when found to possess certain characteristic features in common with some other things ; and so it follows that so long as no other thing- has presented itself to consciousness, even though what is apprehended is actually an individual belonging to a class, yep this mixed character of the thing cannot be fully comprehended until some other things have entered into the cognition; until when the apprehension remains ‘ non-determinate.’</p>
+<p>*SkicCaulrlika, Sfl. 4. Shi. 118.</p>
+<p>regards the other kind</p>
+<p>Perception, the Savikalpaka or Determinate,—it follows in the wake of the above-described Non-determinate Perception, and apprehends the same object as actually being an individual possessed of certain well-defined specific features peculiar to itself, and also of certain class-characteristics in common with other things, and thus belonging to thatf Class.’</p>
+<p>The object in contact with the organ of perception is only one individual thing, and no other things ; and as such it may be question­ able how the perception can apprehend it as an individual Sro., Sfo.i— which presupposes the apprehension of things other than the one in contact with the perceptive organ; but the fact is that the real apprehend,or is neither the Perception, nor the Sense-organ, but the Soul, which, by its Very nature, apprehends all that can bo apprehended , and hence what happens is that, just after the Soul has had the non-determinate perception of the thing, there come to his mind those other things also-—those from whom it differs and those with whom it has certain characters in. common; and this accounts for the aforesaid mixed character Determinate Perception.</p>
+<p>It would thus seem that acfioiding to Prabhakara, in every Determinate Perception there enters a factor of Remembrance,— as the other things are held to present themselves before the soul by reason of the impres­ sion that it has of those things.</p>
+<p>It may be duo to this element of Remembrance entering into Deteimiuute 1 cr­ eep tion that the Logician* has qualified his definition of the valid Perception by the word ‘ avyapadeshya ’ which, for all intents and purposes, may be regarded as synonymous with ‘ NirvihalpaJca' or ‘ non-determinate’ ; as Remembrance is not valid cognition, the Determinate Perception could not very well be regarded as valid.</p>
+<p>But this view of the non-valid character of Determinate Perception has not been. accepted</p>
+<p>•Syaya-SSTil</p>
+<p>P rabhU . 39. by Prabhakara ; he asserts that the Determinate Perception, even though apprehending the same thing as that appre­ hended by the preceding Xon-determinate Perception,— is yet a valid cognition ; inasmuch as it also apprehends certain such factors as did not enter into the Non-; I ete rmi n ate Perception; as for the element of Remembrance entering into</p>
+<p>Determinate</p>
+<p>Perception, has to be noted that that element does not pertain to the thing perceived, but to those other things with which it has certain characters ia common, &amp;c., &amp; c.; and this cannot vitiate the validity of any cognition of the thing itself.</p>
+<p>The Bhattas also accept both the Non-determinate and the Determinate Perception to be valid.</p>
+<p>(Shastradipika, pp. 22— 23.)</p>
+<p>(1) The second factor entering into Perception is the * apprehender ’.</p>
+<p>(see § 2,)— the third being the * appre­ hension ’ itself (already described under § 4).</p>
+<p>In all cognit-ions,— be they either Direct Apprehension or Remembrance. the ‘ apprehender’ always appears as a constituent factor; so long as the apprehending soul does not become manifest, there is no apprehension at all; because all cognitions are in the form ‘ Ihnow*</p>
+<p>It must be admitted, therefore, that whenever anything is cognised, it is cognised along with the oogniser himself ; and the cognition of the Soul is always of the nature of direct Apprehension ; even when the cognition of the object is inferential or verbal, that of the cognising Soul is in every act of cognition, purely percep­ tionalor direct, obtained through the agency and contact of the mind.</p>
+<p>Tho third factor—-that of £ apprehension1 itself— is always self-cognised, by direct apprehension (see above, sec. 1, § 0) ; even the inferential cognition is cognised by itself directly.</p>
+<p>Though all these three factors enter into Percep­ tion, yet there is this difference that, so far as the approhander and the apprehended object are concerned, these apprehension, are something different from the while the apprehension is noil-different from itself.</p>
+<p>The reason</p>
+<p>The apprehension for this lies in the very nature of things. being of the very nature of light, illumination or manifestation&gt; does not stand, in need of any other thing to manifest it, or make it apprehended; it is therefore self-app? t handed. the apprehender and the object, on the other hand, are not of the nature of light; hence for their manifestation, these two require something different from themselves, which is o f. the</p>
+<p>That the apprehending soul and the object nature of light. are not of the nature of light is proved in the following •manner</p>
+<p>As a matter of fact we know that in the waking state both the apprehender and the object appear in trie apprehension; bat neither of these really appear during deep sleep (as a rule there is no apprehension); and. yet it cannot be denied that they are there all tire time; for if the apprehender were not there, how could we have any remem­ brance of dreams appearing during sleep ? If theh, the apprehender were of the nature of light, he would be mani­ fested during sleep also; the mere fact therefore of his existing at the time, and yet not being manifest to consci­ ousness proves that ho is not of the nature of light, which is always self-manifest.</p>
+<p>The case of the Apprehension itself is totally different; whenever and wherever it exists, it is self-manifest and self-apprehended; and it is thus neither like the apprehender nor like the object,— both of which are never apprehended except by the apprehension.</p>
+<p>As regards the question of the e ddranuina and * Phala * as pertaining to Perception,— Prabhakara holds that if the word ‘ pramam' be taken to mean that, which is validly cognised,— that is, the valid cognition itself,— then it is the valid cognition that is the ‘ pramam;' and in that case, the ‘ phala ’ would be either the acceptance or rejection by the agent of the object perceived, or his indifference towards it,— these three being the attitude taken up by the perceiver towards the things that he perceives.</p>
+<p>If, on the other hand, the word *pramam’ is explained as ‘ that by which something is validly cognised’, i. e. the means of valid cognition,— then the name ‘ pramam’ would apply to the contact of the soul with the mind (which is the ele­ ment common to all cognitions); and in that case, the cogni­ tion, itself would be the ‘ phala</p>
+<p>So also, in the case of the .name ‘pramam ’ being applied either to the perceiving sense organ, or to its contact with the mind,— in all these cases, the cognition itself would be the ‘ phala * or ‘ result'*’ ; as all these agencies operated towards the accomplishment of that alone.</p>
+<p>Section (2)— Sub-section (2).</p>
+<p>Inferential Cognition.</p>
+<p>c When a certain fixed or permanent relation has been known to subsist between two things,— if we per­ ceive any one of these things, we have an idea of the other thing; and this latter cognition is called inferential’ (Shabcc a- Bhamja, page 10).</p>
+<p>That is to say, the cognition of the permanent relation between two things helps in the Inferen­ tial Cognition by affording to the agent the idea of the other member when one member is cognised; when the observer per­ ceives a certain thing, and. remembers the permanent relation that it has been known to bear to another thing, the recalled idea of the relation presents to the mind the apprehension of the other member of the relation ; and to this apprehen. sion is given the name * Inferential Cognition ’ (:Prakara?iapanchika, p. 74).</p>
+<p>2. There is a difference of opinion as to the character of: the relation upon which the Inference is based.</p>
+<p>The PrahMhira view is that this relation must be one that is unfailing, ever true and permanent;</p>
+<p>that which subsists between the cause and its effect, between the whole and its part, between the substance and its quality, between qualities inhering in. the same substance, and so forth ; for instance, between fire and smoke, between the class and the individuals forming that class, between earth and smell, between the taste and colour of a fruit.</p>
+<p>It may he noted that it is the smoke that hears the relation to toe fire, arid not vice versa; as there can be fire without smoke, though there can be. no smoke without fire.</p>
+<p>This view of the relationship is also accepted by the JBhatta (kshastradl~ jo ik'd, p. 41),</p>
+<p>3. The next question that presents itself is with regard to that means oE knowledge by which we have obtained the valid cognition of the permanent or unfailing character of the relation in question</p>
+<p>-This cannot be cognised by Per­ ception, which is operative only with regard to tilings in die jyresent, and in contact with the sense-organs.</p>
+<p>IS or could it be cognised by Inference or Presumption, as both of these also would, in their turn, depend upon like relationships; which would thus involve a regressus ad infinitum.</p>
+<p>Nor lastly could it be cognised by Perception obtained through the agency of the mind alone; as if the mind alone by itself were to bring about the cognition, then people would become omniscient, as there could be no limitations to the working of the mind, as there are in that of the other organs of percep­ tion.</p>
+<p>The question is thus met by Prabhakara</p>
+<p>As a matter of fact, between fire and smoke, all the relations, contact or of other kinds,— are perceived bv the sense-organs; the relations being apprehended as qualifications pertaining to the things (fire and smoke), which also are perceived by themselves; the particular time and place also arc perceived as mere qualifying adjuncts of the things; thus the fire and the smoke are perceived as qualified by a certain qualifying relation and by specifications of time and place.</p>
+<p>The next step 'a the process is the recognition of the fact that, while in. some oases. Fire is bound to be concomitant with smoke, there are instances where it is not so; this gives rise to the conviction that the relation of fire with smoke is not constant. but qualified by specifications of time and place; as for smoke, on the other hand, it is never found apart from fire; and this gives rise to the conviction that smoke is always (invariably) concomitant with lire,— the relation of smoke with fire being thus recognised as constant.</p>
+<p>After this con­ viction has dawned on the mind, all that is needed for the forthcoming inferential cognition of fire is the apprehension of the mere existence of smoke , for which apprehension alone there is need of the operation of a means of knowledge; as when once its existence has been apprehended, the idea of the connection and presence of fire follows naturally from the preconceived notion of the relation between the two being of a permanent character.</p>
+<p>Thus then, all that is needed for the appearance of the inferential cognition is supplied by Sensuous Perception itself.</p>
+<p>■ This view is Open to the objection that, by the above explanation, the cognition of smoke would include within itself the cognition of fire also ; and thus there would be nothing left unknown to be cognised by the resultant inferential cognition; and this last would therefore cease to be * pramana ’ or ‘ valid5 cognition.</p>
+<p>This objection would have had some force only if * pram,ana ’ had been defined as that which affords cognition of something not known ; as a matter of fact however, the Prabhakara, does not make this a necessary character in ‘prcmma as we have seen above, where pramHm lias been defined simply as ‘ apprehension’ ; and certainly the cognition of fire following upon the cognition of smoke is ‘ apprehension</p>
+<p>Then again, as a matter of fact, in all cases</p>
+<p>Inferential</p>
+<p>Cognition, the PrUbhUkam argues, * the previous knowledge of the relation borne by the ‘ subject * to the ' probans ’ is absolutely neces­ sary ; and so the inferential cognition must always pertain to things already known.</p>
+<p>Then the reason why inferential cognition does not appear with regard to each and every thing that We know is that there can be no cognition of any sort unless we wish it; and as in a case where all that wo wish to know of a certain thing is already known by other and more simple means of knowledge,—there is no occasion for us to recall to our minds the various relations borne by the thing; and hence, the idea of the relation not being before the mind, no inferential cognition ensues.</p>
+<p>The JBhUttas, however, who accept the necessary relation between the cognitions oifire and smoke, as above explained, along with the view that the character of being a cognition of something not already known is a necessary factor in jpnmiim, regard this explanation of Prabhakara as an uncalled for ignominious retreat.</p>
+<p>They argue that even though it is true that the smoke is seen,—-and the perception of smoke carries with it the vague generic idea of fire as related to the smoke, — yet the final object of the ultimate inferential cognition is not one that is already known, inasmuch as the perception of smoke does not involve the cognition of the presence ofthe fire in the mountain; and it is this qualified fire (and not merely fire in general) that forms the object of inferential</p>
+<p>The JBhattas lay stress upon this fact,— not with cognition. a view to lend support to the Prabhakara, but— because they regard it as a necessary element in all pramana, that the object should be something not already known.<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">5</a></sup></p>
+<p>The very definition of Inferential Cognition serves to indicate all the more important of the * Defective or Fallacious Probans.' (1) For instance, the condition that 4 the relation between the two factors should be one thathas been previously known ’ precludes the * asadlmrana ’ or Too Specific Probans; that is to say, the character that belongs specifically to the 4 sub­ ject' of the inference alone cannot form the basis of any valid inference; because such a character could not have been known anywhere else; and thus this character along with the « subject ’ could never be known as related to any third object; and yet it is the relation with this third object or character that forms the essence of an inferential conclusion.</p>
+<p>E.g., the Barth is related to 4 Qdorommess * by such a peculiar relation that that relation cannot point the</p>
+<p>Earth relation to anything other than</p>
+<p>4 Odorousness. ’ Then again, the condition that</p>
+<p>‘ there must be relation between the two factors ’ precludes the 4 Badhita * or Ann­ ulled Probans; e.y.when the eternality of word is sought to be established on the basis of its being an effect, wo find that no positive relation is possible between the character of * eternality' and that of 4 being an effect the two being entirely contradictory characters; for this reason the in­ ference of 4 eternality ’ in this case cannot be valid. The mention the condition that</p>
+<p>4 the relation should be permanent or unfailing' precludes the 4 SUdharana or * Too Wide ’ Probans. E.g., when the ‘ eternality 5 of the word is sought to be proved on the basis of its being cognis­ able, it is found that the relation between f eternality ’ and * cognisahilityf is not permanent, inasmuch as there are many things that are cognisable without being eternal; and thus this relation cannot lead to the valid inference of eternality. The condition that 4 one factor of the relation (which is to be the probans) must be perceived in order to give rise to the inferential cognition precludes the 4 Asiddha or Impos­ sible, or Unknown Probans. E.g., when the peneptibility of such things as pharma and Adharma by .the Buddha is sought to be proved by his ‘ omniscience — it is found that, inas­ much as this " omniscience ’ has never been perceived, it cannot lead to any valid inference.</p>
+<p>Apart from these principal ‘ hetvabhasas, ’ the Prabhakara does not accept any other, lior instance, it has been held by the Logician and others that the Valid Inference must be one that has no counterinference vitiating its validity; e.j?., when the mperceptibility of Air is sought to be inferred from its colourlessness, this is found to be opposed by an equally strong inference of theperceptibility of</p>
+<p>Air from its tangibility; and thus the validity of each of these inferences is found to be vitiated by the other; to such a fallacious inference, they give the name ‘ Slatpratipaksa, ’ This view the Prabhakara does not accept; for the reason that, it is not possible for two mutually contradictory characters— [which are hold to be the probans in the two contradictory inferences]— to subsist in any one s subject’; for instance, in the case cited, it is not possible for A ir to be colourless and at the same time tangible ; as what is tangible can ever be entirely devoid of colour ; hence it is only one of the two inferences that is real inference; the other cannot be so. Really contradictory inferences are possible only in regard to substances whose real character is not known; and in such Cases of course no inference is possible; and this for the simple reason that the requisite definite know edge of the two factors of the ‘ relation ’ is not available.</p>
+<p>The object of inferential cognition is of two kinds— (1) the dristasvala/csana, that which has had its specific charac­ ter perceived, and (2) the adristasvalakmm, that which has its specific character not perceived.</p>
+<p>To the former class belbng all such ordinary things as fire and the like ; and to the latter such super-sensuous things as the capacity of things and the like.</p>
+<p>In the case of the latter, though the ‘ speci­ fic character ’ may not be actually known, yet it is possible for us to cognise its permanent relation with certain factors; and, through that relation, to get at the inferential cognition; for instance, even though we do not actually perceive the hum lng capacity of fire, yet we can infer its presence from seeing its effects, on the basis of the general relation subsist­ ing between the effect and its cause.</p>
+<p>As to what is the ‘pramana * and what the ‘ result * of inferential cognition, we have to accept what has been said with regard to Perception.</p>
+<p>{That as to say, if we regard ‘ prarnSna* as synonymous with ‘ valid cognition’ (prwmiti), -and hence * Anumana ’ as synonymous with * in­ ferential cognition ’ (anumiti),—then what is * anumana ' is the cognition of fire proceeding from the mind-soul contact as influenced by the perception of smoke; and the * result’ in this case would bo the acceptance or rejection of the cognised thing by the agent. If however we explain ‘ pramana * as that by means of which valid cognition is obtained,— and hence ‘ Anumana ’ as that by means of which the valid inferential cognition is got at,— then, in that case, the ( Anumana* (pramana) would be (1) the mind-soul contact; and the apprehension of the relation between the factors of inference as along with the perception of one of these factors, would form the ‘ procedure’ of the cognitive (inferential) process; and the * result’ in this case would be the inferential cognition itself.</p>
+<p>If however, the * means ’ or * instrument ’ be regard­ ed as that which is the most effective (sadhakatama) in the bringing about of the result, then the perception of the probans (smoke) would have to be regarded as the ‘Anumana’ (pramana) ; as it is this that is most directly and immedi­ ately effective in bringing about the inferential cognition.</p>
+<p>There are two .kinds of Inference— (1) ‘ soartha* fo r one's own sake, and (2) ,parUrtha'fortke sake of another • in the former, the inferential cognition is deduced for one’s own benefit, from the premises recalled to the m ind; and the latter it is deduced for the benefit of another person, from premises presented to him.</p>
+<p>As a rule, every inferential process consists of three factors, technically called ' amyapm ’ ; all these three are implied in the definition of Inferential Cognition given above, For instance,—“*(.1) the condition that the cognition should be valid, 4 not sublated’, implies the Pratijna, or ‘ Statement of the Conclusion9; (2) that there should be knowledge of the the Major permanent relation implies the ‘ dristauta*’ Premiss, * the statement of the corroborative instance9; and (3) that the probans should be perceived implies the Minor Premiss, o r 4 statement of the probans" Some Logicians put for­ ward. five 1 factors9 for the inferential process,— adding to the above three two more in the shape of the reassertion of the premiss and conclusion; the Bauddhas accept only two, discarding the * statement of the conclusion’, which, they argue, is implied in the premisses themselves,</p>
+<p>Herein appears to be the original source of the stock objection against syllogistic reasoning,— that every syllogism involves a petitio primipii.</p>
+<p>The Bhiitias'* accept the three adopted by Prabhlikara.</p>
+<p>(1) By the ‘ statement of the conclusion’ is meant the pointing out of what is intended to be proved ; for inistance, the proposition ‘ Word is eternal’; it is only when this has been pointed out that we can ascertain the fact of the inferential cognition being valid not sublated; the qualification * not sublated ’ serves to reject all such pro­ positions as are distinctly contrary to well-known facts of experience.</p>
+<p>(2) The ‘ Statement of the corroborative instance* becomes necessary, as it has to be shown to the other party that there is a permanent relation between what is sought to be proved and that by means of which it is to be proved; and this relation must be shown to exist in a case that is well known to both parties; for instance, when it is intended to prove the presence of fire by the presence of smoke, the<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">6</a></sup> corroborative instance is cited thus— 1' Wherever there is smoke there is fi re, as in the kitchen’; instances that do not apply to the case in question are regarded as wrong— * dristantabhasa*; and older writers have divided the ‘ W rong instance’ under four heads:— (&lt;j) that which is not applicable to what is sought to be proved; e. g., the case of the ‘ Airy castle’ cited to prove the fact of word being produced by effort, i.e., non-eternal, where it is found that the ‘ Airy castle’ itself is not some­ thing produced by effort’; (b) that which does not apply to the probans; c,g., the case of the ‘ jar5 cited to corroborate the argument that ‘ word is non-eternal, because it is incorporeal—where find that the jar itself is not incorporeal; (c) that which is applicable neither the probans nor to that which is sought to be proved; e.g., the case of alcasha cited in support of the argument that * word is nou-eternal, because it is an effect’, where we find that the alcasha is neither ‘ non-eternal ’ nor an ‘effect’; (d) that which fails to establish the desired relation ; e.g., if the instance of ‘ kitchen’, in support of the presence of fire as proved by the presence of smoke, were cited only in the form ‘ like the kitchen’, -without recalling the relation between fire and smoke.</p>
+<p>Lastly, inasmuch as Inferential Cognition has been defined as that which follows on the perception of one of the two factors between which a permanent relation known to subsist,— this perception of one factor becomes a necessary element in all inference; and upon the assertion; of this ‘ the statement of the prolans’ becomes necessary for instance, when seeking to prove the presence of fire by the presence of smoke, it is necessary to assert the pro­ position ‘ there is smoke in the mountain’ ; as without this the conclusion cannot be rightly deduced.</p>
+<p>The ‘ wrong’ Minor Premiss is that where either what it asserts is not the factor bearing the permanent relation, or which fails to denote that factor.</p>
+<p>There is a difference of opinion as to the exact order in which an inferential argument should state the two premises.</p>
+<p>The opinion of Prabhakara is that there need be no hard and fast rule as to this order; because the conclusion ‘ there is fire in the mountain’ is established all the same, whether we state the argument in the form— 4 (a) there is smoke in the mountain’, and f (b) wherever there is smoke there is fire, tc., &amp;c.— or in the form ‘ (a) wherever there is smoke there is fire, &amp;c., &amp;c.,* and 4 (b) there is smoke in the mountain.’</p>
+<p>It is this freedom as to the statement of the reasoning that does away with any necessity for the Upcmaya and the Nigamcma, the two additional propositions that make up the 4 five omyavas' of the Logician.</p>
+<p>Some writers hold that the purposes of the 4 Corroborative instance’ can be also served by the Negative instance, or an instance to the contrary; for instance, in corroboration of the argument,-- * there is fire because there is smoke,’— we can put forward, the statement 4 wherever there is no fire there is no smoke.’</p>
+<p>This view is not accepted by the ,Pnilbhakara; because, ho argues, as a matter of fact, the probans can prove the conclusion only by force df its relation to that which is sought to be proved; arid this relation can be asserted only by means of a positive instance, and not by a negative one; even though in some cases, the negative instance also may serve to point out the necessary relation,— yet it can do so only indirectly, the process thereby becoming more involved than if the instance were stated in its positive form ; hence in all cases, it is the positive instance that should be put for ward.</p>
+<p>The Bhatta* also rejects the utility of the negative instance.</p>
+<p>The discrepancies pertaining to the 4 Subject* of the inference (paJcsa) are of two kinds :— (a) that it is contrary to well-known facts of experience, and (b) that it<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">7</a></sup> lias qualification that is absolutely unknown.</p>
+<p>Those pertaining to the probms have been explained above. (§ 4 );. and so also those pertaining to the 'instance’ (§8).</p>
+<p>Those pertaining to the ‘ Statement of the Conclusion’ are— (S) inenprmiveness or indefiniteness, obscurity, and (b) Non-assertion. The ‘ renouncing of the conclusion ’ (pratijmhami) does not come in here; inasmuch as one renounces his position only when he finds it assailed by insurmountable difficulties; and this is always due to some discrepancy in the main reasoning, and not only in the 4 statement of the conclusion. ’</p>
+<p>Section (2) — Sub-section (8).</p>
+<p>Shastra—Scriptural or Verbal Cognition.</p>
+<p>The Shashtra—Scriptural, or Verbal Cognition—has been defined as the cognition of something not before the eyes, produced by the knowledge of words j Verbal Cognition thus is that cognition of things imperceptible—i. e., not cognised by other means of cognition,— which proceeds from the Mind-Soul'contact aided by the knowledge of sounds.</p>
+<p>The * sound ’ meant here is that- in the form of letters, these alone being perceptible by the oar, and the name 4 sound * being applicable to only what is perceived by the Ear.</p>
+<p>From this it would seem thru,, according to Prabhakara, all sounds heard are in the shape of some letter or the other.,— there being no such thing as mere 4 dJvmrd ’ or indistinct sound Nor can the 4 word ’ be regarded as something different from the letters composing it,— as might appear from the fact that * na-di ’ and 4 dl-nci ’, though containing the same letters, are yet not perceived by the Ear as the same word. a matter of fact, in the case of such words also, it is only the letters that are perceived by the Ear, the difference of the word lying only in the order in which the letters are pronounced and apprehended,</p>
+<p>Nor does the perception, of the word 4 di-na ’ contain a single act of perception ; in fact it involves two distinct perceptions,— one of the * di ’ and another of { na bo that there is a difference in the order of the perceptions of the component letters of the words also there are as many perceptions as there are letters in the w ord; and the idea that the perception is one only is due to the close proximity of the two perceptions.</p>
+<p>The idea of the ‘ word' however must be regarded as one only; is it is found to admit of the denotation of a single thing.</p>
+<p>The comprehension of this denotation or meaning of the word is not obtained through the sense-organs, be cause the organs perceive only the letters, which may be the same in more than word ; and. hence there can be no sensuous perception of many words; from this it follows that it is in the same letters themselves that there is a certain potency which brings about the apprehension of the thing denoted by the word composed of those letters, ft is for this reason that Prabhakara* has held the letters to be the means of verbal cognition.</p>
+<p>The perception of each letter vanishes as soon as it appears ; hence it is held that every verbal cognition leaves an impression, which helps in. the cognition of the next letter in the word; and so on, the impressions left by these lettercognitions combine with that left by the cognition of the last letter in the word, and thus bring about the idea of the whole word which expresses the denotation.</p>
+<p>itach word has thus to be regarded as having the potency of bringing about the comprehension of a certain meaning.</p>
+<p>In a case where, even on the due hearing of all the letters of the word, no meaning is comprehended, it has to be admitted that some necessary auxilliarios are wanting.</p>
+<p>For these rea­ sons the conclusion is that it is the letter that is the direct cause of verbal cognition; and neither Perception nor Inference can give us any idea of the ivord as apart from its cons­ tituent letters.<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">8</a></sup></p>
+<p>This view ot" the word is also accepted by the BJicMm, according to whom—</p>
+<p>* The word is nothing apart from the letters’ ; and,— f j list as the various subsidiary actions of an elaborate sacrifice combine to bring about the final result;</p>
+<p>the various letters composing the word combine to accomplish the • denotation of the meaning.’</p>
+<p>(ShashtradlpihU, pp. 70 and again—</p>
+<p>‘ The order of sequence belongs, not to the letters, but to the sounds; and through these latter, it is imposed upon the letters that are manifested by the sounds ; hence it is letters alone that can be held to be expressive(Ibid, p, 73.)</p>
+<p>The next question that arises is— what is meant by the * art ha. e meaning * or ‘ denotation ’ of a word ? The £ arthi * of the word is that which denoted expressed by it, and 4 that which is denoted by the word ’ is that to which it bears a relation independent of, and not related or established by, any human agency—-this rela­ the denoter and denoted, i. e., the tion being that denotative relation.</p>
+<p>Even though we do not comprehend the ‘ meaning * of the word when we hear it for the first time, yet it cannot be denied that the denotative potency of the word is something that belongs to it by its very nature, "When we are listening to a conversation between two elderly persons, and fail to comprehend the ‘ meanings ’ of words used by them, there arises an uncertainty in our minds as to whether or not the words are expressive of any * mean­ ings ’ at a ll; we proceed to reason in our minds that if the words were entirely inexpressive they could not convey sense to the person to whom they are addressed ; while from his behaviour it is clear that he does derive the idea of some­ thing out of the words, and yet if the words are really expressive, how is it that they do not convey any meaning to ourselves P The only explanation for this apparent anom­ aly must lie in the fact that in the person to whom the words</p>
+<p>Prctbha. 54. are addressed there is something, some peculiar power, which is wanting in ourselves ; this, power must be in the shape of the knowledge of what is denoted by the word,— it is such power alone whose presence in the man is indicated by his behaviour; we can have no idea of the man having the knowledge of any sanheta or * Convention ’ bearing upon the denotafcivenesa of the word (i. e. some such conventional law as that ‘ this word denotes this meaning,’ upon which somepliilosophers base the denotativeness of words); until we arc ourselves cognisant of the meaning of the word we cannot form any idea of any such law bearing upon it ; as the knowledge of the law— ‘ this word denotes' this meaning*— presupposes the knowledge of the meaning, from tins it follows that the only power present in the person compre­ hending the meaning of a word consists :ua his knowledge of the fact that the word is expressive of such a meaning; and this proves that the expressiveness of the word is some­ thing that belongs to it by its very nature.</p>
+<p>As this is sufficient to explain the phenomena of all verbal cognition and usage, there is no reason for attributing the expressiveness of words to any 4 conventional law f or * sanketa. ’</p>
+<p>In the words— e. g., proper names— however, the case of some presence of such a * convention, ’•— as that * this name points to that man ’</p>
+<p>is quite patent; and is therefore admitted by</p>
+<p>But in the case of such common words as Prabhakara. 4cow c jar’, 4man, ’ and the like, there is no justification for the postulating of any c conventional law consequently the relation of all such words to their meanings must be held to be independent of all human agency.</p>
+<p>The Mimamsaka* lays great stress upon the denota­ tiveness of words being independent of human agency, and belonging* to the words by their very nature; because if it were not so, the validity of the 'word and the verbal cognition would be, not something inherent in the word itself, but<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">9</a></sup> dm to the trustworthy character of the person pronouncing the w ord; and thus, as the Mimcimsaka denies any personal agency in connection with the composition of the Veda, there would, ipso facto, be no validity in the Veda itself.</p>
+<p>Nor can the Mimamsaka accept the Logician’s point of view, by which the denobativenass of words is created and fixed by * conventions ’ among- people who introduce, and make use of, the words for the first time,— according to the Logician created by God Himself.</p>
+<p>This view necessitates the postula­ ting of a * God ’ as th e origina tor of all words,— and hence also of the Veda; and this militates against the Mimamsa doc­ trine of the s'elf-s-ufficiency of the Veda, which must be independent of all personal agency.</p>
+<p>In fact, if the dbnofcativeness of words depended solely upon any ‘ Convention’, the Veda would be reduced to the position of a meaningless jumble of words ; because according to the Mimamsaka, the pre-eminent function of the Veda lies in the enjoining of certain acts as accomplishing an apurva,— an invisible subtle potency,-—leading to a desirable result ; and as this apUrm is something of which no ‘ person ’ could ever ha-ve any knowledge, independently of the Veda, how could the denotativoness of those words of the Veda be fixed by any ‘ Convention *? And as thus no ‘ Convention ’ would be found applying to these words, these would, by the Nyaya view, have be regarded as absolutely meaningless.</p>
+<p>If a Creator, God, were admitted, then, as this God, being omniscient, would be possessed of the direct knowledge of the Apurva, he would be in a position to lay down c Conventions’ with regard to the denotativeness of the word denoting' the apurva.</p>
+<p>But the Mimamsaka does not admit of such a G od; hence for the sake of the Veda, his all in all, lie finds it necessary to stick to the view that all words and their denotations are eternal, everlasting, independent of all * conventions5 and f agencies. 5</p>
+<p>As regards the eternalifcy of the denotativene«ss of words, it is argued that, in the ease of Proper names, we can infer the fact of their denotations having been fixed by ‘ convention’; but no such inferential basis is available</p>
+<p>Those who hold 6 Convention* in the case of Common names. to be the basis of all denotation infer the existence of « Convention in the case of each and every word, from the fact of its being found to be possessed of a certain denota­ tion,— which, they argue, would not be possible unless there were some basic * convention they formulate their inference thus :— ‘ All words have their denotation fixed, by comenlion,—because they are denotative,—like the proper names ,I)evaclaUa and the l i k e I n controverting this, the MtmmmaJca argues that in the case of Proper names, we actually find that the thing or person to whom the name is applied has had a beginning in time; and we also know that the name must have been given by some person after that thing came into existence ; and thus in the case of these names we admit the * convention ’ as assigned by the person giving the name ; specially as in this case there is no other explanation available for the fact of the word being denota­ five ; in the case,of Common names, on the other hand, their denotativeness can be accounted for otherwise than on the basis of suoh a « Convention and so we have no grounds for assuming this latter.</p>
+<p>It is a well-known fact that we comprehend the meaning of a word because we know its denotative potency, and thus the knowledge of direct perceptible cause of this potency being the our comprehension, there can he no justification for the assump­ tion of an imperceptible cause in the shape of * Convention. Then again, this denotative potency of the word could not have had a beginning in time, it must be regarded as eternal, being coeval and co-eternal with the word itself; the word itself could not have had a beginning in time ; as the thing it denotes has had no such beginning; for the simple reason that the world itself has had no beginning, according to the Mimamsaka; ever since the world has existed, and man has existed, he must have talked of things by their names ; and: thus the words and the things denoted by them being with­ out beginning, eternal, the relation subsisting between the two must also be eternal.</p>
+<p>That all men have, from, time im­ memorial, applied the same names to the same things is proved by the following reasoning</p>
+<p>It has already been shown above that, as young men, we come to be acquainted with the meanings of words by observing the conversation and behaviour of older persons; and by analogy we infer that those older people also must have derived their knowledge from like sources; and so on and on, carrying the analogy backwards, we are led to the conclusion that the process must: have gone on ever since the things spoken of have been in existence ; and as these had no beginning in time, it follows that-the words* their denotative potency, and the relation between the two could have had no beginning in time.</p>
+<p>Having established the eternality of the denotativeness of words, we now proceed to prove the eternality of the words, or names of things. It has also been pointed out that we comprehend the meaning of words by observing their use among experienced people on various occasions.</p>
+<p>IE then, at each time that, the old man speaks of a thing, he Were to create a new name for it for the occasion, which name would again disppear as soon as it was uttered,— necessary oorrollaries of the view that the word is not eternal,— then, what basis would the younger man have for observing the use of the word and thereby ascertaining its meaning? As each time that the thing is spoken of he would be face to face with a brand-new word, never heard before; and as such the meaning of the word would remain ever uncomprehended and. incomprehensible; and until the word affords some Cognition, it cannot be regarded as *pramUna *</p>
+<p>Consequently unless the Logician be prepared to deny the character of ‘jimmana’ to words, he must accept them to be eternal.</p>
+<p>Then there remains the question,'— * Ifr th o word is eternal, why is it not always present in our consciousness?’</p>
+<p>The answer this is that, though the word is ever pre­ sent,, yet, in order that it may be cognised by us, it stands need certain au xiliary agency that manifests it, or makes it cognisable, or presents it to our consciousness.</p>
+<p>This manifestive agency consists of the effort put forth, by the man who pronounces the word.</p>
+<p>effort as the cause of the word, The Logician regards this bringing it into existence; but Prabhakara regards it as a force or agency that serves to manifest to our percep­ tion the word that is already in existence.</p>
+<p>And as these efforts may be many, there need be no incongruity in the same word being pronounced, and heard, by several people; wherever the rnanife,stive agency is present, the word will be h ea rd ; if there are many men putting forth an effort for pronouncing a word, it is only natural that there should be many manifestations of the word in consciousness ; tha^ it is the same w ord that is cognised'in each of these,cases is proved by our direct cognition of all of them as one and the sam e; end this is another reason for regarding the word as eternal.</p>
+<p>The effort put forth by the speaker is not* in itself, sufficient to account for the cognition of the w ord; as in th at case we could not account for the non-hearing the w ord by the d ea f; in fact the effort tends to manifest the word only through certain effects that it produces In the auddory organ o f the person standing by.</p>
+<p>The several steps in the physiological process of speech are thus ex­ plained:— ( 1)</p>
+<p>The speaker puts forth, an e ffo rt; (2) this effort brings the soul into contact with the air enclosed in his lu ngs; (3) in obedience to the impulse imparted by this effort the air rises upw ards; (4) in its upward progress It comes into contact with the vocal chords lying about tile various regions of the b o d y ; (5) these contacts change the character of the air to a certain e x te n t; (6) on issuing from tho m onth, the air passes onw ards, and roaches the oar o f the persons standing near enough to he reached by the a ir; the extent of whose reach depends upon the greater or less degree of the initial effort of the speaker;</p>
+<p>(V) on reaching the ear, it produces in it a certain change that is Conducive to its pow er of m aking the sound audible.</p>
+<p>Thus then it is this pow er or faculty of the ear that, is the direct agent m anifesting the w ord to the consciousness o f the person to whom the ear belongs. A s the air is endow ed with a certain velocity, it keeps m oving onw ards; and when it has passed out o f the ear, the sound passes out, and the audition ceases, the person hears the sound no longer.</p>
+<p>A ll this process o f speech and audition is acknow ledged by the L ogician also* the only difference lies in this that what Prabhakara regards as a m ere manifesting agency, the L ogician regards as the Cause.</p>
+<p>The next question that arises is— * what is the change produced in the auditory organ w hich makes it ca p. able o f m anifesting sou n d ?’</p>
+<p>The ear cannot be made capable o f m anifesting sound by the rem oval of any layer o f air obstructing the m anifestation,— for the simple reason that A ir cannot obstruct sound ; w hat occu rs is that the A ir­ waves issuing from the mouth of the speaker, in striking the fixed layer o f air enclosed in the receiving ear, p ro­ duces in this latter a peculiar im perceptible change, where­ b y it is rendered capable of m anifesting the sound.</p>
+<p>I he Mlmamsaka postulates the presence, in the ear-cavity, o f the fixed layer o f air, fo r the purpose of affording a screen o f resistance to the sou n d-w aves; against w hich screen, these waves w ould strike, and thereby effect the change in the auditory organ; it is a w ell-recognised fact that A ir cannot produce any effects unless it m eets with a certain degree o f resistance.</p>
+<p>Another objection generally brought against the above view o f the ph ysiology o f audition is that, the ear being o f tUaska w hich is one and indivisible, if there w ere a n y m aterial change in any one ear, the change ought to</p>
+<p>PraOtuu oO. affect all ears, and so the sound, heard by one person would be hoard by all persons.</p>
+<p>The answer .that the Frahhakara lias to this 13 this</p>
+<p>Even though Akasha is one, yet the ear-drum is distinct in each person,— each, one being limited in its power and scope by the virtue and vice of the person to whom it belongs; then again, the change produced in the sound-waves is not in the, a kasha of the ear, but in the air enclosed m the ear-drum ; and as this latter differs in each person, all men need not hear the sound heard by one.</p>
+<p>As a matter of fact, we observe that when the sound­ waves travel with the wind, the sound is heard at a greater dis­ tance than when it travels against the wind ; this phenomenon could not be explained under the hypothesis that each sound goes on producing a fresh sound at each step of its progress towards any definite direction; as if this were so, the direction or force of the wind could not have any effect one way or the other,</p>
+<p>Each time that we hear a letter or word pronounced, we at once recognise it to be the same, and not as different in each case.</p>
+<p>Even though the word m ay be pronounced in varying degrees of loudness, &amp;o., yet ail the difference that we are cognisant of is in the tone or pitch of the sound, and not in the word itself, which latter is always recognised to be the same.</p>
+<p>For these reasons, the conclusion is that the word has no cause bringing it into existence ; and thus it has the same eternality that belongs to Akasha and such other things.</p>
+<p>W e have seen that, according</p>
+<p>Prabhakara, people learn the meanings of words only by watching the usage and activity of older persons ; when a set o f w ords is addressed by one person to another, whereupon the latter person acts in a certain manner, it is clear that the meaning of the words pronounced must have been in the form of an</p>
+<p>Trahha 61. injunction to do what the other person has done.</p>
+<p>In the case of words whore such an interpretation is not possible* the comprehension of the meaning m ost depend upon som e­ thing indirectly connected with the injunction.</p>
+<p>Ib is is the reason why in the definition of Verbal Cognition we have it that the object cognised must be one that has not been cognised by any other means of kn ow ledge; this can be always so'only in the case of injunctive words.</p>
+<p>All w oids ending in the Imperative or a similar termination express the injunction directly; while other words denote things related to the injunction,— such things, for instance, as the name of the act enjoined, the person enjoined and so on. This leads to the view that the whole direct denotation of the V eda must lie in the enjoining of something to be done. This leads to the controverting of the view held by the Vedantin, that the direct denotation all the m ore important V edic texts lies, not in the enjoining of something to he done, but in the pointing out of certain well-accomplished things, e.g., Brahman.</p>
+<p>In opposition to this</p>
+<p>V edanta view, it has been held that, though such may be the case w ith a few words, yet the comprehension of the denotation of those words also could not but lie obtained by observing their vise by older persons ; and this use also must always lie in the form of an injunction addressed by one person to another for the doing of a certain a ct; thus ultimately the denotation o f all words must lie, either directly or indirectly, w ith something to be done.</p>
+<p>Those Vedanta texts that speak Brahman must be regarded as speaking of Brahman as is enjoined to meditate and know, something on which one in order to escape from the mosties of metempsychosis.</p>
+<p>Inasmuch as the meanings of words can be known only when they occur in an injunctive sentence, it follow s that the words must denote things only as related to the other factors of the injunction; and no word can be com pre­ hended as having any denotation when taken apart from such</p>
+<p>JPrabh&amp;.ft 2. sentence. This is the theory known as the A nvit blbhidl Tin ova,’ da ; and it is the main distinctive feature of the Prablnkara School of Thought bearing upon 'Verbal C ognition; and it has the tacit support of Shabara (see pp. 32-35 and 182).</p>
+<p>It is on this point too that it is directly opposed to the sister school of the Bkatta ; it is here that the two schools stand out pre-eminently as the champions of tw o distinct theories bearing upon Verbal Cognition,— the two theories known under the names of Aiwitiibhidhana (of Prabhakara) and Abhi- M tmvaya (of KumSrila).</p>
+<p>A ccording to the latter,—</p>
+<p>* W ords themselves can express their separate meanings by the function .Abhidha or denotation’, these are subsequently (com bined) into a sentence expressing one connected idea* The former, called the AnvUabhitfhtfmvcidinah, hold that words only express a meaning as parts of a sentence, and as gram ­ matically connected with each other; they only express an action something connected with action; ( gUmchnaya)</p>
+<p>(bring the cow) gam does not proper!) mean gotva, but anaynanamnta gotva— i.e., the bovine genus as connected with bringing;</p>
+<p>cannot have a case of a noun without some governing verb; and vice versa.’ {Sarmdarshawmhgraha, Cowell, Note, p. 202).</p>
+<p>According to Prabbakara, we can have a truly valid verbal cognition only in the case of words and sentences of the V eda; this is clear from the very name 'Shastrd that he has given to this yrametm. As a necessary eorrollary to this it is held that, apart from the words fou nd in the Scriptures, no words can afford any cognition of things not already known by other means of knowledge ; all words used in ordinary parlance are mostly only such that denote things that can be cognised by Percep­ tion and Inference also ; and those things that can not be cog­ nised by these latter means can be rightly cognised only when described in words of unquestionable authority and trustworthy character.</p>
+<p>From this it follow s that cognitions provided by words other than these,— and all non-V edic w ords belong to this ca tegory—can have no inherent validity in themselves.</p>
+<p>This theory becom es divested of much of its apparent absurdity when wo realise the fact that, inasmuch as it is the Scriptural word alone that is inherently authoritative and trustworthy, no other words can be accepted as affording invariably valid cognitions j specially when it is found that in ordinary parlance, m ost cognitions afforded by the w ords o f ordinary people turn out to be invalid and untrustw orthy; lienee, at best, cognitions derived from non-sen ptural words must be regarded to be of the same kind as ‘ Rem em brance', and hence of doubtful va lid ity; and as cognitions o f doubtful validity cannot be called Cognition, which, by its very nature, ia valid, h: on-scriptural words cannot by themselves afford any cognition, in the proper sense o f the term ; they are mere deecribers or translators or rejectors of what is in the mind o f the person tittering those w ords; the validity w hereof can be ascertained only by other means k n ow led ge; it is in reference to such non-scriptural words that we have the saying—</p>
+<p>‘ P adcm&amp;pyadhikabhavat smdr alcanna vishisyale ’</p>
+<p>(‘ The word is not. different from that which, affords remem brance, as it is in no way more than this’).</p>
+<p>This cannot be said with regard to the w ords of the V e d a ; as in the case o f the non-Vedic word, its invalidity, or doubtf ul validity, is based upon the generally untrustworthy character of the speaker, due to many such causes as w rong understanding, incapability of using the rjght words, and the case the words of the</p>
+<p>Veda, the other hand, they not emanate from there is no source to which the falsity of the * person’, assertions m ight be due.</p>
+<p>In the case of the assertions o f ordinary people, even when we find the words affording a reasonably connected meaning, we have always a lurking</p>
+<p>JPrabM. 64. suspicion lest there be some defect in the source from which the speaker has derived, the information that he seeks to convey by means of those w ords; and for this reason we can nob be sure of the validity of the cognition afforded by such words, which, for this reason, cannot be regarded as ‘ means of right cognition/</p>
+<p>Even in oases where the ordinary words do afford valid cognitions, it is not the words that bring about the valid cognition directly ; as what occurs is that on hear­ ing the words, we find that they convey a certain informa­ tion ; and then we proceed to reason that the speaker is a, trustworthy person, as not one of the grounds of untrustvvorfchinesa is found present in the case ; consequently what tie says must be tru e; so the information conveyed by his words must he true.</p>
+<p>Thus in this case the words are not the direct cause of the Valid cognition; they only indirectly indi­ cate the presence of. the cognition in the mind of the spea­ ker ; so in this case, for the hearer, the words cannot be 1 pm - •mana ’ ; at any rate not independently of the Inference that is involved in the process whereby the word indicates to the hearer the presence of the Cognition in the speaker s mind; all such cases involve a clear inferential process; such, for instance, as— * this speaker has particular Cognition in his mind, because he has pronounced these w ords/</p>
+<p>Says the Prakarampmchika (pp. 15— 16),—</p>
+<p>« It is only the Veda that can be called Shahdapramana,; and that also only when containing an injunction; ordinary words cannot be s o ; because the cognitions afforded by them are purely inferential; when we hear a man saying something, our mind goes through the following reasoning— * This man speaks of such a thing,— this he must be speaking of after having known what he speaks of,— so what he says must he true the speech of the man is an effect of his knowledge; and hence from the effect we infer the cause.</p>
+<p>Thus all ordinary verbal cognition is inferential', that afforded by the Veda alone is purely verbal.</p>
+<p>It is true that all words are endowed with an inherent denotative potency ; bat in the case of ordinary speakers of the world, this potency of the word is obscured by suspicions with regard to the trust­ worthy character of the persons; in the case of the words o f the Veda, there being no speaker, and .hence no grounds of suspicion, the potency remains unobscured, ’</p>
+<p>It is for this reason that Kanada * regarding the V eda as the work of a personal author, has declared that * Verbal Cognition * is nothing apart from. Inferential Cognition, as all personal words afford only Inferential Cognitions, and there is no such thing as purely verbal cognition.</p>
+<p>From this it is clear that * Shabda5 as a distinct ‘ pramUm * can be acknowledged only by those who regard the Veda as eternal, and not the work of a personal author,</p>
+<p>That the V eda is not the work of a personal author is proved by the fact that all w ords and things denoted by them being eternal (as shown above), and there being no other means (save fhc Veda) available for the knowledge of .Bharma,— including, as it does, such super-sensuous things as the Ajm rm and the like,— the Veda itself, being only a collection words speaking o f such things, must be eternal, and as such independent of all authorship.</p>
+<p>The above theory of Verbal Cognition, which res­ tricts it to the cognition afforded by Vedic injunctions only, is not accepted by the Blultta, f who, at the very outset divides the * Shabda PramcmC into paiirnsega ’ or human and 4 agaurusega * or super-human, the latter including V edic sentences, and the former all utterances by such human beings as are trustw orthy; both of these cognitions— human as well as superhuman— are regarded b y him as valid; because the only ground of invalidity in a word lies in the fact of its emanating from an untrustworthy source; and this<sup id="fnref:p78-1"><a class="footnote-ref" href="#fn:p78-1">10</a></sup> ground is as absent in the case of the utterances of trust­ worthy persons as in that of Vedio declarations.</p>
+<p>Just as in the case of the other pramams, so here if we regard the word ‘ SKUsfm as an Accusative alsOj Abstract Noun, shiyyate yat £4 — equivalent he ‘ B'h1 ^ ’— then it is synonymous with ‘ Verbal or Scriptural cognition ; if however it be taken as an Instrumental Abstract Noun,— •shisyate anena, ’— then it is synonymous with the word affording verbal cognition,</p>
+<p>; W ords,’— or what is the same, according Prabhakara, ‘Scriptural texts',— are divided into tw o classes,— (a) one that is actually found in the Veda, and (b) that the presence whereof in the Veda has to be inferred, l o the latter class belong all those’ texts that are inferred as supply­ ing the basis for the. injunctions of actions found in the Smritis, whose sole claim to authority rests on the fact that they contain, no injunctions save what are vouched for by</p>
+<p>It may be observed here, as the Prakaram - V edic texts. panchika (p. 101 j remarks, that the &lt; Shastra’ or V edio injunction often stands in need of some factors oeing suppled from w ithout; e. g.y the text, that speaks of a certain action merely as accomplishing certain desirable results, stands in need of some such injunctive words as that ‘ this action should be performed, ’ which have to be supplied.</p>
+<p>Similarly it also stands in need of certain well-ascertained facts of ordinary experience; e. g., for ascertaining the true signi­ fication of the injunction ‘ udbhida yajeta, ’ it is necessary ^ to have recourse to ordinary experience; the w ord 4 udbhid 1 primarily means a tree ; so the sentence might well be taken to mean that ‘ one should sacrifice with the t r e e hut here our ordinary experience steps in and shows that such sacrifice would be an impossibility ; and it is only on account of this im­ possibility that we are led to take the word ‘udbhid here as the name of a sacrifice,— which is the correct interpretation.*<sup id="fnref:p79-1"><a class="footnote-ref" href="#fn:p79-1">11</a></sup></p>
+<p>Then as regards the question as to how a number of words can be regarded as a single * SkUstrP or text^— the an­ swer is that just as we regard a number of letters as one word on. the ground of their denoting one definite thing,-—-so in the same maimer, we regard a number of words as a single sentence or text on the ground of their expressing one definite complete idea* ; or properly speaking, wo have to regard as a single sentence those words which together go to speak of any one action; as it is the action that form s the main factor in the denotation of all Injunction.</p>
+<p>S ection (2)— Sub-section (4).</p>
+<p>VpamUnct-- A na lqgt.</p>
+<p>Upamana or Analogical Cognition is the cognition of similarity as subsisting in an object not in contact with the sense-organs, brought about by the perception of similarity in some other object which is perceived, by the senses. F or instance, when a man who has seen a monkey happens to see the ourang-outang, ho sees the latter as being similar to the form er, and then comes to cognise the similarity of the monkey to the ourang-outang; the similarity of the •oarang-outang is seen; and from that follow s the cognition of the similarity of the m onkey; and it is this latter cogni­ tion that is * analogical.’</p>
+<p>The JBhUttasf are in agreement with Prabhakara on this point,</p>
+<p>A ccording to them also,—</p>
+<p>« "When we see a certain, object, and remember another ob ject, the cognition that we have of the remembered object as being similar to the seen object is analogical; for instance, the notion...-the cow that I had seen in the city is similar to this gavaya that I see now— is analogical.’</p>
+<p>But unlike the Prabhakara, the Bhatta does not. regard • similarity ’ as a distinct category; as according to them<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">12</a></sup> it is only a quality consisting, in me fact o f more than one object having the same sot of.qualities.</p>
+<p>2. Analogical Cognition is distinct from Perception ; as it is the cognition of something not in contact with the senses ; for instance, the monkey is not actually seen at the time that we have the cognition of its similarity to the</p>
+<p>Nor is it mere Remembrance ; as at the time ourang-outang. that the monkey was seen, the ourang-outang had not been seen, and hence at that time the Similarity could, not have been seen ; and what has not been seen cannot bo rem em bered. N or lastly, can it be regarded as Inference; as none of the factors essential for Inference are found to be present in the case cited.</p>
+<p>3. Some philosphers have defined Vpamana as pertain­ ing to the similarity of something unknown with what known.</p>
+<p>This definition cannot be accepted ; because accord­ ing to this definition, the resultant analogical cognition would be in the form * this animal is the ou ran g-ou ta n g'— this cognition coming to the man who, going to the forest, sees the ourang-outang, and remembers the words -of a forester .to the effect that 4 the ourang-outang is like the m o n k e y s u c h a cognition could"not be. valid; (1)</p>
+<p>because the words ‘ the ourang-outang is like the m onkey,5 as emanat­ ing from a human source, could not be absolutely trustworthy; and its such could not form the basis of any valid cognition; — (2) the cognition of the ourang-outang, and that of the similarity of that animal to the monkey, can not be regarded as ‘ a n a lo g ic a l.a s this is Perception pure and sim ple; — (3) the cognition that ‘ this animal that T see is what is denoted by the word ourang-outang’ is also merely inferential; as the word is not pronounced at that time, having been told to the man at some previous time,</p>
+<p>Tims then, by this definition, there would be nothing left that could form the subject of any such cognition as * analogical.’</p>
+<p>P ra b J ia , G9,</p>
+<p>S ection (2)-~S ub-seotion (5).</p>
+<p>Arthapatti— P resumption.</p>
+<p>In a case where the well-ascertained' perception, o f a thing or things {artha) cannot be explained or reconciled without- the presum ption of another thing or things, then it is this presumption that constitutes ArthUpatti,</p>
+<p>For ins­ tance, when we know that Devadatta is alive, and perceive that he is not in the house, these two ‘ things ’— being alive and non-existence in the house cannot be reconciled unless we presume his existence somewhere outside the house ; and the presumption o f this external existence is what is called c Artjulpatti.</p>
+<p>T h e principal point on which this differs from Inference is that, in the case of the latter, no kind of doubt enters as a necessary factor ; while in Presumption it is necessary that there should be a doubt as to the validity o f the two irrecon­ cilable facts of perception.</p>
+<p>Thus the source of Presumption lies in the perceived thing, which, in the absence of something else, remains inconsistentand hence doubtful; and for the sake o f removing this element o f doubt with regard to itself, it leads to the presumption of that other th in g ;— in the case of Inference, on the other hand, the probans t— which form s the real source,— is not beset with any d ou b t; in fact no inference from it would be possible if its validity were at all uncertain.</p>
+<p>Thus in the case of Presumption, the source or origin is dou btfu l; while in that of Inference, it must be absolutely free from all invalidating circumstances.</p>
+<p>For instance, it is only when the smoke is perceived to exist, beyond the shadow o f a doubt, that it leads to the inference lir e ; while in the case *of Presumption, the perceived non-existence in the house leads to the presumption external existence, only when it has thrown itself, and. also the other known fact the man’s being alive, into uncertainty.</p>
+<p>This view o f Presumption is not accepted by the Bhutto,,: w ho argues that in. the case of the example cited, if the fact o f the man being alive were at all doubtful, it could not afford a sound basis for the requisite Presumption ; it is only when the fact of his being alive is Jcnownfof cer'ain, that it can warrant the presumption of the man having gone out.</p>
+<p>Then</p>
+<p><em>Scan pages 41–82 of the <a href="https://www.indianculture.gov.in/rare-books/title=Prabhakara_School_of_Purva_Mimamsa/nid=240812">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p44-1">
+<p>Abhmaj Non-apprehension, as a pramana, as Kumar ill</p>
+<p>(See below, under sub-section 6). has done.</p>
+<p>Vramiakara defines * iPratyaksa ’ as saksafpratltih, direct apprehension,—pertaining to the apprehended object, to</p>
+<p>JPrabhd. 32,&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>PrakoranapaRehito, p. 52;&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>Shastrad pika, p, 2t. J P ra h va n ^ a h ch ikii p. 52 et t&amp;l-</p>
+<p>Trabhft. 33.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Shlokavdrlika, Sit. 4, Shi. 1. 12.</p>
+<p>Frabhn. 37.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Prakarsnapauchiks, p. 76.</p>
+<p>Prabha. 45.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>ShCutradpika, p. 44.</p>
+<p>Prabhd, 49.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>Shdslradipikd, p. 48.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Fralcaranapanchikcl, pp. 87, et. seq.,</p>
+<p>P ra b h a . 5S.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>Praka-pafich., p. 133, si sty-</p>
+<p>Prabhei. 55.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p78-1">
+<p>VakhesiJca Sutra, I-i-3 ; II. 2-32 ; Vl-i-1 ; IX-2-3 ; X-2-9. f Sea ShastradipiJca, p. 51.</p>
+<p>Prabha, Gth&#160;<a class="footnote-backref" href="#fnref:p78-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p79-1">
+<p>Vide MlmSmtd Sutra, I-IV-2.</p>
+<p>Prabha, 67.&#160;<a class="footnote-backref" href="#fnref:p79-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p80-1">
+<p>]lid, II-1-16.</p>
+<p>fSMstrapjnka, p. 52.</p>
+<p>Prabhd, 68,&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="beginnings-of-mimamsa.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. BEGINNINGS OF MIMAMSA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. BEGINNINGS OF MIMAMSA
+</div>
+</div>
+</a>
+<a href="presumption.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. PRESUMPTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. PRESUMPTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
