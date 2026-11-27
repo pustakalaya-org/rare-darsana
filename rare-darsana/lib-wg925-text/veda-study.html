@@ -1,0 +1,1539 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-wg925-text/veda-study.html">
+<link rel="prev" href="householder-rules-for-a-snataka.html">
+<link rel="next" href="lawful-and-forbidden-food.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>11. VEDA-STUDY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#111-veda-study" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+11. VEDA-STUDY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Laws Of Manu (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-creation.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CREATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sources-of-the-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. SOURCES OF THE LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sacraments.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SACRAMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="initiation.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. INITIATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studentship.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. STUDENTSHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-marriage.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. HOUSEHOLDER; MARRIAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-daily-rites.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. HOUSEHOLDER; DAILY RITES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-sraddhas.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. HOUSEHOLDER; SRADDHAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-subsistence.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. HOUSEHOLDER; SUBSISTENCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="householder-rules-for-a-snataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. HOUSEHOLDER; RULES FOR A SNATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+11. VEDA-STUDY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="veda-study.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+11. VEDA-STUDY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-veda-study" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 VEDA-STUDY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lawful-and-forbidden-food.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. LAWFUL AND FORBIDDEN FOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="impurity.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. IMPURITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="purification.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. PURIFICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="women.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. WOMEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="in-the-forest-the-hermit.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IN THE FOREST; THE HERMIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hermit-in-the-forest-the-ascetic.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. HERMIT IN THE FOREST; THE ASCETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="civil-and-ceremonial-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CIVIL AND CEREMONIAL LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="civil-and-criminal-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CIVIL AND CRIMINAL LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="theft.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THEFT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adultery.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. ADULTERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-rules.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. MISCELLANEOUS RULES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duties-of-husband-and-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. DUTIES OF HUSBAND AND WIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inheritance.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. INHERITANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gambling-and-betting.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. GAMBLING AND BETTING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-punishments.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. MISCELLANEOUS PUNISHMENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="duties-of-a-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. DUTIES OF A KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="distress-mixed-castes.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. DISTRESS, MIXED CASTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mixed-castes.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. MIXED CASTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="occupations-of-the-castes.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. OCCUPATIONS OF THE CASTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="times-of-distress-the-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. TIMES OF DISTRESS; THE KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gifts-and-penances.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. GIFTS AND PENANCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="penances-sacrifices.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. PENANCES; SACRIFICES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="retribution-for-offences.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. RETRIBUTION FOR OFFENCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="classification-of-offences.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. CLASSIFICATION OF OFFENCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="penances-for-murder.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. PENANCES FOR MURDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="penances-for-drinking.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. PENANCES FOR DRINKING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="penances-for-minor-offences.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. PENANCES FOR MINOR OFFENCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="excommunication-and-re-admission.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. EXCOMMUNICATION AND RE-ADMISSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="description-of-penances.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. DESCRIPTION OF PENANCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-power-of-austerities-penances.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE POWER OF AUSTERITIES; PENANCES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="penances-austerity-secret-sins.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. PENANCES; AUSTERITY; SECRET SINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="penances-for-secret-sins.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. PENANCES FOR SECRET SINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transmigration.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. TRANSMIGRATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="supreme-bliss.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. SUPREME BLISS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="doubtful-points-of-law.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. DOUBTFUL POINTS OF LAW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-knowledge-of-the-atman.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. THE KNOWLEDGE OF THE ATMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="quotations-from-manu.html" class="md-nav__link">
+<span class="md-ellipsis">
+QUOTATIONS FROM MANU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="synopsis-of-parallel-passages.html" class="md-nav__link">
+<span class="md-ellipsis">
+SYNOPSIS OF PARALLEL PASSAGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="additions-and-corrections.html" class="md-nav__link">
+<span class="md-ellipsis">
+ADDITIONS AND CORRECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#111-veda-study" class="md-nav__link">
+<span class="md-ellipsis">
+11.1 VEDA-STUDY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-11-veda-study">Chapter 11: VEDA-STUDY<a class="headerlink" href="#chapter-11-veda-study" title="Permanent link">&para;</a></h1>
+<h2 id="111-veda-study">11.1 VEDA-STUDY<a class="headerlink" href="#111-veda-study" title="Permanent link">&para;</a></h2>
+<p>river, 6almala, Asipatravana, and Loha^araka.</p>
+<p>Brahma/zas, who know that, who 91. Learned study the Veda and desire bliss after death, do not accept presents from a king. 92. Let him wake muhurta, the sacred Brahman, and think of (the acquisition spiritual merit and wealth, of the bodily fatigue arising therefrom, and of the true meaning of the Veda. 93. When he has risen, has relieved the necesof nature and carefully purified himself, sities let him the morning stand during twilight, muttering for a long time (the Gayatri), and at the proper time (he must similarly perform) the evening (devotion). 94. By prolonging the twilight devotions, the sages obtained long life, wisdom, honour, fame, and excelin Vedic knowledge. lence 95. Having performed the Upakarman according to the prescribed rule on (the full moon of the month) .5rava?za, or on that of Praush^apada (Bhadrapada),<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">1</a></sup><sup id="fnref:p286-2"><a class="footnote-ref" href="#fn:p286-2">2</a></sup><sup id="fnref:p286-3"><a class="footnote-ref" href="#fn:p286-3">3</a></sup> 144</p>
+<p>IV, 96. a Brahma/za shall diligently study the Vedas during four months and a half. 96. When the Pushya-day (of the month Pausha), half of Magha has first day the of the bright a Brahma^a perform come, the forenoon shall the Utsar^ana of the Vedas. 97. Having performed the Utsarga outside (the village), as the</p>
+<p>(of the sacred law)</p>
+<p>Institutes prescribe, he shall stop reading during two days and that day the intervening night, or during</p>
+<p>(of the Utsarga) and (the following) night. 98. Afterwards the shall diligently recite Vedas during the bright (halves of the months), and all the Angas of the Vedas during the duly study dark fortnights. 99. Let him not recite (the texts) indistinctly, nor presence of 6Yidras nor let him, if in the the latter part of the night he is tired with reciting the Veda, go again to sleep.</p>
+<p>100. According above, the declared rule let him of the) Mantras, and recite the daily (portion a zealous Brahma/za, (who is) not distress, (shall study) the Brahma/za and the Mantrasa^zhita. 10 1. Let him who studies always avoid (reading) on the following occasions when the Veda -study description is found in the Gnhya-sutras, e.g. *Sankhayana IV, 5-6. The Pushya-day sixth lunar day of each month the</p>
+<p>*Srava//a, July-August; Bhadrapada, August-September; Pausha, December-</p>
+<p>; Magha, January-February. January 97. But see below, verse 119.</p>
+<p>I, 58-60; XVI,</p>
+<p>I, 9,4-11,38; 32, 12-15; 98-129. Ap.</p>
+<p>Gaut.</p>
+<p>; Vi. XXX,</p>
+<p>; Vas. XIII, 6-40; XVIII, 13</p>
+<p>; Baudh. I, 21, 4-22 5-49</p>
+<p>I, I44-I5 1 -</p>
+<p>Yagri. 3-30;<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">4</a></sup></p>
+<p>I45 IV, 106. forbidden, and (let) him who teaches pupils according to the prescribed rule (do it likewise). 102. Those who know the recitation</p>
+<p>(rules the Veda-study rainy season declare that the must be stopped on these two (occasions), when the is audible at night, and when it whirls up the wind dust in the day-time. 103. Manu when has stated, that lightning, together), or when thunder, and rain (are observed fall on fiery meteors sides, the recitation large all must be interrupted until the same hour (on the next day, counting from the occurrence of the event).</p>
+<p>104. When one perceives these (phenomena)</p>
+<p>all together (in the twilight), after the sacred fires have made performance been the of the blaze</p>
+<p>(for Agnihotra), then one must know the recitation the Veda also when forbidden, and to be clouds appear out of season.</p>
+<p>105. On of) a preternatural sound</p>
+<p>(the occasion earthquake, and when from the the sky, lights of heaven are surrounded by a halo, let him know that (the Veda-study must be) stopped until the same hour (on the next day), even if (these phenomena happen) in the (rainy) season.</p>
+<p>106. But when lightning and the roar of thunder (are observed) after the sacred fires have been made to blaze, the stoppage shall last as long as the light (of the sun or of the stars if the remain-<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">5</a></sup> I46</p>
+<p>IV, 107. 107. For those who wish to acquire exceedingly of the Vedagreat merit, a continual interruption villages and in towns, and study (is prescribed) (the Veda-study must) always (cease) when any kind of foul smell</p>
+<p>(is perceptible).</p>
+<p>In a village where a corpse lies, in the pre- 108. sence of a (man who as unrighteously as lives 6udra, while (the sound of) weeping heard), and in a crowd of men the (recitation of the Veda must be) stopped.</p>
+<p>water, during middle the part the</p>
+<p>109.</p>
+<p>while he voids excrements, impure, night, and partaken has of a funeral after dinner, a man must not even think heart</p>
+<p>(of the his sacred texts).</p>
+<p>no. A learned Brahma^a not the shall recite Veda during three days, when he has accepted an invitation to a (funeral rite) in honour of one ancestor (ekoddish^a), or when the king has become impure through a birth or death his family (sutaka), or when Rahu by an eclipse makes the moon impure.</p>
+<p>in. As long as the smell and the stains of the (food given) in honour of one ancestor remain on the body of a learned Brahma/za, so long he must not recite the Veda.</p>
+<p>112. While lying on bed, while his feet are sits on his hams with raised (on a bench), while he a cloth tied round his knees, let him not study, nor when he has eaten meat or food given by a person impure on account of a birth or a death, 107. With respect to this verse, see especially Baudh. II, 6,33-34. 109. Medh. mentions a var. lect. udaye, sunrise,' for udake,<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">6</a></sup> IV, n8.</p>
+<p>147</p>
+<p>113. Nor during a fog, nor while the sound arrows is audible, nor during both the twilights, nor the new-moon day, nor on the fourteenth and the eighth (days of each half-month), nor on the full-moon day. 114. The new-moon day destroys the teacher, the pupil, the eighth and fourteenth (day) the the full-moon days (destroy of) the Veda all remembrance let him therefore avoid (reading on) those (days). 115. A Brahma^a</p>
+<p>(the Veda)</p>
+<p>not shall recite during a dust-storm, nor sky while the preternaturally red, nor while jackals howl, nor while the barking of dogs, the braying donkeys, or the grunting of camels (is heard), nor while (he is seated) in a company.</p>
+<p>Let him not study near a burial-ground, nor</p>
+<ol>
+<li>near a village, nor in a cow-pen, nor dressed in a garment which he wore during conjugal intercourse, nor after receiving a present at a funeral sacrifice.</li>
+</ol>
+<p>117. Be it an animal or a thing inanimate, whatever be the (gift) at a .Sraddha, let him not, having the Veda for the hand of a just accepted it, recite is his mouth. BrahmaTza</p>
+<p>118. When the village has been beset by robbers, and when an alarm has been raised by fire, let him know</p>
+<p>Veda-study must that interrupted</p>
+<p>(the until the same hour (on the next day), and on (the occurrence of) all portents.<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">7</a></sup><sup id="fnref:p290-2"><a class="footnote-ref" href="#fn:p290-2">8</a></sup><sup id="fnref:p290-3"><a class="footnote-ref" href="#fn:p290-3">9</a></sup> 148</p>
+<p>IV, 119. 119. On the Upakarman and occasion</p>
+<p>(the (of) the Vedotsarga an omission (of the Veda-study)</p>
+<p>been but on days has the three prescribed, for Ash/akas and on the last nights of the seasons for a day and a night.</p>
+<p>recite the Veda on horseback,</p>
+<p>Let him not</p>
+<p>1 20. nor on a tree, nor on an elephant, nor in a boat (or ship), nor on a donkey, nor on a camel, nor standing on barren ground, nor riding in a carriage,</p>
+<p>121. Nor during a verbal altercation, nor during camp, mutual nor nor during assault, battle, nor when he has just eaten, nor during an nor with sour nor vomiting, after indigestion, eructations,</p>
+<p>122. Nor without from permission receiving house), nor while the wind guest (who stays his blows vehemently, nor while blood flows from his body, nor when he is wounded by a weapon.</p>
+<p>123. Let him never the i*%-veda or the recite Ya^ur-veda while the Saman (melodies) are heard day and him all Veda-study stop for (let finishing a Veda reciting an after night)</p>
+<p>after Ara/zyaka.</p>
+<p>124. The i?zg-veda declared sacred to men, and the Ya^ur-veda sacred the the gods, S&amp;ma-veda sacred to the manes</p>
+<p>; hence the sound of the latter is impure (as it were). 119. The Ash/akas four days the Ash/aka are the three for *Sraddhas, which differently by are placed writers see different Weber, Die Nakshatras II, 337.</p>
+<p>Nar. interprets na vivade na kalahe by</p>
+<p>'neither during I2i. dispute on legal matters nor during an altercation.'</p>
+<p>'Is impure is not really impure, but it were)/ i.e. 124. when heard, one must not in the presence of study, just some impure thing or person' (Medh.).</p>
+<p>1 49 IV, 130.</p>
+<p>125. Knowing this, the learned daily repeat first in due order the essence of the three (Vedas) and afterwards the (text of the) Veda. 126. Know that (the Veda-study must be)</p>
+<p>internight, when a day and a rupted for cattle, a frog, cat, a dog, a snake, an ichneumon, or a rat pass between (the teacher and his pupil).</p>
+<p>Let a twice-born man always carefully inter- 127.</p>
+<p>viz.) when the Veda-study on two rupt</p>
+<p>(occasions, is impure, and when he the place where he recites himself unpurified.</p>
+<p>128. A twice-born man who is a Snataka shall remain chaste on the new-moon day, on the eighth (lunar day of each half-month), on the full-moon day T and on the fourteenth, even (if they fall) in the period (proper for conjugal intercourse).</p>
+<p>him 129. Let not bathe</p>
+<p>(immediately)</p>
+<p>after meal, nor when he in the middle of the sick, nor night, nor frequently dressed garments, his all in a pool which he does not perfectly know. nor 130. Let him not intentionally step on the shadow of) the gods, of a Guru, of a king, of a of (images teacher, of a reddish-brown animal, Snataka, of his or of one who has been initiated to the performance of a 6rauta sacrifice (Dtkshita).<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">10</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">11</a></sup> 150</p>
+<ol>
+<li>131. At midday and at midnight, after partaking of meat at a funeral dinner, and in the two twilights let him not stay long on a cross-road. 132. Let him intentionally on not things step body, on water used used for cleansing the for a bath, on urine or ordure, on blood, on mucus, and on anything spat out or vomited. 133. Let him not show particular attention to an enemy, to the friend of an enemy, to a wicked man, to a thief, or to the wife of another man.</li>
+</ol>
+<p>1 34. For this world there is nothing so detrimental long criminal conversation with life another man's wife.</p>
+<p>Let him who desires prosperity, indeed,</p>
+<ol>
+<li>never despise a Kshatriya, a snake, and a learned Brahma/m, be they ever so feeble.</li>
+</ol>
+<p>Because these three, when treated with</p>
+<p>136.</p>
+<p>disrespect, may utterly destroy him</p>
+<p>; hence a wise man must never despise them.</p>
+<p>Let him not despise himself on account of</p>
+<p>137.</p>
+<p>let him former death seek fortune, failures until nor despair of gaining</p>
+<p>Let him say what true, let him say what</p>
+<ol>
+<li>is pleasing, let him utter no disagreeable truth, and let him utter no agreeable falsehood that is the eternal law.</li>
+</ol>
+<p>Medh.</p>
+<p>is not clearly explained by Gov., KulL, and Ragh. animal,'</p>
+<p>that 'a brown cow' or 'the Soma creeper' may be meant. thinks Nand. adopts<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">12</a></sup><sup id="fnref:p293-2"><a class="footnote-ref" href="#fn:p293-2">13</a></sup><sup id="fnref:p293-3"><a class="footnote-ref" href="#fn:p293-3">14</a></sup> IV, 145-</p>
+<p>I 5 I 139. (What is) well, let him let him call well, or let him not engage say only;</p>
+<p>in a</p>
+<p>'well'</p>
+<p>useless enmity or dispute with anybody.</p>
+<p>him</p>
+<p>Let not journey too early the 140. morning, nor too late in the evening, nor just during unknown midday nor with</p>
+<p>(comthe</p>
+<p>(heat), alone, nor with panion), nor</p>
+<p>.Sttdras.</p>
+<p>those who him have</p>
+<p>Let not insult 141. dundant limbs, nor those limbs or are deficient very aged men, of knowledge, nor nor destitute those who have no beauty or wealth, nor those who are of low birth. 142. A Brahma^a who is impure must not touch</p>
+<p>Brahma^a, hand with cow, nor, his fire; being in good health, let him look at the luminaries in the sky, while he is impure.</p>
+<p>If he has touched these, while impure, let 143.</p>
+<p>his hand him always water sprinkle with the his limbs, and the navel. organs of sensation, all 144. Except when must sick he not touch the cavities (of the body) without a reason, and he must avoid (to touch) the hair on the secret (parts). 145. Let him eagerly follow the (customs which of good auspicious and conduct, be the rule are) careful of purity, and control all his organs, let him mutter (prayers) and, untired, daily offer oblations in the fire.</p>
+<p>Gaut. IX, 19-20; Vi. LXXI, 57; Ya^w.</p>
+<p>I, 32, 11-14; 139. Ap.</p>
+<p>l Only/ i.e. even if things go wrong.</p>
+<p>I follow I, 132</p>
+<p>; Gaut. IX, 32. Nar.'s explanation, which is the only correct one</p>
+<p>\: bhadraw vastuto<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">15</a></sup> 152</p>
+<p>TV, 746. 146. No calamity happens those who eagerly follow auspicious customs and the rule of good conduct, to those who are always careful of purity, and to those who mutter (sacred texts) and offer burnt-oblations.</p>
+<p>Let without mutter the him,</p>
+<p>147.</p>
+<p>tiring, Veda at the proper time</p>
+<p>; for they declare that to be highest duty other</p>
+<p>(observances)</p>
+<p>are one's</p>
+<p>(all) called secondary duties. 148. By daily reciting the Veda, by (the observance purification, by (practising) austeriof the rules ties, and by doing no injury to created beings, one (obtains the faculty of) remembering former births.</p>
+<p>149. He who, recollecting his former existences, bliss by the again recites the Veda, gains endless continual study of the Veda.</p>
+<p>Let him always offer on the Parva-days ob-</p>
+<p>1 50. lations to Savitrz and such as avert evil omens, and on the Ash/akas and Anvash/akas let him constantly worship the manes.</p>
+<p>Far from his dwelling let him remove urine</p>
+<p>151.</p>
+<p>(let him remove) the water used (and ordure), far for washing his feet, and far the remnants of food and the water from bath.</p>
+<p>his morning him</p>
+<p>Early the only void</p>
+<p>152.</p>
+<p>let 146. Vas. XXVI, 14.</p>
+<p>Gaut. IX, 72.</p>
+<p>147.</p>
+<p>Vi. LXXI, 86.</p>
+<p>Nand. reads savitrya, 'with the 150.</p>
+<p>Savitri/ for</p>
+<p>Savitrz',' and Nar. has the same explanation. savitran,<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">16</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">17</a></sup><sup id="fnref:p295-3"><a class="footnote-ref" href="#fn:p295-3">18</a></sup><sup id="fnref:p295-4"><a class="footnote-ref" href="#fn:p295-4">19</a></sup><sup id="fnref:p295-5"><a class="footnote-ref" href="#fn:p295-5">20</a></sup><sup id="fnref:p295-6"><a class="footnote-ref" href="#fn:p295-6">21</a></sup></p>
+<p>I 53 IV, i59clean decorate body), bathe, his</p>
+<p>(his teeth, faeces, apply collyrium to his eyes, and worship the gods.</p>
+<p>let him go to visit 153. But on the Parva-days the (images of the) gods, and virtuous Brahma^as, and the country), for the sake of proruler (of the tection, as well as his Gurus.</p>
+<p>Let him reverentially salute venerable men 154.</p>
+<p>visit him), give them his own let him (who seat, and, when they near them with joined hands sit leave, (accompany them), walking behind them. 155. Let him, untired, follow the conduct of viroccupations, which tuous men, connected with his has been fully declared in the revealed texts and in the sacred tradition (Smrz'ti) and is the root of the sacred law.</p>
+<p>156. Through virtuous conduct he obtains long-through conduct virtuous desirable offspring, life, through virtuous conduct imperishable wealth virtuous conduct destroys effect of) inauspicious</p>
+<p>(the marks.</p>
+<p>157. For a man of bad conduct is blamed among misfortunes, people, constantly suffers afflicted diseases, and with short-lived.</p>
+<p>158. A man who follows the conduct of the virand from has envy, free lives tuous, faith hundred years, though he be entirely destitute auspicious marks.</p>
+<p>159. Let him undertakings avoid carefully all of) which depends on others</p>
+<p>; but (the success let</p>
+<p>Medh. omits verses 153-158. 153. Ap.</p>
+<p>I, 31, 21-22.</p>
+<p>155. Vas. LXXI, 90</p>
+<p>; Y&amp;gn. 154. Baudh. II,</p>
+<p>I, 154.</p>
+<p>6, 35.</p>
+<p>Vi. LXXI, 91.</p>
+<p>157. Vas. VI, 156. Vas. VI, 7;</p>
+<p>Vi. LXXI, 92.</p>
+<p>Vas. VI, 8; 158. 154</p>
+<p>IV, 160. him accomplishment eagerly pursue that</p>
+<p>(the which depends on himself.</p>
+<p>Everything that depends on others 1 60.</p>
+<p>(gives) pain, everything that depends oneself</p>
+<p>(gives) pleasure; know that this definition of is the short pleasure and pain.</p>
+<p>161. When performance of an act gladdens the his heart, let him perform it with diligence</p>
+<p>; but let him avoid the opposite.</p>
+<p>Let him offend the teacher who never</p>
+<p>162.</p>
+<p>him, nor him who explained the Veda, nor itiated father and mother, nor (any other) Guru, nor his any men</p>
+<p>Brahma^as, cows, nor nor performing austerities.</p>
+<p>him</p>
+<p>163. Let avoid atheism, cavilling the contempt want Vedas, the gods, hatred, modesty, pride, anger, and harshness.</p>
+<p>Let him, when angry, not raise a stick against</p>
+<ol>
+<li>another man, nor strike (anybody) except a son or a u those two he may beat pupil in order correct them. 161. This acts or cases where there rule refers to indifferent an option;</li>
+</ol>
+<p>see above, II, 12.</p>
+<p>hiwsyat, Met him 162.</p>
+<p>Yagii.</p>
+<p>I, 157-158.</p>
+<p>never offend'</p>
+<p>Nand.), means according<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">22</a></sup><sup id="fnref:p297-2"><a class="footnote-ref" href="#fn:p297-2">23</a></sup><sup id="fnref:p297-3"><a class="footnote-ref" href="#fn:p297-3">24</a></sup><sup id="fnref:p297-4"><a class="footnote-ref" href="#fn:p297-4">25</a></sup><sup id="fnref:p297-5"><a class="footnote-ref" href="#fn:p297-5">26</a></sup></p>
+<p>I 55 IV, 172.</p>
+<p>165. A twice-born man who has merely threatened a Brahma^a with the intention of (doing him)</p>
+<p>injury, will wander about for a hundred a corporal years in the Tamisra hell.</p>
+<p>166. Having him intentionally struck anger, even with a blade of grass, he will be born during in the wombs (of such beings twenty-one existences where men are born in punishment of their) sins.</p>
+<p>167. A man who in his folly caused blood to flow from the body of a Brahma/za who does not attack him, will suffer after death exceedingly great pain.</p>
+<p>168. As many particles of dust as the blood takes up from the ground, during so many years the spiller of the blood will be devoured by other (animals) in the next world.</p>
+<p>169. A wise man should therefore never threaten nor strike him even with a blade of a Brahma^a, grass, nor cause his blood to flow.</p>
+<p>Neither a man who (lives) unrighteously, nor</p>
+<p>1 70. he who (acquires) wealth (by telling) falsehoods, nor he who always delights in doing injury, ever attain happiness in this world.</p>
+<p>171. Let him, though suffering in consequence of his righteousness, never turn his heart to unrightefor he speedy overthrow of will see the ousness; unrighteous, wicked men.</p>
+<p>Unrighteousness, practised world, this</p>
+<p>172.</p>
+<p>fruit, like a cow does not at once produce</p>
+<p>; but its roots of him who advancing slowly, off the it cuts committed</p>
+<p>Gaut. XXI, 20-22; Y&amp;gn. 165-167,</p>
+<p>I, 155.</p>
+<p>benefits by a cow/ i.e. 'which once</p>
+<p>'Like 172.</p>
+<p>yields its</p>
+<p>Medh. ; KulL, and Ragh, take gau/2 milk, &amp;c.' (Gov,, Nar., Nand.). 156</p>
+<p>IV, 173.</p>
+<p>If (the punishment falls) not on (the offender) 1 73.</p>
+<p>(it falls) on his sons, if not on the sons, (at himself, least) on his grandsons</p>
+<p>; but an iniquity (once) comto him who never produce mitted, fails fruit wrought 174. He prospers for a while through unrighteousness, then he gains great good fortune, next he but conquers enemies, perishes his last) (branch and)</p>
+<p>root.</p>
+<p>Let him always delight in truthfulness, (obe- 175.</p>
+<p>conduct worthy of an dience the sacred law, Aryan, and purity let him chastise his pupils accordlet him keep to the sacred law his speech, his ing arms, and his belly under control.</p>
+<p>176. Let him of) wealth avoid</p>
+<p>(the acquisition and if they are</p>
+<p>(the desires, gratification his)</p>
+<p>and even opposed the sacred lawful acts law, which may cause pain in the future or are offensive to men.</p>
+<p>1 7 7. Let him not be uselessly active with his hands and feet, or with his eyes, nor crooked (in his ways), others by deeds or even idly, nor nor talk injure think of it.</p>
+<p>holy men</p>
+<p>Let him walk path that 178.</p>
+<p>earth/ i.e. 'which does not at once yield a in its other sense, 'the harvest/ but mention the first explanation too.</p>
+<p>It is not impossible that the word has to be taken both ways, and that the author wishes it both a sadharmya and a vaidharmyadn'sh/anta. to give with</p>
+<p>Gaut. IX, 50, 68-69. 175.</p>
+<p>; Vi. LXXI, 84-85</p>
+<p>As an</p>
+<p>; Y&amp;gn.</p>
+<p>Gaut. IX, 47, 73</p>
+<p>I, 156. 176.<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">27</a></sup><sup id="fnref:p299-2"><a class="footnote-ref" href="#fn:p299-2">28</a></sup><sup id="fnref:p299-3"><a class="footnote-ref" href="#fn:p299-3">29</a></sup></p>
+<p>1 57</p>
+<ol>
+<li>which fathers and followed grandfathers his his while he walks in that, he will not suffer harm. 1 79. With an officiating or a domestic priest, with uncle, a guest and a dea teacher, with a maternal infants, aged and men, with with pendant, sick learned men, with his paternal relatives, connexions by marriage and maternal relatives, 180. With his father and his mother, with female his son and his wife, relatives, with a brother, with let him not with his daughter and with his slaves, have quarrels.</li>
+</ol>
+<p>If he avoids quarrels with these persons, he 181.</p>
+<p>sins, and by suppressing will be freed from</p>
+<p>(all)</p>
+<p>all such</p>
+<p>(quarrels) a householder conquers all the following worlds. 182. The world teacher the lord the Brahman, the father has power over the world of the Lord of created beings (Pra^apati), a guest rules over the world of Indra, and the priests over the world of the gods. 183. The female relatives (have power) over the relatives over world of the Apsarases, the maternal that of the Visve Devas, the connexions by marriage over that of the waters, the mother and the maternal uncle over the earth.</p>
+<p>sick men must be</p>
+<p>Infants, aged, poor and 184. considered as rulers of the middle sphere, the eldest 179-184. YSgn.</p>
+<p>I, 157-158.</p>
+<p>may mean men/</p>
+<p>Vaidyai^,</p>
+<p>'with learned</p>
+<p>'with also 179. physicians.' 181. Instead of etair gita.u £a, ' by suppressing (all) such (quarrels),</p>
+<p>Ragh,), Nar. and Nand. read (Medh.,</p>
+<p>Gov., etair gitas</p>
+<p>Kull., 'allowing himself to be conquered by these,'</p>
+<p>i.e. 'by bearing with</p>
+<p>This reading, though attested than these less well the persons.'</p>
+<p>is perhaps vulgata, preferable, I58</p>
+<p>IV, 185. brother as equal to one's father, one's wife and one's son as one's own body,</p>
+<p>185. One's slaves as one's shadow, one's daughter</p>
+<p>; hence if one as the highest object of tenderness offended by (any one of) these, one must bear without resentment.</p>
+<p>186. Though learning and sanctity) he his may be him not accept presents, entitled let attach himself (too much) to that (habit)</p>
+<p>; for through his accepting (many) presents the divine light in him is soon extinguished.</p>
+<p>187. Without full knowledge of the rules, prescribed by the law acceptance sacred the for presents, a wise man should not take anything, even though he may pine with hunger.</p>
+<p>ignorant (man) who</p>
+<p>But accepts</p>
+<p>188.</p>
+<p>gold, land, a horse, a cow, food, a dress, sesamum-grains, is reduced to ashes like (a piece (or) clarified butter, of) wood.</p>
+<p>189. Gold and food land destroy longevity, his and a cow his body, a horse eye(sight), a garhis ment his skin, clarified butter his energy, sesamum-grains his offspring.</p>
+<p>190. A Brahma/za who neither performs austerities nor studies the Veda, yet delights in accepting gifts,</p>
+<p>(he who sinks with</p>
+<p>(donor the hell), just as into in) a boat made of stone cross over attempts submerged) in the water.</p>
+<p>191. Hence an ignorant (man) should be afraid of accepting any presents</p>
+<p>; for by reason of a very small hell) as a cow (gift) even a fool sinks into a</p>
+<p>(into morass.</p>
+<p>186. Vi. LVII, 6-7.</p>
+<p>187. Vi. LVII,</p>
+<p>188. Y&amp;gn.</p>
+<p>191. Yagn.</p>
+<p>I, 201.</p>
+<p>I, 202.</p>
+<p>1 59 IV, 198. 192. (A man) who knows the law should not offer even water to a Brahma/za who acts like a cat, nor to a Brahma^a who to one like a heron, nor acts who is unacquainted with the Veda. 193. For property, though earned in accordance with prescribed rules, which is given to these three in the next world misery both to causes (persons), the giver and to the recipient.</p>
+<p>194. As he who (attempts cross water boat of stone sinks (to the bottom), even so an ignorant donor and an ignorant donee sink low.</p>
+<p>195. (A man) who, ever covetous, displays the flag of virtue, (who is) a hypocrite, a deceiver of the doing people, intent</p>
+<p>(and)</p>
+<p>detractor injury, (from the merits) of all men, one must know to be one who acts like a cat.</p>
+<p>196. That Brahma/za, who with downcast look, of solely intent on attaining his a cruel disposition, is one who own dishonest and ends, falsely gentle, acts like a heron.</p>
+<p>197. Those Brahma^as who act like herons, and those who display the characteristics of cats, fall in consequence of that wicked mode of acting into (the hell called) Andhatamisra.</p>
+<p>198. When he has committed a sin, let him not 192. Vi. XCIII,</p>
+<p>195. Vi. XCIII, 196-200. Vi. XCIII, 9-13.</p>
+<p>translated the word baka or vaka by</p>
+<p>I have everywhere 196.<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">30</a></sup> l6o</p>
+<p>TV, 199. perform a penance under the pretence (that the act is intended to gain) spiritual merit, (thus) hiding his sin under (the pretext of) a vow and deceiving women and .Siidras.</p>
+<p>199. Such Brahma;2as are reprehended after death</p>
+<p>(life) by those who expound the Veda, and this and a vow, performed under a false pretence, goes to the Rakshasas.</p>
+<p>200. He who, without being a student, gains his livelihood by (wearing) the dress of a student, takes upon himself the guilt of (all) students and is born again in the womb of an animal.</p>
+<p>Let him never bathe in tanks belonging</p>
+<ol>
+<li>other men if he bathes (in such a one), he is tainted by a portion of the guilt of him who made the tank.</li>
+</ol>
+<p>202. He who uses without permission a carriage, a bed, a seat, a well, a garden or a house belonging to an(other man), takes upon himself one fourth of (the owners) guilt.</p>
+<p>Let him always bathe in ponds,</p>
+<p>203.</p>
+<p>rivers, dug by the gods (themselves), in lakes, and in w raterholes or springs.</p>
+<p>204. A wise man should constantly discharge the paramount duties (called yama), but not always the for he who minor ones</p>
+<p>(called niyama)</p>
+<p>does not may be performed either by a sinner in order to atone for a crime or by a guiltless man in order to gain see Baudh.</p>
+<p>spiritual merit Ill, 8, 27-31. 201. Vi. LXIV, 1; Y&amp;gn.</p>
+<p>I, 159; Baudh. II, 202. Yagn.</p>
+<p>I, 160; Baudh. II,</p>
+<p>6, 29.</p>
+<p>203. Vi. LXIV, 16; Y&amp;gn.</p>
+<p>I, 159.</p>
+<p>Garta, 'water-holes' (Gov., Nar.), means according to KulL, who quotes a verse of the .Oan-</p>
+<p>' a brook/ dogya-parlrish/a, Nand., and Ragh.,</p>
+<p>Ill, 313- 204. Regarding the two classes of duties, see Yagii.</p>
+<p>Though the commentators give various explanations of yama 314.</p>
+<p>RULES FOR A</p>
+<p>SNATAKA.</p>
+<p>l6l IV, 2 to. discharge the former, while he obeys the latter alone, becomes an outcast. 205. A Brahma^a must never eat (a dinner given)</p>
+<p>offered by one who that not a at a sacrifice .Srotriya, by one who for a multitude sacrifices men, by a woman, or by a eunuch. 206. When those persons sacrificial viands offer is unlucky for holy (men) and in the disfire, let him therefore avoid pleases the gods</p>
+<p>Let him never eat (food given) by 207.</p>
+<p>intoxiin which sick (men), nor that cated, angry, or hair nor what has been touched found, insects are intentionally with the foot, 208. Nor at which slayer of a learned that the Brahma^a that which has been has nor looked, touched by a menstruating woman, nor that which has been pecked at by birds or touched by a dog,</p>
+<p>209. Nor food at which a cow has smelt, nor particularly that which has been offered by an invitation all comers, nor that (given) by a multitude or by to be bad by a harlots, nor that which is declared learned (man),</p>
+<p>210. Nor the food</p>
+<p>(given) by a thief, a musician,^ usurer, one who has been carpenter, initiateajl (for the performance of a .SYauta sacrifice), a miser,!/ one bound with fetters, and niyama, is highly probable is right in supposing that</p>
+<p>Kull. Manu to have held the same opinion as Ya^w.<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">31</a></sup><sup id="fnref:p304-2"><a class="footnote-ref" href="#fn:p304-2">32</a></sup><sup id="fnref:p304-3"><a class="footnote-ref" href="#fn:p304-3">33</a></sup><sup id="fnref:p304-4"><a class="footnote-ref" href="#fn:p304-4">34</a></sup> l62</p>
+<p>IV, 211.</p>
+<p>211. By one accused of a mortal sin (Abhi^asta), a hermaphrodite, an unchaste woman, or a hypocrite, nor (any sweet thing) that has turned sour, nor what has been kept a whole night, nor food) of a</p>
+<p>(the .Sudra, nor the leavings (of another man),</p>
+<p>212. Nor (the food given) by a physician, a hunter, a cruel man, one who eats the fragments (of another's meal), nor the food of an Ugra, nor that prepared for a woman in childbed, nor that (given at a dinner) where</p>
+<p>(a guest rises) prematurely (and) sips water, nor that (given by a woman) whose ten days of impurity have not elapsed, 213. Nor (food) given without due nor respect, (that which contains) meat eaten for no sacred purpose, nor (that given) by a female who has no male (relatives), nor the food of an enemy, nor that (given) by the lord of a town, nor that (given) by outcasts, nor that on which anybody has sneezed</p>
+<p>' bound with ciples, and because niga^/a does not mean fetters,' as</p>
+<p>Nand.</p>
+<p>other commentators assume.</p>
+<p>adds the that the correct is found in some southern MSS. reading is nigalena, which 211. £udrasyo&gt;£Mish/am eva £a, 'nor (the food) of a -Sudra, nor the leavings (of any other man)/ (Kull., Nar.)</p>
+<p>' the leavings of in order to show that a very heavy a 6"udra,' which are mentioned penance has to be performed (Medh., Ragh.)</p>
+<p>' that food which a eaten, and has a remnant</p>
+<p>.Sudra has the dish'</p>
+<p>left</p>
+<p>Medh. mentions (Gov., Nand., Medh.,<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">35</a></sup><sup id="fnref:p305-2"><a class="footnote-ref" href="#fn:p305-2">36</a></sup><sup id="fnref:p305-3"><a class="footnote-ref" href="#fn:p305-3">37</a></sup><sup id="fnref:p305-4"><a class="footnote-ref" href="#fn:p305-4">38</a></sup><sup id="fnref:p305-5"><a class="footnote-ref" href="#fn:p305-5">39</a></sup></p>
+<p>163 IV, 221. 214. Nor the food (given) by an informer, by one who habitually tells falsehoods, or by one who sells for) sacrifices, nor the food (given) by (the rewards an actor, a tailor, or an ungrateful (man), 215. By a blacksmith, a Nishada, a stage-player, a goldsmith, a basket-maker, or a dealer in weapons, 216. By of hunting dogs, trainers publicans, pitiless (man), and a man washerman, a dyer, a whose house (lives) a paramour (of his wife), 21 7. Nor (the food given) by those who knowingly bear with paramours (of their wives), and by those who are ruled by women, nor food all matters men) whose (given days of impurity ten account of a death have not passed, nor that which is unpalatable. 218. The food of a king impairs his vigour, the food of a</p>
+<p>»5udra his excellence sacred learning, the food of a goldsmith that of his longevity, leather-cutter his fame</p>
+<p>219. The food of an artisan destroys his offspring, that of a washerman his (bodily) strength</p>
+<p>; the food of a multitude and of harlots excludes him from (the higher) worlds.</p>
+<p>220. The food of a physician</p>
+<p>(is as vile as) pus, unchaste woman (equal of an to) semen, that that as) ordure, and that of a dealer of a usurer (as vile in weapons (as bad as)</p>
+<p>dirt.</p>
+<p>221. The food of those other persons who have<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">40</a></sup><sup id="fnref:p306-2"><a class="footnote-ref" href="#fn:p306-2">41</a></sup><sup id="fnref:p306-3"><a class="footnote-ref" href="#fn:p306-3">42</a></sup><sup id="fnref:p306-4"><a class="footnote-ref" href="#fn:p306-4">43</a></sup> 164</p>
+<p>IV, 222.</p>
+<p>such whose food been successively enumerated must not be eaten, the wise declare (to be as impure as) skin, bones, and hair.</p>
+<p>If he has unwittingly eaten the food of one</p>
+<p>222.</p>
+<p>days if he of those, (he must) fast has three for swallowed)</p>
+<p>semen, eaten</p>
+<p>(has intentionally, must perform</p>
+<p>KriMkra. ordure, urine, penance.</p>
+<p>223. A</p>
+<p>Brahma^a who knows must</p>
+<p>(the law)</p>
+<p>who cooked not food eat</p>
+<p>(given)</p>
+<p>.Sudra performs</p>
+<p>6raddhas but, on failure</p>
+<p>(other)</p>
+<p>of subsistence, he may means accept raw</p>
+<p>(grain), sufficient for one night (and day).</p>
+<p>224. The gods, having considered (the respective and merits)</p>
+<p>niggardly</p>
+<p>^rotriya of a liberal of both be equal usurer, declared the food quality). 225. The Lord of created beings (Pra c^apati) came</p>
+<p>' Do not make that equal, which and spake to them,</p>
+<p>The unequal.</p>
+<p>food of that</p>
+<p>(usurer)</p>
+<p>liberal</p>
+<p>(man) purified other faith</p>
+<p>(that the) defiled by a want of faith/</p>
+<p>Let him, without tiring, always 226.</p>
+<p>offer sacrifices and perform works of charity with faith for made and works offerings charitable with faith and with lawfully-earned money,</p>
+<p>(procure)</p>
+<p>endless rewards.</p>
+<p>Let him always practise, according</p>
+<p>227.</p>
+<p>his</p>
+<p>XXIII,</p>
+<p>Regarding</p>
+<p>KriMkra, penance, 222.</p>
+<p>Gaut.</p>
+<p>23-24.</p>
+<p>the see below, XI, 211.</p>
+<p>' who performs no *&#36;raddhas,' by</p>
+<p>Nar. explains a^raddhina^, 224. i destitute of faith,' and Nand. writes ajraddhina^.</p>
+<p>Vas. XIV, 17. 224-225. Baudh. I, 10, 5 226-227. Gov. gives and explains 226a and 227b only.</p>
+<p>165 IV, 234ability, with a cheerful heart, the duty of liberality, both by sacrifices and by charitable works, if he finds a worthy recipient (for his gifts).</p>
+<p>let him always give some-</p>
+<p>If he</p>
+<p>228.</p>
+<p>asked, thing, be little, without grudging it ever so for will (perhaps) be found who saves worthy recipient him from all</p>
+<p>(guilt).</p>
+<p>229. A giver of water obtains the satisfaction (of his hunger and thirst), a giver of food imperishable happiness, a giver of sesamum desirable offspring, a giver of a lamp a most excellent eyesight.</p>
+<p>230. A giver of land obtains land, a giver of gold long life, a giver of a house most excellent mansions, a giver of silver (rupya) exquisite beauty (rupa),</p>
+<p>231. A giver of a garment a in the world place of the moon, a giver of a horse (asva) a place in the world of the A^vins, a giver of at draught-ox great good fortune, a giver of a cow the world of the sun</p>
+<p>232. A giver or of a bed a of a carriage wife, a giver of protection supreme dominion, a giver of of the Veda (brahman) grain eternal bliss, a giver union with Brahman 233. The of the Veda surpasses other gift all gifts, water, food, cows, land, clothes, sesamum, gold, and clarified butter. 234. For whatever purpose (a man) bestows any gift, for that same purpose he receives (in his next birth) with due honour its (reward).</p>
+<p>Vas. XXX;</p>
+<p>Vi. XCI-XCII</p>
+<p>; Ya^l</p>
+<p>I, 201, 203-212. 226-235.</p>
+<p>Nar., and Ragh. 234. Medh., verse</p>
+<p>Gov., take the differently.<sup id="fnref:p308-1"><a class="footnote-ref" href="#fn:p308-1">44</a></sup> I 66</p>
+<p>IV, 233.</p>
+<p>he who</p>
+<p>Both respectfully receives 235.</p>
+<p>gift), and he who it, go to heaven respectfully bestows in the contrary case (they both fall) into hell.</p>
+<p>Let him not be proud of his austerities; 236.</p>
+<p>let him after he has not falsehood offered a utter let him not speak ill of Brahma/zas, though sacrifice</p>
+<p>; when he has bestowed he be tormented (by them) (a gift), let him not boast of it. 237. By sacrifice becomes vain, by falsehood self-complacency (the reward for)</p>
+<p>austerities lost, longevity by speaking evil of Brahma;/as, and</p>
+<p>(the reward of) a gift by boasting.</p>
+<p>any him</p>
+<p>Giving pain 238.</p>
+<p>creature, let slowly accumulate merit, for the sake spiritual a companion next world, just acquiring)</p>
+<p>the the white ant (gradually raises its) hill.</p>
+<p>For next world father, nor the neither 239. mother, nor wife, nor sons, nor relations stay to be his companions spiritual merit alone remains (with him).</p>
+<p>being born</p>
+<p>Single each 240.</p>
+<p>single dies reward of it enjoys (the single virtue;</p>
+<p>single its) (it suffers the punishment of its) sin.</p>
+<p>241. Leaving the dead body on the ground like a log of wood, or a clod of earth, the relatives part with averted faces</p>
+<p>; but spiritual merit follows the (soul).</p>
+<p>Let him slowly accumualways</p>
+<p>242.</p>
+<p>therefore it may be order late spiritual merit,</p>
+<p>(that his) companion death)</p>
+<p>with merit</p>
+<p>(after for his companion gloom traverse will difficult traverse.</p>
+<p>243. (That companion) speedily conducts the man who devoted duty and sins by effaces his</p>
+<p>1 67 TV, 250.</p>
+<p>world, radiant and clothed the next austerities, to with an ethereal body.</p>
+<p>Let him, who desires to race, ever raise his 244. form connexions with the most excellent (men), and shun all low ones. 245. A Brahma/za who always connects himself with the most excellent (ones), and shuns all inferior ones, (himself) becomes most by an distinguished opposite conduct he becomes a 6udra. 246. He who is persevering, gentle, (and) patient, of men the company of cruel conduct, and shuns does no injury (to living creatures), gains, if he conmanner, by that controlling stantly lives his organs and by liberality, heavenly bliss. 247. He may accept from any (man), fuel, water, roots, fruit, food offered without asking, and honey, gift (which consists in) a promise of prolikewise a tection. 248. The Lord of created beings (Pra^apati) has offered and declared that alms brought (by freely himself) may be accepted even from giver the gift) had not been (asked sinful man, provided (the for or) promised beforehand.</p>
+<p>the manes do not eat 249. During fifteen years (the food) of that man who disdains a (freely-offered gift), nor does the the carry offerings his fire gods). 250. A</p>
+<p>Ku^a perfumes, house, couch, grass,</p>
+<p>; Vas. XIV, 12</p>
+<p>; Vi. LVII, 11.</p>
+<p>I, 18, 1; Gaut. XVII, 5 247. Ap. 248. Ap. 1, 10, 12-14; Vas. XIV, 16; Vi. LVII, 11; Yagri.1, 215.<sup id="fnref:p310-1"><a class="footnote-ref" href="#fn:p310-1">45</a></sup> 1 68</p>
+<p>IV, 251.</p>
+<p>fish, sweet sour milk, water, flowers, jewels, grain, milk, meat, and vegetables let him not reject,</p>
+<p>(if they are voluntarily offered.) 251. He who his Gurus and desires relieve those whom he is bound to maintain, or wishes honour the gods and guests, may accept (gifts) from anybody</p>
+<p>; but he must not satisfy his (own hunger) with such (presents).</p>
+<p>But his Gurus if he are dead, or</p>
+<p>252.</p>
+<p>lives them from house, him, separate</p>
+<p>(another)</p>
+<p>let when he seeks a subsistence, accept (presents) from good men alone.</p>
+<p>His labourer in tillage, a friend of his family,</p>
+<p>253.</p>
+<p>are, among slave, and his cow-herd, his his barber ^Vudras, those whose food he may eat, likewise poor man) who offers himself (to be his slave).</p>
+<p>254. As his character is, as the work is which he desires to perform, and as the manner in which he means to serve, even so (a voluntary slave) must offer himself.</p>
+<p>255. He who describes himself to virtuous (men), a manner the most contrary truth, sinful</p>
+<p>; he is a thief who makes away (wretch) in this world with his own self.</p>
+<p>All things (have their nature) determined by</p>
+<p>256.</p>
+<p>their root, and from speech they speech speech but he who proceed is dishonest with respect speech, is dishonest everything.</p>
+<p>Vas. XIV, 13;</p>
+<p>251. Ap.</p>
+<p>Gaut. XVII,</p>
+<p>Vi. LVII,</p>
+<p>7, 20;</p>
+<p>; Ytign.</p>
+<p>I, 216.</p>
+<p>Vi. LVII,</p>
+<p>252.</p>
+<p>253. Ap.</p>
+<p>Gaut. XVII, 5-6</p>
+<p>Vi. LVII, 16.</p>
+<p>I, 18, 14 denying who his own</p>
+<p>I. e. by is, he</p>
+<p>255.</p>
+<p>destroys really identity.</p>
+<p><em>Scan pages 286–311 of the <a href="https://archive.org/details/wg925">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p286-1">
+<p>the&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-2">
+<p>must be understood with nadi,</p>
+<p>river,' while Gov. speaks ra«i</p>
+<p>The corresponding passage</p>
+<p>&lt; the of a hell called Nadi,</p>
+<p>river.'</p>
+<p>The Vishmi shows</p>
+<p>the Dipanadi</p>
+<p>read</p>
+<p>meant.</p>
+<p>editions</p>
+<p>that</p>
+<p>and Sawhata</p>
+<p>instead</p>
+<p>-Salmali instead</p>
+<p>*Salmala,</p>
+<p>Saz/zghata, Lohadaraka, which Ragh. has also, instead of Loha^araka.</p>
+<p>Vi. LX,</p>
+<p>and</p>
+<p>Ragh. 92. Vas.</p>
+<p>XII,</p>
+<p>the</p>
+<p>Kull.</p>
+<p>say, 'in muhurta, sacred to Brahmi,' or Bharati, the goddess of speech.</p>
+<p>But</p>
+<p>the expression pra^apatya muhurta, this explanation</p>
+<p>is wrong, as used in other Smn'tis, shows.</p>
+<p>Vi. LXXI, 77.</p>
+<p>Gov., Nand., and</p>
+<p>K., avapnuvan,&#160;<a class="footnote-backref" href="#fnref:p286-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-3">
+<p>obtained,'</p>
+<p>read</p>
+<p>with instead of avapnuyu^ (Medh., Kull., Nar., Ragh.).</p>
+<p>Gaut. XVI, 1-2, 40; 95-97. Ap.</p>
+<p>Vas.</p>
+<p>XIII,</p>
+<p>9, 1-3, 10, 2;</p>
+<p>; Vi. XXX, 1-2, 24-25</p>
+<p>I, 12-16</p>
+<p>; Yagn.</p>
+<p>I, 142-144.</p>
+<p>; Baudh. The Upakarman</p>
+<p>of the Brahmamcal</p>
+<p>solemn</p>
+<p>opening</p>
+<p>the school-term, and</p>
+<p>Utsar^ana</p>
+<p>Their</p>
+<p>or Utsarga</p>
+<p>the</p>
+<p>closing.</p>
+<p>its&#160;<a class="footnote-backref" href="#fnref:p286-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>The daily (portion of the) Mantras/ i.e. 'the Gayatri and 100.</p>
+<p>-ZvY/£as, Ya^us, and Samans.' other portions of the is visible) (above-named phenomenon, ing occurs, the rain, day-time and cease), both reading the shall night. 105. Medh. proposes as another explanation of ^yotishaz/z &gt;('opa-&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>when the heavenly lights trouble each other,'</p>
+<p>i. e. obscure sar^-ane, each other, and Nar., Kull., and Ragh. refer the phrase to eclipses.&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>in water/ Eclipses of the sun are of course included.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>arrows/ may also mean&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-2">
+<p>a large lute/ 113. Va«a, 115. Pahktau/ in a company' (Gov., Kull., Nan,&#160;<a class="footnote-backref" href="#fnref:p290-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-3">
+<p>others'), means according to Medh., Nar., and Ragh. ' in the midst of dogs, donkeys,</p>
+<p>Nar. mentions</p>
+<p>the company or camels/</p>
+<p>a third explanation, of unworthy persons' (apahktya).</p>
+<p>sinful to recite the Veda 117.</p>
+<p>after accepting a present at a *Sraddha, as to study after partaking of a funeral dinner.&#160;<a class="footnote-backref" href="#fnref:p290-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>The essence of three (Vedas)/ i.e. the syllable Om and the 125.</p>
+<p>see above, II, 76-77. Gayatri;</p>
+<p>Vi. LXIX, 1; Vas. XII, 21.</p>
+<p>According</p>
+<p>others, quoted 128.</p>
+<p>translated by by Medh., the word</p>
+<p>brahma^ari</p>
+<p>'chaste'</p>
+<p>indicates that a Snataka must also in other respects behave</p>
+<p>like a</p>
+<p>student.</p>
+<p>abstention from honey and meat Medh. thinks</p>
+<p>it possible</p>
+<p>that the may also be indicated.</p>
+<p>&lt; Not</p>
+<p>Vi. LXIV, 3-4,</p>
+<p>; Baudh. II, 6, 25 129. Ap.</p>
+<p>I, 32, 8</p>
+<p>reasons, such as being touched&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>only for</p>
+<p>particular frequently,' i.e. by a^aWala.'</p>
+<p>130. Ya^.</p>
+<p>Babhru, 'a reddish-brown</p>
+<p>I, 152;</p>
+<p>Vi. LXIII, 40.&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>a brown</p>
+<p>the former view, and Nar.</p>
+<p>it by</p>
+<p>explains creature.'</p>
+<p>Vi. LXIII, 41</p>
+<p>Apasnanam,&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-2">
+<p>water used for</p>
+<p>; Y&amp;gfi. I, 152, 132. a bath,' means according to Nar. and Nand.&#160;<a class="footnote-backref" href="#fnref:p293-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-3">
+<p>water used for washing a corpse/</p>
+<p>137. Vi. LXXI, 76; Ya^w. I, 153. I.35-I3 6 - Y&amp;gn.</p>
+<p>I, 153.</p>
+<p>Vi. LXXI, 73-74; Ya^il. I, 132.</p>
+<p>Gaut. IX, 68; 138.&#160;<a class="footnote-backref" href="#fnref:p293-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>(let him ya/^obhanaw</p>
+<p>I bhadram</p>
+<p>ity eva va 'bhadram</p>
+<p>call)</p>
+<p>api,</p>
+<p>(let him</p>
+<p>that which</p>
+<p>call) well even well what is really well not well.'</p>
+<p>Vi. LXIII, 140. Baudh.</p>
+<p>6, 22-23</p>
+<p>4, 6-7, 9.</p>
+<p>i44. vi - LXXI</p>
+<p>141. Vi. LXXI, 2.</p>
+<p>142. Yzgii. 1, 155. 151. Ap. IX, 39; Ya^w. I, 31, 2-3; Gaut. Avasatha, I, 153.&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>his dwelling/ means according to Kull.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>the room where the fires</p>
+<p>Kull. explains nishekam, 'the water from</p>
+<p>bath,' by are kept.'</p>
+<p>his&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-3">
+<p>seminal impurity.'</p>
+<p>Gov. and Nar. read u^/^ish/annanishekaw&#160;<a class="footnote-backref" href="#fnref:p295-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-4">
+<p>throwing away.' and explain nisheka by tyaga, 152. According to Medh./ others' explained maitram/ defecation/&#160;<a class="footnote-backref" href="#fnref:p295-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-5">
+<p>friendly service/ or by&#160;<a class="footnote-backref" href="#fnref:p295-5" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-6">
+<p>the worship of Mitra.'&#160;<a class="footnote-backref" href="#fnref:p295-6" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>let him (Medh.,</p>
+<p>Gov.</p>
+<p>Nar.,</p>
+<p>Kull.,</p>
+<p>life, when self-defence is never injure them, though they attempt his</p>
+<p>Tapasvina^ means according to Medh. permitted' (see VIII, 350). and Gov.</p>
+<p>those engaged</p>
+<p>performance</p>
+<p>the</p>
+<p>austerities,'</p>
+<p>'all</p>
+<p>sinners who perform penances (Medh.), while the other e.g. even commentators understand</p>
+<p>it to denote&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-2">
+<p>ascetics.'</p>
+<p>Vi. LXXI, 83. 163. Ap.</p>
+<p>Vas. XIII, 41;</p>
+<p>I read with</p>
+<p>I, 30, 25;</p>
+<p>of dambham,&#160;<a class="footnote-backref" href="#fnref:p297-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-3">
+<p>hypocrisy/</p>
+<p>commentators</p>
+<p>stam-</p>
+<p>the</p>
+<p>instead all&#160;<a class="footnote-backref" href="#fnref:p297-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-4">
+<p>want</p>
+<p>to Medh., Gov., and Nar. means bham, which according&#160;<a class="footnote-backref" href="#fnref:p297-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-5">
+<p>want of energy in the fulfilment modesty,' and according to</p>
+<p>Kull. of duties/</p>
+<p>Vi. LXXI, 81-82.</p>
+<p>See also below, VIII, 299-300.</p>
+<p>164.&#160;<a class="footnote-backref" href="#fnref:p297-5" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>a lawful act causing pain in the future/ Medh. adduces example of&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-2">
+<p>the gift of one's whole property.' 177. The last portion of the verse, 'nor injure others, &amp;c.,' may&#160;<a class="footnote-backref" href="#fnref:p299-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-3">
+<p>let him not be</p>
+<p>intent on deeds (calculated) to also be translated, injure others/&#160;<a class="footnote-backref" href="#fnref:p299-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-1">
+<p>heron,' though, like its modern representative bagla, it is used also as a name of the white ibis and of the bittern.</p>
+<p>But from other verses,</p>
+<p>cautiously wading which speak of the baka</p>
+<p>the water</p>
+<p>it would seem that the were afraid of hurting the</p>
+<p>aquatic</p>
+<p>animals, proceedings of the heron, which one can watch</p>
+<p>in India</p>
+<p>at every</p>
+<p>to the proverbial expressions bakavrata and village tank, gave rise bakavratin.</p>
+<p>Several penances, e.g. the ^andraya^a or the lunar penance.</p>
+<p>198.&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>by a £udra/ for</p>
+<p>Nar. mentions 205.</p>
+<p>var.</p>
+<p>judretfa,</p>
+<p>lect. a eunuch/&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-2">
+<p>a multitude,'&#160;<a class="footnote-backref" href="#fnref:p304-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-3">
+<p>a fra- 209. Gov. and Kull. give as an instance of ternity of Brahma^as inhabiting a monastery.'</p>
+<p>I translate baddhasya niga^asya k&amp; according</p>
+<p>to Kull. by 210.&#160;<a class="footnote-backref" href="#fnref:p304-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-4">
+<p>one bound with fetters/ because in the older Sanskrit the</p>
+<p>genitive is occasionally used for the instrumental with passive perfect parti-&#160;<a class="footnote-backref" href="#fnref:p304-4" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>others').</p>
+<p>also a</p>
+<p>var. lect.</p>
+<p>the leavings of any man excepting u£/£/nsh/am aguros tatha,&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-2">
+<p>nor a Guru&#160;<a class="footnote-backref" href="#fnref:p305-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-3">
+<p>a man of the Ugra 212. Ugra</p>
+<p>is explained variously as</p>
+<p>caste' (Medh., Gov.,</p>
+<p>Nar., Nand., Ragh.);</p>
+<p>or, 'a king' (Medh., Gov. the Ma^ari)</p>
+<p>or, 'a man who</p>
+<p>dreadful deeds' (Kull,</p>
+<p>perpetrates Ragh.).&#160;<a class="footnote-backref" href="#fnref:p305-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-4">
+<p>food given by</p>
+<p>Kull. and Gov. seem to take nagaryannam, 213. the lord of a town/ i.e. a king (Medh., Nar., Ragh.), in the sense of&#160;<a class="footnote-backref" href="#fnref:p305-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-5">
+<p>food given by a whole town.' nagarannam,&#160;<a class="footnote-backref" href="#fnref:p305-5" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>others,' quoted by Medh., Nand., and Ragh., 215. According to&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-2">
+<p>one who prostitutes his wife/&#160;<a class="footnote-backref" href="#fnref:p306-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-3">
+<p>an actor,' may also mean ^ailusha, 216. Nraawsa,</p>
+<p>man'</p>
+<p>(Medh.,</p>
+<p>Gov.,</p>
+<p>Nand.,</p>
+<p>Kull.,</p>
+<p>pitiless Ragh.), may also mean&#160;<a class="footnote-backref" href="#fnref:p306-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-4">
+<p>a bard' (Medh., Nar., Ragh.).</p>
+<p>it causes him to be reborn as an animal feeding on pus 220. or other impure substances (Gov.).&#160;<a class="footnote-backref" href="#fnref:p306-4" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p308-1">
+<p>With</p>
+<p>(a man) bestows any whatever</p>
+<p>with</p>
+<p>disposition</p>
+<p>that</p>
+<p>gift, same disposition he</p>
+<p>his next birth</p>
+<p>reward), being</p>
+<p>receives (in</p>
+<p>its</p>
+<p>Nand. omits duly honoured.'</p>
+<p>follows Kull/s explanation, is mentioned by Medh. which</p>
+<p>also.&#160;<a class="footnote-backref" href="#fnref:p308-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p310-1">
+<p>not asked</p>
+<p>Gov., and Nar. take</p>
+<p>for or pro- Medh.,</p>
+<p>apra/foditam,</p>
+<p>sense of 'not promised' only, and</p>
+<p>so does Nand., mised,' in</p>
+<p>the who reads apraveditam.</p>
+<p>Vas. XIV, 18</p>
+<p>Vi. LVII, 12. 249. Ap. 1, 19, 14</p>
+<p>Gaut. XVII, 5; Vas. XIV, 12</p>
+<p>; Vi. LVII, 11; Yagn.</p>
+<p>I, 214. 250.&#160;<a class="footnote-backref" href="#fnref:p310-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="householder-rules-for-a-snataka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. HOUSEHOLDER; RULES FOR A SNATAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. HOUSEHOLDER; RULES FOR A SNATAKA
+</div>
+</div>
+</a>
+<a href="lawful-and-forbidden-food.html" class="md-footer__link md-footer__link--next" aria-label="Next: 12. LAWFUL AND FORBIDDEN FOOD">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+12. LAWFUL AND FORBIDDEN FOOD
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,879 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-wg920-text/eleventh-khandhaka.html">
+<link rel="prev" href="tenth-khandhaka.html">
+<link rel="next" href="twelfth-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. ELEVENTH KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-eleventh-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. ELEVENTH KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1885 -The Sacred Books Of East Vol 20 Of 50 Buddhism Vinaya Texts Part 3 Of 3 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-ullavagga-fourth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. A^ULLAVAGGA. FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIFTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. ELEVENTH KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="eleventh-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. ELEVENTH KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-eleventh-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 ELEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TWELFTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-bhajvavaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE BHAJVAVARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-pali-words-explained-or-referred-to-in-the-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-eleventh-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 ELEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-eleventh-khandhaka">Chapter 8: ELEVENTH KHANDHAKA<a class="headerlink" href="#chapter-8-eleventh-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="81-eleventh-khandhaka">8.1 ELEVENTH KHANDHAKA<a class="headerlink" href="#81-eleventh-khandhaka" title="Permanent link">&para;</a></h2>
+<p>On the Council of Ragagaha. t. Now the venerable Maha Kassapa addressed</p>
+<p>* Once</p>
+<p>Bhikkhus, and</p>
+<p>I was the said travelling along the road from P&amp;va to Kusinird with a great company of the Bhikkhus, with about five hundred</p>
+<p>And left the high road and sat myself Bhikkhus. down at the foot of a certain tree. 4 Just time naked that certain ascetic (a^lvaka), who had picked up a Mandarava 2 flower</p>
+<p>Kusinira, was coming along the road towards</p>
+<p>And</p>
+<p>I saw him coming in the distance, and on seeing</p>
+<p>I said to him ' " O, friend surely thou knowest our Master ? 6 " Yea,</p>
+<p>I know him.</p>
+<p>This day the friend, mara Gotama has</p>
+<p>That been dead a week. how</p>
+<p>I obtained this Manddrava flower." * Then, Sirs, of those of the Bhikkhus who were not yet free from their passions, some stretched out<sup id="fnref:p382-1"><a class="footnote-ref" href="#fn:p382-1">1</a></sup><sup id="fnref:p382-2"><a class="footnote-ref" href="#fn:p382-2">2</a></sup><sup id="fnref:p382-3"><a class="footnote-ref" href="#fn:p382-3">3</a></sup><sup id="fnref:p382-4"><a class="footnote-ref" href="#fn:p382-4">4</a></sup><sup id="fnref:p382-5"><a class="footnote-ref" href="#fn:p382-5">5</a></sup></p>
+<p>37I their arms and wept; and some fell headlong on</p>
+<p>; and some reeled to and fro the ground in anguish</p>
+<p>" Too soon has the</p>
+<p>Blessed One at the thought</p>
+<p>Too soon has the Happy One passed away died Too soon has the Light gone out in the world ' But those of the Bhikkhus who were free from the passions (the Arahats) bore their grief, collected</p>
+<p>" Impermanent are and composed at the thought</p>
+<p>How component things.</p>
+<p>possible</p>
+<p>[that all they should not be dissolved] ? " * Then</p>
+<p>Bhikkhus:</p>
+<p>spake thus the</p>
+<p>Sirs, " Enough, Sirs</p>
+<p>Weep</p>
+<p>Has not, neither lament not the Blessed One already declared to us that it is the very nature of all things near and dear unto us that we must ourselves from them, leave divide</p>
+<p>How then, Sirs, them, sever ourselves from them ?</p>
+<p>this be possible—that whereas anything whatcan and ever brought being born, organised, into contains within itself the inherent necessity of dissolution—how then can this be possible that such a</p>
+<p>No such condition being should not be dissolved ? can exist ' Then at that time one Subhadda, who</p>
+<p>Sirs, his old age, was had gone out from the world</p>
+<p>And the company seated of Bhikkhus.</p>
+<p>there Subhadda, the late-received one, said to the Bhik-</p>
+<p>" Enough, Sirs</p>
+<p>Weep not, neither lament khus We are well rid of the great Samara.</p>
+<p>We used</p>
+<p>' This beseems you, this be annoyed by being told,</p>
+<p>But now we shall be able to do beseems you not/ whatever we like</p>
+<p>; and what we do not like, that we<sup id="fnref:p383-1"><a class="footnote-ref" href="#fn:p383-1">6</a></sup><sup id="fnref:p383-2"><a class="footnote-ref" href="#fn:p383-2">7</a></sup><sup id="fnref:p383-3"><a class="footnote-ref" href="#fn:p383-3">8</a></sup> 37 2</p>
+<p>' Come,</p>
+<p>Sirs, let us chant together the Dhamma not Dhamma and the Vinaya what before is Dhamma spread abroad, and what is put aside before what not Vinaya abroad, and spread</p>
+<p>; before those who argue what is Vinaya is put aside against the Dhamma become powerful, and those the Dhamma become weak who hold before those who argue against the Vinaya become powerful, and those who hold to the Vinaya become weak</p>
+<p>' Let venerable Thera then the choose out Bhikkhus/ Then the venerable Maha Kassapa chose out five</p>
+<p>And the Bhikkhus said hundred Arahats less one. to the venerable Maha Kassapa</p>
+<p>' Lord, this venerable one, Ananda, although he have not yet attained [to Nirvana], yet is he incapable of falling into error through or malice, or stupidity, or partiality, fear, and thoroughly have the Dhamma and the Vinaya been learnt by him from the Blessed One himself.</p>
+<p>Lord Therefore our choose the venerable let</p>
+<p>And the venerable Maha Kassapa chose Ananda. also the venerable Ananda/ 3. Then it occurred to the Thera Bhikkhus shall we now chant over together the what place Dhamma and the Vinaya ?</p>
+<p>And it occurred to the Thera Bhikkhus:</p>
+<p>'In Ra^agaha is alms plentiful, and there is abundance of</p>
+<p>What, lodging-places. now, if we were to spend the rainy season at Ra^athe Dhamma and and</p>
+<p>Vinaya gaha, chant the</p>
+<p>\: and if no other Bhikkhus were together there go up to Ra^agaha for the rainy season 1 ?' 4. Then venerable Maha Kassapa the the laid<sup id="fnref:p384-1"><a class="footnote-ref" href="#fn:p384-1">9</a></sup></p>
+<p>373</p>
+<p>* Let the venerable the Sa^gha resolution before Sa^gha hear me.</p>
+<p>If the time seems meet to the the Sawgha Sawgha, appoint these that five let hundred Bhikkhus take up during their residence</p>
+<p>Rafagaha, chant over the rainy season the Dhamma and the Vinaya, and that no gether other Bhikkhus go up to Ra^agaha for the rainy</p>
+<p>This</p>
+<p>Let the venerable is the resolution. season.</p>
+<p>The Sa^gha appoints Sa^gha hear.</p>
+<p>accordingly. Whosoever of the venerable ones approves thereof,</p>
+<p>Whosoever him keep approves not let silence.</p>
+<p>The Sawgha has appointed thereof, let him speak.</p>
+<p>Thus</p>
+<p>Therefore accordingly.</p>
+<p>silent. understand.' 5. So the Thera Bhikkhus went up to Ri^agaha to chant over together the Dhamma and the Vinaya.</p>
+<p>' The And the Thera Bhikkhus thought</p>
+<p>Blessed One has spoken in praise of the repair of dilapidafirst month</p>
+<p>Let us, then, during the of the tions.</p>
+<p>dilapidations, and during rainy season repair such let us chant over the Dhamma the middle month</p>
+<p>And and the Vinaya during together/ the first month they repaired dilapidation.</p>
+<p>Ananda— thinking, 6. And venerable the it beseems me not to morrow is the assembly, now</p>
+<p>I am still only on go into the assembly while the way (towards Arahatship)'— spent the whole night</p>
+<p>And at the close of the night, inwith mind alert. tending to lie down, he inclined his body, but before his head reached the pillow, and while his feet were interval he became still far from the ground, in the 374 free from attachment to the world, and his heart was emancipated from the Asavas (that to say, from sensuality, individuality, delusion, and ignorance) 1 7. And venerable Maha Kassapa the the laid the Sa^gha</p>
+<p>' If the time seem before resolution meet to the Sa^gha,</p>
+<p>I will question Upali concern-</p>
+<p>And the venerable ing the Vinaya/</p>
+<p>Upali laid a</p>
+<p>* Let the venerable resolution before the Sa^gha Sa^gha hear me.</p>
+<p>If the time seems meet to the</p>
+<p>I, when questioned by the venerable Maha Sa^gha, Kassapa, will give reply.' Then the venerable Mah&amp; Kassapa said to the</p>
+<p>' Venerable Up&amp;li, where was the venerable Upili first P&amp;ragika promulgated ? ' In Vesali, Sir/ ' Concerning whom was it spoken ? ' Concerning Sudinna, the son of Kalanda/ * In regard to what matter ? ' Sexual intercourse/ Thus did the venerable Maha Kassapa question venerable</p>
+<p>Upali the the the matter, to the individual concerned, as occasion, as to the</p>
+<p>, as to who would (principal) rule, as to the sub-rule be guilty, and as to who would be innocent 3</p>
+<p>, of the first Para^ika.<sup id="fnref:p386-1"><a class="footnote-ref" href="#fn:p386-1">10</a></sup><sup id="fnref:p386-2"><a class="footnote-ref" href="#fn:p386-2">11</a></sup><sup id="fnref:p386-3"><a class="footnote-ref" href="#fn:p386-3">12</a></sup><sup id="fnref:p386-4"><a class="footnote-ref" href="#fn:p386-4">13</a></sup></p>
+<p>375 XI, 1,7- 1 Again, venerable</p>
+<p>Up&amp;li, where was the second P&amp;ra^ika promulgated ? 1 At Ra^-agaha, Sir/ ' Concerning whom was it spoken ? 1 Dhaniya, the potters son/ * In regard to what matter ? ' The taking of that which had not been given V Thus did the venerable Mah£ Kassapa question the venerable Upali as to the matter, and as to the occasion, and as to the individual concerned, and as to the (principal) rule, and as to the sub-rule, and as to who would be to who would be guilty, and as innocent of the second Par&amp;^ika. ' Again,</p>
+<p>Upali, where was venerable the third Pird^ika promulgated ?' ' At Ves4li, Sir/ ' Concerning whom was it spoken ?' * A number of Bhikkhus/ ' In regard to what matter ? ' Human beings 2/ Thus did the venerable Maha Kassapa question the venerable Up&amp;li as to [all the particulars, as before] of the third Pir^*ika. ' Again, venerable</p>
+<p>Upali, where was the fourth Para^ika promulgated ?'<sup id="fnref:p387-1"><a class="footnote-ref" href="#fn:p387-1">14</a></sup><sup id="fnref:p387-2"><a class="footnote-ref" href="#fn:p387-2">15</a></sup><sup id="fnref:p387-3"><a class="footnote-ref" href="#fn:p387-3">16</a></sup><sup id="fnref:p387-4"><a class="footnote-ref" href="#fn:p387-4">17</a></sup><sup id="fnref:p387-5"><a class="footnote-ref" href="#fn:p387-5">18</a></sup><sup id="fnref:p387-6"><a class="footnote-ref" href="#fn:p387-6">19</a></sup><sup id="fnref:p387-7"><a class="footnote-ref" href="#fn:p387-7">20</a></sup> 376 c Superhuman conditions/ Thus did the venerable Maha Kassapa question venerable</p>
+<p>Up&amp;li the the particulars,</p>
+<p>[all</p>
+<p>And in like manner before] of the fourth Para^ika.</p>
+<p>question him through did he both the Vinayas 1 he was and</p>
+<p>Upali successively asked, did make reply. 8. Then the venerable Mah&amp; Kassapa laid a reso-</p>
+<p>' Let</p>
+<p>Sa^gha venerable lution before the the Sa^gha hear me.</p>
+<p>If the time seems meet to the</p>
+<p>I would question Ananda concerning the Sa^gha, Dhamma/ And venerable Ananda the resolution laid</p>
+<p>* Let the Sa^gha venerable Sawgha before the hear me.</p>
+<p>If the time seems meet to the Sa^gha, questioned by the venerable Maha Kassapa, I, as will give reply.' And venerable Maha Kassapa the said the</p>
+<p>Ananda venerable</p>
+<p>'Where,</p>
+<p>Ananda, venerable was the Brahma^ala spoken ? c On the way, Sir, between Ra^agaha and Nalanda, at the royal rest-house at Ambala/^ika V ' Concerning whom was it spoken ? ' Suppiya, wandering and</p>
+<p>Brahmathe ascetic, datta, the young Brahman/ Thus did the venerable Maha Kassapa question<sup id="fnref:p388-1"><a class="footnote-ref" href="#fn:p388-1">21</a></sup><sup id="fnref:p388-2"><a class="footnote-ref" href="#fn:p388-2">22</a></sup></p>
+<p>377 the venerable Ananda the occasion the Brahma£*&amp;la, and individuals concerning the whom it was spoken. ' And again, venerable Ananda, where was the Sama^a-phala spoken ? ' At Ra^agaha, Sir in Qvaka's Mango Grove/ * And with whom was it spoken ?' * With A^atasattu, the son of the Vedehl.' Thus did the venerable Maha Kassapa question the venerable Ananda the occasion the S&amp;ma/ma-phala, and as to the individual concerned. And in like manner did he question him through the</p>
+<p>Nikayas, and as he was successively asked, so five did Ananda make reply. 9. Then the venerable Ananda spake thus to the</p>
+<p>\: 'The Blessed One, Thera</p>
+<p>Bhikkhus at the</p>
+<p>Sirs,</p>
+<p>" When time of his passing away, spake thus to me I am gone, Ananda, let the Sawgha, if it should so wish, revoke all the lesser and minor precepts V ' Did you then, venerable Ananda, ask the Blessed One which were the lesser and minor precepts ?' &lt; No, Sirs/ Some Theras then said that all the rules save the others that all save those and the four P&amp;ra^ikas all save those thirteen Sa/^ghadisesas others that and the two Aniyatas all save those</p>
+<p>; others that and save the</p>
+<p>Nissaggiyas;</p>
+<p>others that thirty all those and the ninety-two P^ittiyas</p>
+<p>; others that all</p>
+<p>Pd/idesaniyas were save those and the four lesser and minor precepts.</p>
+<p>the venerable Maha Kassapa Then laid a reso-</p>
+<p>Sawgha<sup id="fnref:p389-1"><a class="footnote-ref" href="#fn:p389-1">23</a></sup><sup id="fnref:p389-2"><a class="footnote-ref" href="#fn:p389-2">24</a></sup> 378 i, 10. Sa^gha hear me.</p>
+<p>There certain of our are precepts which relate to matters in which the laity are</p>
+<p>Now the</p>
+<p>" such laity know of us concerned.</p>
+<p>that for you Samaras who and such things are proper</p>
+<p>Sakyaputtiyas, and and are such such things are</p>
+<p>If we were to revoke the lesser and minor not/'</p>
+<p>it will be said precepts, to us set of precepts laid down the Samara was for his disciples Gotama to endure until the smoke should rise from pyre long his funeral teacher their mained with men, long these did they train themselves in the precepts.</p>
+<p>Since their teacher has passed away from them, no longer do they now train themselves in the precepts/ seems meet the Sa^gha, not the time what been ordained, and ordaining has not not revoking what has been ordained, it take upon let itself and ever itself in the precepts accorddirect they have been ing as down.</p>
+<p>This the laid resolution. 'Let venerable Sa/^gha</p>
+<p>[These the hear me.</p>
+<p>] the Sa^gha takes upon itself the things being so 2 they have been laid down. precepts according Whosoever of the venerable ones approves thereof, let him</p>
+<p>Whosoever keep approves not silence.</p>
+<p>The Sawgha has let him taken speak. thereof, upon they were the precepts according itself</p>
+<p>Thus laid down.</p>
+<p>Therefore does it keep silence. do I understand/</p>
+<p>10. Now the Thera Bhikkhus said to the vener- 1 Dhumakalikaw.<sup id="fnref:p390-1"><a class="footnote-ref" href="#fn:p390-1">25</a></sup></p>
+<p>379</p>
+<p>' That was able Ananda ill done by friend thee, Ananda, in that thou didst not ask the Blessed One which were the lesser and minor precepts.</p>
+<p>Confess thy fault/ ' Through forgetfulness was it, Sirs, that I did not</p>
+<p>I see no fault therein. ask that of the Blessed One. Nevertheless, out of my faith in you,</p>
+<p>I confess that as a fault V ' This also, friend Ananda, was ill done by thee, in that thou steppedst upon the Blessed One's rainyseason garment to sew</p>
+<p>Confess thy fault/ * It was not, Sirs, through any want of respect to</p>
+<p>Blessed One did see the that fault of my</p>
+<p>Nevertheless, out you, therein.</p>
+<p>faith confess that as a fault/ ' This also, friend Ananda, was ill done by thee, in that thou causedst the body of the Blessed One saluted by women that by their first</p>
+<p>Blessed One was weeping the body of the defiled by tears.</p>
+<p>Confess that fault/ ' I did so, Sirs, with the intention that they should not be beyond due kept see time.</p>
+<p>fault of my</p>
+<p>Nevertheless, out in you, faith therein. confess that as a fault/ * This too, friend Ananda, was ill done by thee, in that even when a suggestion so evident and a hint clear were given thee by the Blessed One, thou didst not beseech him, saying, " Let the Blessed One</p>
+<p>Let the Happy One remain remain on for a kalpa for the good and happiness of the for a kalpa<sup id="fnref:p391-1"><a class="footnote-ref" href="#fn:p391-1">26</a></sup> 380 great multitudes, out of pity for the world, for the good and the gain and the weal of gods and men 1 !" Confess that fault/ was</p>
+<p>One) 2 possessed</p>
+<p>Evil the friends, when refrained from so beseeching him.</p>
+<p>see</p>
+<p>Nevertheless, out of my faith fault therein.</p>
+<p>I confess that as a fault/ you, 1 This ill done by thee, also, friend Ananda, was in that thou exertedst thyself to procure admission for women into the Dhamma and Vinaya proclaimed by the Tathagata</p>
+<p>Confess that fault/ ' That did friends, thinking of Mah&amp; Pa/i-</p>
+<p>Gotaml, the</p>
+<p>Blessed One's the sister of the pati comforter, who gave him mother nurse and his</p>
+<p>; how she, when she who had borne him was milk herself suckled him mothers dead, with milk.</p>
+<p>Nevertheless, out of my see no therein.</p>
+<p>fault faith in you,</p>
+<p>I confess that as a fault/ 11. Now at</p>
+<p>Purd/za was that time the venerable wandering through the Southern</p>
+<p>Hills with a great company of Bhikkhus, with five hundred Bhikkhus. And when the Thera Bhikkhus had completed the the Dhamma and chanting over together the Vinaya, he, having stayed in the Southern Hills as long as he thought fit, went on</p>
+<p>Rdfagaha</p>
+<p>Kalandaka the</p>
+<p>Ve/uvana,</p>
+<p>Nivapa, where the the Thera Bhikkhus were, and having greeted the Thera Bhikkhus, one took his seat side.<sup id="fnref:p392-1"><a class="footnote-ref" href="#fn:p392-1">27</a></sup><sup id="fnref:p392-2"><a class="footnote-ref" href="#fn:p392-2">28</a></sup><sup id="fnref:p392-3"><a class="footnote-ref" href="#fn:p392-3">29</a></sup><sup id="fnref:p392-4"><a class="footnote-ref" href="#fn:p392-4">30</a></sup><sup id="fnref:p392-5"><a class="footnote-ref" href="#fn:p392-5">31</a></sup> When he was so seated, the Thera Bhikkhus said to him ' The Dhamma and friend Pur^a, the Vinaya, have been the Thera chanted over together thyself to and Bhikkhus.</p>
+<p>submit thou, then, learn the text so rehearsed by them V ' The Dhamma and the Vinaya,</p>
+<p>Sirs, have been well sung by even</p>
+<p>Theras.</p>
+<p>Nevertheless, the such manner as it has been heard by me, and ceived by me from the very mouth of the Blessed it in my memory/ One, in that manner will</p>
+<p>I bear 12. Now the venerable Ananda said to the Thera</p>
+<p>' The Blessed One, Sirs, said to me at the Bhikkhus</p>
+<p>" Let then the Sa/^gha, Ananda, time of his death</p>
+<p>I am when penalty on dead, impose higher the A^anna the Bhikkhu * Didst thou then, friend Ananda, ask the Blessed One what the higher penalty was ?'</p>
+<p>' Let A^anna the ' I did, Sirs, (and the reply was) Bhikkhu, Ananda, say whatever he may wish</p>
+<p>; but the Bhikkhus should neither speak to him, nor exhort him, nor admonish him." ' Do thou, friend Ananda,</p>
+<p>AT/fcanna the then, let Bhikkhu know been the higher penalty has that imposed upon him/ 1 How can</p>
+<p>Passionate that</p>
+<p>Sirs, Bhikkhu, and rough/ company</p>
+<p>Ananda, with then, friend number of other Bhikkhus/ ' Even</p>
+<p>Sirs/ said Ananda, the assent</p>
+<p>And he took with him a number Thera Bhikkhus.</p>
+<p>Sahgitiffz upehi.<sup id="fnref:p393-1"><a class="footnote-ref" href="#fn:p393-1">32</a></sup><sup id="fnref:p393-2"><a class="footnote-ref" href="#fn:p393-2">33</a></sup> 382 of Bhikkhus, to wit, five hundred Bhikkhus, and embarked on a boat going up stream, and disembarked at Kosambi, and not far from king Udenas park he took his seat at the foot of a certain tree. 13. Now at that time king Udena was enjoying himself in the park together with the ladies of his</p>
+<p>And the ladies heard that their teacher, the palace. venerable Ananda, was seated at the foot of- a tree</p>
+<p>And from not they king the park.</p>
+<p>said far Udena * They say that our teacher, the venerable Ananda, is seated at the foot of a tree not far from the park. We desire, Lord, to go and see him/ ' Go, then, and see the Samara Ananda/</p>
+<p>And they went and saluted the venerable Ananda, and</p>
+<p>And he instructed, seats on one took their side. and aroused, and incited, and gladdened them with</p>
+<p>And when that discourse was religious discourse.</p>
+<p>venerable Ananda concluded, they presented the five hundred robes, and exalted and thanked with him discourse, and arose from for his their seats, and him, and keeping him on saluted their right sides as they passed him, they departed thence. 14. And king Udena saw the ladies coming from</p>
+<p>And on seeing them he said to them the distance. 4 Well, the Samara did you succeed seeing Ananda ? * We saw him, Sire/ ' Did you present the Samara Ananda with any gift ?</p>
+<p>venerable Ananda gave, the</p>
+<p>Sire, five hundred robes/ Then king Udena was indignant and annoyed, and became angry, saying</p>
+<p>383 i, 14. ' How can the Samara Ananda accept so many</p>
+<p>Would he set up as a hawker in cloths, or robes ? would he open a shop And king Udena went to where the venerable Ananda after exchanging with him was, and the greetings and compliments of friendship and civility,</p>
+<p>And when he was so seated, sat down by his side. he said to him * Did our ladies come hither, Ananda ? ' Yes, great king/ ' Did they give anything to your reverence? ' They gave me, great king, five hundred robes/ 1 And what does your reverence intend to do with those five hundred robes?'</p>
+<p>shall divide them, great king, among those of the Bhikkhus whose robes are worn out/ ' And what do you intend, Ananda, to do with the worn-out robes ? ' Of those, great king, we shall make counterpanes/ ' And what do you intend to do, Ananda, with the old counterpanes ?</p>
+<p>king, we make great those, shall bolster cases/</p>
+<p>' And what do you intend to do, Ananda, with the old bolster cases ?</p>
+<p>* Of those, great king, we shall make carpets/</p>
+<p>* And what do you intend to do, Ananda, with the old carpets ?</p>
+<p>' Of those, great king, we shall make towels for the washing of the feet/</p>
+<p>' And what do you intend to do, Ananda, with the old towels ?<sup id="fnref:p395-1"><a class="footnote-ref" href="#fn:p395-1">34</a></sup> 384 * Of those, great king, we shall make dusters/ ' And what do you intend to do, Ananda, with the old dusters ? ' Those, great king, we shreds, and shall tear beat up with mud, and use them for making flooring of clay/</p>
+<p>' These Sakyaputtiya Then king Udena thought Samaras make general use of everything in a conand way, take nothing one man's scientious</p>
+<p>And he presented peculiar property 1/ other five hundred pieces of cloth to the venerable Ananda. 15. But Ananda went on to the Ghosita Arima, and sat down then on the seat spread out for him. And</p>
+<p>Z^anna went venerable the the place where he was and saluted him, and took his seat</p>
+<p>And when he was so seated, Ananda beside him. said to him ' The Sa^gha, friend Sanna, has imposed upon you the higher penalty/ ' What then, friend Ananda, is the higher penalty ? * You, friend A^anna, may say to the Bhikkhus whatever you wish</p>
+<p>; but the Bhikkhus are neither speak admonish you, nor exhort you, nor you/</p>
+<p>I not be even a slain man, friend Ananda, V Shall</p>
+<p>I am neither spoken to, nor exhorted, nor so long as admonished by the Bhikkhus ?</p>
+<p>' said AT^anna, and he fainted and fell. Then the venerable A^anna, pained, grieved, and seized with remorse through the higher penalty, remained and zealous, and alone separate, earnest,</p>
+<p>And ere long he attained to that supreme resolved.<sup id="fnref:p396-1"><a class="footnote-ref" href="#fn:p396-1">35</a></sup></p>
+<p>385 i, 16.</p>
+<p>1 of the higher life for the sake of which men even goal of good family go out from all and every household gain and comfort to become houseless wanderers yea, that supreme goal did he, by himself, and while yet in this visible world, bring himself to the knowof, and continue to realise, and to see face ledge</p>
+<p>And he became conscious that rebirth was at face an end for him, that the higher life had been fulfilled, that all that should be done had been accomplished, and that, after this present life, there would be no beyond 2 venerable A^anna became yet the another</p>
+<p>And among the Arahats.</p>
+<p>after he had attained to went venerable Arahatship, the</p>
+<p>.Af^anna the venerable Ananda, and said * Remove from me now, friend Ananda, the higher penalty/ ' From the moment, friend AT^anna, that you had that moment was from</p>
+<p>Arahatship, the realised higher penalty removed from you/</p>
+<p>16. Now whereas five hundred</p>
+<p>Bhikkhus, withone more, took out one failing, without part rehearsal of the Vinaya, therefore that this<sup id="fnref:p397-1"><a class="footnote-ref" href="#fn:p397-1">36</a></sup><sup id="fnref:p397-2"><a class="footnote-ref" href="#fn:p397-2">37</a></sup><sup id="fnref:p397-3"><a class="footnote-ref" href="#fn:p397-3">38</a></sup><sup id="fnref:p397-4"><a class="footnote-ref" href="#fn:p397-4">39</a></sup></p>
+<p><em>Scan pages 382–397 of the <a href="https://archive.org/details/wg920">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p382-1">
+<p>The following section</p>
+<p>differs from the corresponding passage&#160;<a class="footnote-backref" href="#fnref:p382-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-2">
+<p>Book of the Great Decease&#160;<a class="footnote-backref" href="#fnref:p382-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-3">
+<p>(VI, 36-41) in the very curious in the and instructive way pointed out by H. O. in the Introduction to his</p>
+<p>p. xxvi, on which</p>
+<p>see the remarks of Rh. D. edition of the</p>
+<p>text,&#160;<a class="footnote-backref" href="#fnref:p382-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-4">
+<p>Buddhist Suttas/ at p. xiii of the General Introduction to his&#160;<a class="footnote-backref" href="#fnref:p382-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-5">
+<p>This was a flower which was supposed to grow only in heaven,</p>
+<p>its appearance on and</p>
+<p>earth showed</p>
+<p>on some</p>
+<p>the devas,</p>
+<p>that special occasion, had been casting down heavenly flowers upon the earth. shall not have to do 1 ."&#160;<a class="footnote-backref" href="#fnref:p382-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-1">
+<p>In the&#160;<a class="footnote-backref" href="#fnref:p383-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-2">
+<p>Book of the Great Decease&#160;<a class="footnote-backref" href="#fnref:p383-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p383-3">
+<p>the following speech comes before the preceding one.</p>
+<p>Bb 2&#160;<a class="footnote-backref" href="#fnref:p383-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-1">
+<p>This last was necessary, for</p>
+<p>if other Bhikkhus spent the Was Ra^agaha,</p>
+<p>either they must</p>
+<p>take</p>
+<p>part</p>
+<p>the</p>
+<p>council,</p>
+<p>its its being incompletely decisions would have been invalid through constituted (want of vaggatta).&#160;<a class="footnote-backref" href="#fnref:p384-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-1">
+<p>In other words, he became an Arahat.</p>
+<p>Some [Skt.] omit the clause about the feet.&#160;<a class="footnote-backref" href="#fnref:p386-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-2">
+<p>Anupawwatti.</p>
+<p>Tumour (Journal of the</p>
+<p>Asiatic</p>
+<p>Society of Bengal, 1837, p. 19) translates this word, which is not in Childers,</p>
+<p>We think&#160;<a class="footnote-backref" href="#fnref:p386-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-3">
+<p>the</p>
+<p>sequel or application</p>
+<p>of the</p>
+<p>exhortation/</p>
+<p>the pawwatti</p>
+<p>(as laid down</p>
+<p>refers to the principal</p>
+<p>rule</p>
+<p>the</p>
+<p>Sutta Vibhahga</p>
+<p>at the close of I,</p>
+<p>11), and the anupanr&amp;atti</p>
+<p>to the additions made to</p>
+<p>it in the following sections.&#160;<a class="footnote-backref" href="#fnref:p386-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p386-4">
+<p>This last clause doubtless refers</p>
+<p>the closing words</p>
+<p>in the account given in the Sutta Vibhanga of each rule.&#160;<a class="footnote-backref" href="#fnref:p386-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-1">
+<p>At Vesall, Sir/&#160;<a class="footnote-backref" href="#fnref:p387-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-2">
+<p>Concerning whom was it spoken ?' 'The</p>
+<p>Bhikkhus</p>
+<p>banks</p>
+<p>dwelling</p>
+<p>the</p>
+<p>the Vaggumudi river/&#160;<a class="footnote-backref" href="#fnref:p387-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-3">
+<p>In regard to what matter ?'&#160;<a class="footnote-backref" href="#fnref:p387-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-4">
+<p>That is,&#160;<a class="footnote-backref" href="#fnref:p387-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-5">
+<p>theft/&#160;<a class="footnote-backref" href="#fnref:p387-5" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-6">
+<p>That&#160;<a class="footnote-backref" href="#fnref:p387-6" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p387-7">
+<p>The slaying of is</p>
+<p>to be</p>
+<p>is, murder or manslaughter. understood.&#160;<a class="footnote-backref" href="#fnref:p387-7" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p388-1">
+<p>Ubhato-vinaye.</p>
+<p>That is, relating on the one hand to Bhikkhus, and on the</p>
+<p>to Bhikkhunis (not Sutta Vibhahga and</p>
+<p>other</p>
+<p>The Burmese MS. Khandhakas).</p>
+<p>ubhato-vi-</p>
+<p>Berlin</p>
+<p>reads bhange, suggested</p>
+<p>possibly by Buddhaghosa's expression</p>
+<p>in the</p>
+<p>the comcorresponding part of his</p>
+<p>accounts</p>
+<p>of this</p>
+<p>Council mencement of the Sumahgala Vilasini and</p>
+<p>the Samanta Pasddikd (see Tumour, loc.</p>
+<p>cit., and H. O., Vinaya</p>
+<p>III, 290.)&#160;<a class="footnote-backref" href="#fnref:p388-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p388-2">
+<p>In</p>
+<p>text read ra^-agarake, as suggested in the notes</p>
+<p>the p. 329, and confirmed by the Sutta itself (ed. Grimblot).&#160;<a class="footnote-backref" href="#fnref:p388-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p389-1">
+<p>Let</p>
+<p>venerable</p>
+<p>the before</p>
+<p>the lution&#160;<a class="footnote-backref" href="#fnref:p389-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p389-2">
+<p>Book of the Great Decease/ VI, See our note above on VI, 17, 1. Buddhaghosa says here, Dhumak&amp;likan ti yava samanassa Gotamassa parinibMna-£itika-dhumo pamiayati tavakalo ti attho.&#160;<a class="footnote-backref" href="#fnref:p389-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p390-1">
+<p>The whole repeated.&#160;<a class="footnote-backref" href="#fnref:p390-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p391-1">
+<p>Compare Mahavagga X,</p>
+<p>1, 8, at the end.</p>
+<p>It is worthy of notice that this episode is not referred to in the</p>
+<p>Compare V, 46-51). 'Book of the Great Decease' (VI, 23-26.&#160;<a class="footnote-backref" href="#fnref:p391-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-1">
+<p>This&#160;<a class="footnote-backref" href="#fnref:p392-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-2">
+<p>Book of the Great</p>
+<p>conversations in</p>
+<p>the</p>
+<p>refers</p>
+<p>the Decease/ III, 1-4, and 43-60 (especially 56).&#160;<a class="footnote-backref" href="#fnref:p392-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-3">
+<p>Pariyu/Mita-/£itto.</p>
+<p>The words in parentheses are supplied&#160;<a class="footnote-backref" href="#fnref:p392-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-4">
+<p>Book of the Great Decease/ III, 4, where from the</p>
+<p>see Rh. D/s note on the spelling of the word.&#160;<a class="footnote-backref" href="#fnref:p392-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p392-5">
+<p>Pabba^aw, admission into the Order.&#160;<a class="footnote-backref" href="#fnref:p392-5" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-1">
+<p>See&#160;<a class="footnote-backref" href="#fnref:p393-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p393-2">
+<p>Book of the Great Decease/ VI, 4.&#160;<a class="footnote-backref" href="#fnref:p393-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p395-1">
+<p>Paggahika-sald, on which Buddhaghosa says nothing.&#160;<a class="footnote-backref" href="#fnref:p395-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p396-1">
+<p>Nakul&amp;vawgamenti, on which Buddhaghosa says nothing.&#160;<a class="footnote-backref" href="#fnref:p396-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-1">
+<p>that</p>
+<p>Vinaya</p>
+<p>the hearsal</p>
+<p>the</p>
+<p>called</p>
+<p>five hundred 3/</p>
+<p>Here ends the Eleventh Khandhaka, on the</p>
+<p>Rehearsal by the Five Hundred.&#160;<a class="footnote-backref" href="#fnref:p397-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-2">
+<p>That is, Arahatship, Nirvana.&#160;<a class="footnote-backref" href="#fnref:p397-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-3">
+<p>This Nirvana paragraph is constantly recurring (e.g. 'Book of</p>
+<p>; Mahavagga V, 1, 18;</p>
+<p>Sazrayutta VII, 1). the Great Decease/ V, 68&#160;<a class="footnote-backref" href="#fnref:p397-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p397-4">
+<p>Compare XII,</p>
+<p>2, 9.&#160;<a class="footnote-backref" href="#fnref:p397-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="tenth-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. TENTH KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. TENTH KHANDHAKA
+</div>
+</div>
+</a>
+<a href="twelfth-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. TWELFTH KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. TWELFTH KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

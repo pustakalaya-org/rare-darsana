@@ -1,0 +1,1454 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-wg920-text/the-eighth-khandhaka.html">
+<link rel="prev" href="seventh-khandhaka.html">
+<link rel="next" href="ninth-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. THE EIGHTH KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-the-eighth-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. THE EIGHTH KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1885 -The Sacred Books Of East Vol 20 Of 50 Buddhism Vinaya Texts Part 3 Of 3 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-ullavagga-fourth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. A^ULLAVAGGA. FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIFTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. THE EIGHTH KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-eighth-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. THE EIGHTH KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-eighth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 THE EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ELEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TWELFTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-bhajvavaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE BHAJVAVARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-pali-words-explained-or-referred-to-in-the-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-eighth-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 THE EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-the-eighth-khandhaka">Chapter 5: THE EIGHTH KHANDHAKA<a class="headerlink" href="#chapter-5-the-eighth-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="51-the-eighth-khandhaka">5.1 THE EIGHTH KHANDHAKA<a class="headerlink" href="#51-the-eighth-khandhaka" title="Permanent link">&para;</a></h2>
+<p>Bhikkhus towards one another. 1. Now at that time the Blessed One was staying at Sctvatthi, in Anatha Pi/^ikas Arama. Now at that time incoming Bhikkhus entered the Arama sandals on 1</p>
+<p>, or with sunshades with their held up over them 2</p>
+<p>, or with their heads muffled up 3 their upper robe bundle on or with carried</p>
+<p>; and they washed their heads 4 the their feet drinking-water; and they not did salute resident Bhikkhus senior to them, nor ask them where they (the incomers) should sleep. And</p>
+<p>Bhikkhu incoming undid the certain</p>
+<p>5 of an unoccupied room</p>
+<p>(Vihara), and opened bolt</p>
+<p>, and so entered by force the door 6</p>
+<p>; and a snake fell<sup id="fnref:p284-1"><a class="footnote-ref" href="#fn:p284-1">1</a></sup><sup id="fnref:p284-2"><a class="footnote-ref" href="#fn:p284-2">2</a></sup><sup id="fnref:p284-3"><a class="footnote-ref" href="#fn:p284-3">3</a></sup><sup id="fnref:p284-4"><a class="footnote-ref" href="#fn:p284-4">4</a></sup><sup id="fnref:p284-5"><a class="footnote-ref" href="#fn:p284-5">5</a></sup><sup id="fnref:p284-6"><a class="footnote-ref" href="#fn:p284-6">6</a></sup> on to his back from the lintel above 1</p>
+<p>, and he was terrified, and made an outcry 2 The him why he up, asked</p>
+<p>Bhikkhus, running</p>
+<p>Then told them did that those matter. Bhikkhus who were moderate their desires were</p>
+<p>' How vexed and indignant, and murmured, saying, the Arama incoming</p>
+<p>Bhikkhus can enter to) .... where they should (&amp;c, as before, down sleep V They told the matter to the Blessed One (&amp;c, as usual, I, 1,2, 3, down to) he addressed the Bhikkhus, c Therefore, O Bhikkhus, do and</p>
+<p>I establish a said, rule of conduct for incoming Bhikkhus, according to which they ought to behave.</p>
+<p>' An incoming Bhikkhu, O Bhikkhus, when he knows he is about to enter an Arama, ought to take sandals, turn them upside down 4</p>
+<p>, beat them off his take them (up again) (to get the dust)</p>
+<p>his off,<sup id="fnref:p285-1"><a class="footnote-ref" href="#fn:p285-1">7</a></sup><sup id="fnref:p285-2"><a class="footnote-ref" href="#fn:p285-2">8</a></sup><sup id="fnref:p285-3"><a class="footnote-ref" href="#fn:p285-3">9</a></sup><sup id="fnref:p285-4"><a class="footnote-ref" href="#fn:p285-4">10</a></sup><sup id="fnref:p285-5"><a class="footnote-ref" href="#fn:p285-5">11</a></sup><sup id="fnref:p285-6"><a class="footnote-ref" href="#fn:p285-6">12</a></sup><sup id="fnref:p285-7"><a class="footnote-ref" href="#fn:p285-7">13</a></sup> 2 74</p>
+<p>VIII, put down uncover hand, sunshade, head, his his</p>
+<p>, and then carearrange his upper robe on his back 1 fully and slowly enter the Arama. ' When he enters the Arama he ought to notice where</p>
+<p>Bhikkhus gone and the are resident are gone—whether whithersoever they to the service hall, or to the portico (ma^apa), or to the foot of a tree—thither he ought go, and laying his bowl side, and robe on one on one side, he his seat, and ought to take a suitable sit down. ' He ought to ask as to the drinking-water, and the water for washing 2</p>
+<p>, which is appropriated to the one use, and which to the other.</p>
+<p>If he has need of drinking-water, he ought it and drink.</p>
+<p>fetch he has need of water for washing, he ought to fetch it, and wash his feet.</p>
+<p>In washing his feet he ought pour the water over them with one hand, and wash them with the other; he ought not to pour the water over them and wash them with one and the same hand. 1 He ought ask the with which for cloths and sandals are cleaned, clean his sandals.</p>
+<p>sandals he ought to wipe them cleaning his first with a dry cloth, and afterwards with a wet cloth and then he ought to wash the cloths, and lay them on one side 3<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">14</a></sup><sup id="fnref:p286-2"><a class="footnote-ref" href="#fn:p286-2">15</a></sup><sup id="fnref:p286-3"><a class="footnote-ref" href="#fn:p286-3">16</a></sup><sup id="fnref:p286-4"><a class="footnote-ref" href="#fn:p286-4">17</a></sup> YIII, 1,3. ' If the resident Bhikkhu be senior, he ought to be to be made if junior, he ought saluted salute</p>
+<p>The incomer ought to ask as to the (the incomer). lodging-place, which and has fallen his lot) 1</p>
+<p>He ought to whether it is occupied or unoccupied.</p>
+<p>lawful and unlawful</p>
+<p>, and as ask as resorts 2 what families have been officially declared in want 3 ought ask the retiring-places, (where they are), and as to the drinking-water, and for washing, and as the water to the staves for walking with, and as to the place for the conof the Sawgha,</p>
+<p>(and the time ferences which he ought to enter (it) and at which he ought to leave</p>
+<p>* If the Vihara be he ought unoccupied, knock at the door, then to wait a minute, then to undo the bolt, and open door, and the then, still standing outside, to look within.<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">18</a></sup><sup id="fnref:p287-2"><a class="footnote-ref" href="#fn:p287-2">19</a></sup><sup id="fnref:p287-3"><a class="footnote-ref" href="#fn:p287-3">20</a></sup><sup id="fnref:p287-4"><a class="footnote-ref" href="#fn:p287-4">21</a></sup><sup id="fnref:p287-5"><a class="footnote-ref" href="#fn:p287-5">22</a></sup><sup id="fnref:p287-6"><a class="footnote-ref" href="#fn:p287-6">23</a></sup><sup id="fnref:p287-7"><a class="footnote-ref" href="#fn:p287-7">24</a></sup><sup id="fnref:p287-8"><a class="footnote-ref" href="#fn:p287-8">25</a></sup><sup id="fnref:p287-9"><a class="footnote-ref" href="#fn:p287-9">26</a></sup> 276</p>
+<p>VIII, 1, 3.</p>
+<p>clean up so he ought can the Vihara. 1 And when cleaning the Vihara, he ought to take it down and one matting out put the floor side, and the supports</p>
+<p>, and the of the bedsteads 2 bolsters 3 and pillows, and the mat which is used as</p>
+<p>Putting the bedsteads and chairs down on to a seat. the ground, and avoiding scratching (the carefully floor with them) or knocking them up against (the door-posts), he ought to take them outside the door,</p>
+<p>The spittoon and and put them down on one side.</p>
+<p>lean up against 4 ought to be taken the board out, and put down on one side 5 the Vihara covered cobwebs, they with</p>
+<p>The first be removed with a should casecloth 6 ments should be dusted, in the corners especially and joints.<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">27</a></sup><sup id="fnref:p288-2"><a class="footnote-ref" href="#fn:p288-2">28</a></sup><sup id="fnref:p288-3"><a class="footnote-ref" href="#fn:p288-3">29</a></sup><sup id="fnref:p288-4"><a class="footnote-ref" href="#fn:p288-4">30</a></sup><sup id="fnref:p288-5"><a class="footnote-ref" href="#fn:p288-5">31</a></sup><sup id="fnref:p288-6"><a class="footnote-ref" href="#fn:p288-6">32</a></sup><sup id="fnref:p288-7"><a class="footnote-ref" href="#fn:p288-7">33</a></sup><sup id="fnref:p288-8"><a class="footnote-ref" href="#fn:p288-8">34</a></sup><sup id="fnref:p288-9"><a class="footnote-ref" href="#fn:p288-9">35</a></sup> VIII, 1, 3-</p>
+<p>1 that has been first wetted and wrung out. duster should be not been the floor has prepared, and over water swept sprinkled with the lest spoilt 3 by dust.</p>
+<p>The sweepings Vih&amp;ra should be should be gathered together, and cast aside. The at Mahavagga translation of our present passage must be corrected accordingly.<sup id="fnref:p289-1"><a class="footnote-ref" href="#fn:p289-1">36</a></sup><sup id="fnref:p289-2"><a class="footnote-ref" href="#fn:p289-2">37</a></sup><sup id="fnref:p289-3"><a class="footnote-ref" href="#fn:p289-3">38</a></sup><sup id="fnref:p289-4"><a class="footnote-ref" href="#fn:p289-4">39</a></sup><sup id="fnref:p289-5"><a class="footnote-ref" href="#fn:p289-5">40</a></sup><sup id="fnref:p289-6"><a class="footnote-ref" href="#fn:p289-6">41</a></sup><sup id="fnref:p289-7"><a class="footnote-ref" href="#fn:p289-7">42</a></sup><sup id="fnref:p289-8"><a class="footnote-ref" href="#fn:p289-8">43</a></sup> 278</p>
+<p>VIII, r, 4.</p>
+<p>* The l should be dried floor coverings in the sun, cleaned, beaten to get the dust out, taken back, and spread out again in the place to which they be-</p>
+<p>The supports of the bed should be dried longed 2 in the sun, dusted, taken back, and put in the place</p>
+<p>The bed (ma^ia) and to which they belonged.</p>
+<p>(pi Ma) the should the chairs aired sun, cleaned, beaten out, turned upside to get the dust down, taken avoiding scratching back, carefully them against the floor, or knocking them up against the door-posts, and then put to which in the place</p>
+<p>The bolsters and pillows, and the they belonged 3 must have occurred, he thinks, in Pali in the use of uhan for uhad. The past participle uhata occurs at j&amp;Tullavagga VIII,<sup id="fnref:p290-1"><a class="footnote-ref" href="#fn:p290-1">44</a></sup><sup id="fnref:p290-2"><a class="footnote-ref" href="#fn:p290-2">45</a></sup><sup id="fnref:p290-3"><a class="footnote-ref" href="#fn:p290-3">46</a></sup><sup id="fnref:p290-4"><a class="footnote-ref" href="#fn:p290-4">47</a></sup> VIII, 1, 5. mats should be used aired the sun, seats, cleaned, beaten to get the dust out, taken back, and</p>
+<p>The spitput in the place to which they belonged. toon, and the board for leaning up against, should be put sun, dusted, taken back, and put in the the place to which they belonged.</p>
+<p>' (Then the incoming Bhikkhu) should put away</p>
+<p>In putting away his bowl, his bowl and robe.</p>
+<p>his in one hand while he he should hold feels under the bed or the chair with the other, and then put away; and he it on a part of the should not put</p>
+<p>In putting away his floor which has been left bare.</p>
+<p>in one hand while he robe, he should hold feels the bamboo for hanging rope used along the</p>
+<p>; and then hang it up with robes on with the other turned away him, and from border the the fold turned towards him.</p>
+<p>with them 3</p>
+<p>, blow</p>
+<p>' If the winds, bearing dust</p>
+<p>East, West, North, or South, the window from the spaces 4 on the side in question should be closed up</p>
+<p>If it is cold weather, the (with shutters or lattices).</p>
+<p>should be opened by and closed by day, lattices</p>
+<p>Say an a, in VI, is a generic term including and VI, bed, couch, sofa, and divan, but probably with special reference to these three latter things used in the day-time.<sup id="fnref:p291-1"><a class="footnote-ref" href="#fn:p291-1">48</a></sup><sup id="fnref:p291-2"><a class="footnote-ref" href="#fn:p291-2">49</a></sup><sup id="fnref:p291-3"><a class="footnote-ref" href="#fn:p291-3">50</a></sup><sup id="fnref:p291-4"><a class="footnote-ref" href="#fn:p291-4">51</a></sup><sup id="fnref:p291-5"><a class="footnote-ref" href="#fn:p291-5">52</a></sup> 280</p>
+<p>VIII, 2, hot weather, they should be closed night by day, and opened by night.</p>
+<p>' If the cell, or the store-room, or the refectory, or the room where the is kept, or the privy, is fire it should be swept out. covered with dust,</p>
+<p>If there water for washing, they drinking-water, or should be no water provided.</p>
+<p>If there the</p>
+<p>, water should be poured into rinsing-pot 2 'This, O</p>
+<p>Bhikkhus, conduct the rule for incoming Bhikkhus, according to which they ought to behave/ i. Now at that time resident Bhikkhus, on seeing incoming Bhikkhus, did not prepare seats for them, nor provide water and footstools and towels for them to wash their feet, nor go to meet them and take charge of their bowls and their robes, nor ask them whether they wanted drinking-water 3 nor salute such of the incoming Bhikkhus as were their seniors, nor make beds ready for them. The moderate Bhikkhus murmured, &amp;c, and told the matter to the Blessed One, &amp;c, (down to) he<sup id="fnref:p292-1"><a class="footnote-ref" href="#fn:p292-1">53</a></sup><sup id="fnref:p292-2"><a class="footnote-ref" href="#fn:p292-2">54</a></sup><sup id="fnref:p292-3"><a class="footnote-ref" href="#fn:p292-3">55</a></sup></p>
+<p>281 VIU,2,3.</p>
+<p>I establish a rule of conduct for resident Bhikkhus, according to which they ought to behave. 2. 'A resident Bhikkhu, on seeing an incoming Bhikkhu, who make ought senior him, ready a seat for him, provide water and a footstool to meet and a towel for him to wash feet, go his him, and take charge of his robe and his bowl, ask him if he drink, and wants water if he can so), he ought wipe himself (bring his</p>
+<p>In wiping the sandals, they should be first sandals. wiped with a dry cloth, then with a wet one, and and the ought then washed, put cloths aside.</p>
+<p>' An incoming Bhikkhu ought to be saluted. bed should be laid for him, saying, " This bed is for should be informed whether you."</p>
+<p>bed-</p>
+<p>(the room) is occupied or not, what are lawful and what resorts, and what families have been are unlawful to be should be declared want. officially told where the retiring-places are, and the drinking and washing water, and the staves, and the place</p>
+<p>Sa^gha, and what conferences of for the the time when he ought enter, and ought the leave</p>
+<p>' If (the incoming Bhikkhu) be junior to him, then keeping</p>
+<p>Bhikkhu),</p>
+<p>(the resident his seat, tell him where he his bowl and should to put his robe away, and on which mat he is to sit down. The incoming Bhikkhu should be informed where the drinking and washing water are, and the cloths with should allowed clean sandals salute the resident Bhikkhu</p>
+<p>\: and he should be told<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">56</a></sup> 282</p>
+<p>VIII, 3,</p>
+<p>" That bed where his bed for you/'</p>
+<p>saying, He should be informed whether (that bedroom) occupied not</p>
+<p>(and so last paragraph, on, as down to the end). ' This, O</p>
+<p>Bhikkhus, of conduct the rule for to which they ought resident Bhikkhus, according to behave/</p>
+<p>Now at that time Bhikkhus, about leave, the wooden and without started setting articles order, leaving doors and crockery lattices open, and without giving the sleeping-places in charge</p>
+<p>The wooden any one.</p>
+<p>articles and crockery were spoilt, and the sleeping-places were unprotected. The moderate Bhikkhus murmured, &amp;c</p>
+<p>(down to) He said told the Blessed One, &amp;c</p>
+<p>' Therefore, O</p>
+<p>Bhikkhus, do to the Bhikkhus for Bhikkhus about rule of conduct establish a leave, according to which they ought to behave.</p>
+<p>should, O Bhik- 2. 'A Bhikkhu about to leave khus, put the wooden articles and earthenware doorways and give</p>
+<p>. the the order, close lattices,</p>
+<p>(to some one, and only)</p>
+<p>in charge sleeping-places</p>
+<p>If there be no Bhikkhu remaining, then set out. a Scima/zera should be put in charge.</p>
+<p>If there be no Sama/zera remaining, the attendant who keeps in order 2 should be put in charge. the grounds<sup id="fnref:p294-1"><a class="footnote-ref" href="#fn:p294-1">57</a></sup><sup id="fnref:p294-2"><a class="footnote-ref" href="#fn:p294-2">58</a></sup><sup id="fnref:p294-3"><a class="footnote-ref" href="#fn:p294-3">59</a></sup><sup id="fnref:p294-4"><a class="footnote-ref" href="#fn:p294-4">60</a></sup></p>
+<p>Bhikkhu,</p>
+<p>Sama/zera, there nor nor neither Aramika, the bed frame should be laid on four</p>
+<p>, the other bed frames put on the top of stones 1 should be one on the put top the chairs the other, the bedding piled in a bundle on the top, the wooden articles and the earthenware should be put away in order, and the doorways and lattices should be closed</p>
+<p>, and then should be set out.</p>
+<p>'If the Vihara it should be repaired leaks, he can, or he should exert himself to get the Vihara</p>
+<p>If he should thus is good.</p>
+<p>succeed, roofed. not, he should put the bed frame on four stones part of the Vihara which leak, and does not that then put the other bed frame (&amp;c, as last para-</p>
+<p>If the whole of the Vih&amp;ra graph, the end).</p>
+<p>all the bedding to leaks, he should if he can take it taken the village, or should exert himself to get</p>
+<p>If not, he</p>
+<p>If he should succeed, it is good. there. should lay a bed frame on four stones in the open air, put the others on the top of it, put the chairs one on another, pile the bedding on the top, lay the wooden and earthenware utensils in order by ther and cover the whole up with grass or leaves, so that articles of furniture might least the principal main (uninjured) 3</p>
+<p>; and (only) then go away.<sup id="fnref:p295-1"><a class="footnote-ref" href="#fn:p295-1">61</a></sup><sup id="fnref:p295-2"><a class="footnote-ref" href="#fn:p295-2">62</a></sup><sup id="fnref:p295-3"><a class="footnote-ref" href="#fn:p295-3">63</a></sup><sup id="fnref:p295-4"><a class="footnote-ref" href="#fn:p295-4">64</a></sup> 284</p>
+<p>VIII, 4, Bhikkhus about to leave, according to which they should behave themselves/ 1. Now at that time the Bhikkhus did not give was where meal thanks the place served. People murmured, &amp;c.</p>
+<p>the Bhikkhus heard, &amp;c.</p>
+<p>Blessed One on that occasion, &amp;c. x said to the the Bhikkhus ' I allow, O Bhikkhus, the giving of thanks/ thought, 'By whom Then the Bhikkhus should the thanks be given ? They told this matter to the Blessed One. ' I allow, O Bhikkhus, the elder Bhikkhu (present) to give thanks in the place where a meal is served/ Now time turn provide)</p>
+<p>the that</p>
+<p>(the a meal had Sa;^gha with to a certain comfallen</p>
+<p>; and the venerable Sariputta was the senior pany 2</p>
+<p>The Bhikkhus, thinkthat) Sa^gha. (Bhikkhu</p>
+<p>' The</p>
+<p>Blessed One has permitted the senior ing, Bhikkhu to return thanks in the place where a meal served,' went away, leaving the venerable</p>
+<p>Sari-</p>
+<p>And gave putta the venerable</p>
+<p>Sariputta alone. thanks to those people, and then came away alone. The</p>
+<p>Blessed One saw venerable Sariputta the</p>
+<p>; and on seeing him, he coming from the distance<sup id="fnref:p296-1"><a class="footnote-ref" href="#fn:p296-1">65</a></sup><sup id="fnref:p296-2"><a class="footnote-ref" href="#fn:p296-2">66</a></sup><sup id="fnref:p296-3"><a class="footnote-ref" href="#fn:p296-3">67</a></sup><sup id="fnref:p296-4"><a class="footnote-ref" href="#fn:p296-4">68</a></sup> c The meal, Lord, passed</p>
+<p>But the Bhikoff well. khus went away and left me alone/ Then the Blessed One, in that connection, having delivered a religious discourse, said to them allow, O Bhikkhus, four five of the Bhikkhus, who next the are senior seniors, wait/ Now at a certain elder waited in the that time dining hall, though he wanted to retire, and through holding himself back, he fainted and fell. They told this matter to the Blessed One.</p>
+<p>allow you, O</p>
+<p>Bhikkhus, should necessity hall after informing the Bhikkhu arise, to leave the the one who wants immediately next sitting to go)/ 2. Now at that time the A^abbaggiya Bhikkhus to the place where a meal was to be served went with their under-garments or their robes improperly put on, and not decently attired; and turning aside 2 they pushed on in front of the senior Bhikkhus</p>
+<p>; and space intended the they encroached</p>
+<p>(the for) senior Bhikkhus 3 when taking their seats, and they junior Bhikkhus compelled give the their seats to them</p>
+<p>; and spreading out their upper robes<sup id="fnref:p297-1"><a class="footnote-ref" href="#fn:p297-1">69</a></sup><sup id="fnref:p297-2"><a class="footnote-ref" href="#fn:p297-2">70</a></sup><sup id="fnref:p297-3"><a class="footnote-ref" href="#fn:p297-3">71</a></sup> 286</p>
+<p>VIII, 4, 3.</p>
+<p>mats) 1 they took the space betheir seats tween the houses 2 The moderate Bhikkhus murmured, &amp;c.</p>
+<p>told the Blessed One, &amp;c. ... he said to the Bhikkhus ' Therefore, O Bhikkhus, do rule of</p>
+<p>I establish conduct for the Bhikkhus at a meal, which they are to observe thereat.</p>
+<p>' When time has been called in the Arama, a Bhikkhu should put on his waistcloth so as to cover himself all round from above the navel to below the belt round his upper knees, tie his waist, fold 4 his robes and put them</p>
+<p>, wash on, fasten the block on 5 (his hands), take his alms-bowl, and then slowly and carefully proceed to the village.</p>
+<p>is not to turn aside (from the direct route) and push on in front of senior Bhikkhus 6 to go amidst the houses properly clad, with</p>
+<p>(his limbs) under control, with downcast eye, with robes) not tucked up, not</p>
+<p>(his laughing, or speaking loudly, not swaying his body his arms his head about, not with his arms akimbo, or his robe pulled over his head, and with-</p>
+<p>And he out walking on take his his heels.<sup id="fnref:p298-1"><a class="footnote-ref" href="#fn:p298-1">72</a></sup><sup id="fnref:p298-2"><a class="footnote-ref" href="#fn:p298-2">73</a></sup><sup id="fnref:p298-3"><a class="footnote-ref" href="#fn:p298-3">74</a></sup><sup id="fnref:p298-4"><a class="footnote-ref" href="#fn:p298-4">75</a></sup><sup id="fnref:p298-5"><a class="footnote-ref" href="#fn:p298-5">76</a></sup><sup id="fnref:p298-6"><a class="footnote-ref" href="#fn:p298-6">77</a></sup> seat amidst the houses properly clad (&amp;c, all before, down his arms akimbo, or his to) not with robes pulled over his head, and without lolling, and without encroaching on (the space intended for) the junior Bhikkhus</p>
+<p>Bhikkhus, the senior ejecting from the seats, or spreading his upper robe out (as a mat).</p>
+<p>' When the water is being given out</p>
+<p>(before the meal), he his bowl with both hands, to hold it), lower the bowl the water receive carefully down to the ground so to avoid scratching the floor, and then wash</p>
+<p>If there be (a person there) whose duty it is to take away the water (which has been so used), (the Bhikkhu) should lower (his bowl on to the ground) and pour the water into the waste tub 1 without splashing the person question, nor the Bhikkhus</p>
+<p>(his own)</p>
+<p>near, nor robes.</p>
+<p>If there be no such person, he should lower his bowl on the earth and pour the water away, without splashing the Bhikkhus near or (his own) robes.</p>
+<p>' When out, he the boiled is being given rice should hold his bowl with both hands, and receive</p>
+<p>Room should be the left for the curry.</p>
+<p>rice If there is ghee, delicacies 2</p>
+<p>, the senior oil,<sup id="fnref:p299-1"><a class="footnote-ref" href="#fn:p299-1">78</a></sup><sup id="fnref:p299-2"><a class="footnote-ref" href="#fn:p299-2">79</a></sup><sup id="fnref:p299-3"><a class="footnote-ref" href="#fn:p299-3">80</a></sup><sup id="fnref:p299-4"><a class="footnote-ref" href="#fn:p299-4">81</a></sup> 288</p>
+<p>VIII, 4, 5. Bhikkhu is not to begin to eat until the boiled rice has been served out to all.</p>
+<p>' The alms given are to be eaten with mind alert, paying attention to the bowl, with equal curry,</p>
+<p>; without pressing down from and equally heaped up</p>
+<p>; without covering up the curry or the conthe top diment with the rice, desiring to make</p>
+<p>; and it nicer without asking for either rice or curry for the Bhikkhu's own particular use, unless he be sick.</p>
+<p>Others' bowls are not to be looked at with envious thoughts. The food is not to be rolled up (by the fingers) into large, but into round mouthfuls. balls that are too The of the mouth to be opened door not till</p>
+<p>When eating, the is brought close the ball</p>
+<p>He is whole hand is not to be put into the mouth. not to talk with his mouth full, nor to toss the food into his mouth as he eats, nor to nibble at the balls of food, nor to stuff his cheeks out as he eats, nor to shake (particles of food off) his hands, nor to scatter lumps of rice about, nor to put out his tongue, nor to smack his lips, nor to make a hissing sound as he eats, nor to fingers, or his bowl, or his lips.</p>
+<p>lick his And the jar containing drinking-water is not to be taken hold of with hands soiled with food.</p>
+<p>' The senior Bhikkhu is riot to accept water (to his bowl with)</p>
+<p>all Bhikkhus have out rinse until</p>
+<p>When water being given out finished eating. (after the meal .... &amp;c, as in the first paragraph of</p>
+<p>The water that has been 4, down to the end). used for washing the bowl is not to be thrown with the rinsings in it into the inner court<sup id="fnref:p300-1"><a class="footnote-ref" href="#fn:p300-1">82</a></sup><sup id="fnref:p300-2"><a class="footnote-ref" href="#fn:p300-2">83</a></sup> VIII, 5, i. ' In returning, the junior Bhikkhus are to go back first, and</p>
+<p>Each senior Bhikkhus them.</p>
+<p>the after Bhikkhu amidst houses pass the properly-</p>
+<p>§ 3, down to) without walkclad .... (&amp;c, as above, ing on his heels. ' This, O Bhikkhus, rule of conduct that is the establish for Bhikkhus at a meal, which they are to observe thereat/</p>
+<p>Here ends the First Portion for Recitation. 1. Now at that time Bhikkhus who were going on their rounds for alms did so with their under garments on, and robes improperly put not their decently attired, and they entered dwellings without deliberation, and left them without deliberation, and and them they entered dwellings roughly, left roughly, and they stood at too great a distance or near, and they stood too long or turned back too too soon. And certain Bhikkhu, on his round for alms, entered a dwelling without noticing where he was to, and taking going</p>
+<p>(a doorway) for a house-door</p>
+<p>A woman was he passed into an inner chamber.</p>
+<p>asleep naked on her back in that chamber lying and when the Bhikkhu saw her he went out again, that was perceiving house-door, but that</p>
+<p>Now the husband of that woman, seeirg chamber.</p>
+<p>in the chamber, thought his wife that position ' My wife has been defiled by that Bhikkhu/</p>
+<p>And he seized him, and beat him. 29O</p>
+<p>VIII, 5, 2.</p>
+<p>the woman, being woke But the noise,</p>
+<p>' Why, are you beating to the man, said</p>
+<p>Sir, this Bhikkhu?' ' You have been defiled by this Bhikkhu.' ' Not</p>
+<p>This Bhikkhu has done nothing'</p>
+<p>Sir. (said she), and had the Bhikkhu set free. Then the Bhikkhu, on going to the Arama, told the matter to the Bhikkhus .... murmured ....</p>
+<p>Blessed One .... he the to the</p>
+<p>Bhiktold said khus 1 Therefore, O Bhikkhus, do</p>
+<p>I establish a rule of for Bhikkhus going their rounds conduct for alms, which they are to observe therein.</p>
+<p>i A Bhikkhu, O Bhikkhus, who to go intends round put on alms, should for his waistcloth his</p>
+<p>3, down</p>
+<p>1 and (&amp;c, as in chapter</p>
+<p>§ 3, sentences to the end). 'When enters should take dwelling,</p>
+<p>" By this notice (where he goes, saying to himself), in, and by this way will way will</p>
+<p>I come</p>
+<p>I go out/' He should not go in, nor come out, roughly.</p>
+<p>off, nor too near, nor too should not stand too far</p>
+<p>; and he should not turn back too easily. long 'As he stands still he should notice where (the in the house) seem willing or not willing people</p>
+<p>(him</p>
+<p>If she her work, give aside food).</p>
+<p>lays rises from her seat, or wipes a spoon, or wipes or puts ready a dish, he should stand still, perceiving that she seems willing to give. ' When food to him, he should is being given lift left hand so as up his robe (Sawghaii) with his disclose his bowl x</p>
+<p>, take the bowl in both his hands,<sup id="fnref:p302-1"><a class="footnote-ref" href="#fn:p302-1">84</a></sup></p>
+<p>29 I</p>
+<p>And he should not and receive the food into into the face of the woman who look is giving the food. ' He should take notice whether she seems willing not give</p>
+<p>If she wipes curry.</p>
+<p>spoon, wipes or puts aside a dish, he should stand still, perceiving that she seems willing to give. * After the food has been given, he should cover up the bowl with his robe, and turn back slowly and</p>
+<p>He should pass through the houses (on carefully. his way back) properly clad .... (&amp;c,</p>
+<p>3, down sentence to the end). 1 3. 'He who comes back first from the village, his round for alms, should make seats ready, from and place the water and footstools and towels ready for washing feet, and there clean the waste-tub 2 and put ready, and put ready water to drink and water for washing. i He who comes back last from the village, from his round for alms, may eat if there be any food left (from the meal of the other Bhikkhus), if he desires to do so.</p>
+<p>If he does not desire to do so, he should throw away the leavings on the (ground at a place)</p>
+<p>or pour them away into which free from grass, water in which there are living things.</p>
+<p>put away the water, footstools, and should towels used for washing feet, clean the waste-tub and put it away, put away the drinking-water and the water<sup id="fnref:p303-1"><a class="footnote-ref" href="#fn:p303-1">85</a></sup><sup id="fnref:p303-2"><a class="footnote-ref" href="#fn:p303-2">86</a></sup> 292</p>
+<p>VIII, 6, the room where for washing, and sweep the meal was eaten. ' Whosoever sees a pot for drinking-water or for chamber empty and washing-water, utensil void, should put it in its proper place.</p>
+<p>If he is not able to do so single-handed, he should call some one it away with their united else, and they should put effort, and be broken on should not silence that account ' This, O Bhikkhus, is the rule of conduct which</p>
+<p>Bhikkhus going rounds establish for their for alms, which they are to observe therein/ 1. Now at that time a number of Bhikkhus dwelt in the woods</p>
+<p>; and they provided neither drinkingnor water for washing, nor nor water, drill fire, sticks nor tinder (for starting a fire) 2</p>
+<p>; nor did they know nor the the the stations constellations,<sup id="fnref:p304-1"><a class="footnote-ref" href="#fn:p304-1">87</a></sup><sup id="fnref:p304-2"><a class="footnote-ref" href="#fn:p304-2">88</a></sup><sup id="fnref:p304-3"><a class="footnote-ref" href="#fn:p304-3">89</a></sup><sup id="fnref:p304-4"><a class="footnote-ref" href="#fn:p304-4">90</a></sup> ' No, friends, we have not/ ' Have you, Sirs, got water for washing ?' * No, friends, we have not.' ' Have you, Sirs, got fire ?' * No, friends, we have not/ ' Have sticks and</p>
+<p>Sirs, got you, tinder for producing fire ?' ' No, friends, we have not/ the moon now 'With what</p>
+<p>(constellation conjunction ?' ' That, friends, we do not know/ ' Which direction is this ?' ' That, friends, we do not know/ answers] 1 hearing these the thieves said, ' These are thieves.</p>
+<p>These men are no Bhikkhus/ And they beat them, and went away. The Bhikkhus told this matter to the Bhikkhus.</p>
+<p>Then The Bhikkhus the Blessed One.</p>
+<p>told it to the Blessed One, on that occasion and in that connection, after delivering a religious discourse, said to the Bhikkhus ' Therefore, O Bhikkhus, do</p>
+<p>I establish a rule of conduct for Bhikkhus dwelling in the woods, according to which they are to behave themselves therein.</p>
+<p>' A Bhikkhu, O Bhikkhus, who is dwelling the woods, should rise betimes, place his bowl in the his upper bag 2</p>
+<p>, hang shoulder, arrange it over his</p>
+<p>, get on his back (over both shoulders) 3 robe over<sup id="fnref:p305-1"><a class="footnote-ref" href="#fn:p305-1">91</a></sup><sup id="fnref:p305-2"><a class="footnote-ref" href="#fn:p305-2">92</a></sup><sup id="fnref:p305-3"><a class="footnote-ref" href="#fn:p305-3">93</a></sup> 294</p>
+<p>VIII, 6, 3.</p>
+<p>utensils of wood and earthensandals, put the his ware the doorway and lattice, and order, close then leave his lodging-place. 'When he perceives that he is about to enter a turn them village, he should take off his sandals, upside down 1</p>
+<p>, beat them to get the dust out, put them into a bag, hang it over shoulder, put on his down</p>
+<p>[and waistcloth his laid for Bhikkhu entering the village for alms above, VIII, 2, paragraph i, to the end].</p>
+<p>' On leaving a village he should put the bowl into its bag, hang it over his shoulder, roll his robes up, put them on his head 2</p>
+<p>, get on his sandals, and then go. 1 A Bhikkhu the woods, O</p>
+<p>Bhikkhus, living should keep drinking-water, and water for washing, and fire, and sticks and tinder, and walking drill</p>
+<p>He should learn the stations (of the staves ready. moon) in the constellations, either in the whole or in part, and he should know the directions of the sky. ' This, O</p>
+<p>Bhikkhus, the rule of conduct that lay down for Bhikkhus dwelling the woods, to which they should behave themselves according therein/ 1. Now number time of Bhikkhus that</p>
+<p>The robe-making open carried the air. A!^abbaggiya Bhikkhus beat their bedding to get ekawsaw</p>
+<p>/£ivara#z katva</p>
+<p>(on which question there is a great division among modern Buddhists.</p>
+<p>Compare Rh. D.'s note on the<sup id="fnref:p306-1"><a class="footnote-ref" href="#fn:p306-1">94</a></sup><sup id="fnref:p306-2"><a class="footnote-ref" href="#fn:p306-2">95</a></sup><sup id="fnref:p306-3"><a class="footnote-ref" href="#fn:p306-3">96</a></sup></p>
+<p>295 open to windward dust out space l the the and</p>
+<p>Bhikkhus</p>
+<p>(who were them, covered the work) with dust. The moderate Bhikkhus murmured, &amp;c told the Blessed One, &amp;c and he said to the Bhikkhus 1 Therefore, O Bhikkhus, do establish a rule of the Bhikkhus conduct lodgingrespect for places, according to which they are to behave themselves in respect thereof.</p>
+<p>e In whatever</p>
+<p>Vihara that staying, if he can, make dirty, he should, Vihara it clean. When cleaning the Vihara, he should first take out his bowl and his robe and the mat used for sitting and pillows, and put them upon, and the bolster bed-frame down down on one</p>
+<p>Taking the side.</p>
+<p>its stand), he should carry it out [and so on as (from</p>
+<p>2, down to the end] 2 in VIII, ' He should not beat the bedding to get the dust to the Bhikkhus, or to the Vihara, or out close the water for washing, or the drinking-water, or to front of the Vihara) to windin the open space (in ward of it or the Bhikkhus, but to leeward.<sup id="fnref:p307-1"><a class="footnote-ref" href="#fn:p307-1">97</a></sup><sup id="fnref:p307-2"><a class="footnote-ref" href="#fn:p307-2">98</a></sup><sup id="fnref:p307-3"><a class="footnote-ref" href="#fn:p307-3">99</a></sup> 296</p>
+<p>VIII, 7, 4.</p>
+<p>' The floor coverings should be dried the sun [and so on as in VIII, i, 4, and</p>
+<p>5, to the end, reading " in the place where it stood (or lay) " for " in the place to which it belongs"].</p>
+<p>' If he is dwelling in the same Vihara with an older</p>
+<p>(Bhikkhu), should recitation given, exhortation made, nor examination nor nor held, Dhamma spoken 1 (to a pupil), without leave being</p>
+<p>Nor should a lamp be lighted asked of the senior.</p>
+<p>lattices opened or or extinguished, nor the closed, without his leave.</p>
+<p>walking up and down ' If he the same A^ankama with an older (Bhikkhu), then he should turn back at the spot where his senior turns back and he should not touch senior even with the his corner of his robe. 1 This, O Bhikkhus, is the rule of conduct that lay down the Bhikkhus in respect of lodgingfor places, according to which they are to behave themselves therein/</p>
+<p>1. Now at that time the .Oabbaggiya Bhikkhus, on being hindered by the senior Bhikkhus in (their of) the hot bath-room, out of spite piled up a use quantity of sticks (in the fireplace), set fire to them, sat down closed up the doorway, and in the door-</p>
+<p>The by the and way.</p>
+<p>Bhikkhus, scorched heat, not being allowed a way out, fell down in a faint.</p>
+<p>Bhikkhus murmured, &amp;c</p>
+<p>The sober told</p>
+<p>Blessed One, &amp;c said to the Bhikthe</p>
+<p>All the preceding expressions have occurred at Mahavagga</p>
+<p>1, and 38, 6.</p>
+<p>see also 32,</p>
+<p>' No one, O Bhikkhus, is to [do</p>
+<p>Whosokhus, ever does, shall be guilty of a dukka/a.</p>
+<p>' Therefore, O Bhikkhus, do</p>
+<p>I establish a rule of conduct for the Bhikkhus, in respect of the hot which ought bath-room 1 according they behave themselves therein. 'Whosoever the bath-room, if ashes first enters have accumulated (in the fireplace) should throw the its prepared ashes</p>
+<p>If the hot bath-room, or out.</p>
+<p>ante-chamber the flooring, or the the cell, are bath, the cooling-room, the hall dirty,</p>
+<p>The chunam they should should swept. pounded, the clay moistened with water, and water poured into the water-jar. ' When hot bath-room, the entering the face clay, and the person should be smeared over with well covered up front and behind before enter-</p>
+<p>A seat is not to be taken so as to hustle the ing. senior Bhikkhus, and junior Bhikkhus are not to be</p>
+<p>If possible, shampooing is ousted from their seats. to be performed for the senior Bhikkhus in the hot bath-room. ' When leaving the hot bath-room, the chair (that has been used to sit on before the fire) should be off, and the person well covered up before carried</p>
+<p>If possible, shampooing and behind before leaving.</p>
+<p>to be performed for the senior Bhikkhus in the water also.<sup id="fnref:p309-1"><a class="footnote-ref" href="#fn:p309-1">100</a></sup><sup id="fnref:p309-2"><a class="footnote-ref" href="#fn:p309-2">101</a></sup> 298</p>
+<p>VIII, 9-14.</p>
+<p>is to make way and is getting up out (of the water) for one who is getting down into the water. ' Whoso comes last out of the hot bath-room is to wash to wash it be dirty in which the vessel kept, to put the chairs used in the hot the clay is bath-room to extinguish the to close order, fire, up the doorway, and then come out. ' This, O Bhikkhus, rule of conduct which is the I lay down for the Bhikkhus, in respect of the hot to which they are to behave bath-room, according themselves therein/</p>
+<p>9 and 10.</p>
+<p>the manner of using [These deal with chapters and sanitary arrangements the other privies, scribed in V, 35, where see our note.]</p>
+<p>11, 12, 13, and 14.</p>
+<p>repeat, word [These word, simply chapters for Mahavagga</p>
+<p>1-11;</p>
+<p>14-24; and</p>
+<p>I, 33 respectively.]</p>
+<p>Here ends the Eighth Khandhaka, containing the Rules for Conduct.</p>
+<p><em>Scan pages 284–310 of the <a href="https://archive.org/details/wg920">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p284-1">
+<p>That this was a sign of disrespect is clear from Mahavagga V, 12, and the 61st and 62nd Sekhiyas.&#160;<a class="footnote-backref" href="#fnref:p284-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-2">
+<p>See our</p>
+<p>discussion of the sunshade question in the note on ^Tullavagga V, 23,&#160;<a class="footnote-backref" href="#fnref:p284-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-3">
+<p>OguntkitL</p>
+<p>See the 23rd and the 67th Sekhiyas.&#160;<a class="footnote-backref" href="#fnref:p284-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-4">
+<p>Sise katva.</p>
+<p>Compare VIII, 6,&#160;<a class="footnote-backref" href="#fnref:p284-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-5">
+<p>Gha/ika.</p>
+<p>This word</p>
+<p>is discussed at -ffullavagga V, 14, 3.&#160;<a class="footnote-backref" href="#fnref:p284-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p284-6">
+<p>Such an act has been already guarded against by the rule laid down at the end of ^Tullavagga V, 9,</p>
+<p>5, where the same expression is made use of.&#160;<a class="footnote-backref" href="#fnref:p284-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-1">
+<p>Upari-pi///&#36;ito.</p>
+<p>On pi//^a (which we should possibly read here), as the lintel of a door, see our note above at .Zullavagga V,</p>
+<p>It recurs immediately below, VIII,&#160;<a class="footnote-backref" href="#fnref:p285-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-2">
+<p>Vissara#z</p>
+<p>akasi.</p>
+<p>Childers, sub</p>
+<p>expresses</p>
+<p>doubt</p>
+<p>voce,</p>
+<p>it may be</p>
+<p>the meaning of this word,</p>
+<p>to note</p>
+<p>well</p>
+<p>that</p>
+<p>this&#160;<a class="footnote-backref" href="#fnref:p285-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-3">
+<p>and VI,</p>
+<p>4, and also phrase occurs above, -ATullavagga V, in the Bhikkhuni-vibhanga, Pa&amp;ttiya LX, and always in the sense</p>
+<p>The meaning of the allied idiom, vissaro me bhahere given. vissati, might be just doubtful as used in a peculiar connection at</p>
+<p>1, and Sawghadisesa III, Bhikkhuni-vibhanga, Paragika</p>
+<p>3, were</p>
+<p>ibid., Pa&amp;ttiya LXXXVI,</p>
+<p>it means simply</p>
+<p>clear from it not</p>
+<p>that&#160;<a class="footnote-backref" href="#fnref:p285-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-4">
+<p>there will be an outcry against me/&#160;<a class="footnote-backref" href="#fnref:p285-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-5">
+<p>The form of this</p>
+<p>speech</p>
+<p>bears very</p>
+<p>testimony</p>
+<p>clear</p>
+<p>the artificial way in which</p>
+<p>are put together,</p>
+<p>these introductory stories for the speech does not arise out of the</p>
+<p>Similar instances</p>
+<p>story.</p>
+<p>See VIII, are not infrequent.&#160;<a class="footnote-backref" href="#fnref:p285-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-6">
+<p>Nikam katva.</p>
+<p>The word</p>
+<p>So also</p>
+<p>used</p>
+<p>at VIII,</p>
+<p>at Mahavagga&#160;<a class="footnote-backref" href="#fnref:p285-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p285-7">
+<p>and</p>
+<p>a bedstead and below and chair, and below, VIII, 4, 4, of a bowl when</p>
+<p>it is being washed.&#160;<a class="footnote-backref" href="#fnref:p285-7" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>See the note below on VIII, 8,&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-2">
+<p>On these expressions, compare the note above on ^ullavagga</p>
+<p>i, 5 = Mahavagga</p>
+<p>end), and ^Tullavagga VIII, IV, 4, 4 (at</p>
+<p>the 25* 19-&#160;<a class="footnote-backref" href="#fnref:p286-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-3">
+<p>These cloths (^olakazrc) are not</p>
+<p>specially permitted anywhere in the Khandhakas, as</p>
+<p>cloths for wiping the face and</p>
+<p>are in</p>
+<p>feet Mahavagga VIII,</p>
+<p>18, and JSTullavagga VI, 19,</p>
+<p>The</p>
+<p>respectively. word&#160;<a class="footnote-backref" href="#fnref:p286-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-4">
+<p>duster' below, VIII,</p>
+<p>is used</p>
+<p>for</p>
+<p>3, and</p>
+<p>for 'tinder' Milmda Pawha, p. 53.&#160;<a class="footnote-backref" href="#fnref:p286-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>If that Vihara</p>
+<p>, or the beds</p>
+<p>is covered with dust 5</p>
+<p>upon</p>
+<p>and</p>
+<p>one</p>
+<p>the</p>
+<p>chairs</p>
+<p>are</p>
+<p>piled</p>
+<p>another,</p>
+<p>,—then bedding put in a heap on the top of them 6&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-2">
+<p>See the rules as to the division of lodging-places according to the number of applicants</p>
+<p>2, and especially</p>
+<p>at .ATullavagga VI,&#160;<a class="footnote-backref" href="#fnref:p287-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-3">
+<p>Go£are ago^are.</p>
+<p>There were some</p>
+<p>places or</p>
+<p>families which the Bhikkhus of a particular residence were not allowed&#160;<a class="footnote-backref" href="#fnref:p287-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-4">
+<p>turning down the bowl resort for alms.</p>
+<p>See the rule&#160;<a class="footnote-backref" href="#fnref:p287-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-5">
+<p>with respect to a person at .ATullavagga V, 20.&#160;<a class="footnote-backref" href="#fnref:p287-5" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-6">
+<p>Sekha-sammat&amp;ni kulani.</p>
+<p>See the note on the 3rd Pa/idesaniya.&#160;<a class="footnote-backref" href="#fnref:p287-6" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-7">
+<p>All the following expressions have occurred together at iTullavagga IV, 4,</p>
+<p>4, where an example</p>
+<p>is given of the course of pro-</p>
+<p>And they are repeated below, VIII, ceeding here laid down.&#160;<a class="footnote-backref" href="#fnref:p287-7" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-8">
+<p>Uklapo.</p>
+<p>Compare iTullavagga VI, 3,</p>
+<p>9, and below, [Skt.] 5.&#160;<a class="footnote-backref" href="#fnref:p287-8" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-9">
+<p>This was the way in which a Bhikkhu, on going away from&#160;<a class="footnote-backref" href="#fnref:p287-9" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>If the wall which had been plastered and red-</p>
+<p>had</p>
+<p>been washed,</p>
+<p>floor which</p>
+<p>the</p>
+<p>(with</p>
+<p>laid</p>
+<p>black-washed 7</p>
+<p>become</p>
+<p>and</p>
+<p>has earth)</p>
+<p>dirty</p>
+<p>should be wiped down</p>
+<p>they the</p>
+<p>corners 8</p>
+<p>with was to leave his Vihara.</p>
+<p>See below, VIII, 3, 2, and on the details of the terms used, see our note below on VIII,&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-2">
+<p>The rest of this section is repeated in full below, VIII,&#160;<a class="footnote-backref" href="#fnref:p288-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-3">
+<p>Pa/ip&amp;daka.</p>
+<p>same</p>
+<p>Doubtless</p>
+<p>the</p>
+<p>forms</p>
+<p>part</p>
+<p>the aha^a-mawh mentioned</p>
+<p>Pa^ittiya and above, VI,</p>
+<p>in the 18th&#160;<a class="footnote-backref" href="#fnref:p288-3" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-4">
+<p>Bhisi.</p>
+<p>See the note on Mahavagga VIII,&#160;<a class="footnote-backref" href="#fnref:p288-4" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-5">
+<p>Apassena-phalaka/rc.</p>
+<p>on Aullavagga</p>
+<p>See</p>
+<p>the</p>
+<p>note&#160;<a class="footnote-backref" href="#fnref:p288-5" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-6">
+<p>All the expressions in this sentence and the next are the same as those used in a similar connection at Mahavagga I, 25, 15.&#160;<a class="footnote-backref" href="#fnref:p288-6" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-7">
+<p>Ulloka.</p>
+<p>See the note at A"ullavagga VI,</p>
+<p>7, according to which our rendering at Mahavagga I, 25, 15 should be corrected.&#160;<a class="footnote-backref" href="#fnref:p288-7" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-8">
+<p>On</p>
+<p>this mode</p>
+<p>walls and</p>
+<p>of preparing</p>
+<p>notes</p>
+<p>floors,</p>
+<p>see</p>
+<p>the above on ^ullavagga VI, 20.&#160;<a class="footnote-backref" href="#fnref:p288-8" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-9">
+<p>Ka»«akita.</p>
+<p>See our note above on ^ullavagga V,&#160;<a class="footnote-backref" href="#fnref:p288-9" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-1">
+<p>iTolaka.</p>
+<p>See the note on this word in last section.&#160;<a class="footnote-backref" href="#fnref:p289-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-2">
+<p>Samma^ati is to sweep (not to scrub), as</p>
+<p>is apparent from Mahavagga VI, 34,&#160;<a class="footnote-backref" href="#fnref:p289-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-3">
+<p>Uhamli.</p>
+<p>at Mahavagga I, 25, 15.</p>
+<p>At Mahavagga</p>
+<p>also I, 49, 4, we should have rendered&#160;<a class="footnote-backref" href="#fnref:p289-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-4">
+<p>defiled</p>
+<p>their beds&#160;<a class="footnote-backref" href="#fnref:p289-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-5">
+<p>instead of</p>
+<p>uhananti</p>
+<p>bedding</p>
+<p>about/ 'threw</p>
+<p>correcting</p>
+<p>the</p>
+<p>text</p>
+<p>their</p>
+<p>TJhan (originally&#160;<a class="footnote-backref" href="#fnref:p289-5" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-6">
+<p>raise/ &amp;c.) there into uhadanti.&#160;<a class="footnote-backref" href="#fnref:p289-6" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-7">
+<p>to throw up/ seems, like samuhan, to have acquired the meaning of to destroy,</p>
+<p>From this meaning of spoiling, uhan evidently came injure, spoil.</p>
+<p>for, or confounded in the MS. with, uhad, 'to to be used</p>
+<p>defile</p>
+<p>So the phrase 'uhananti pi ummihanti pi' (with excrement).'&#160;<a class="footnote-backref" href="#fnref:p289-7" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p289-8">
+<p>omut- (at Mahavagga I, 49, 4) exactly corresponds in meaning to</p>
+<p>in Dhammapada, tenti pi uhadayanti pi'</p>
+<p>There are</p>
+<p>p. 283.</p>
+<p>(1) The</p>
+<p>the same</p>
+<p>passages showing</p>
+<p>gerund,</p>
+<p>confusion. other</p>
+<p>('idani kho (ahan)</p>
+<p>in &amp;ataka II, p. 71 uha/£/£a, which occurs</p>
+<p>(va^an taff* uha££a'), is explained by the commentator to mean</p>
+<p>(2) uhanti, in Gatakall, p. 73 ('aggihuttaw ka. te slse katva.' uhanti, tena bhinna kama^aluti'), must mean the same and be = uhadeti.</p>
+<p>the monkey here referred to</p>
+<p>For</p>
+<p>is said to have</p>
+<p>'kundika. bhindati, been</p>
+<p>of the</p>
+<p>following</p>
+<p>dirty</p>
+<p>trick:</p>
+<p>guilty aggisalaya va^aw karoti/</p>
+<p>(3) mutteti ohaneti</p>
+<p>at Zariya</p>
+<p>5, 4, represents u£/£ara-pasavamkatvaat Gataka II, Pi/aka II,</p>
+<p>first of these passages uha£/£a may well be a copyist's</p>
+<p>In the 385.</p>
+<p>for uha^a.</p>
+<p>arising from</p>
+<p>of the</p>
+<p>words,</p>
+<p>the</p>
+<p>similarity blunder,</p>
+<p>to whom we owe</p>
+<p>the comparison of these passages Dr. Morris, and the suggested emendation of Mahavagga I, 49, 4, is rather of opinion that the words were confounded by the writers.</p>
+<p>For not an uncommon thing to</p>
+<p>find two words, not very remote in</p>
+<p>It is well known that the form or meaning, confounded together. English word livelihood properly and originally meant 'liveliness/ and has only afterwards replaced the earlier livelode, to which the</p>
+<p>And something of this kind sense of livelihood properly belongs.&#160;<a class="footnote-backref" href="#fnref:p289-8" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-1">
+<p>BhummattharaTza/ft</p>
+<p>usually, no</p>
+<p>doubt, matting</p>
+<p>of various kinds, but occasionally</p>
+<p>skins</p>
+<p>or rugs of the kinds</p>
+<p>also</p>
+<p>specially allowed by VI, 14,&#160;<a class="footnote-backref" href="#fnref:p290-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-2">
+<p>Yathabh&amp;gatfz.</p>
+<p>The use of this word</p>
+<p>here</p>
+<p>constitutes</p>
+<p>the only variation between our passage and that in the Mahavagga I,&#160;<a class="footnote-backref" href="#fnref:p290-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-3">
+<p>= below, VIII,</p>
+<p>is replaced by yatha//Mne</p>
+<p>2, where yathapa^attaw.&#160;<a class="footnote-backref" href="#fnref:p290-3" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p290-4">
+<p>This</p>
+<p>a welcome</p>
+<p>the meaning</p>
+<p>passage</p>
+<p>throws</p>
+<p>light mawh and piMa:</p>
+<p>for as they were to be beaten to get the dust</p>
+<p>The manh, or bed,</p>
+<p>that they were upholstered. out,</p>
+<p>clear must</p>
+<p>a wooden</p>
+<p>have</p>
+<p>been</p>
+<p>framework,</p>
+<p>(probably</p>
+<p>with</p>
+<p>stuffed cotton), covered at the top with cotton cloth, and made underneath and at the sides of wood.</p>
+<p>It had no legs fixed to</p>
+<p>it, but was sup-</p>
+<p>tressels—the pa/ipadaka.</p>
+<p>When using ported on movable</p>
+<p>it with a mat, or a cotton sheet, and had over the sleeper covered him a coverlet of some kind; and</p>
+<p>articles, which he would</p>
+<p>these</p>
+<p>if he slept on the ground, constituted, together with the also use</p>
+<p>pillows, the senasanaw or bedding,—that bolster and</p>
+<p>the more special and limited use of that term (as, for instance, above, [Skt.] 3, and perhaps below, 7, 1).</p>
+<p>its larger sense the same word is</p>
+<p>for the whole sleeping apused,</p>
+<p>putting the</p>
+<p>part</p>
+<p>for</p>
+<p>the whole,</p>
+<p>is nearly equivalent to seyyayo paratus, and</p>
+<p>(so, for instance, in VI, 11 and 12, and below, VIII, 2, 1</p>
+<p>; and perhaps VIII, 7,</p>
+<p>6, 2</p>
+<p>in the same connection at VI,</p>
+<p>latter term</p>
+<p>is used whereas the&#160;<a class="footnote-backref" href="#fnref:p290-4" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-1">
+<p>The following paragraph occurs, word for word, at Mahavagga I, 25, 11, and below, VIII,&#160;<a class="footnote-backref" href="#fnref:p291-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-2">
+<p>The following paragraph is the same as Mahavagga</p>
+<p>I, 25, 18.&#160;<a class="footnote-backref" href="#fnref:p291-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-3">
+<p>Sarag-&amp; vdta.</p>
+<p>These are the well-known hot winds (like the sand-bearing simoom</p>
+<p>that blows from North Africa over</p>
+<p>Italy), against which modern</p>
+<p>residents endeavour</p>
+<p>protect themselves by the use of&#160;<a class="footnote-backref" href="#fnref:p291-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-4">
+<p>tats/&#160;<a class="footnote-backref" href="#fnref:p291-4" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p291-5">
+<p>There were, of course, no windows in our modern sense, but</p>
+<p>air, and covered by</p>
+<p>in the wall to admit light and only spaces left lattices of three kinds allowed by VI,&#160;<a class="footnote-backref" href="#fnref:p291-5" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-1">
+<p>Therefore, O</p>
+<p>Bhikkhus</p>
+<p>the said</p>
+<p>Bhikkhus,&#160;<a class="footnote-backref" href="#fnref:p292-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-2">
+<p>The following paragraph is the same as Mahavagga I, 25, and part of</p>
+<p>is repeated below, VIII, 10,&#160;<a class="footnote-backref" href="#fnref:p292-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p292-3">
+<p>A/£amana-kumbhi.</p>
+<p>This formed</p>
+<p>part of the</p>
+<p>sanitary ap-</p>
+<p>See above, Mahavagga V, paratus for use in the</p>
+<p>8, 3, and</p>
+<p>privy. below, ^ullavagga VIII, 9 and 10.</p>
+<p>All the above expressions are used</p>
+<p>the opening of Mahavagga IX.&#160;<a class="footnote-backref" href="#fnref:p292-3" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p293-1">
+<p>This paragraph corresponds to the last paragraph of VIII, 1, 2.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-1">
+<p>Senasana/rc apukkhL</p>
+<p>Compare</p>
+<p>the Old Commentary on</p>
+<p>The lengthening of the last vowel in&#160;<a class="footnote-backref" href="#fnref:p294-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-2">
+<p>4th and the&#160;<a class="footnote-backref" href="#fnref:p294-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-3">
+<p>5th Pa&amp;ttiyas. apu^^^a</p>
+<p>is noteworthy.&#160;<a class="footnote-backref" href="#fnref:p294-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p294-4">
+<p>Aramiko.</p>
+<p>In Mahavagga VI,</p>
+<p>15, the king wishing to present a man for this purpose, it is there laid down that the Bhikkhus&#160;<a class="footnote-backref" href="#fnref:p294-4" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-1">
+<p>This, O</p>
+<p>Bhikkhus,</p>
+<p>conduct</p>
+<p>the</p>
+<p>for</p>
+<p>rule may accept him ; and at iTullavagga VI, 21, 3, a superintendent of such slaves is mentioned as one of the officials of the Order.&#160;<a class="footnote-backref" href="#fnref:p295-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-2">
+<p>This is the usual method</p>
+<p>still adopted by native servants</p>
+<p>ants, who would</p>
+<p>eat up into the</p>
+<p>legs of safeguard</p>
+<p>against white furniture left standing on the ground.&#160;<a class="footnote-backref" href="#fnref:p295-2" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-3">
+<p>This arrangement is referred to above at VIII, 1,3.&#160;<a class="footnote-backref" href="#fnref:p295-3" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p295-4">
+<p>Arigani pi seseyyu/rc.</p>
+<p>See Buddhaghosa's note as appended to the edition of the text (p. 325).&#160;<a class="footnote-backref" href="#fnref:p295-4" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-1">
+<p>Did</p>
+<p>to him</p>
+<p>Sariputta, pass said</p>
+<p>the</p>
+<p>meal, then, off well 3 ?'&#160;<a class="footnote-backref" href="#fnref:p296-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-2">
+<p>For the passages here implied, see</p>
+<p>2, 3.&#160;<a class="footnote-backref" href="#fnref:p296-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-3">
+<p>A?matarassapugassa.</p>
+<p>This sentence has already occurred at V, 5,&#160;<a class="footnote-backref" href="#fnref:p296-3" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p296-4">
+<p>On</p>
+<p>of iddho, compare ovado iddho</p>
+<p>the Bhik-</p>
+<p>this use khuni-vibhanga, Paiittiya LVI.&#160;<a class="footnote-backref" href="#fnref:p296-4" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-1">
+<p>Anantarikaw bhikkhus.</p>
+<p>See the note on</p>
+<p>this phrase</p>
+<p>Anantarikazra</p>
+<p>(with long</p>
+<p>mis-</p>
+<p>the</p>
+<p>text print.&#160;<a class="footnote-backref" href="#fnref:p297-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-2">
+<p>Vokkamma, which</p>
+<p>supposes,</p>
+<p>equal</p>
+<p>Childers</p>
+<p>not, okkamma</p>
+<p>to vyavakramya</p>
+<p>vyut-</p>
+<p>euphonic</p>
+<p>with</p>
+<p>but kramya.&#160;<a class="footnote-backref" href="#fnref:p297-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p297-3">
+<p>Anupakha^a: which is here used, not in the sense</p>
+<p>it has at</p>
+<p>it is used in the 16th and 43rd</p>
+<p>1, but in the sense in which IV, 14,</p>
+<p>it is explained by the Old Com- Pa&amp;ttiyas, in both which passages</p>
+<p>This clause and the next occur also mentary by anupavisitva. at Mahavagga I, 25, 13.&#160;<a class="footnote-backref" href="#fnref:p297-3" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-1">
+<p>Samghatim ottharitva.</p>
+<p>This use of the Sawgha/i</p>
+<p>is referred to at (-rataka I, 212, and above,</p>
+<p>I, 13,&#160;<a class="footnote-backref" href="#fnref:p298-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-2">
+<p>Antaraghare.</p>
+<p>See Sekhiyas 3-26, repeated in the next sec-</p>
+<p>It is perhaps doubtful whether this word may not mean here tion. (as in Sekhiya 27 = below,</p>
+<p>the inner courtyard of a house which</p>
+<p>is surrounded by buildings</p>
+<p>but we follow the interpretation we have adopted, loc.</p>
+<p>cit.&#160;<a class="footnote-backref" href="#fnref:p298-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-3">
+<p>The following section repeats the Sekhiyas, Nos. 3-26, where</p>
+<p>Much of it recurs below in VIII, see further notes.&#160;<a class="footnote-backref" href="#fnref:p298-3" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-4">
+<p>Sagurcaw katva.</p>
+<p>Compare Mahavagga I, 25, 9.&#160;<a class="footnote-backref" href="#fnref:p298-4" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-5">
+<p>Gaw/^ika/tf.</p>
+<p>See the note on V, 29,</p>
+<p>It was</p>
+<p>to prevent the robe being blown up by the wind.</p>
+<p>The word occurs again in VIII,&#160;<a class="footnote-backref" href="#fnref:p298-5" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p298-6">
+<p>The following sentence</p>
+<p>is repeated, word for word, below, [Skt.] 6,&#160;<a class="footnote-backref" href="#fnref:p298-6" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-1">
+<p>Get an Bhikkhu should</p>
+<p>say</p>
+<p>equal</p>
+<p>quantity</p>
+<p>for</p>
+<p>The</p>
+<p>alms</p>
+<p>to be</p>
+<p>(given)</p>
+<p>are</p>
+<p>accepted with all/' mind alert, paying attention to the bowl, with equal</p>
+<p>And curry, and</p>
+<p>up 3</p>
+<p>heaped</p>
+<p>equally</p>
+<p>the</p>
+<p>senior&#160;<a class="footnote-backref" href="#fnref:p299-1" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-2">
+<p>Pa/iggahe.</p>
+<p>See the note on V, 10,</p>
+<p>Avakkara-pati, at</p>
+<p>1, 2 = -ffullavagga VIII, 5, Mahavagga IV,</p>
+<p>3, seems to have very</p>
+<p>The</p>
+<p>the same meaning. nearly</p>
+<p>whole</p>
+<p>this paragraph peated below, [Skt.]&#160;<a class="footnote-backref" href="#fnref:p299-2" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-3">
+<p>Uttaribhangaflz.</p>
+<p>See the note on VI, 4,&#160;<a class="footnote-backref" href="#fnref:p299-3" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p299-4">
+<p>On</p>
+<p>sentence, compare the</p>
+<p>notes on</p>
+<p>the</p>
+<p>expressions</p>
+<p>this Sekhiyas 27-32.&#160;<a class="footnote-backref" href="#fnref:p299-4" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-1">
+<p>This paragraph repeats Sekhiyas 31-55, where see our notes.&#160;<a class="footnote-backref" href="#fnref:p300-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p300-2">
+<p>This is the 57th Sekhiya.&#160;<a class="footnote-backref" href="#fnref:p300-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p302-1">
+<p>The</p>
+<p>carried by the</p>
+<p>left hand under the robe.</p>
+<p>bowl</p>
+<p>is always On pawameti, see the note at V,&#160;<a class="footnote-backref" href="#fnref:p302-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-1">
+<p>The following section is, word for word, parallel to Mahavagga i, 2-4.&#160;<a class="footnote-backref" href="#fnref:p303-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p303-2">
+<p>Avakkara-pati.</p>
+<p>We have had pa/iggaha used just above</p>
+<p>4, 4) in a very similar sense and connection.</p>
+<p>The present (VIII, word occurs also at Mahavagga IV,&#160;<a class="footnote-backref" href="#fnref:p303-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-1">
+<p>directions' (of the sky). divisions of the (ten)</p>
+<p>Thieves went</p>
+<p>and</p>
+<p>there</p>
+<p>the</p>
+<p>Bhikkhus,</p>
+<p>said&#160;<a class="footnote-backref" href="#fnref:p304-1" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-2">
+<p>Have you, Sirs, got drinking-water ?'&#160;<a class="footnote-backref" href="#fnref:p304-2" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-3">
+<p>Vahw</p>
+<p>bhindati.</p>
+<p>break</p>
+<p>speaking.</p>
+<p>See</p>
+<p>silence Mahavagga IV,</p>
+<p>it makes good</p>
+<p>3, where</p>
+<p>sense.&#160;<a class="footnote-backref" href="#fnref:p304-3" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p304-4">
+<p>Ara?n-sahita#z, on which Buddhaghosa merely says aram-</p>
+<p>(xataka Commentary</p>
+<p>sati aggiw</p>
+<p>the sahite</p>
+<p>katu/rc</p>
+<p>va//ati. (I, 212, ed. Fausboll) we have the phrase ara^i-sahitaw niharitva</p>
+<p>aggi/ra karonti.</p>
+<p>of the Assalayana</p>
+<p>p. 34</p>
+<p>Sutta Pischel) we hear</p>
+<p>of there being an upper and lower</p>
+<p>to the</p>
+<p>stick ara#i</p>
+<p>; and at p. 53 of the Milinda Pa?lha (ed. Trenckner) we find the same upper and lower sticks, the thong by which to</p>
+<p>turn the latter, and the piece of rag for tinder mentioned as the constituent</p>
+<p>ancient means of producing</p>
+<p>The expression in parts of this</p>
+<p>fire. the text is probably a collective term for the whole of these.&#160;<a class="footnote-backref" href="#fnref:p304-4" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-1">
+<p>They are all repeated in the text.&#160;<a class="footnote-backref" href="#fnref:p305-1" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-2">
+<p>Thavika.</p>
+<p>is possibly one of the bags referred to in the</p>
+<p>This permission granted by Mahavagga VIII, 20, but</p>
+<p>it was only to be used when the bowl had to be</p>
+<p>distance, and not</p>
+<p>carried a long when passing through</p>
+<p>(See the beginning of the next</p>
+<p>a village. section.)&#160;<a class="footnote-backref" href="#fnref:p305-2" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p305-3">
+<p>^ivara/rc khandhe</p>
+<p>katva:</p>
+<p>contradistinction</p>
+<p>either&#160;<a class="footnote-backref" href="#fnref:p305-3" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-1">
+<p>put MaM-parinibbana Sutta VI, 47), or possibly</p>
+<p>it in a roll on his back/&#160;<a class="footnote-backref" href="#fnref:p306-1" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-2">
+<p>On this expression, see above, VIII,&#160;<a class="footnote-backref" href="#fnref:p306-2" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p306-3">
+<p>See Mahavagga VIII, 13,&#160;<a class="footnote-backref" href="#fnref:p306-3" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-1">
+<p>Angana.&#160;<a class="footnote-backref" href="#fnref:p307-1" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-2">
+<p>courtyard,' as Childers renders</p>
+<p>This is not</p>
+<p>it, but part of the Arama, immediately</p>
+<p>in front of the hut or Vihara,</p>
+<p>The Sinhalese which is kept as an open space, and daily swept.</p>
+<p>there those who sleep in the hut spend the name for</p>
+<p>it is midula; greater part of the day, and not even grass is allowed to grow upon</p>
+<p>The term is a very common one, and</p>
+<p>its meaning is not doubt-</p>
+<p>Compare</p>
+<p>the Gataka book,</p>
+<p>I, 124, 151, 421;</p>
+<p>249, 250, ful.</p>
+<p>is to become one</p>
+<p>Ekahganaffz bhavati, at ibid.</p>
+<p>I, 53, 12, 345. open space, as ekanganazrc karoti at II, 357, is to clear a forest,</p>
+<p>it into an open space. and turn&#160;<a class="footnote-backref" href="#fnref:p307-2" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p307-3">
+<p>The order is slightly different, but all</p>
+<p>the details are the same. The only addition is that in speaking of taking out the floor coverings, he is directed to notice where they lay.&#160;<a class="footnote-backref" href="#fnref:p307-3" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-1">
+<p>A bath</p>
+<p>is not to be taken in front of the senior</p>
+<p>One who has bathed Bhikkhus, nor above them.&#160;<a class="footnote-backref" href="#fnref:p309-1" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p309-2">
+<p>(^ant&amp;ghara, not simply bath-room, but room</p>
+<p>in which hot or steam</p>
+<p>baths were</p>
+<p>Most</p>
+<p>of the</p>
+<p>following</p>
+<p>expressions</p>
+<p>taken. occur in Mahavagga I, 25,</p>
+<p>12, or above at V,&#160;<a class="footnote-backref" href="#fnref:p309-2" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="seventh-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. SEVENTH KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</div>
+</div>
+</a>
+<a href="ninth-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. NINTH KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. NINTH KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

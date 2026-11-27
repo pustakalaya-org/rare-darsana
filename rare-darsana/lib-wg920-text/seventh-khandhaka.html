@@ -1,0 +1,2223 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-wg920-text/seventh-khandhaka.html">
+<link rel="prev" href="sixth-khandhaka.html">
+<link rel="next" href="the-eighth-khandhaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. SEVENTH KHANDHAKA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-seventh-khandhaka" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1885 -The Sacred Books Of East Vol 20 Of 50 Buddhism Vinaya Texts Part 3 Of 3 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-ullavagga-fourth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. A^ULLAVAGGA. FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIFTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="seventh-khandhaka.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-seventh-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ELEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TWELFTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-bhajvavaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE BHAJVAVARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-pali-words-explained-or-referred-to-in-the-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-seventh-khandhaka" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-seventh-khandhaka">Chapter 4: SEVENTH KHANDHAKA<a class="headerlink" href="#chapter-4-seventh-khandhaka" title="Permanent link">&para;</a></h1>
+<h2 id="41-seventh-khandhaka">4.1 SEVENTH KHANDHAKA<a class="headerlink" href="#41-seventh-khandhaka" title="Permanent link">&para;</a></h2>
+<p>in the Order.</p>
+<p>Dissensions i. Now at that time the</p>
+<p>Blessed One was stay-</p>
+<p>Anupiya a town</p>
+<p>Anupiycl 2 belonging ing at</p>
+<p>Now most</p>
+<p>Mallas 3 time the the that men young</p>
+<p>Sikya distinguished the the clan had renounced the world imitation of the Blessed One. Now brothers, Mahanama there were two the Sctkyan, and Anuruddha the Sakyan.</p>
+<p>Anuruddha the Sakyan was and he had delicately nurtured residences, one for the cold season, three storeyed one for the hot season, and one for the season of</p>
+<p>During the four months spent rains 4 in the the<sup id="fnref:p236-1"><a class="footnote-ref" href="#fn:p236-1">1</a></sup><sup id="fnref:p236-2"><a class="footnote-ref" href="#fn:p236-2">2</a></sup><sup id="fnref:p236-3"><a class="footnote-ref" href="#fn:p236-3">3</a></sup><sup id="fnref:p236-4"><a class="footnote-ref" href="#fn:p236-4">4</a></sup><sup id="fnref:p236-5"><a class="footnote-ref" href="#fn:p236-5">5</a></sup></p>
+<p>2 25 VII, rains, he was waited residence for the season of the upon by women performing music 1</p>
+<p>, and came not down from the upper storey of his residence.</p>
+<p>' Now the Then Mahanama the Sakyan thought most distinguished of the young men of the Sakya clan have already renounced the world imitation</p>
+<p>One, but from our own family no of the</p>
+<p>Blessed one has gone forth from the household life into the or Anu-</p>
+<p>Let therefore houseless either state.</p>
+<p>And went renounce world/ ruddha, the Anuruddha the Sakyan, and to him, addsaid</p>
+<p>* Either therefore do you go forth, will ing], do so/ ' I am for me is impossible delicate. forth from the household the houseless into life</p>
+<p>Do you do so/ state.</p>
+<p>' But come now, O beloved Anuruddha, will tell you what household incident the life.</p>
+<p>When First, you have to get your fields ploughed.</p>
+<p>When to get them sown.</p>
+<p>is done, you have that led down done, you have to get the water that</p>
+<p>When is done, you have over them.</p>
+<p>to get that</p>
+<p>When that is done, you the water led off again.</p>
+<p>When that to get the weeds pulled up have</p>
+<p>When that done, you have to get the crop reaped. is done, you have carried away.</p>
+<p>to get the crop When that done, you have it arranged to get<sup id="fnref:p237-1"><a class="footnote-ref" href="#fn:p237-1">6</a></sup><sup id="fnref:p237-2"><a class="footnote-ref" href="#fn:p237-2">7</a></sup><sup id="fnref:p237-3"><a class="footnote-ref" href="#fn:p237-3">8</a></sup><sup id="fnref:p237-4"><a class="footnote-ref" href="#fn:p237-4">9</a></sup> 226</p>
+<p>VII,</p>
+<p>When that is done, you have to get into bundles.</p>
+<p>When that is done, you have to it trodden out *.</p>
+<p>When is done, you get the straw picked out.</p>
+<p>that</p>
+<p>When that have all the chaff removed.</p>
+<p>to get</p>
+<p>When that done, you have to get it winnowed.</p>
+<p>. When done, you have to get the harvest garnered 2 done, you have to do same that just the the same next year, and the all over again the year after that. * The work is never over</p>
+<p>\: one sees not the end of one's labours. O</p>
+<p>! when shall our work be over ? When shall we see the end of our labours ?</p>
+<p>When and possessing retaining the pleashall still</p>
+<p>Yes sures of our senses, yet dwell at rest ?</p>
+<p>five the work, beloved Anuruddha, neve* over</p>
+<p>Even when our fathers end appears to our labours. and forefathers had completed their time 3</p>
+<p>, even then was their work unfinished/ ' Then do you take thought for the household from the household forth duties.</p>
+<p>will life into the houseless state/ And Anuruddha the Sakyan went to his mother, and said to her</p>
+<p>I want, mother, to go forth from the household</p>
+<p>Grant into the houseless life state. me thy permission to do so/ And when he had thus spoken, his mother replied<sup id="fnref:p238-1"><a class="footnote-ref" href="#fn:p238-1">10</a></sup><sup id="fnref:p238-2"><a class="footnote-ref" href="#fn:p238-2">11</a></sup><sup id="fnref:p238-3"><a class="footnote-ref" href="#fn:p238-3">12</a></sup><sup id="fnref:p238-4"><a class="footnote-ref" href="#fn:p238-4">13</a></sup></p>
+<p>227 VII,</p>
+<p>' You two, to Anuruddha the</p>
+<p>S&amp;kyan, and said O beloved Anuruddha, are my two only sons, near and dear to me, in whom</p>
+<p>I find no</p>
+<p>Through evil.</p>
+<p>I shall some day, against my will, be separated death</p>
+<p>; but how can from you</p>
+<p>I be willing, whilst you are still alive, that you should go forth from the household life into the houseless state ? [And a second time Anuruddha the Sdkyan made the same and the same received request, reply. And a third time Anuruddha the S&amp;kyan made the same request to his mother.] 3. Now at that time Bhaddiya the Sakya Ra/a and he was over the Sikyas held rule friend</p>
+<p>And of Anuruddha the Sakyan s.</p>
+<p>the mother Anuruddha the</p>
+<p>S&amp;kyan, thinking that being that</p>
+<p>R&amp;£*a would not be to renounce able the the</p>
+<p>If, beloved Anuruddha, her son world, said</p>
+<p>Ra^a Bhaddiya renounce</p>
+<p>Scikyan the the will also mayest go forth world, thou into the houseless state/ Then Anuruddha the S&amp;kyan went to Bhaddiya</p>
+<p>* My renunciathe Sakyan R&amp;£*a, and said to him tion of the world, dear is being obstructed friend, by thee/ * Then obstruction, dear let that friend,</p>
+<p>*—renounce</p>
+<p>Even with moved.</p>
+<p>thou thee will the world according to thy wish/<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">14</a></sup><sup id="fnref:p239-2"><a class="footnote-ref" href="#fn:p239-2">15</a></sup> 2 28</p>
+<p>VII, ' I am friend, of giving up the not capable, dear</p>
+<p>Whatsoever else you can ask household life.</p>
+<p>Do you go forth (alone).'</p>
+<p>I will do me, that ' My mother, dear friend, has told me that if thou</p>
+<p>And thou hast even now declared</p>
+<p>I may. dost " If thy renunciation be obstructed by me, then let</p>
+<p>Even with thee that obstruction be removed.</p>
+<p>will I—renounce thou the world, according to thy wish." Come, then, dear friend, let us both renounce the world/ Now time men were speakers at that of truth, and keepers of their word which they had pledged. And Bhaddiya the Sakya Ra^a said to Anuruddha</p>
+<p>' Wait, my</p>
+<p>Sakyan the seven friend, for years.</p>
+<p>the end of seven years we renounce the will world together/ ' Seven years are too long, dear friend.</p>
+<p>I am not able to wait for seven years/ [And the same offer was made successively of six years and so on down to one year, of seven months and so on down to one month, and even of a fortnight, and still there was ever the same reply. last the R&amp;jrs. said,] ' Wait, my</p>
+<p>I hand friend, for seven days, whilst over the kingdom to my sons and ir^y brothers/ * Seven days is not too will wait thus long.</p>
+<p>' (was the reply). far 4. So Bhaddiya the Sakya RcL^a, and Anuruddha, and</p>
+<p>Ananda, and</p>
+<p>Bhagu, and</p>
+<p>Kimbila, and vadatta—just as they had so often previously gone<sup id="fnref:p240-1"><a class="footnote-ref" href="#fn:p240-1">16</a></sup></p>
+<p>2 29 YIT, out to the pleasure-ground with fourfold array did they now go out with even so fourfold array, and went making</p>
+<p>Upali barber them, the with seven all. And when they had gone some distance, they sent their retinue back, and crossed over into the neighdistrict, and took things, and bouring off their fine wrapped them in their robes, and made a bundle of</p>
+<p>' Do you now, them, and said to Upali the barber</p>
+<p>These things will be sufficient good Upali, turn back. for you to live upon/ But was going</p>
+<p>Upali back, the barber</p>
+<p>* The Sakyas are</p>
+<p>They will think thought fierce. that these young men have been brought by me destruction, and they slay me.</p>
+<p>But since will young men of the Sakya now these clan can forth from household the the houseless into life</p>
+<p>And he let down state, why indeed should not the bundle (from his back), and hung the bundle on</p>
+<p>' Let whoso finds a tree, saying, it, take it, as a gift/ and returned to the place where the young Sikyans were. And the Sakya youths saw him coming from afar,</p>
+<p>' What have you to him and on seeing, they said come back for, good Updli?' Then he told them</p>
+<p>[what he had thought, and what he had done with the bundle, and why he was returned]. * Thou hast done well, good Upali (was the reply), in that thou for the Sakyas are didst not return fierce, and might have killed thee/ And they took Upali the barber with them to the</p>
+<p>And on arriving place where the Blessed One was. there, they bowed down before the Blessed One, and 23O</p>
+<p>VII, 1, 4.</p>
+<p>And so seated they took their seats on one side.</p>
+<p>Blessed One</p>
+<p>Sakyas,</p>
+<p>Lord, said the</p>
+<p>And</p>
+<p>Upali barber has are haughty.</p>
+<p>the this</p>
+<p>May the long been an attendant, Lord, upon Blessed One admit him</p>
+<p>Order before the that we may render him respect and reverence, and bow down with outstretched hands before him shall the Sakya pride be senior), and thus (as our humbled in us SakyansV Then</p>
+<p>Blessed One received first Upali the the barber, and afterwards those young men of the Sakya clan, into the ranks of the Order. And the venerable Bhaddiya, before that rainy season was over, became master of the Threefold Wisdom 2</p>
+<p>, and the venerable Anuruddha</p>
+<p>Heavenly acquired the</p>
+<p>Vision 3 venerable Ananda and the realised the effect having entered upon the Stream and Devadatta attained to that kind of Iddhi which is attainable even by those who have not entered upon the Excellent Way 5<sup id="fnref:p242-1"><a class="footnote-ref" href="#fn:p242-1">17</a></sup><sup id="fnref:p242-2"><a class="footnote-ref" href="#fn:p242-2">18</a></sup><sup id="fnref:p242-3"><a class="footnote-ref" href="#fn:p242-3">19</a></sup><sup id="fnref:p242-4"><a class="footnote-ref" href="#fn:p242-4">20</a></sup><sup id="fnref:p242-5"><a class="footnote-ref" href="#fn:p242-5">21</a></sup><sup id="fnref:p242-6"><a class="footnote-ref" href="#fn:p242-6">22</a></sup><sup id="fnref:p242-7"><a class="footnote-ref" href="#fn:p242-7">23</a></sup></p>
+<p>231 VII, i,6.</p>
+<p>. Now time the venerable</p>
+<p>Bhaddiya, that who had retired into the forest to the foot of a tree, into solitude, gave utterance over and over again to</p>
+<p>' O happiness this ecstatic exclamation happi-</p>
+<p>And a number of Bhikkhus went up ness to the place where the Blessed One was, and bowed down before him, and took their seats on one</p>
+<p>And, side.</p>
+<p>seated, they [told the Blessed One of this], and</p>
+<p>* For a certainty, Lord, the venerable Bhadadded, diya is not contented as he lives the life of purity but rather it is when calling to mind the happiness of his former sovranty that he gives vent to this saying/ Then the Blessed One addressed a certain Bhik-</p>
+<p>' Do you go, O Bhikkhu, and in my khu, and said</p>
+<p>" The name</p>
+<p>Bhaddiya</p>
+<p>Bhikkhu, the saying, call Teacher, venerable Bhaddiya, is calling for you."' * Even so, Lord/ said that Bhikkhu, in assent to</p>
+<p>And he went the Blessed One.</p>
+<p>to Bhaddiya, and called him [in those words].<sup id="fnref:p243-1"><a class="footnote-ref" href="#fn:p243-1">24</a></sup><sup id="fnref:p243-2"><a class="footnote-ref" href="#fn:p243-2">25</a></sup><sup id="fnref:p243-3"><a class="footnote-ref" href="#fn:p243-3">26</a></sup><sup id="fnref:p243-4"><a class="footnote-ref" href="#fn:p243-4">27</a></sup> 232</p>
+<p>VII,</p>
+<p>1 , 6.</p>
+<p>; and he came to the Blessed assent to that Bhikkhu One, and bowed down him, and before took his</p>
+<p>And when he was so seated, the seat on one side. Blessed One said to the venerable Bhaddiya it true, as they say, that you Bhaddiya, when the the foot of a retired into forest into tree, solitude, have given utterance over and over again</p>
+<p>! O happito this ecstatic exclamation, "O happiness</p>
+<p>! " What circumstance was it, O Bhaddiya, that ness you had in your mind when you acted thus ?' 1 Formerly,</p>
+<p>Lord, when</p>
+<p>I was a had a king, guard completely provided both within and without my private apartments, both within and without the town, and within the (borders of my) country.</p>
+<p>Yet</p>
+<p>I was thus guarded and protected, though, Lord, was distrustful, and alarmed.</p>
+<p>But fearful, anxious, now, Lord, even when in the forest, at the foot of a</p>
+<p>I am without fear or anxiety, trustful tree, in solitude, and not alarmed</p>
+<p>I dwell at ease, subdued 1</p>
+<p>, secure 2</p>
+<p>It was when with mind as peaceful as an antelope's 3</p>
+<p>I gave utterance calling this fact to mind, Lord, that that cry, " O happiness over and over again to happiness Then</p>
+<p>One, gave the</p>
+<p>Blessed hearing that, utterance at that time this song<sup id="fnref:p244-1"><a class="footnote-ref" href="#fn:p244-1">28</a></sup><sup id="fnref:p244-2"><a class="footnote-ref" href="#fn:p244-2">29</a></sup><sup id="fnref:p244-3"><a class="footnote-ref" href="#fn:p244-3">30</a></sup><sup id="fnref:p244-4"><a class="footnote-ref" href="#fn:p244-4">31</a></sup></p>
+<p>233 VII, ' The man who harbours no harsh thoughts within him,</p>
+<p>Who cares not whether things are thus or thus,</p>
+<p>His state of joy, freedom from grief or care,</p>
+<p>The very gods obtain not to behold 1. Now when</p>
+<p>One had</p>
+<p>Blessed stayed the Anupiya as long as he thought fit, he set out on</p>
+<p>And journey towards</p>
+<p>Kosambf.</p>
+<p>journeying his straight on he arrived in due</p>
+<p>Kosambi, course and at Kosambt, he stayed</p>
+<p>Ghosita the there, Ar&amp;ma. Now the following thought occurred to Devadatta, when he had retired into solitude, and was plunged</p>
+<p>' Whom now x can I so gain over that, in meditation much and being gain well pleased with</p>
+<p>And honour may to me ?</p>
+<p>occurred result</p>
+<p>' Now and him, prince A^atasattu young, this</p>
+<p>Let me then gain has a lucky future before him. him and he over;</p>
+<p>being well pleased with much gain and honour will result/ Then Devadatta folded up his sleeping-mat, and set out, fully bowled and robed, for Ra^agaha</p>
+<p>; and</p>
+<p>Then he in due course he at Ra^agaha.</p>
+<p>arrived laid aside his own form, and took upon himself the girdle of snakes, and apform of a child clad in a</p>
+<p>Then was peared on the lap of prince A^cttasattu 2<sup id="fnref:p245-1"><a class="footnote-ref" href="#fn:p245-1">32</a></sup><sup id="fnref:p245-2"><a class="footnote-ref" href="#fn:p245-2">33</a></sup> 2 34</p>
+<p>VII, prince A^atasattu terrified, and startled, and anxious, and alarmed. And Devadatta said</p>
+<p>A^atasattu, 'Are to prince you afraid of me, O prince ?'</p>
+<p>Who are you ?' ' Yes,</p>
+<p>I am. ' I am Devadatta/ ' If you, Sir, are really the worthy Devadatta, be good enough to appear in your own shape/ Then</p>
+<p>Devadatta, the form of laying aside the child, appeared there before prince A^&amp;tasattu with his inner and outer robes on, and with his bowl</p>
+<p>And prince A^dtasattu was well pleased his hand. with Devadatta by reason of this marvel of Iddhi, and morning and evening he used to go five to wait upon him, and food was hundred chariots brought and laid before him in five hundred dishes. Then there arose in Devadatta's mind, possessed and vanquished by gain and hospitality and fame some such thought as</p>
+<p>I who ought to this</p>
+<p>And as the idea rose up lead the Bhikkhu-sa^gha.' within him, (that moment) was Devadatta deprived of that his power of Iddhi. 2. Now at that time a Koliyan, by name Kakudha, who had been (as Bhikkhu) the attendant on Moggallana, had just died, and had appeared again in a certain spiritual body 2</p>
+<p>, possessed of a personality as large as two or three of the common rice-fields of a Magadha village, and yet so constituted 3 that he was 1 Compare</p>
+<p>Mahavagga</p>
+<p>22, on</p>
+<p>Also expression.</p>
+<p>this below, § 5.<sup id="fnref:p246-1"><a class="footnote-ref" href="#fn:p246-1">34</a></sup><sup id="fnref:p246-2"><a class="footnote-ref" href="#fn:p246-2">35</a></sup></p>
+<p>235 VII, 2, 3.</p>
+<p>And not in the way either of himself or of others this celestial being, Kakudha, went to the venerable Moggallana, and bowed down before him, and took</p>
+<p>And so standing, he told the his stand on one side. venerable Moggallana [of the thought that had arisen in Devadatta s mind, and of the result thereof]. And when he had told him, he bowed down before the venerable Moggall&amp;na, and keeping him on his right side as he passed him, he vanished away. And the venerable Moggallana went to the place where the Blessed One was, and told him [the whole matter] 2 'What then, Moggallana, have you so penetrated the mind of that celestial being Kakudha, that you know that whatsoever he speaks, that will be accordingly, and not otherwise 3 ?' ' I have, Lord/ ' Keep that saying, Moggallana, secret</p>
+<p>; keep that</p>
+<p>Even now foolish man saying that secret.</p>
+<p>will himself make himself known.</p>
+<p>' There are, Moggallana, these five kinds of teachers now existing in the world.</p>
+<p>What are the five ?<sup id="fnref:p247-1"><a class="footnote-ref" href="#fn:p247-1">36</a></sup><sup id="fnref:p247-2"><a class="footnote-ref" href="#fn:p247-2">37</a></sup><sup id="fnref:p247-3"><a class="footnote-ref" href="#fn:p247-3">38</a></sup><sup id="fnref:p247-4"><a class="footnote-ref" href="#fn:p247-4">39</a></sup><sup id="fnref:p247-5"><a class="footnote-ref" href="#fn:p247-5">40</a></sup> 636</p>
+<p>VII,</p>
+<p>2, 4. gives out that he is a person of pure conduct, one whose conduct pure, and innocent, and without</p>
+<p>His disciples know that that is so, but they stain. think, " If we announce the fact to the laity, he will</p>
+<p>And how can we not conduct ourselves like towards him in a way to him?</p>
+<p>that is displeasing And honoured besides with the gifts lodging, and medicine requisite clothing, food, for later become known the will sooner sick. by that which he himself will do."</p>
+<p>Such a teacher, Moggallana, do his disciples protect in respect of his own conduct. And being as he</p>
+<p>1 to be is, he expects his own protected by his disciples respect conduct.</p>
+<p>* Again,</p>
+<p>Moggallana/ putting before,</p>
+<p>' mode of livelihood/</p>
+<p>* preaching of the successively Dhamma/ 'system of exposition/ &amp;c, 'insight arising</p>
+<p>' These, Moggallana, from knowledge/ for</p>
+<p>' conduct'].</p>
+<p>five kinds of teachers now existing are the in the</p>
+<p>I being pure in conduct, mode of liveli-</p>
+<p>But world.</p>
+<p>preaching of the Dhamma, system of expohood, sition, and insight arising from knowledge, give out</p>
+<p>I am</p>
+<p>I am pure, innocent, and without that so, that</p>
+<p>And neither do my disciples stain in all these things.</p>
+<p>in respect of my own conduct, nor do protect me expect them to do so.'</p>
+<p>5. Now when the</p>
+<p>Blessed One had remained Kosambi as long as he thought fit, he set out on his journey towards Ra^agaha. And journeying straight on, he arrived in due course at Ra^agaha</p>
+<p>; and there, at Ra^agaha, he stayed at the Ve/uvana in the Kalandaka Nivapa.<sup id="fnref:p248-1"><a class="footnote-ref" href="#fn:p248-1">41</a></sup> Vn, 2,</p>
+<p>237 And a number of Bhikkhus went to the Blessed One, and bowed down before him, and took their</p>
+<p>And when so seated, they said seats on one side.</p>
+<p>Blessed One</p>
+<p>' Prince A^*atasattu in the to the morning and evening going with habit five carts to wait upon Devadatta, and food hundred him hundred brought and before five laid dishes/ ' Envy not, O Bhikkhus, the gain and hospitality</p>
+<p>So long, O Bhikkhus, as and fame of Devadatta. A^atasattu [so waits upon him and gives him alms] so long may we expect Devadatta not to prosper, but</p>
+<p>Just, O Bhikkhus, to decline in virtuous qualities 1</p>
+<p>2 before the as if you were to burst a gall (bladder)</p>
+<p>fierce dog, the dog would thereby become nose of a fiercer, just so long, O Bhikkhus (&amp;c, so much the</p>
+<p>To his own hurt, O Bhikkhus, has this as before).</p>
+<p>hospitality, and fame come to Devadatta, to gain,</p>
+<p>Just, O Bhikkhus, as a planhis own destruction.</p>
+<p>its own tain, or a bamboo, or a reed gives fruit to its own destruction 3 his own hurt and</p>
+<p>, just so young she-mule hurt (&amp;c, before).</p>
+<p>Just conceives to her own hurt and her own destruction 4 just so, O Bhikkhus, to his own hurt has this gain, &amp;c, come to Devadatta.<sup id="fnref:p249-1"><a class="footnote-ref" href="#fn:p249-1">42</a></sup><sup id="fnref:p249-2"><a class="footnote-ref" href="#fn:p249-2">43</a></sup><sup id="fnref:p249-3"><a class="footnote-ref" href="#fn:p249-3">44</a></sup><sup id="fnref:p249-4"><a class="footnote-ref" href="#fn:p249-4">45</a></sup><sup id="fnref:p249-5"><a class="footnote-ref" href="#fn:p249-5">46</a></sup> 238</p>
+<p>VII, 3, * Honour destroys the evil man, just as foal its destroys the young she-mule/</p>
+<p>Here endeth the First Portion for Recitation. 1. Now at that time the Blessed One was seated preaching the Dhamma, and surrounded by a great</p>
+<p>And multitude, including the king and his retinue. Devadatta rose from seat, and arranging his his upper robe over one shoulder, stretched out his joined hands to the Blessed One, and said to the Blessed One ' The Blessed One, Lord, is now grown aged, he is old and stricken in years, he has accomplished a long journey, and his term of is nearly run life</p>
+<p>Blessed One now dwell Let the ease the enjoyment of happiness reached even in this world. Let the Blessed One give up the Bhikkhu-sawgha</p>
+<p>I will be its leader/ to me, * Thou hast said enough, Devadatta.</p>
+<p>Desire not to be the leader of the Bhikkhu-sa^gha.' [And a second time Devadatta made the same</p>
+<p>And a third request, and received the same reply. time Devadatta made the same request.]</p>
+<p>would</p>
+<p>Bhikkhu-sa^gha, not give over the</p>
+<p>MoggaMna.</p>
+<p>and even Devadatta,</p>
+<p>Sariputta<sup id="fnref:p250-1"><a class="footnote-ref" href="#fn:p250-1">47</a></sup></p>
+<p>239 VII, 3, How much to so vile and evil-living a then, less, person as you 1/ Then Devadatta thought</p>
+<p>' Before the king and retinue the Blessed One denies me, calling me his " evil-living," and exalts Sariputta and Moggallana/ displeased, he bowed down before And, angry and the Blessed One, and keeping him on his right hand as he passed him, he departed thence. This was</p>
+<p>Devadatta time bore the that first malice against the Blessed One. 2. And the Blessed One said to the</p>
+<p>Bhikkhus,</p>
+<p>Sa^gha, O ' Let then</p>
+<p>Bhikkhus, the carry out</p>
+<p>Act</p>
+<p>Devadatta against the</p>
+<p>Proclamation 2 effect that whereas the nature of the Rci£*agaha, to is now of an- Devadatta used to be of one kind other kind, and that whatsoever he do, either shall bodily or verbally, in that neither shall the Buddha be recognised, nor the Dhamma, nor the Sawgha, but only Devadatta. * And thus, O the Act be</p>
+<p>Bhikkhus, shall car-</p>
+<p>Some and able Bhikkhu (&amp;c, ried out.</p>
+<p>discreet<sup id="fnref:p251-1"><a class="footnote-ref" href="#fn:p251-1">48</a></sup><sup id="fnref:p251-2"><a class="footnote-ref" href="#fn:p251-2">49</a></sup><sup id="fnref:p251-3"><a class="footnote-ref" href="#fn:p251-3">50</a></sup> 24O</p>
+<p>VII, 3, 3.</p>
+<p>i, 4, down in the same form as to the end of the KammavaH).' And the Blessed One said to the venerable Sari-</p>
+<p>' Do you then, Sariputta, proclaim Devadatta putta, throughout Ra^agaha.' ' In former times,</p>
+<p>I have sung the</p>
+<p>Lord, praises</p>
+<p>" Great of Devadatta in Ra^agaha, is the saying, power (Iddhi) of the son of Godhi</p>
+<p>Great is the</p>
+<p>How can</p>
+<p>I now promight of the son of Godhi !" claim him throughout Ra^agaha ?' ' Was it not truth that you spoke, Sariputta, when you [so] sang his praises ? 'Yea, Lord!' * Even</p>
+<p>Sariputta, do you now, speaking the truth, proclaim Devadatta throughout Ra^agaha/ 1 Even so, Lord,' said</p>
+<p>Sariputta, in assent to the Blessed One. 3. And the Blessed One said to the Bhikkhus ' Let</p>
+<p>Sa^gha then appoint Sariputta the the office of proclaiming Devadatta throughout Ra^a-</p>
+<p>And gaha effect (&amp;c, as before, to the thus, O Bhikkhus, should he be appointed.</p>
+<p>First, Sariputta should be asked, &amp;c. (as usual in official</p>
+<p>, down to the end of the Kammav^a).' pointments 1 Then Sariputta, being so appointed, entered Ra£*agaha with a number of Bhikkhus, and proclaimed Devadatta accordingly. And thereupon those people whowere unbelievers, and without devotion or insight,</p>
+<p>' They are jealous, these Sakyaputtiya spake thus</p>
+<p>They are jealous of the gain and hospi- Samaras</p>
+<p>But those who were tality that fall to Devadatta full of devotion, able, and gifted with believers,<sup id="fnref:p252-1"><a class="footnote-ref" href="#fn:p252-1">51</a></sup> VII, 3, 4-</p>
+<p>' This sight, spake cannot be any ordinary thus affair in that the Blessed One has had Devadatta proclaimed throughout Ra^agaha 4. And Devadatta went to A^atasattu the prince,</p>
+<p>* In former days, and said to him prince, people were long-lived, but now their term of life is short.</p>
+<p>therefore, that you may comquite possible, plete your time while you are still a prince.</p>
+<p>kill your and become you, the prince, father, Ra^a</p>
+<p>I will kill the Blessed One, and become</p>
+<p>; and the Buddha/ i This And worthy</p>
+<p>A^atasattu prince thought, Devadatta powers and might has great will</p>
+<p>And know (what fastening a dagger 2 right)/ thigh, he entered with violence and against his an unusual hour 3</p>
+<p>, though fearful, anxious, excited,</p>
+<p>And when and alarmed, the royal chamber.</p>
+<p>the ministers who were in attendance the private</p>
+<p>And when, on chamber saw that, they seized him.</p>
+<p>they found the dagger fastened on searching him, his thigh, they asked him * What were you going to do, O prince ?' ' I wanted to kill my father/ i Who incited you to this ?' ' The worthy Devadatta/</p>
+<p>' The prince Then some of the ministers advised slain, and Devadatta, and should be all the Bhik-<sup id="fnref:p253-1"><a class="footnote-ref" href="#fn:p253-1">52</a></sup><sup id="fnref:p253-2"><a class="footnote-ref" href="#fn:p253-2">53</a></sup><sup id="fnref:p253-3"><a class="footnote-ref" href="#fn:p253-3">54</a></sup><sup id="fnref:p253-4"><a class="footnote-ref" href="#fn:p253-4">55</a></sup> 242</p>
+<p>VII, 3, 5.</p>
+<p>and</p>
+<p>Devadatta/</p>
+<p>Others but only the prince</p>
+<p>' Neither them should again the prince said,</p>
+<p>But the slain, nor Devadatta, nor the</p>
+<p>Bhikkhus.</p>
+<p>this, and we should do king should be told the king shall command/</p>
+<p>5. So these ministers, taking the prince with them, went to the Ra£"a of Magadha, to Seniya Bimbisara, and told him what had happened.</p>
+<p>' What advice, my did the ministers friends, give ?' [When they had told him all (as before) he said] ' What, my friends, can the Buddha, or the Sa^gha, or the Dhamma have</p>
+<p>Has not to do with this ?</p>
+<p>Blessed One had a proclamation already made the throughout Ra^agaha concerning Devadatta, to the of one that whereas nature used to be his effect is now of another</p>
+<p>; and that whatsoever he kind, bodily either verbally, that shall shall the Dhamma,</p>
+<p>Buddha, nor nor the neither the Sa^gha be required, but only Devadatta ?' Then those ministers who had advised that the prince and Devadatta and all the Bhikkhus should be slain, them he made incapable (of ever again hold-</p>
+<p>And those ministers who had advised ing office).</p>
+<p>and</p>
+<p>Devadatta, that the should prince slain, them degraded</p>
+<p>But lower those offices. ministers who had advised that neither should the prince be slain, nor Devadatta, nor the Bhikkhus, but that the king should be informed of it, and his command followed, them he advanced to high positions. And the Ra^a of Magadha, Seniya</p>
+<p>Bimbisira, c Why did you want to prince A^itasattu said kill me, O prince ?'</p>
+<p>243 VII, 3, 7- * I wanted a kingdom, O king * If you then want a kingdom, O prince, let this</p>
+<p>And kingdom handed over the thine kingdom to A^*itasattu the prince 1 to prince 2 A^atasattu, 6. Then Devadatta went orders, O king, to your men</p>
+<p>' Give such and said,</p>
+<p>I may deprive the</p>
+<p>Samara Gotama that life/ And</p>
+<p>A^tasattu gave the prince orders his</p>
+<p>* Whatsoever the worthy Devadatta tells you, men that doF Then one man Devadatta gave command ' Go, my friend, the Samara Gotama is staying at him, and come back such and such a</p>
+<p>Kill place.</p>
+<p>Then on that path he placed other by this path/ telling them, 'Whatever man two men, you see coming alone along kill him, and return this path,</p>
+<p>Then on that path he placed other by that path/ four men [and so on up to sixteen men]. 7. And that man took his sword and shield, and hung his bow and quiver at his back, and went to the place where the Blessed One was, and when at some from the Blessed</p>
+<p>One, being little distance<sup id="fnref:p255-1"><a class="footnote-ref" href="#fn:p255-1">56</a></sup><sup id="fnref:p255-2"><a class="footnote-ref" href="#fn:p255-2">57</a></sup> 244</p>
+<p>VII, 3, 7.</p>
+<p>and alarmed, he anxious, stood excited, terrified, stark still and stiff 1 On the Blessed One seeing him so, he said</p>
+<p>' Come hither, friend, don t be afraid.' the man that man Then sword and aside laid his his off his bow and quiver, and went shield, took his up to the Blessed One</p>
+<p>; and falling at feet, he his said to the Blessed One</p>
+<p>' Transgression, Lord, has to my folly, my overcome even according stupidity, and my unrighteousness,</p>
+<p>I have in that come hither with evil and with murderous intent. May the Blessed One accept the confession</p>
+<p>I make of my sin in its sinfulness, to the end that in future I may restrain myself therefrom !' 1 Verily, my has overcome transgression friend, you, my down</p>
+<p>But thee intent.</p>
+<p>since friend, look upon your sin, and duly make sin as it, we do accept (your confession of) amends for this, O For is progress in the discipline of friend, the Noble One, that he who has seen his sin to be sin makes amends is meet, and becomes it as for able in future to restrain himself therefrom V Then the Blessed One discoursed to that man in due order, to say (&amp;c, as usual that in converto) May the</p>
+<p>Blessed One accept me</p>
+<p>, down sions 3 as a disciple, as one who, from this day forth as long as life endures, has taken his refuge in him.</p>
+<p>' Do not, And the Blessed One said to the man leave me that friend, path.</p>
+<p>this path/ and so dismissed him by another way.<sup id="fnref:p256-1"><a class="footnote-ref" href="#fn:p256-1">58</a></sup><sup id="fnref:p256-2"><a class="footnote-ref" href="#fn:p256-2">59</a></sup></p>
+<p>245 VII, 3, 9-</p>
+<p>' Where now can two men thought, 8. But the that man be who come was alone ?</p>
+<p>And as they were going to meet delaying long/ him, they caught sight of the Blessed One sitting at seeing him they the foot of certain tree. went place where he was, and saluted the</p>
+<p>To them him, and took their seats on one side. also the Blessed One discoursed, [and they were conother man had been, and he sent verted as the</p>
+<p>And the same thing them back by another way.</p>
+<p>four, and and occurred the the the eight, sixteen men 9. And the one man returned to Devadatta, and said to him</p>
+<p>I cannot, Lord, deprive the Blessed One of life.</p>
+<p>) and might</p>
+<p>Great is the power (Iddhi 2 of the Blessed One/ ' That will do, friend.</p>
+<p>You need not do so.</p>
+<p>I will slay the Blessed One myself/ Now at that time the Blessed One was walking in the shade below 3 the up and down (meditating)</p>
+<p>And Devamountain the Vultures</p>
+<p>Peak.</p>
+<p>called climbed up and hurled</p>
+<p>Peak, the</p>
+<p>Vulture's datta down a mighty rock with the intention of depriving the Blessed One of</p>
+<p>But two mountain peaks life. came and and stopped together only that rock, it made the falling from the splinter 4 foot Blessed One to bleed 5<sup id="fnref:p257-1"><a class="footnote-ref" href="#fn:p257-1">60</a></sup><sup id="fnref:p257-2"><a class="footnote-ref" href="#fn:p257-2">61</a></sup><sup id="fnref:p257-3"><a class="footnote-ref" href="#fn:p257-3">62</a></sup><sup id="fnref:p257-4"><a class="footnote-ref" href="#fn:p257-4">63</a></sup><sup id="fnref:p257-5"><a class="footnote-ref" href="#fn:p257-5">64</a></sup> 246</p>
+<p>VII, 3, 10. Then the</p>
+<p>Blessed One, looking upwards, said to</p>
+<p>' Great, O Devadatta is the demerit one, foolish you have brought forth for yourself 1</p>
+<p>, in that with and you have murderous caused the intent evil blood of the Tathdgata to flow/ And</p>
+<p>Blessed One</p>
+<p>Bhikkhus the the said * This first time that Devadatta has heaped is the up (against himself) a Karma which will work out in the immediate future 2</p>
+<p>, in that with evil its effect and murderous intent he has caused the blood the TatMgata to flow/ 10. And the Bhikkhus having heard that Devadatta was compassing the death of the Blessed One, walked round and round the Vihara, making recitahigh and loud tones, protection and for a tion</p>
+<p>On hearing that noise guard to the Blessed One. the Blessed One asked the venerable Ananda what</p>
+<p>And when Ananda [told him], the Blessed it was.</p>
+<p>i Then, Ananda, call the Bhikkhus in my One said at Gataka II, 275, in the Milinda Pawha, p. 125, and It is so used in the Dhammapada comin the account of the present incident</p>
+<p>In Mahavagga I, 67, where mentary (p.</p>
+<p>said that one</p>
+<p>144). who has shed</p>
+<p>(a Buddha's)</p>
+<p>blood cannot be received into the lohita#z upp&amp;deti: and in numerous Order, expression the that such a lohituppddako is added passages elsewhere comes ipso facto discharged from one or other of the duties and privileges of a member of the Order, just as if he had thrown off the robes.<sup id="fnref:p258-1"><a class="footnote-ref" href="#fn:p258-1">65</a></sup><sup id="fnref:p258-2"><a class="footnote-ref" href="#fn:p258-2">66</a></sup><sup id="fnref:p258-3"><a class="footnote-ref" href="#fn:p258-3">67</a></sup></p>
+<p>247 VII, 3, ii. name, saying, "The Teacher sends for the venerable ones." And he [did so], and they came, and saluted the and Blessed</p>
+<p>One, took seats on one their side. And when they were so</p>
+<p>Blessed One seated, the</p>
+<p>* This, O the Bhikkhus is an said</p>
+<p>Bhikkhus, thing, and one that cannot occur, impossible that one should deprive a TatMgata of life by violence. The TatMgatas, O Bhikkhus, are extinguished death) in due and natural course.</p>
+<p>are, O ' There</p>
+<p>Bhikkhus, these kinds five teachers now living in the world (&amp;c, as in VII, this, O</p>
+<p>And 4, down</p>
+<p>Bhikkhus, the end). is an impossible thing, and one that cannot occur, that a TatMgata should be slain by any act set on</p>
+<p>The Tathigatas, foot by any one besides himself.</p>
+<p>Bhikkhus, due are extinguished death)</p>
+<p>Go, therefore, O Bhikkhus, each course (of nature). one his Vihara, for the Tathagatas require no protection/ 11. Now at that time there was at Ra^*agaha an elephant named fierce, and a manslayer.</p>
+<p>N&amp;l&amp;giri, And</p>
+<p>Devadatta went</p>
+<p>Rcl^agaha, and to the into elephant stables, and said to the elephant-keepers 1 ' I, my friends, am a relative of the r^as, and am able to advance a man occupying a low position to position, and to order increase of rations or a high</p>
+<p>Therefore, my friends, when the Samara of pay. Gotama shall have arrived this carriage-road 2</p>
+<p>N&amp;l&amp;giri, and let him then loose the elephant down the road/<sup id="fnref:p259-1"><a class="footnote-ref" href="#fn:p259-1">68</a></sup><sup id="fnref:p259-2"><a class="footnote-ref" href="#fn:p259-2">69</a></sup> 248</p>
+<p>VII, 3, ' Even those</p>
+<p>Sir/ said elephant-keepers assent to Devadatta. And when the Blessed One early in the morning had</p>
+<p>Ra^agaha dressed entered duly himself, bowled and robed, and with a number of Bhikkhus, alms and entered upon for that road. seeing him the elephant-keepers loosed</p>
+<p>Nalagiri,</p>
+<p>And go down the road. and elephant the let</p>
+<p>Blessed One saw coming from the the distance; and it saw him, as soon as it rushed towards the Blessed One with uplifted trunk, and with tail its and ears erect. When those Bhikkhus saw the elephant Nal&amp;giri coming the they</p>
+<p>Blessed said the distance, One</p>
+<p>' This elephant, Lord, Nalagiri, fierce, and manslayer, and it has</p>
+<p>Let got into road.</p>
+<p>this let the Happy the Blessed One, Lord, turn back One turn back/ ' Come on, O Bhikkhus.</p>
+<p>Be not alarmed.</p>
+<p>There is, O Bhikkhus, no possibility [&amp;c, as in last section, down to the end]/ [And second and third time the Bhikkhus made same and same the appeal, received the reply.]</p>
+<p>12. Then at that time the people climbed up on to the upper storeys of the houses, and on to the</p>
+<p>And and balconies, the those roofs. them who were and without unbelievers faith<sup id="fnref:p260-1"><a class="footnote-ref" href="#fn:p260-1">70</a></sup><sup id="fnref:p260-2"><a class="footnote-ref" href="#fn:p260-2">71</a></sup></p>
+<p>249 VII, 3, 12.</p>
+<p>' 'Twill devotion, able, and gifted with insight, said, be long e'er the elephant can fight a fight with the elephant (of men) And the Blessed One caused the sense of his and the pervade love to elephant</p>
+<p>Nalagiri the elephant, touched by the sense of his love, put down trunk, and went up place where the the his</p>
+<p>And Blessed One was, and stood still before him.</p>
+<p>Blessed One, stroking the elephant's forehead the with his right hand, addressed him in these stanzas * Touch not, O elephant, the elephant of men for sad, O elephant, is such attack 2 there, O ' For no elephant, when he bliss for him who passed from the hence, strikes elephant of men. * Be not then mad, and neither be thou careless 3 for the careless enter not into a state of bliss, ' Rather do thou act, that to a state of thyself so bliss thou mayest go.' And with</p>
+<p>Nalagiri the elephant took his trunk the dust from off the feet of the Blessed One, its head, and retired, bowing and sprinkled it over upon backwards</p>
+<p>Blessed the while gazed the One. And to the</p>
+<p>Nalagiri the elephant returned eleits appointed place, and phant stables, and stood<sup id="fnref:p261-1"><a class="footnote-ref" href="#fn:p261-1">72</a></sup><sup id="fnref:p261-2"><a class="footnote-ref" href="#fn:p261-2">73</a></sup><sup id="fnref:p261-3"><a class="footnote-ref" href="#fn:p261-3">74</a></sup><sup id="fnref:p261-4"><a class="footnote-ref" href="#fn:p261-4">75</a></sup> 25O</p>
+<p>VII, 3, 13.</p>
+<p>And at that became once more the tame Nalagiri. time the people sung these verses * They can be tamed by and goads, and sticks, whips, ' But the great Sage has tamed this elephant without a weapon or a stick/ 13. The people were angry, murmured, and be-</p>
+<p>* How wicked came indignant, saying, is this Devadatta, and how wretched 1</p>
+<p>, in that he can go about the Samara Gotama, who mighty slay</p>
+<p>And and gain and honour powerful/ the</p>
+<p>Blessed One Devadatta off, while of the that fell increased. 2 Now at that time, when the gain and honour of Devadatta had off, he went, surrounded by fallen Bhikkhus, to people's houses, appealing for alms 3 The people were angry, murmured, and became</p>
+<p>' How can the Sakyaputtiya Saindignant, saying, maras live on they. ask food that people's for</p>
+<p>Who houses ?</p>
+<p>is not fond of well-cooked food ? Who does not like sweet things The Bhikkhus heard (&amp;c, down to) the</p>
+<p>Blessed One<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">76</a></sup><sup id="fnref:p262-2"><a class="footnote-ref" href="#fn:p262-2">77</a></sup><sup id="fnref:p262-3"><a class="footnote-ref" href="#fn:p262-3">78</a></sup><sup id="fnref:p262-4"><a class="footnote-ref" href="#fn:p262-4">79</a></sup><sup id="fnref:p262-5"><a class="footnote-ref" href="#fn:p262-5">80</a></sup> VII, 3, (not more than) three shall enjoy an alms (together) at people's houses— and this for the sake of three reasons</p>
+<p>(to wit) for the restraint of the evil-minded,</p>
+<p>*, lest those who have and for the ease of the good upon evil desires should, reliance particular party (among the Bhikkhus), break up the Sawgha 2 and of compassion for the</p>
+<p>(lastly) out laity 3 Bhikkhu) who enjoy an alms shall parties more shall be than three, dealt with according law 4/</p>
+<p>. Now</p>
+<p>Devadatta went place where the Kok&amp;lika, and Ka/amoraka-tissaka, and the son of Kha/z^a-devi and Samudda-datta were, and said to</p>
+<p>' Come, stir up a division them,</p>
+<p>Sirs, let us in the Sama/za Gotama s Sa^gha, and in the body of his adherents V When had</p>
+<p>Kokalika thus spoken, said<sup id="fnref:p263-1"><a class="footnote-ref" href="#fn:p263-1">81</a></sup><sup id="fnref:p263-2"><a class="footnote-ref" href="#fn:p263-2">82</a></sup><sup id="fnref:p263-3"><a class="footnote-ref" href="#fn:p263-3">83</a></sup><sup id="fnref:p263-4"><a class="footnote-ref" href="#fn:p263-4">84</a></sup><sup id="fnref:p263-5"><a class="footnote-ref" href="#fn:p263-5">85</a></sup><sup id="fnref:p263-6"><a class="footnote-ref" href="#fn:p263-6">86</a></sup><sup id="fnref:p263-7"><a class="footnote-ref" href="#fn:p263-7">87</a></sup> 252</p>
+<p>VII, 3, 14. " The Blessed One, in many a</p>
+<p>Lord, has declared figure the advantages of the man who wishes for little, who is easy to satisfy in the matter of support and nourishment, who has evil from his eradicated mind, has quelled his passions, and full of faith,</p>
+<p>The folof reverence, and of the exercise of zeal lowing</p>
+<p>Lord, conduce such a conthings, five</p>
+<p>It would be good, Lord, if the Bhikkhus dition 2 lives long, dwellers in the woods should be, their if whosoever goes to the neighbourhood of a village thereby commit would be should offence. good if they should, their lives long, beg for alms if whosoever should should accept invitation, thereby commit an</p>
+<p>It would be good offence. they should clothe themselves, their lives long, cast-off rags—if whosoever should accept a gift of</p>
+<p>, should thereby commit an robes from a layman 3</p>
+<p>It would be good if they should offence.</p>
+<p>dwell, trees 4—if whosoever under their long, the lives roof, should thereby commit should (sleep) under a</p>
+<p>It would be good an offence.</p>
+<p>if they should, their fish 5—if whosoever should lives long, abstain from<sup id="fnref:p264-1"><a class="footnote-ref" href="#fn:p264-1">88</a></sup><sup id="fnref:p264-2"><a class="footnote-ref" href="#fn:p264-2">89</a></sup><sup id="fnref:p264-3"><a class="footnote-ref" href="#fn:p264-3">90</a></sup><sup id="fnref:p264-4"><a class="footnote-ref" href="#fn:p264-4">91</a></sup></p>
+<p>253 VII, 3, 16.</p>
+<p>The fish, should thereby commit an offence." eat Samara Gotama will not grant these things.</p>
+<p>Then will we gain over the people by means thereof/ ' Yes it may be stir up divisions possible so to the Samara the Sa^gha, and the party of</p>
+<p>For the people believe in rough measures/ Gotama. 15. And Devadatta went to the Blessed One, surrounded by friends, and made these demands his [in the words just set out].</p>
+<p>Whosoever wishes to do</p>
+<p>Devadatta. let him dwell in the woods</p>
+<p>; whosoever wishes to do so, let him dwell in the neighbourhood of a village. Whosoever wishes to do let him beg for alms whosoever wishes to do so, let him accept invitations</p>
+<p>Whosoever wishes to do so, let him from the laity.</p>
+<p>let him</p>
+<p>; whosoever wishes to do so, in rags dress receive gifts of robes from laymen.</p>
+<p>Sleeping under trees has been allowed by me, Devadatta, for eight</p>
+<p>; and the eating of fish that months in the year pure in the three points—to wit, that the eater has it has been not or heard, or suspected that seen, caught for that purpose/ And pleased and delighted that the</p>
+<p>Devadatta, Blessed One had refused the five demands, arose from his seat, and keeping him on his right hand as he passed him, departed thence with his friends. And he entered into Ra^agaha, and urged his view upon the people by means saying, 'Such thereof, did we</p>
+<p>Sirs, of the Samara and such things ask,</p>
+<p>He would not allow them, but we live in Gotama. accordance with them/ people who</p>
+<p>16. Then were those the and without reverence or believers, insight, said, 'These Sakyaputtiya Samaras have eradicated evil 2 54</p>
+<p>VII, 3, from their minds, and have quelled their passions, the Samara Gotama hand while on other the mind abundance 1/ and dwells luxurious, his But those of the people who were believers, and full indignant, became reverence and insight, were</p>
+<p>' How can Devadatta vexed, and murmured, saying, division in the Sawgha of the go about to stir up Blessed One, and in the party that is subject to him/ The</p>
+<p>Bhikkhus, hearing them so murmuring, told the matter to the Blessed One.</p>
+<p>it true, O</p>
+<p>Devadatta, as they say, that thou stir up division in the Sa^gha, and goest about to in the body of my adherents ?' ' It is true, Lord/ '(Thou hast gone</p>
+<p>Let far) enough, Devadatta.</p>
+<p>in the Sa^gha seem good not a division to thee 2 —grievous</p>
+<p>Whosoever, O Devais such division. datta, breaks up the Sa^gha, when at peace, he gives birth to a effect of) which</p>
+<p>(the fault dures for a kalpa 3</p>
+<p>, and for a kalpa is he boiled in</p>
+<p>But whosoever, O Devadatta, makes peace niraya. in the Sa^gha, when it has been divided, he gives for a kalpa merit, and is he to the highest birth</p>
+<p>Thou happy in heaven 4 hast gone far enough,<sup id="fnref:p266-1"><a class="footnote-ref" href="#fn:p266-1">92</a></sup><sup id="fnref:p266-2"><a class="footnote-ref" href="#fn:p266-2">93</a></sup><sup id="fnref:p266-3"><a class="footnote-ref" href="#fn:p266-3">94</a></sup><sup id="fnref:p266-4"><a class="footnote-ref" href="#fn:p266-4">95</a></sup></p>
+<p>255 VII, 3&gt;l7in the Sa^gha, O</p>
+<p>Let not a division Devadatta.</p>
+<p>Grievous, O Deva- Devadatta, seem good to thee.</p>
+<p>is such division/ datta,</p>
+<p>17. Now the venerable Ananda, having dressed himself early in the morning, went duly bowled and</p>
+<p>And</p>
+<p>Ra^agaha robed</p>
+<p>Devadatta alms.</p>
+<p>into for saw the venerable Ananda proceeding through Ra^a-</p>
+<p>On seeing that he went up to the gaha for alms.</p>
+<p>* At once, from venerable Ananda, and said to him this day forth, friend Ananda, to perform</p>
+<p>I intend Uposatha, and to carry out the formal proceedings of the Order, without either the Blessed One or the Bhikkhu-sa^gha.' And when the venerable Ananda had gone through Ra^agaha and had from returned alms, his for rounds, and had finished his meal, he went to the Blessed One, and bowed down before him, and took</p>
+<p>And when he was so seated, his seat on one side. he told the Blessed One [what Devadatta had said,</p>
+<p>' This very day,</p>
+<p>Lord, Devadatta will and added], break up the Sawgha/ Then</p>
+<p>One, when heard</p>
+<p>Blessed the that, gave at that time expression utterance this strong emotion ' Easy is a good act to the good, a good act hard to the wicked<sup id="fnref:p267-1"><a class="footnote-ref" href="#fn:p267-1">96</a></sup> 256</p>
+<p>VII, 4, i. Now Devadatta on that day, which was Uposatha day, arose from his seat, and gave out votingthe Samara tickets went, saying,</p>
+<p>Sirs,</p>
+<p>Points, saying— Gotama and asked</p>
+<p>Five for the as above in VII,</p>
+<p>3, 14 and</p>
+<p>These the</p>
+<p>; but we live in Samara Gotama will not allow</p>
+<p>Whosoever of the venerable cordance therewith. ones approves of the Five Things, let him take a ticket/ Now at that time there were five hundred Bhikthe Va^ian and belonging khus,</p>
+<p>Vesaliyans,</p>
+<p>, who had but recently joined the Order, and clan 2 ignorant of what he had hand 3</p>
+<p>These were took the voting-tickets, believing [the Five</p>
+<p>Points to be according to] the Dhamma, and the Vinaya,</p>
+<p>And Devadatta, and the teaching of the Master. having thus created a division in the Sa^gha, went five hundred hill Gaya-slsa, taking those out to the Bhikkhus with him. Then and</p>
+<p>Moggallana went</p>
+<p>Sariputta the Blessed One, and bowed down before him, and took</p>
+<p>And when they were so their seats on one side.</p>
+<p>' Devasaid to the Blessed One seated, Sariputta</p>
+<p>It may be noticed that Devadatta here takes upon himself the office of asal&amp;ka-gahapako without having been appointed laid down in .ATullavagga IV, it in the manner required by the rule</p>
+<p>On the process to be followed when voting with tickets,<sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">97</a></sup><sup id="fnref:p268-2"><a class="footnote-ref" href="#fn:p268-2">98</a></sup><sup id="fnref:p268-3"><a class="footnote-ref" href="#fn:p268-3">99</a></sup></p>
+<p>257 VII, 4, 2. datta, Lord, has gone forth to Gaya-sisa, taking five hundred Bhikkhus with him/ ' Verily, Siriputta and MoggaMna, there must be a feeling of kindness towards those young Bhikkhus</p>
+<p>Go therefore, both of you, before among you both. they have fallen into entire destruction/ * Even so, Lord/ said Sariputta and Moggallana, in assent to the Blessed One. And rising from their seats, they bowed down him, and keeping before him on their right hand as they passed him, they set out for Gaya-sisa. Then at that time a certain Bhikkhu, standing not</p>
+<p>And began far from the</p>
+<p>One,</p>
+<p>Blessed to weep.</p>
+<p>* Why, O Bhikkhu,</p>
+<p>Blessed One said to him the dost thou weep ?</p>
+<p>1 Those, Lord, who</p>
+<p>Blessed One's are the chief disciples, Sariputta and Moggallana, even they have gone to Devadatta's side, approving the Dhamma of Devadatta/</p>
+<p>' That, O would</p>
+<p>Bhikkhu, impossible, that Sariputta and Moggallina should approve his teach-</p>
+<p>They are gone only to gain those Bhikkhus ing. over again 1 /</p>
+<p>2. Now at that time Devadatta, surrounded by a great number of adherents, was seated, preaching</p>
+<p>And when he saw from the Dhamma.</p>
+<p>afar</p>
+<p>Sariputta and Moggallana coming towards him, he said<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">100</a></sup><sup id="fnref:p269-2"><a class="footnote-ref" href="#fn:p269-2">101</a></sup> 258</p>
+<p>VII, 4, 3. and MoggaMna—are coming being join pleased with my Dhamma/</p>
+<p>When he had thus spoken Kokalika said to De-</p>
+<p>' O venerable Devadatta, vadatta not trust</p>
+<p>Sariputta and Moggallana, for they are inclined towards evil, and under the influence of evil desires/</p>
+<p>* Nay, my friend, let us bid them welcome since they take pleasure in my teaching (Dhamma)/ And</p>
+<p>Devadatta invited</p>
+<p>Sariputta share his</p>
+<p>' Come, friend Sariputta. own seat, saying,</p>
+<p>Sit thou here * Nay (there is no need of that)/ said Sariputta down and taking another one seat, sat</p>
+<p>And Devadatta instructed and incited and side. aroused and gladdened the Bhikkhus into the far</p>
+<p>; and then made night with religious discourse</p>
+<p>' The quest</p>
+<p>Sariputta, assembly, saying, friend and Sariputta,</p>
+<p>Will alert sleepless.</p>
+<p>you, still</p>
+<p>Sariputta, be so good to think of some friend religious discourse to address to the Bhikkhus 1 ? My back is tired, and</p>
+<p>I would stretch myself a little/ ' Even so, friend/ said the venerable Sariputta, in</p>
+<p>And Devadatta</p>
+<p>Devadatta. assent to spread his four on the ground, and lay waist-cloth folded</p>
+<p>And down on in a moment even his right side. sleep overcame him who was tired, and had lost his presence of mind and his self-consciousness 2 3. Then the venerable Sariputta taught and exhorted the Bhikkhus in a religious discourse touchmarvels of preaching, and ing the the venerable<sup id="fnref:p270-1"><a class="footnote-ref" href="#fn:p270-1">102</a></sup><sup id="fnref:p270-2"><a class="footnote-ref" href="#fn:p270-2">103</a></sup><sup id="fnref:p270-3"><a class="footnote-ref" href="#fn:p270-3">104</a></sup></p>
+<p>259 VII, 4, 4- Moggall&amp;na taught and exhorted the Bhikkhus in a the marvels of religious discourse touching</p>
+<p>Iddhi. And whilst they were being so taught and exhorted those Bhikkhus obtained the pure and spotless Eye</p>
+<p>*—(that is, the knowledge that) whatof the Truth soever has a beginning, in that inherent also the</p>
+<p>Then the venerable necessity of dissolution.</p>
+<p>Sari-</p>
+<p>* Let us putta addressed the Bhikkhus, and said go, my friends, to the</p>
+<p>Whoso-</p>
+<p>Blessed One's side. ever approves of his doctrine (Dhamma), let him come/ And Sariputta and Moggallana went back to the Ve/uvana, taking those five hundred Bhikkhus with</p>
+<p>But Kokilika awoke</p>
+<p>Devadatta, and said them.</p>
+<p>! Your Bhikkhus have been 'Arise, friend Devadatta led away by Sariputta and Moggalldna.</p>
+<p>Did</p>
+<p>I not and</p>
+<p>Devadatta, not</p>
+<p>Sariputta you, trust tell Moggallana, in that they were inclined towards evil, and were under the influence of evil desires ?' Then came forth from hot blood</p>
+<p>Devadatta's mouth 4. But and</p>
+<p>Moggallana went the</p>
+<p>Sctriputta place where the Blessed One was, and bowed down</p>
+<p>And before him, and took their seats on one side. when they were seated,</p>
+<p>Sariputta said the Blessed One</p>
+<p>Bhikkhus who were have</p>
+<p>Lord, that well, should be turned schism aside received afresh into the higher grade of the Order/ e Nay, Sariputta, let not the reordination of schis-<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">105</a></sup><sup id="fnref:p271-2"><a class="footnote-ref" href="#fn:p271-2">106</a></sup> 26o</p>
+<p>VII, 4, g. matical Bhikkhus seem good to</p>
+<p>But thee.</p>
+<p>rather cause such Bhikkhus to confess that they have com-</p>
+<p>And thullaiiaya how, mitted offence.</p>
+<p>Sariputta, did Devadatta treat you ?' 'When had and</p>
+<p>Devadatta,</p>
+<p>Lord, instructed aroused and incited and gladdened</p>
+<p>Bhikkhus the far into the night with religious discourse, he then made request to me, saying, " The assembly, friend still alert and sleepless.</p>
+<p>Will you, friend Sariputta, is Siriputta, think of some religious discourse to ad-</p>
+<p>My back dress to the Bhikkhus ?</p>
+<p>tired, and would stretch myself a</p>
+<p>This, Lord, was the little." way in which Devadatta behaved to me/ 5. Then the Blessed One addressed the Bhikkhus, said: 'Once upon a time, O and</p>
+<p>Bhikkhus, there</p>
+<p>Some was a great pond forest region.</p>
+<p>ele-</p>
+<p>; and they, plunging into the phants dwelt beside pond, plucked with their trunks the edible stalks of plants, washed them till they were quite the lotus</p>
+<p>, masticated them 2 without any dirt, and so clean</p>
+<p>And eat them in them that produced both beauty and strength, and by reason thereof they neither went down into any sorrow death, nor into like unto death. Now among those great elephants, O Bhikkhus, there were young elephant calves, who imitation of those others, plunged into that also, in pond, and plucked with their trunks the edible stalks</p>
+<p>; but they did not wash them of the lotus plants till they were clean, but masticated them, dirt and all,</p>
+<p>And that produced and so eat them in them<sup id="fnref:p272-1"><a class="footnote-ref" href="#fn:p272-1">107</a></sup><sup id="fnref:p272-2"><a class="footnote-ref" href="#fn:p272-2">108</a></sup> VII, 4, 6.</p>
+<p>; and by reason thereof neither beauty nor strength they went down death, and into sorrows into like so, O</p>
+<p>Bhikkhus, will Devadatta unto death.</p>
+<p>Just die who, poor creature, is emulating me. ' Like the elephant calf who eateth mud imitation of the great beast That shakes the earth, and eats the lotus plant* and watches through the night among the waters 2— So will he, poor creature, die that emulateth me.' 6. 'A Bhikkhu who is possessed of eight qualiis worthy, O Bhikkhus, to do the work of fications</p>
+<p>And what are the eight ?</p>
+<p>The Bhikan emissary. khu, O Bhikkhus, must be able to hear and to make to bear in mind, others able to learn, able listen, able to discern and to make others discern, skilful maker of and foes, and deal with friends</p>
+<p>These are the quarrels.</p>
+<p>eight qualifications which when a Bhikkhu is possessed, he is worthy, O Bhikkhus, to do the work of an emissary.<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">109</a></sup><sup id="fnref:p273-2"><a class="footnote-ref" href="#fn:p273-2">110</a></sup><sup id="fnref:p273-3"><a class="footnote-ref" href="#fn:p273-3">111</a></sup><sup id="fnref:p273-4"><a class="footnote-ref" href="#fn:p273-4">112</a></sup><sup id="fnref:p273-5"><a class="footnote-ref" href="#fn:p273-5">113</a></sup><sup id="fnref:p273-6"><a class="footnote-ref" href="#fn:p273-6">114</a></sup><sup id="fnref:p273-7"><a class="footnote-ref" href="#fn:p273-7">115</a></sup><sup id="fnref:p273-8"><a class="footnote-ref" href="#fn:p273-8">116</a></sup> 262</p>
+<p>VII, 4, Fears word, forgoes disguises not his not, message, unambiguous what and being says, questioned angers not, Of such is surely the Bhikkhu worthy to go on a mission V</p>
+<p>' Devadatta, O Bhikkhus, being overcome, his mind being taken up by eight conditions 2 evil a Kalpa irretrievably (doomed to) remain for</p>
+<p>And what states of suffering and woe 3 are the is overcome, his mind is taken up by eight ? gain, by want of gain, by fame, by want of fame, by honour, by want of honour, by his having wicked</p>
+<p>These, O desires, and by his having wicked friends. Bhikkhus, conditions by which the are eight evil Devadatta being overcome, and his mind being taken up, he is irretrievably(doomed to) remain for a Kalpa in states of suffering and woe.</p>
+<p>well, O 'It would</p>
+<p>Bhikkhus, that</p>
+<p>Bhikkhus ascendancy over any should continue in complete gain or loss, any fame or the reverse, any honour or<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">117</a></sup><sup id="fnref:p274-2"><a class="footnote-ref" href="#fn:p274-2">118</a></sup><sup id="fnref:p274-3"><a class="footnote-ref" href="#fn:p274-3">119</a></sup><sup id="fnref:p274-4"><a class="footnote-ref" href="#fn:p274-4">120</a></sup><sup id="fnref:p274-5"><a class="footnote-ref" href="#fn:p274-5">121</a></sup><sup id="fnref:p274-6"><a class="footnote-ref" href="#fn:p274-6">122</a></sup><sup id="fnref:p274-7"><a class="footnote-ref" href="#fn:p274-7">123</a></sup> YII, 4, 7. dishonour, any evil longing or evil friendship, that may accrue to them.</p>
+<p>And for what reason</p>
+<p>For as much, O Bhikkhus, that bad influences (asavas)</p>
+<p>, to one who arise, full of vexation and distress 2 not continuing in complete ascendancy over each of these eight things, but to one, who is so continuing, reason, O</p>
+<p>This such is the influences arise not. Bhikkhus, why it would be well (&amp;c, before).</p>
+<p>then, O Let</p>
+<p>Bhikkhus, continue complete ascendancy over any gain or loss, any fame or the reverse, any honour or dishonour, any evil longing</p>
+<p>And thus, or evil friendship, that may accrue to us. O Bhikkhus, should you train yourselves. ' There are three evil conditions, O Bhikkhus, by mind and which</p>
+<p>Devadatta being overcome, his irretrievably doomed up, he being taken for a Kalpa in states of suffering and woe. main And what are the three ?</p>
+<p>His having wicked defriends, and his having sires, and his having wicked his way (to Nirvana or Arahatcome to a stop on ship) because he had already attained to some lesser</p>
+<p>These are the three (&amp;c, as before)/ thing 3<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">124</a></sup><sup id="fnref:p275-2"><a class="footnote-ref" href="#fn:p275-2">125</a></sup><sup id="fnref:p275-3"><a class="footnote-ref" href="#fn:p275-3">126</a></sup><sup id="fnref:p275-4"><a class="footnote-ref" href="#fn:p275-4">127</a></sup> 264</p>
+<p>JTOLLAVAGGA.</p>
+<p>VII, 4, 8.</p>
+<p>" Verily desire whatever let no wicked arise within you Know from what outcome rather the this thereof. 4 Known was he as wise, reputed to be trained Aglow with glory did Devadatta stand</p>
+<p>' (thus have</p>
+<p>I heard). He gave himself to the Tavanity, to attacking thagata into the AvL£i hell, guarded fourfold and fell terrible 2 The injurer of the good, of the man who does no wrong, Him sin pervades, the man of cruel heart, and void of love. Though one should think the ocean to befoul with but one poison pot, Yet could he not befoul it, for awful 3 is the sea, and great Just so though one should injure the Tathagata by words, bana Sutta I,</p>
+<p>7, see Buddhaghosa's note there, quoted by Rh. D.,<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">128</a></sup><sup id="fnref:p276-2"><a class="footnote-ref" href="#fn:p276-2">129</a></sup><sup id="fnref:p276-3"><a class="footnote-ref" href="#fn:p276-3">130</a></sup><sup id="fnref:p276-4"><a class="footnote-ref" href="#fn:p276-4">131</a></sup><sup id="fnref:p276-5"><a class="footnote-ref" href="#fn:p276-5">132</a></sup><sup id="fnref:p276-6"><a class="footnote-ref" href="#fn:p276-6">133</a></sup><sup id="fnref:p276-7"><a class="footnote-ref" href="#fn:p276-7">134</a></sup><sup id="fnref:p276-8"><a class="footnote-ref" href="#fn:p276-8">135</a></sup></p>
+<p>265 VII, 5, That perfect one, that peaceful heart,—against him the words would not avail. Let the wise Bhikkhu make a friend of, and resort to him By following whose way he will come to the end of griefs</p>
+<p>1. Now went</p>
+<p>Upali the venerable the Blessed One, and bowed down before him, and took</p>
+<p>And when he was so seated, his seat on one side.</p>
+<p>Blessed One</p>
+<p>Upali the venerable said the 1 The expressions, Lord, " disunion in the Sa/^gha," and "schism in the Sa/^gha," are used How much, Lord, goes to make disunion and not schism in the Sa^gha, and how much goes to make both disunion and schism in the Sawgha ?' ' If one and two on is on one</p>
+<p>Upali, the side, other side, and a fourth makes a formal proposition, them</p>
+<p>"This and gives saying, voting-tickets, the Dhamma, and according according the Vinaya, and according to the teaching of the Master. Take</p>
+<p>(ticket) and give your sanction this this (opinion)"— then disunion the</p>
+<p>Up&amp;li, this, Sa^gha, and not schism.</p>
+<p>side, and other two</p>
+<p>Upali, two are on one fifth. .... (and so on are on the other side, and a up to) and an eighth tell them something (&amp;c, as before)—then this, Upali, is disunion in the Sa/^gha, and not schism. ' If, Upali, four are on one side, and other four<sup id="fnref:p277-1"><a class="footnote-ref" href="#fn:p277-1">136</a></sup> 266</p>
+<p>VIT, 5, 2. are on the other side, and a ninth tell them (&amp;c, as before)—then is both</p>
+<p>Upali, disunion the this, Sa^gha, and it is schism '(A separation) of nine, Up&amp;li, or of more than nine, is both disunion in the Sa^gha, and it is schism.</p>
+<p>Upali, cannot make</p>
+<p>Bhikkhuni,</p>
+<p>(one of the requisite number schism, though cause) a she may help to produce a schism—nor a woman novice, nor a Sama/zera, male or female, nor a layman, nor is only a Bhikkhu who laywoman.</p>
+<p>full possession of all his privileges, and belongs to the same communion, and same domiciled the</p>
+<p>2 who can make (one of the number requisite district to form) a schism/</p>
+<p>* There</p>
+<p>" schism is the expression,</p>
+<p>Lord,</p>
+<p>How much, the Sawgha."</p>
+<p>Lord, does require in the Sa^gha?'</p>
+<p>constitute a schism ' They is not Dhamma</p>
+<p>Up&amp;li, what put forth 3</p>
+<p>Dhamma</p>
+<p>Dhamma what not Dhamma (2), or what is not Vinaya as Vinaya or what is Vinaya as not Vinaya</p>
+<p>(4), or what has not been taught and spoken by the Tathagata as taught and spoken by him or what has been taught and spoken by the Tathagata as not taught<sup id="fnref:p278-1"><a class="footnote-ref" href="#fn:p278-1">137</a></sup><sup id="fnref:p278-2"><a class="footnote-ref" href="#fn:p278-2">138</a></sup><sup id="fnref:p278-3"><a class="footnote-ref" href="#fn:p278-3">139</a></sup><sup id="fnref:p278-4"><a class="footnote-ref" href="#fn:p278-4">140</a></sup></p>
+<p>267 VII, 5, 4by him what and spoken has been not practised by the Tath&amp;gata as practised by him (7), or what has been practised by the Tathagata as not practised by him</p>
+<p>(8), or what has not been ordained by the Tathagata as ordained by him</p>
+<p>(9), or what ordained by the Tathagata has been not dained, by him or what is no as an offence or what is an offence offence offence or what to be a grievous slight offence offence (13), or what to be a is a grievous offence slight offence (14), or what</p>
+<p>(a rule regarding) an to which there is an atonement as without offence atonement or what regarding) an rule is no atonement as admitting offence to which there or what of atonement a grave offence or what not a grave not a grave offence</p>
+<p>In these Eighteen offence as a grave offence (18).</p>
+<p>, and Points they hinder and mislead (their followers) 1 perform independently Uposatha, and Pavara/za, and</p>
+<p>So much, Upali, does (official) acts of the Sa^gha. it require to constitute a schism in the Sawgha/</p>
+<p>' There</p>
+<p>" concord</p>
+<p>Lord, is the expression, the Sawgha."</p>
+<p>What, Lord, does it require to conin the Sa^gha ?' stitute concord ' They put forth, Upali, what is not Dhamma as not Dhamma'</p>
+<p>Eighteen through the</p>
+<p>(and Points down to the end).<sup id="fnref:p279-1"><a class="footnote-ref" href="#fn:p279-1">141</a></sup><sup id="fnref:p279-2"><a class="footnote-ref" href="#fn:p279-2">142</a></sup><sup id="fnref:p279-3"><a class="footnote-ref" href="#fn:p279-3">143</a></sup> 268</p>
+<p>VII, 5 , 5. man give rise who brings about a schism the Sa^gha when in concord ?'</p>
+<p>to a result of gives rise, Upali, fault (the for a Kalpa, and for a Kalpa which)</p>
+<p>endures in Niraya/ he boiled "He who breaks up the Sa^gha is (doomed) to remain for a Kalpa in states of suffering and woe 1 He who delights in party (strife), and adheres not to the Dhamma, is cut off from Arahatship Having broken up the Sa/^gha when it was peace he is boiled for a Kalpa in Niraya." ' To what (result of Karma), Lord, does that man rise who give about the brings reconciliation Sa^gha when split up ?</p>
+<p>it has been * He gives merit, and</p>
+<p>Upali, to the highest rise, for a Kalpa is he happy in heaven.</p>
+<p>the Sa^gha, and "Blessed concord the support of those who are at peace!</p>
+<p>who adhering the delights peace,</p>
+<p>Dhamma, off from Arahatship is not cut On reconciling the Sa^gha, when it was at strife, he is happy for a Kalpa in heaven/'</p>
+<p>' Can it be, Lord, that one who breaks up the</p>
+<p>(doomed)</p>
+<p>to remain for a Sa;;^gha irretrievably states of suffering and woe ?' Kalpa</p>
+<p>' Yes, Updli, that can</p>
+<p>' Can that one who breaks up the</p>
+<p>Lord, Sawgha is not doomed to be reborn in states either of woe is not doomed that he suffering or remain so in such states for a Kalpa</p>
+<p>; and that he (his position) is not irretrievable ?<sup id="fnref:p280-1"><a class="footnote-ref" href="#fn:p280-1">144</a></sup><sup id="fnref:p280-2"><a class="footnote-ref" href="#fn:p280-2">145</a></sup></p>
+<p>269 VII, 5) 5- ' Who then, Lord, [comes under the first head ?]' ' In case, Up&amp;li, a Bhikkhu gives out what is not Dhamma as Dhamma, and opinion directing his his approval and his pleasure and his intention 1 (to what he says and and does)</p>
+<p>that the belief the Dhamma,</p>
+<p>(he propounds)</p>
+<p>against doctrine and that the schism resulting therefrom would be the Dhamma 2 makes and publication against</p>
+<p>"Take and thereof3 giving out saying, tickets,</p>
+<p>This this (voting-ticket): approve this (opinion) 4 is Dhamma is Vinaya the teaching this this of the Master/'— a man,</p>
+<p>Upali, who thus divides the Sawgha, is irretrievably doomed to remain for a Kalpa states of suffering and woe/ [The above paragraph is then repeated full,</p>
+<p>* in belief that the doctrine reading successively for the Dhamma, and propounds)</p>
+<p>the against would be schism therefrom against the resulting Dhamma/ each of the following clauses is against the in belief that the doctrine Dhamma, but resulting therefrom the schism that would be in accordance with the Dhamma<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">146</a></sup><sup id="fnref:p281-2"><a class="footnote-ref" href="#fn:p281-2">147</a></sup><sup id="fnref:p281-3"><a class="footnote-ref" href="#fn:p281-3">148</a></sup><sup id="fnref:p281-4"><a class="footnote-ref" href="#fn:p281-4">149</a></sup><sup id="fnref:p281-5"><a class="footnote-ref" href="#fn:p281-5">150</a></sup><sup id="fnref:p281-6"><a class="footnote-ref" href="#fn:p281-6">151</a></sup> 2 70</p>
+<p>VII, 5, 6.</p>
+<p>in belief that the doctrine is against the Dhamma, uncertainty whether but schism the resulting therefrom would be against the Dhamma or not belief that the doctrine is in accordance with the Dhamma, but that the schism resulting therefrom would be against the Dhamma belief that the doctrine in accordance with the Dhamma, but in uncertainty whether schism therefrom would the resulting against the Dhamma or not uncertainty whether the doctrine against the Dhamma or not, but in the belief that the schism therefrom would resulting against the Dhamma uncertainty whether the doctrine against the Dhamma or not, and in the belief that the schism resulting therefrom would be against the Dhamma whether uncertainty the doctrine would be against the Dhamma, and in uncertainty whether the schism therefrom would be resulting against the Dhamma or not [The whole paragraph then again repeated,</p>
+<p>' gives out that which reading successively for is not Dhamma as Dhamma</p>
+<p>' each of the Eighteen Points given in full in VII, 6. 'Who is one who breaks up the</p>
+<p>Lord, then, Sa^gha, and not doomed yet to be reborn states either of suffering or of woe is not doomed to remain in such states for a Kalpa; and is not so doomed that his position is irretrievable ?'</p>
+<p>Bhikkhu case,</p>
+<p>Up&amp;li, out what gives not Dhamma as Dhamma [and so on successively</p>
+<p>2 7 I VII, 5&gt; 6. through the whole Eighteen Points] without directhis opinion and his approval and his pleasure ing and his intention thereto, and in the belief that the propounds accordance with the doctrine Dhamma, and that the schism resulting therefrom would be so too V</p>
+<p>Here ends the Third Portion for Recitation. Here ends the Seventh Khandhaka, on Divisions in the Sa^gha.<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">152</a></sup> 272</p>
+<p>VIII, THE EIGHTH KHANDHAKA.</p>
+<p>the the</p>
+<p>Duties Regulations</p>
+<p><em>Scan pages 236–283 of the <a href="https://archive.org/details/wg920">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p236-1">
+<p>With the whole of the following story compare the, in many respects, fuller account given by the commentator on the Dhammapada (Fausboll, pp. 139 and following).&#160;<a class="footnote-backref" href="#fnref:p236-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-2">
+<p>This was the spot where Gotama spent the</p>
+<p>first week after his renunciation of the world, before he went on to Rag-agaha (Rh, D.'s&#160;<a class="footnote-backref" href="#fnref:p236-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-3">
+<p>Buddhist Birth Stories/</p>
+<p>Professor Fausboll there (Gataka</p>
+<p>I, 87).</p>
+<p>all his [Skt.] have the 1,65) reads Anupiyazrc, but</p>
+<p>ii short.</p>
+<p>if the word</p>
+<p>is formed as noteworthy that</p>
+<p>in our text the locative were feminine, though the neuter form is used for the nominative.&#160;<a class="footnote-backref" href="#fnref:p236-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-4">
+<p>The more</p>
+<p>usual mode</p>
+<p>of adding</p>
+<p>description</p>
+<p>this</p>
+<p>similar passages at the commencement of</p>
+<p>all the Suttas would lead us expect here Mallana^ nigame.&#160;<a class="footnote-backref" href="#fnref:p236-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p236-5">
+<p>Compare Mahavagga I,</p>
+<p>1, where the same thing</p>
+<p>is said of Yasa.&#160;<a class="footnote-backref" href="#fnref:p236-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-1">
+<p>Nippurisehi turiyehi.</p>
+<p>That Childers's rendering, 'without men, without people,' is inadequate is clear from the context at the passage which he quotes from (rataka</p>
+<p>I, 53.&#160;<a class="footnote-backref" href="#fnref:p237-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-2">
+<p>Ni^apeti.</p>
+<p>Buddhaghosa says,&#160;<a class="footnote-backref" href="#fnref:p237-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-3">
+<p>Pull up the weeds&#160;<a class="footnote-backref" href="#fnref:p237-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p237-4">
+<p>(tiwani). The word occurs also at Gataka I, 215, where there is a similar list of farming operations, which, though smaller, contains one or two items not given here.&#160;<a class="footnote-backref" href="#fnref:p237-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-1">
+<p>Maddapeti.</p>
+<p>There</p>
+<p>mention</p>
+<p>(prati-han)</p>
+<p>threshing</p>
+<p>the Vedas.</p>
+<p>See</p>
+<p>collected by Zimmer, already</p>
+<p>the passages&#160;<a class="footnote-backref" href="#fnref:p238-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-2">
+<p>Altindisches Leben/ p.</p>
+<p>But treading out is even</p>
+<p>still a very</p>
+<ol>
+<li>common,</li>
+</ol>
+<p>the more</p>
+<p>if not</p>
+<p>India and</p>
+<p>process</p>
+<p>throughout</p>
+<p>usual, Ceylon.&#160;<a class="footnote-backref" href="#fnref:p238-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-3">
+<p>Atiharapeti.</p>
+<p>The simple verb</p>
+<p>See Milinda Pawha,</p>
+<p>p. 66. occurs</p>
+<p>in a similar connection in the Bhikkhuni-vibhanga in</p>
+<p>also the introductory story to Pa&amp;ttiya VII.&#160;<a class="footnote-backref" href="#fnref:p238-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p238-4">
+<p>That</p>
+<p>is, had died.&#160;<a class="footnote-backref" href="#fnref:p238-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-1">
+<p>Come,</p>
+<p>renounce</p>
+<p>dear</p>
+<p>both</p>
+<p>the</p>
+<p>friend,</p>
+<p>let world together</p>
+<p>Buddhaghosa explains that the [Skt.]&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-2">
+<p>Aha/rc taya.</p>
+<p>is begin-</p>
+<p>But a desire ning to say that he will go with his</p>
+<p>for the</p>
+<p>friend. glory of sovereignty comes</p>
+<p>his heart, and he leaves the sen-</p>
+<p>over</p>
+<p>notes on</p>
+<p>(The</p>
+<p>given</p>
+<p>the</p>
+<p>the tence</p>
+<p>unfinished.</p>
+<p>Pali</p>
+<p>text, P- 3 2 3)&#160;<a class="footnote-backref" href="#fnref:p239-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p240-1">
+<p>Tyahaw.</p>
+<p>See Dr. Morris's remarks on this elision in his intro-</p>
+<p>(Pali Text to the ^ariya Pi/aka</p>
+<p>Society, 1882), where he duction makes it equal to tad ahaw.</p>
+<p>This seems to us open to question,</p>
+<p>it may possibly stand for te ah aw. at least in this passage, where&#160;<a class="footnote-backref" href="#fnref:p240-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-1">
+<p>This reputation of the Sakya family for pride</p>
+<p>is referred to Gataka</p>
+<p>I, 88, 89.&#160;<a class="footnote-backref" href="#fnref:p242-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-2">
+<p>Tisso vi^a,</p>
+<p>remarks</p>
+<p>see</p>
+<p>162</p>
+<p>161,&#160;<a class="footnote-backref" href="#fnref:p242-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-3">
+<p>Buddhist</p>
+<p>They</p>
+<p>from</p>
+<p>Suttas</p>
+<p>the</p>
+<p>Pali'</p>
+<p>are</p>
+<p>vol. probably here the three vi^as referred to</p>
+<p>in the Sutta-vibhahga, P&amp;ra^ika I,</p>
+<p>1, 6-8, as the second of those is the Heavenly Vision, here mentioned in the next clause.&#160;<a class="footnote-backref" href="#fnref:p242-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-4">
+<p>Dibba^akkhu, a full</p>
+<p>description of the details of which will be found in the stock paragraph translated by Rh. D. in&#160;<a class="footnote-backref" href="#fnref:p242-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-5">
+<p>Buddhist Suttas from the Pali* (S. B. E., vol. xi, pp. 216-218).&#160;<a class="footnote-backref" href="#fnref:p242-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-6">
+<p>Sotapattiphala</p>
+<p>is, he became</p>
+<p>free from the</p>
+<p>that</p>
+<p>delusion of self (sakkayadi///&#36;i), from doubt (vikikikkha), and from dependence upon ceremonies or works (silabbata-paramasa).</p>
+<p>See Rh. D.'s manual, 'Buddhism/ pp. 108-110.&#160;<a class="footnote-backref" href="#fnref:p242-6" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p242-7">
+<p>Pothu^anika iddhi.</p>
+<p>What</p>
+<p>this may be</p>
+<p>is unknown</p>
+<p>A fourfold Iddhi</p>
+<p>is described in</p>
+<p>detail in the stock passage&#160;<a class="footnote-backref" href="#fnref:p242-7" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-1">
+<p>Very well/</p>
+<p>the venerable</p>
+<p>Bhaddiya,</p>
+<p>said translated by Rh. D. in 'Buddhist Suttas from</p>
+<p>Pali,' S.B.E.,</p>
+<p>the</p>
+<p>214, and</p>
+<p>fourfold Iddhi of the</p>
+<p>ideal king</p>
+<p>the</p>
+<p>in the vol.</p>
+<p>The Iddhi here referred to</p>
+<p>cit., pp. 259-261. similar passage, loc. may be the former of these two, though that</p>
+<p>list does not include the power ascribed to Devadatta in the next chapter.</p>
+<p>At Gataka I,</p>
+<p>is replaced by gh an a, though 140, the expression of our text here the account there is otherwise the same.</p>
+<p>is worthy of notice that Devadatta, though a Bhikkhu, is not honoured with the standing epithet,&#160;<a class="footnote-backref" href="#fnref:p243-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-2">
+<p>venerable/ always used of the other members of the Order, even when they are represented have been of bad character.&#160;<a class="footnote-backref" href="#fnref:p243-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-3">
+<p>The following incident, with a summary of the preceding sec-</p>
+<p>10th Gataka (Rh. tions, forms the introductory</p>
+<p>story to the</p>
+<p>The legend may have 'Buddhist Birth</p>
+<p>Stories/</p>
+<p>i. pp. 190-193). first arisen as an explanation of the name Bhaddiya, which means&#160;<a class="footnote-backref" href="#fnref:p243-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p243-4">
+<p>the fortunate one.'&#160;<a class="footnote-backref" href="#fnref:p243-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p244-1">
+<p>Pannalomo.</p>
+<p>See our note 2 on iTullavagga&#160;<a class="footnote-backref" href="#fnref:p244-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p244-2">
+<p>(above,</p>
+<p>ii, p. 339). vol.&#160;<a class="footnote-backref" href="#fnref:p244-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p244-3">
+<p>Paradavutto.</p>
+<p>This is the reading of the Sinhalese MS., and is the correct one.</p>
+<p>See Oldenberg's note</p>
+<p>at p. 363 of the edition</p>
+<p>Our translation is conjectural. of the text.&#160;<a class="footnote-backref" href="#fnref:p244-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p244-4">
+<p>Migabhutena</p>
+<p>The</p>
+<p>of miga</p>
+<p>£etasa.</p>
+<p>meaning</p>
+<p>this</p>
+<p>; and the figure may be drawn from the carephrase is not certain</p>
+<p>We have not noticed less mind of any animal in its</p>
+<p>natural state.</p>
+<p>figure, bhantathe idiom</p>
+<p>but compare the converse</p>
+<p>elsewhere; miga-sappa/ibhago sasane anabhirato, at (Jataka</p>
+<p>I, 303, 6.&#160;<a class="footnote-backref" href="#fnref:p244-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-1">
+<p>In the text, for kin nu read ka#z nu.&#160;<a class="footnote-backref" href="#fnref:p245-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p245-2">
+<p>This</p>
+<p>taking upon</p>
+<p>shape</p>
+<p>oneself another</p>
+<p>not one</p>
+<p>of the powers of Iddhi included</p>
+<p>the</p>
+<p>referred</p>
+<p>at note</p>
+<p>first</p>
+<p>list p. 230.&#160;<a class="footnote-backref" href="#fnref:p245-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-1">
+<p>A##atara#z manomayaw kayaw upapanno.</p>
+<p>Perhaps 'in a mode of existence</p>
+<p>in which</p>
+<p>his body was changeable</p>
+<p>will/ (See Childers, sub voce manomayo.)&#160;<a class="footnote-backref" href="#fnref:p246-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p246-2">
+<p>Attabhavo.</p>
+<p>See IX,&#160;<a class="footnote-backref" href="#fnref:p246-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-1">
+<p>In the first place, Moggallana, there</p>
+<p>is one kind of teacher whose</p>
+<p>he yet</p>
+<p>conduct not being</p>
+<p>pure,&#160;<a class="footnote-backref" href="#fnref:p247-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-2">
+<p>Vydbadheti.</p>
+<p>could occupy</p>
+<p>the same</p>
+<p>space</p>
+<p>other beings without incommoding them.</p>
+<p>The word occurs in the same sense in the passage quoted from Buddhaghosa in Rh. D/s note</p>
+<p>the Mahd-parinibb&amp;na Sutta V, 10, but</p>
+<p>originally occurring the Anguttara Nikaya.&#160;<a class="footnote-backref" href="#fnref:p247-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-3">
+<p>The last paragraph is here repeated in the text.&#160;<a class="footnote-backref" href="#fnref:p247-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-4">
+<p>On the use here of£etasa£etopari£/£a, compare Maha-parinibbana Sutta I,</p>
+<p>16, 17.&#160;<a class="footnote-backref" href="#fnref:p247-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p247-5">
+<p>The following two</p>
+<p>sections</p>
+<p>are repeated below, VII,</p>
+<p>3, 10, to all the Bhikkhus.&#160;<a class="footnote-backref" href="#fnref:p247-5" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p248-1">
+<p>Pa/fcHsiwsati. Perhaps this word here means 'he</p>
+<p>requires, needs/&#160;<a class="footnote-backref" href="#fnref:p248-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-1">
+<p>Its fruit destroys the plantain-tree</p>
+<p>fruit the</p>
+<p>its bamboo and the reed.&#160;<a class="footnote-backref" href="#fnref:p249-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-2">
+<p>This phrase runs in the same mould as the one so constantly</p>
+<p>the commencement</p>
+<p>the Maha-parinibbana repeated</p>
+<p>Sutta&#160;<a class="footnote-backref" href="#fnref:p249-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-3">
+<p>Pittas bhindeyyu/rc.</p>
+<p>Literally, 'should break a gall/&#160;<a class="footnote-backref" href="#fnref:p249-3" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-4">
+<p>These three plants die after producing fruit.&#160;<a class="footnote-backref" href="#fnref:p249-4" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p249-5">
+<p>Because</p>
+<p>assatari, compare</p>
+<p>she would</p>
+<p>if she</p>
+<p>die</p>
+<p>did. above, VI,</p>
+<p>4, 3, and our note there.&#160;<a class="footnote-backref" href="#fnref:p249-5" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p250-1">
+<p>This string of epithets recurs</p>
+<p>2, of old and</p>
+<p>in Paragika venerable Brahmans.&#160;<a class="footnote-backref" href="#fnref:p250-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-1">
+<p>In the text read Mavassa khe/apakassa.</p>
+<p>On the first word,</p>
+<p>For the second the Dhammapada commentator compare V, (Fausboll, p. 143) reads, as does the Sinhalese MS. in our passage, khe/asika.</p>
+<p>Buddhaghosa,</p>
+<p>explaining</p>
+<p>passage</p>
+<p>says,</p>
+<p>this</p>
+<p>that those who obtain the</p>
+<p>should</p>
+<p>(of a</p>
+<p>recollect)</p>
+<p>requisites Bhikkhu) by an evil mode of life are said by the Noble Ones</p>
+<p>to be</p>
+<p>The Blessed One calls him khe/apaka (to like unto</p>
+<p>spittle.&#160;<a class="footnote-backref" href="#fnref:p251-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-2">
+<p>gains a living) in sin like that/</p>
+<p>(For press that) he eats, (that the Pali, see the edition of the text, p. 323, where the comma after khe/asadisa should be before&#160;<a class="footnote-backref" href="#fnref:p251-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p251-3">
+<p>Pakasaniya-kamrhazrc.</p>
+<p>This</p>
+<p>not</p>
+<p>one</p>
+<p>the</p>
+<p>regular</p>
+<p>I, and</p>
+<p>acts of the</p>
+<p>Sazrcgha, as described</p>
+<p>in JTullavagga official</p>
+<p>mentioned</p>
+<p>to by only</p>
+<p>passage.</p>
+<p>not</p>
+<p>the</p>
+<p>this</p>
+<p>referred Dhammapada commentator.&#160;<a class="footnote-backref" href="#fnref:p251-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p252-1">
+<p>See, for instance,</p>
+<p>I, 22, 2.&#160;<a class="footnote-backref" href="#fnref:p252-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-1">
+<p>The</p>
+<p>of them</p>
+<p>Bhikkhus khus/</p>
+<p>Others</p>
+<p>advised ought not to be slain, for they have done no wrong;&#160;<a class="footnote-backref" href="#fnref:p253-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-2">
+<p>Na</p>
+<p>orakaw</p>
+<p>Mahavagga</p>
+<p>and</p>
+<p>See</p>
+<p>bhavissati. jfiTullavagga VI, 4, 10, and our note on the latter passage.&#160;<a class="footnote-backref" href="#fnref:p253-2" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-3">
+<p>Potthanikazrc.</p>
+<p>at Maha-</p>
+<p>This word</p>
+<p>occurred</p>
+<p>has</p>
+<p>already vagga VI, 23,&#160;<a class="footnote-backref" href="#fnref:p253-3" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p253-4">
+<p>Div&amp;divassa.</p>
+<p>See the use of this word at Gataka II,&#160;<a class="footnote-backref" href="#fnref:p253-4" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-1">
+<p>The early literature already mentions that A^atasattu eventually</p>
+<p>(See, for instance, Samaima-phala Sutta, p. 154.) killed his father. Bigandet I, 261 (3rd edition) adds that the mode adopted was by starving him to death in prison.&#160;<a class="footnote-backref" href="#fnref:p255-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p255-2">
+<p>The Buddhist writers being so</p>
+<p>especially careful</p>
+<p>their ac-</p>
+<p>particularly noteworthy that A^atasattu curate use of titles,</p>
+<p>prince (kum&amp;ra) and not king (ra^a).</p>
+<p>is almost here</p>
+<p>called</p>
+<p>paragraph impossible</p>
+<p>avoid</p>
+<p>the</p>
+<p>conclusion</p>
+<p>stood</p>
+<p>that</p>
+<p>this</p>
+<p>in some</p>
+<p>; and</p>
+<p>other</p>
+<p>connection</p>
+<p>that the events</p>
+<p>it deoriginally scribes must then have been supposed to have taken place before</p>
+<p>That the Dhammapada com-</p>
+<p>actually became A^atasattu</p>
+<p>king. mentator says here (Fausboll, p. 143) tasmiw (that is, A^atasattu) r&amp;gge pati//^ite, is no evidence the other way;</p>
+<p>for that account is either taken from this, or depends ultimately upon&#160;<a class="footnote-backref" href="#fnref:p255-2" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-1">
+<p>Patthaddha;</p>
+<p>prastabdha.</p>
+<p>that</p>
+<p>See</p>
+<p>Sutta-vibhanga, Pdra^ika I, 10, 17, 21.&#160;<a class="footnote-backref" href="#fnref:p256-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p256-2">
+<p>This confession and acceptance are in a standing form, which occurs, for instance, at Mahavagga IX,</p>
+<p>; iTullavagga V,</p>
+<p>1, 9</p>
+<p>See, for instance, iTullavagga VI, 4,&#160;<a class="footnote-backref" href="#fnref:p256-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-1">
+<p>The last two paragraphs of [Skt.] 7 are repeated in</p>
+<p>full in the text in each case.&#160;<a class="footnote-backref" href="#fnref:p257-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-2">
+<p>The Iddhi here must be the power of religious persuasion.&#160;<a class="footnote-backref" href="#fnref:p257-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-3">
+<p>Pa^Myayaw.</p>
+<p>See Mahavagga V,</p>
+<p>5, and Maha-parinibbana Sutta II, 31</p>
+<p>(p. 22 of the text).&#160;<a class="footnote-backref" href="#fnref:p257-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-4">
+<p>Pap a tiki</p>
+<p>In the text, by a misprint, this and the preceding word have been joined together.&#160;<a class="footnote-backref" href="#fnref:p257-4" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p257-5">
+<p>Pade ruhiram uppadesi, where ruhirais equal to lohita.&#160;<a class="footnote-backref" href="#fnref:p257-5" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-1">
+<p>Pasiitaw.</p>
+<p>By a misprint</p>
+<p>Compare</p>
+<p>the text has pasuta/rc. the end of [Skt.]&#160;<a class="footnote-backref" href="#fnref:p258-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-2">
+<p>6 below.&#160;<a class="footnote-backref" href="#fnref:p258-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p258-3">
+<p>Anantarika-kamma/tf.</p>
+<p>That</p>
+<p>work</p>
+<p>out</p>
+<p>that</p>
+<p>will</p>
+<p>its</p>
+<p>is the case of all other Karma,) effect, (not in the next birth, as</p>
+<p>There but immediately,</p>
+<p>in the present</p>
+<p>five such deeds</p>
+<p>are</p>
+<p>life.</p>
+<p>The</p>
+<p>, and Milinda Pawha, (see Childers, sub voce</p>
+<p>parc/fc</p>
+<p>p. 25).</p>
+<p>from</p>
+<p>according</p>
+<p>Gataka Bodisats,</p>
+<p>(verse</p>
+<p>are</p>
+<p>free</p>
+<p>256), such sins.&#160;<a class="footnote-backref" href="#fnref:p258-3" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-1">
+<p>Hatthi-bha/z^e.</p>
+<p>See the note on Mahavagga VI, 37,&#160;<a class="footnote-backref" href="#fnref:p259-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p259-2">
+<p>Ra^Mara;</p>
+<p>is, rathyam.</p>
+<p>Compare Gataka</p>
+<p>I, 346, and</p>
+<p>that the Old Commentary on the Bhikkhuni-vibhanga, Pa&amp;ttiya VII.&#160;<a class="footnote-backref" href="#fnref:p259-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-1">
+<p>Truly</p>
+<p>the countenance of the great insight, said, Samara</p>
+<p>; but the elephant will do him is beautiful</p>
+<p>who were hurt 1 /</p>
+<p>But</p>
+<p>those</p>
+<p>believers,</p>
+<p>full&#160;<a class="footnote-backref" href="#fnref:p260-1" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p260-2">
+<p>The setting of this paragraph</p>
+<p>is parallel to [Skt.] 3 above in</p>
+<p>this the speech of the unbelievers</p>
+<p>is the same as that of the chapter Ga/ilas at Mahavagga I, 15, 4.&#160;<a class="footnote-backref" href="#fnref:p260-2" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-1">
+<p>Mettena £ittena phari;</p>
+<p>him with</p>
+<p>suffused</p>
+<p>literally,</p>
+<p>&lt; Buddhist Birth Stories,'</p>
+<p>Compare Rh. D.'s</p>
+<p>i. p. 112. loving heart/&#160;<a class="footnote-backref" href="#fnref:p261-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-2">
+<p>In nagam&amp;sado the m is inserted for euphony.</p>
+<p>See the in-&#160;<a class="footnote-backref" href="#fnref:p261-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-3">
+<p>Beitrage</p>
+<p>by Kuhn,</p>
+<p>Pali-grammatik,'</p>
+<p>zur stances</p>
+<p>given Many others might be added; siva-m-a^ase,</p>
+<p>Gataka,</p>
+<p>vol.</p>
+<p>Compare</p>
+<p>27; samana-m-a^ala, Childers sub voce, &amp;c. verse the curious use of asadeti at .ATullavagga I, 27.&#160;<a class="footnote-backref" href="#fnref:p261-3" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p261-4">
+<p>A play on the words</p>
+<p>in English (ma made ma</p>
+<p>is here lost £a pamado).&#160;<a class="footnote-backref" href="#fnref:p261-4" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-1">
+<p>Therefore do</p>
+<p>the Bhikkhus</p>
+<p>said</p>
+<p>lay</p>
+<p>rule, O Bhikkhus, for the Bhikkhus that down this&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-2">
+<p>Alakkhikoti ettha na lakkhetiti alakkhiko na^andtiti attho. Apakata-kammaw karomiti na ^anatiti na lakkhitabbo</p>
+<p>ti alakkha^o</p>
+<p>We venture to</p>
+<p>differ from both of these passitabbo</p>
+<p>ti attho (B.). explanations, and</p>
+<p>derivation of the word, and</p>
+<p>to follow rather the the meaning of the corresponding Sanskrit term alakshmika.&#160;<a class="footnote-backref" href="#fnref:p262-2" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-3">
+<p>From here down&#160;<a class="footnote-backref" href="#fnref:p262-3" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-4">
+<p>decision</p>
+<p>is identical with the</p>
+<p>to the</p>
+<p>introductory story in the Sutta-vibhanga to the 32nd Pa&amp;ttiya,—a rule</p>
+<p>existence of which the previous</p>
+<p>is implied</p>
+<p>decision given</p>
+<p>in the here.&#160;<a class="footnote-backref" href="#fnref:p262-4" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p262-5">
+<p>Vmwapeti</p>
+<p>is continually used in the Sutta-vibhanga</p>
+<p>this sense, and even occurs already in the Patimokkha, Pa&amp;ttiya 39.&#160;<a class="footnote-backref" href="#fnref:p262-5" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-1">
+<p>The Samara Gotama,</p>
+<p>is mighty Devadatta,</p>
+<p>Sir,</p>
+<p>How can we [do such a thing] ?' and powerful.&#160;<a class="footnote-backref" href="#fnref:p263-1" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-2">
+<p>Come,</p>
+<p>to the Samara Gotama,</p>
+<p>let us go</p>
+<p>Sirs,</p>
+<p>make and</p>
+<p>demands,</p>
+<p>the</p>
+<p>following</p>
+<p>saying,</p>
+<p>five&#160;<a class="footnote-backref" href="#fnref:p263-2" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-3">
+<p>This whole phrase recurs in Sutta-vibhahga, [Skt.]</p>
+<p>g, 11, and</p>
+<p>the Anguttara Nikaya</p>
+<p>latter passage</p>
+<p>the Dr. Morris reads dummawwuna^;</p>
+<p>at pp. 127, 128.</p>
+<p>see his note But the</p>
+<p>(teste Bohtlingk-</p>
+<p>Sanskrit Buddhist vocabulary Vyutpatti</p>
+<p>s. v. manku) authorises the use ofdummanku. Roth,&#160;<a class="footnote-backref" href="#fnref:p263-3" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-4">
+<p>So</p>
+<p>same</p>
+<p>connection,</p>
+<p>the</p>
+<p>Anguttara,</p>
+<p>has,</p>
+<p>the</p>
+<p>loc.</p>
+<p>cit., gihinazrc anukampaya papi&gt;££Mna#2 pakkhupa^^^edaya.&#160;<a class="footnote-backref" href="#fnref:p263-4" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-5">
+<p>See last note.</p>
+<p>The idea is here, of course, lest any particular layman should be burdened by providing for many Bhikkhus.&#160;<a class="footnote-backref" href="#fnref:p263-5" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-6">
+<p>That</p>
+<p>32nd PMttiya, on which</p>
+<p>is, under the</p>
+<p>rule the</p>
+<p>Sutta-vibhahga explains the phrase ga/za-bho^ana.</p>
+<p>recur, word</p>
+<p>15, and the</p>
+<p>greater part of 16</p>
+<p>Sections</p>
+<p>for word, as the introductory story to the 10th SawgMdisesa.&#160;<a class="footnote-backref" href="#fnref:p263-6" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p263-7">
+<p>In£akka-bheda/# the</p>
+<p>first word no</p>
+<p>doubt connotes</p>
+<p>'kingdom, lordship,' as in dhamma-^akka, ^akkavatti, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p263-7" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-1">
+<p>This is part of the standing 'religious discourse' so often ascribed to the Buddha in the Vinaya</p>
+<p>texts, and given</p>
+<p>at full in the uSTullavagga I, 1-3.</p>
+<p>It was on precisely the same reasoning that a certain Bhikkhu in Mahavagga VIII, 28,</p>
+<p>1, endeavoured to get the Buddha to convert to the rejection of all clothing.&#160;<a class="footnote-backref" href="#fnref:p264-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-2">
+<p>At Mahavagga VIII,</p>
+<p>it is laid down that a Bhikkhu may</p>
+<p>1, 35,</p>
+<p>from</p>
+<p>robes</p>
+<p>layman,</p>
+<p>dress</p>
+<p>accept either</p>
+<p>cast-off</p>
+<p>rags, according as he likes.&#160;<a class="footnote-backref" href="#fnref:p264-2" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-3">
+<p>This</p>
+<p>dwelling under</p>
+<p>expressly forbidden,</p>
+<p>as regards</p>
+<p>trees the season of the rains, in Mahavagga III,&#160;<a class="footnote-backref" href="#fnref:p264-3" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p264-4">
+<p>The rule of the Order</p>
+<p>is merely that no one may knowingly</p>
+<p>fish which he</p>
+<p>has seen or heard or suspected</p>
+<p>to have been eat</p>
+<p>See Mahavagga VI, 31, 14. caught for that purpose.&#160;<a class="footnote-backref" href="#fnref:p264-4" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-1">
+<p>Bahulliko b&amp;hull&amp;ya /fceteti.</p>
+<p>Both these expressions occur</p>
+<p>in Mahavagga VI, above</p>
+<p>10, and elsewhere</p>
+<p>for</p>
+<p>(see, stance, the introductory stories to Gataka, Nos. 6 and 32)</p>
+<p>as the</p>
+<p>for the opposite of the state of mind in which standing expression a good Bhikkhu ought to live.&#160;<a class="footnote-backref" href="#fnref:p266-1" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-2">
+<p>Ma te ru££i sa^ghabhedo.</p>
+<p>For the connotation of this phrase, compare below, VII, 4, 4.&#160;<a class="footnote-backref" href="#fnref:p266-2" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-3">
+<p>Kappa/Z^ikaw</p>
+<p>Gataka</p>
+<p>kibbisa/rc.</p>
+<p>172,</p>
+<p>213,</p>
+<p>215, Prof. Fausboll reads kappa/Miya.</p>
+<p>In saying that the fault itself (kibbisazrc)</p>
+<p>is to endure</p>
+<p>for a kalpa, the meaning of course that its effects on the Karma will endure so long.&#160;<a class="footnote-backref" href="#fnref:p266-3" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p266-4">
+<p>Either the text has here preserved (as in other cases elsewhere)&#160;<a class="footnote-backref" href="#fnref:p266-4" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p267-1">
+<p>Easy is evil to the</p>
+<p>evil, but evil is hard for the Noble Ones to do/</p>
+<p>Here ends the Second Portion for Recitation.</p>
+<p>poetical forms of the verses the fragments of earlier verses, or the</p>
+<p>here, where we below</p>
+<p>have</p>
+<p>the prose</p>
+<p>VII,</p>
+<p>crept</p>
+<p>into should otherwise expect sagge and niraye.&#160;<a class="footnote-backref" href="#fnref:p267-1" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-1">
+<p>and 10. see IV, 4, 26.&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-2">
+<p>So it is the Va^gians from Vesali who are represented, below 1, to have put forward those Ten Points which gave rise to XII, Council and the</p>
+<p>schism</p>
+<p>at Vesatf a hundred years</p>
+<p>after the the Buddha's death.&#160;<a class="footnote-backref" href="#fnref:p268-2" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-3">
+<p>Apakatawwuno.&#160;<a class="footnote-backref" href="#fnref:p268-3" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>See, O</p>
+<p>Bhikkhus, how</p>
+<p>Bhikkhus</p>
+<p>the</p>
+<p>well preached must be my doctrine, in that even the two</p>
+<p>of the Samara Gotama—Sariputta chief disciples&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-2">
+<p>Bhikkhu -sawwattiyd.</p>
+<p>The</p>
+<p>phrase</p>
+<p>occurs</p>
+<p>above</p>
+<p>at IV,</p>
+<p>26, and below XII,</p>
+<p>8, and corresponds</p>
+<p>expression</p>
+<p>the ^ana^ sawwapeti (above, VII,</p>
+<p>14), used of Devadatta's trying to gain the people over to his views.&#160;<a class="footnote-backref" href="#fnref:p269-2" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-1">
+<p>Pa/ibhatu taw bhikkhunaw dhammi katha</p>
+<p>See our note above on Mahavagga V, 13, 9.&#160;<a class="footnote-backref" href="#fnref:p270-1" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-2">
+<p>= Sutta-vibhahga,&#160;<a class="footnote-backref" href="#fnref:p270-2" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p270-3">
+<p>Compare</p>
+<p>Mahavagga</p>
+<p>VIII,</p>
+<p>Sawghadisesa&#160;<a class="footnote-backref" href="#fnref:p270-3" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>This expression</p>
+<p>the standing one</p>
+<p>in conversions;</p>
+<p>see, for instance, Mahavagga</p>
+<p>; jSullavagga VI, 4, 5, VII,</p>
+<p>7, 6</p>
+<p>3, 6.&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-2">
+<p>The</p>
+<p>later legends preserved in Spence Hardy and Bigandet say that Devadatta died on the spot.&#160;<a class="footnote-backref" href="#fnref:p271-2" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-1">
+<p>The lines have occurred word</p>
+<p>for word in Mah£- last three vagga VI, 20,&#160;<a class="footnote-backref" href="#fnref:p272-1" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p272-2">
+<p>Sawkhaditva Compare</p>
+<p>this word</p>
+<p>the use</p>
+<p>(rataka I, 5o7.&#160;<a class="footnote-backref" href="#fnref:p272-2" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-1">
+<p>Sariputta, O Bhikkhus, being possessed of eight</p>
+<p>work</p>
+<p>worthy</p>
+<p>the qualifications,</p>
+<p>What emissary.</p>
+<p>are</p>
+<p>the</p>
+<p>eight</p>
+<p>last paragraph) ?&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-2">
+<p>He who on entering a company that is violent of speech,&#160;<a class="footnote-backref" href="#fnref:p273-2" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-3">
+<p>Maha-varaha.</p>
+<p>At Abhidhanappadipika, verse 1115, varaha&#160;<a class="footnote-backref" href="#fnref:p273-3" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-4">
+<p>elephant&#160;<a class="footnote-backref" href="#fnref:p273-4" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-5">
+<p>boar is said to mean&#160;<a class="footnote-backref" href="#fnref:p273-5" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-6">
+<p>and so here Buddha-&#160;<a class="footnote-backref" href="#fnref:p273-6" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-7">
+<p>as well as ghosa says Maha-varahassa mahaVn&amp;gassa.</p>
+<p>this explana-</p>
+<p>as the present, we have tion possibly rests only on such passages chosen an ambiguous rendering.&#160;<a class="footnote-backref" href="#fnref:p273-7" title="Jump back to footnote 115 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-8">
+<p>Nadisu^aggato</p>
+<p>Ettha</p>
+<p>kira</p>
+<p>hatthi-nago</p>
+<p>saya/zha-</p>
+<p>ta/rc nadr-namaka»2 pokkharam^ ogahetva kilanto sabbasamayaw</p>
+<p>Tena</p>
+<p>vuttazrc nadisu o-aggato mttim vitinamesi gattkam karoti.&#160;<a class="footnote-backref" href="#fnref:p273-8" title="Jump back to footnote 116 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>On these lines compare some similar expressions at Mahavagga X,6, 3&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 117 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-2">
+<p>Asaddhamma.</p>
+<p>It is very difficult to find a proper rendering</p>
+<p>Dhamma here means, no</p>
+<p>expression. for</p>
+<p>this</p>
+<p>doubt,</p>
+<p>'quality/&#160;<a class="footnote-backref" href="#fnref:p274-2" title="Jump back to footnote 118 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-3">
+<p>condition ' (as</p>
+<p>it does in the title of the Sanskrit work Saddharma-&#160;<a class="footnote-backref" href="#fnref:p274-3" title="Jump back to footnote 119 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-4">
+<p>Lotus de pUfldarika, unhappily rendered by Burnouf,</p>
+<p>la bonne</p>
+<p>But the</p>
+<p>details of the various particulars suggest rather the loi ').&#160;<a class="footnote-backref" href="#fnref:p274-4" title="Jump back to footnote 120 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-5">
+<p>surrounding occurrences&#160;<a class="footnote-backref" href="#fnref:p274-5" title="Jump back to footnote 121 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-6">
+<p>matters/ for they are obrendering</p>
+<p>and</p>
+<p>external,</p>
+<p>not</p>
+<p>(or only</p>
+<p>and jective,</p>
+<p>incidentally</p>
+<p>secondarily) subjective, internal.&#160;<a class="footnote-backref" href="#fnref:p274-6" title="Jump back to footnote 122 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-7">
+<p>Apayiko nerayiko.</p>
+<p>in apaya and</p>
+<p>'Liable</p>
+<p>to re-birth</p>
+<p>Of these the former includes the latter, and also the states niray a.' of being an animal, a disembodied ghost (pet a), or an a sura.</p>
+<p>Hell, though a convenient, is a misleading translation of the latter of the two words, for</p>
+<p>the reasons given by Rh. D. on Maha-parinibbana Sutta I, 23.</p>
+<p>All the expressions used here recur below at VII, 5, 4.&#160;<a class="footnote-backref" href="#fnref:p274-7" title="Jump back to footnote 123 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>Kim</p>
+<p>(read kam)</p>
+<p>atthavasaw</p>
+<p>pa/i££a.</p>
+<p>above,</p>
+<p>also</p>
+<p>6, and in the MaM- Mahavagga VIII,</p>
+<p>15, 7; iTullavagga VII,</p>
+<p>The</p>
+<p>Dhammapada,</p>
+<p>Sutta V,</p>
+<p>and parinibbana</p>
+<p>verse</p>
+<ol>
+<li>whole of the previous sentence is here repeated in the text.</li>
+</ol>
+<p><a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 124 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-2">
+<p>Vighata-pari/aha</p>
+<p>This is a standing epithet of the Asavas, recurring, for instance, many times</p>
+<p>in the Sabbasava Sutta, [Skt.]</p>
+<p>The word&#160;<a class="footnote-backref" href="#fnref:p275-2" title="Jump back to footnote 125 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-3">
+<p>Buddhist Suttas/ pp. 302 and following).&#160;<a class="footnote-backref" href="#fnref:p275-3" title="Jump back to footnote 126 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-4">
+<p>(Rh. D.'s 'influence/ here chosen as a rendering for asava, is suggested by Dr. Morris as being similar, both in its derivation and in the history</p>
+<p>The principal objection against of its meaning, to the Pali one.</p>
+<p>it has never acquired the bad connotation of dsava, and re-is that quires, therefore, to be supplemented by some epithet.</p>
+<p>Oramattakena</p>
+<p>vosanam</p>
+<p>visesadhigamena</p>
+<p>antaril</p>
+<p>On this phrase, which recurs in full in the Maha-parinibap&amp;di.&#160;<a class="footnote-backref" href="#fnref:p275-4" title="Jump back to footnote 127 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>Buddhist</p>
+<p>The&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 128 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-2">
+<p>lesser</p>
+<p>Suttas/</p>
+<p>thing&#160;<a class="footnote-backref" href="#fnref:p276-2" title="Jump back to footnote 129 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-3">
+<p>here</p>
+<p>referred doubtless the pothug^anik^, iddhi mentioned above in [Skt.] 4.</p>
+<p>On the former of these two words</p>
+<p>Anu&gt;£i7/;*o dsa^anaztf.</p>
+<p>18, and the passages</p>
+<p>at Dipava#zsa</p>
+<p>I, 20</p>
+<p>(rataka</p>
+<p>(verse</p>
+<p>126),&#160;<a class="footnote-backref" href="#fnref:p276-3" title="Jump back to footnote 130 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-4">
+<p>= Mahavagga X,</p>
+<p>4, may be and below, VII,</p>
+<p>referred The latter seems to bear the same relation</p>
+<p>to dsadana,&#160;<a class="footnote-backref" href="#fnref:p276-4" title="Jump back to footnote 131 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-5">
+<p>attack/ as vikubbana</p>
+<p>vikara^a.</p>
+<p>does</p>
+<p>Buddhaghosa's</p>
+<p>notes</p>
+<p>(text, p. 325) presuppose different readings of both words.&#160;<a class="footnote-backref" href="#fnref:p276-5" title="Jump back to footnote 132 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-6">
+<p>Guarded</p>
+<p>is ^atudvara^,&#160;<a class="footnote-backref" href="#fnref:p276-6" title="Jump back to footnote 133 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-7">
+<p>having</p>
+<p>fourfold'</p>
+<p>that</p>
+<p>gates and the ramparts (through which they pass) on all four sides.'</p>
+<p>stanzas, and especially of this the general sentiment of these</p>
+<p>line, compare the Kokaliya Sutta in the Sutta Nipata (III, 10).&#160;<a class="footnote-backref" href="#fnref:p276-7" title="Jump back to footnote 134 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-8">
+<p>Bhasmd</p>
+<p>to bhaya-</p>
+<p>is explained by Buddhaghosa</p>
+<p>as equal nako.&#160;<a class="footnote-backref" href="#fnref:p276-8" title="Jump back to footnote 135 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p277-1">
+<p>Sa#2gha-ra£-i</p>
+<p>and sawgha-bhedo.</p>
+<p>Mahavagga X,</p>
+<p>See 1, 6, where other expressions, not here referred to, are also used.&#160;<a class="footnote-backref" href="#fnref:p277-1" title="Jump back to footnote 136 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-1">
+<p>That is, stated shortly,</p>
+<p>it requires the breaking up of a body of at the least nine Bhikkhus to make a schism.&#160;<a class="footnote-backref" href="#fnref:p278-1" title="Jump back to footnote 137 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-2">
+<p>Pakatatto samana-sazrcvasako samana-simaya Mito. On the two last of these expressions, see our notes on Mahavagga</p>
+<p>The</p>
+<p>there wrongly</p>
+<p>rendered, and</p>
+<p>should be</p>
+<p>first translated</p>
+<p>is here;</p>
+<p>the frequent passages</p>
+<p>in which</p>
+<p>see</p>
+<p>the word occurs</p>
+<p>(e. g. Aullavagga</p>
+<p>I, 27, where we have rendered&#160;<a class="footnote-backref" href="#fnref:p278-2" title="Jump back to footnote 138 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-3">
+<p>a regular Bhikkhu ').</p>
+<p>it shortly&#160;<a class="footnote-backref" href="#fnref:p278-3" title="Jump back to footnote 139 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p278-4">
+<p>The</p>
+<p>list recur word</p>
+<p>first ten of the following</p>
+<p>for word in the Ahguttara Nikaya</p>
+<p>11, 1-20 (Adhammadi-vagga), and the whole eighteen above in the Mahavagga X,</p>
+<p>5, 4, 5.&#160;<a class="footnote-backref" href="#fnref:p278-4" title="Jump back to footnote 140 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-1">
+<p>To what (result of Karma), Lord, does</p>
+<p>that&#160;<a class="footnote-backref" href="#fnref:p279-1" title="Jump back to footnote 141 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-2">
+<p>Both the exact Pali form and the interpretation of these terms</p>
+<p>Buddhaghosa's</p>
+<p>will be found</p>
+<p>notes</p>
+<p>p. 325 are</p>
+<p>uncertain. H. O.'s edition of the text, and most probably we should there read parisa/tf in both cases.&#160;<a class="footnote-backref" href="#fnref:p279-2" title="Jump back to footnote 142 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p279-3">
+<p>On the whole</p>
+<p>section, compare above, VII.</p>
+<p>of the following 16, where much of the phraseology recurs.&#160;<a class="footnote-backref" href="#fnref:p279-3" title="Jump back to footnote 143 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-1">
+<p>Yes, Upali, that can be/&#160;<a class="footnote-backref" href="#fnref:p280-1" title="Jump back to footnote 144 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p280-2">
+<p>On this line see our note above on VII,</p>
+<p>4, 7.&#160;<a class="footnote-backref" href="#fnref:p280-2" title="Jump back to footnote 145 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-1">
+<p>Vinidhaya</p>
+<p>vinidhaya</p>
+<p>vinidhaya</p>
+<p>&amp;tthm,</p>
+<p>khantiff*, xwkim, vinidhaya bhava/ra.</p>
+<p>These expressions</p>
+<p>all recur in the</p>
+<p>2, 2 and</p>
+<p>sections, where the Sutta-vibhahga, Pa&amp;ttiya I,</p>
+<p>following</p>
+<p>is whether an erroneous statement is, or is</p>
+<p>not, a question at issue</p>
+<p>The meaning of the whole is clear, though each of conscious lie.</p>
+<p>On khanti,</p>
+<p>rather uncommon the words</p>
+<p>used</p>
+<p>in a</p>
+<p>sense. compare ditlhe sute khantizra akubbamano (of the Arahat) at Sutta Nipata IV, 13, 3, and the standing use of the verb khamati, at the end of the KammavaMs.&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 146 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-2">
+<p>Bhede adhamma-di/Mi;</p>
+<p>schism</p>
+<p>the</p>
+<p>(there</p>
+<p>literally, will be) doctrine that is against the Dhamma.&#160;<a class="footnote-backref" href="#fnref:p281-2" title="Jump back to footnote 147 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-3">
+<p>Anussaveti, which&#160;<a class="footnote-backref" href="#fnref:p281-3" title="Jump back to footnote 148 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-4">
+<p>pub-</p>
+<p>is here equivalent to</p>
+<p>the technical&#160;<a class="footnote-backref" href="#fnref:p281-4" title="Jump back to footnote 149 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-5">
+<p>required in the English law of libel and slander. lication&#160;<a class="footnote-backref" href="#fnref:p281-5" title="Jump back to footnote 150 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p281-6">
+<p>See the note above on VII, 4,&#160;<a class="footnote-backref" href="#fnref:p281-6" title="Jump back to footnote 151 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p283-1">
+<p>The sum of the</p>
+<p>to come to this, that</p>
+<p>last two</p>
+<p>sections seems practically such a schism</p>
+<p>as would have</p>
+<p>the awful</p>
+<p>effects set out</p>
+<p>in [Skt.] 4 would be impossible in Buddhism.</p>
+<p>For not only is a above formal putting forward and voting on the false doctrine</p>
+<p>essential to schism as distinct from mere disagreement, but the offending Bhikkhu</p>
+<p>is wrong, must also be quite aware that the</p>
+<p>doctrine so put forth</p>
+<p>that the schism resulting from his</p>
+<p>doubtful, and</p>
+<p>least</p>
+<p>also action will be, or will probably be, disastrous to the Dhamma.</p>
+<p>about by</p>
+<p>schism must be</p>
+<p>brought other words, the</p>
+<p>deliberately</p>
+<p>doctrine known to be</p>
+<p>false, or at least doubtful, putting forward a or with the express intention or hope of thereby injuring the cause of the Dhamma (that is, of the Truth).&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 152 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="sixth-khandhaka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. SIXTH KHANDHAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. SIXTH KHANDHAKA
+</div>
+</div>
+</a>
+<a href="the-eighth-khandhaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. THE EIGHTH KHANDHAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. THE EIGHTH KHANDHAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,932 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-wg920-text/index-of-pali-words-explained-or-referred-to-in-the-notes.html">
+<link rel="prev" href="index-of-subjects.html">
+<link rel="next" href="transliteration-of-oriental-alphabets.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index-of-pali-words-explained-or-referred-to-in-the-notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1885 -The Sacred Books Of East Vol 20 Of 50 Buddhism Vinaya Texts Part 3 Of 3 (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sacred-books-of-the-east.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SACRED BOOKS OF THE EAST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vinaya-texts.html" class="md-nav__link">
+<span class="md-ellipsis">
+VINAYA TEXTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-ullavagga-fourth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. A^ULLAVAGGA. FOURTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. FIFTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sixth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. SIXTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-eighth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE EIGHTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ninth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. NINTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tenth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. TENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eleventh-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. ELEVENTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twelfth-khandhaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TWELFTH KHANDHAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="note-on-the-bhajvavaras.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTE ON THE BHAJVAVARAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-subjects.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF SUBJECTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-of-pali-words-explained-or-referred-to-in-the-notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index-of-pali-words-explained-or-referred-to-in-the-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="transliteration-of-oriental-alphabets.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index-of-pali-words-explained-or-referred-to-in-the-notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index-of-pali-words-explained-or-referred-to-in-the-notes">INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES<a class="headerlink" href="#index-of-pali-words-explained-or-referred-to-in-the-notes" title="Permanent link">&para;</a></h1>
+<h2 id="index-of-pali-words-explained-or-referred-to-in-the-notes_1">INDEX OF PALI WORDS EXPLAINED OR REFERRED TO IN THE NOTES<a class="headerlink" href="#index-of-pali-words-explained-or-referred-to-in-the-notes_1" title="Permanent link">&para;</a></h2>
+<p>INDEX OF PALI WORDS<sup id="fnref:p445-1"><a class="footnote-ref" href="#fn:p445-1">1</a></sup> 434 avanga, in, 342.</p>
+<p>uttarapasafca, iii, 106. avippavasa, uttarasanga, i, 20, 255.</p>
+<p>iii, 123. asaddhamma, iii, 262.</p>
+<p>uttaribhanga,</p>
+<p>9, 179.</p>
+<p>iii, asamadanaHra, utti^apatta, i, 152. asambhoga, udakaniddhamana, iii, 120.</p>
+<p>iii, 108.<sup id="fnref:p446-1"><a class="footnote-ref" href="#fn:p446-1">2</a></sup><sup id="fnref:p446-2"><a class="footnote-ref" href="#fn:p446-2">3</a></sup></p>
+<p>INDEX OF PALI WORDS IN THE NOTES.</p>
+<p>435 kulirapadaka, ovatfika, iii, 69.</p>
+<p>iii, 164. ovamyakarawa, kusi, ovaddheyya, i, 138. ovada, i, 34 iii, 165.</p>
+<p>i, 35. osaraka, iii, 175, kottapeti, iii, 341.</p>
+<p>ko#£aka,<sup id="fnref:p447-1"><a class="footnote-ref" href="#fn:p447-1">4</a></sup> 436 thulla^aya, i, xxv. £ivara, thupato, i, 63. ^etapeti, i, 22. £elapamka, theyyasawkhata, iii, 128. dakakott^aka, £olaka, iii, 86. daWaka/^ina,</p>
+<p>INDEX OF PALI WORDS IN THE NOTES.</p>
+<p>437 nissaya, n, 337;</p>
+<p>pariyu/Mita&amp;tta, iii, 380.</p>
+<p>111, 355. nekkhamma, iii, 109;</p>
+<p>iii, 203.</p>
+<p>i, 104.</p>
+<p>parivewa, negama, iii, 185.</p>
+<p>parisa, i, 12. nettha, pala, nerayika, iii, 262.</p>
+<p>palasi, iii, 38.<sup id="fnref:p449-1"><a class="footnote-ref" href="#fn:p449-1">5</a></sup> 438 bandhana, missaka, mukhamattika, bandhanamatta, iii, 141.</p>
+<p>iii, 107. bahukata, muttaharitaka, iii, 214.</p>
+<p>mew^avisawabandhika, babanta, mokkha&amp;ka, bahullika, iii, 254.</p>
+<p>INDEX OF PALI WORDS IN THE NOTES.</p>
+<p>439 vinidhaya, iii, 269.</p>
+<p>samasupaka, i, 62.</p>
+<p>samukase, vineyya, iii, 183.</p>
+<p>i, xxvi. vipa^ataya, samuddaphe/zaka, iii, 131.</p>
+<p>iii, 36.</p>
+<p>samodhana, vipariwata, i, no.</p>
+<p>sampavareti, vipateti, iii, 90.</p>
+<p>VINAYA 440</p>
+<p>TEXTS. sekha, i, 185 hatthavikara, i, 326. sekhasammata, hatthavilanghaka, i, 326.</p>
+<p>i, 57.</p>
+<p>hatthinakhaka, iii, 208.</p>
+<p>i, 102. setthi, seda, hatthisow^/aka, iii, 145.</p>
+<p>hammiya, senesika, i, 174.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0445.jpg" alt="Page 445 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="968">
+<figcaption><strong>Scan page 445.</strong> Page 445 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0446.jpg" alt="Page 446 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="968">
+<figcaption><strong>Scan page 446.</strong> Page 446 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0447.jpg" alt="Page 447 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="968">
+<figcaption><strong>Scan page 447.</strong> Page 447 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0448.jpg" alt="Page 448 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="968">
+<figcaption><strong>Scan page 448.</strong> Page 448 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0449.jpg" alt="Page 449 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="968">
+<figcaption><strong>Scan page 449.</strong> Page 449 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0450.jpg" alt="Page 450 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="968">
+<figcaption><strong>Scan page 450.</strong> Page 450 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0451.jpg" alt="Page 451 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="968">
+<figcaption><strong>Scan page 451.</strong> Page 451 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0452.jpg" alt="Page 452 of the scan: a picture, a plate or a page with little text." loading="lazy" width="593" height="968">
+<figcaption><strong>Scan page 452.</strong> Page 452 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 445–452 of the <a href="https://archive.org/details/wg920">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p445-1">
+<p>EXPLAINED OR REFERRED TO IN THE [Skt.]</p>
+<p>The references are to parts</p>
+<p>iii, and pages. akappakata, part</p>
+<p>anantarika,</p>
+<p>iii, 285.</p>
+<p>ii, p. 155. akaramya,</p>
+<p>iii, 355.</p>
+<p>anapadana,</p>
+<p>ii, 272. akuppa,</p>
+<p>ii, 435.</p>
+<p>anabhava,</p>
+<p>ii, 113. akkana/a,</p>
+<p>ii, 247.</p>
+<p>anabhirati,</p>
+<p>iii, 77. akkavata,</p>
+<p>iii, 178.</p>
+<p>anavasesa,</p>
+<p>ii, 316;</p>
+<p>iii, 35. agga, iii, 202.</p>
+<p>anadariya,</p>
+<p>i, 44.</p>
+<p>ii, 215.</p>
+<p>anamanta^ara, agga/a,</p>
+<p>ii, 150. agga/avam,</p>
+<p>iii, 106.</p>
+<p>anika,</p>
+<p>ii, 13. angana,</p>
+<p>iii, 295.</p>
+<p>anupakhagg-a,</p>
+<p>i, 42</p>
+<p>iii, 285. a^akkhussa,</p>
+<p>iii, 147.</p>
+<p>anupa^atti,</p>
+<p>iii, 374.</p>
+<p>anupada^eyya,</p>
+<p>i, 41.* a^elaka,</p>
+<p>i, 29. a^ibaddha,</p>
+<p>anubhaga,</p>
+<p>ii, 207.</p>
+<p>iii, 203. a^eka^ivara,</p>
+<p>i, 29.</p>
+<p>anullapana,</p>
+<p>iii, 36. a^^upiyati,</p>
+<p>ii, 154;</p>
+<p>ii, 231;</p>
+<p>iii, 83.</p>
+<p>anuvata,</p>
+<p>iii, 93. a^inakkhipa,</p>
+<p>ii, 247.</p>
+<p>anuvivatta,</p>
+<p>ii, 209. [Skt.]</p>
+<p>ii, 50.</p>
+<p>anusampavaiikata,</p>
+<p>iii, 36. [Skt.]</p>
+<p>iii, 141.</p>
+<p>ane/agala,</p>
+<p>ii, 37. aMa, ii, 10</p>
+<p>iii, 303.</p>
+<p>antaggahika,</p>
+<p>i, 344. a##ata,</p>
+<p>iii, 186.</p>
+<p>antaraghara,</p>
+<p>i, 56, 59, 65</p>
+<p>iii, 286. atfana,</p>
+<p>iii, 67.</p>
+<p>antaravasaka,</p>
+<p>ii, 212. A#£aka,</p>
+<p>ii, 130.</p>
+<p>antaraka^a,</p>
+<p>iii, 146. a#£akavagga,</p>
+<p>antimavatthu,</p>
+<p>ii, 37.</p>
+<p>i, 276.</p>
+<p>ii, in, 112. a//£apadaka,</p>
+<p>apagabbha,</p>
+<p>iii, 167.</p>
+<p>iii, 341. attbilla,</p>
+<p>apatissarawa,</p>
+<p>iii, 175. a*&amp;/£akasika,</p>
+<p>ii, 195 seq.</p>
+<p>apalokana,</p>
+<p>iii, 37. a^/^akusi,</p>
+<p>ii, 209.</p>
+<p>apassenaphalaka,</p>
+<p>iii, 219. a^^apallanka,</p>
+<p>iii, 367.</p>
+<p>appuyya,</p>
+<p>iii, 183.</p>
+<p>apposed, a&lt;^/y6ama»^ala,</p>
+<p>ii, 209.</p>
+<p>ii, 349. a&lt;^/£ayoga,</p>
+<p>i, 174.</p>
+<p>abbhussahanata,</p>
+<p>iii, 36. a*M&gt;aruka,</p>
+<p>abhayuvara,</p>
+<p>iii, 138.</p>
+<p>i, 207. attakamaparUariya,</p>
+<p>abhisawkharika,</p>
+<p>iii, 9. attadana,</p>
+<p>iii, 313.</p>
+<p>abhisanna,</p>
+<p>ii, 60. atthavasa,</p>
+<p>iii, 263.</p>
+<p>abhisannakaya,</p>
+<p>iii, 102.</p>
+<p>ii, 148 seq.</p>
+<p>abhiha/^uw, atthara,</p>
+<p>i, 21;</p>
+<p>ii, 440. attharaka,</p>
+<p>ambaka,</p>
+<p>ii, 155.</p>
+<p>ii, 107. adesanagami,</p>
+<p>ii, 333.</p>
+<p>iii, 292.</p>
+<p>arawisahita, addhana,</p>
+<p>i, 26.</p>
+<p>ariyavasa,</p>
+<p>i, 141. adhi/^ahati,</p>
+<p>iii, 101, 117.</p>
+<p>alakkhika,</p>
+<p>iii, 250. adhi^Ma,</p>
+<p>alawkammaniya,</p>
+<p>ii, 40, 151, 152.</p>
+<p>i, 16.</p>
+<p>avakkarapati, adhisila,</p>
+<p>ii, 23.</p>
+<p>iii, 287.</p>
+<p>avagaw^akarakaw, ana/£y££ariya,</p>
+<p>i, 85.</p>
+<p>i, 64. ahivatakaroga, i, 204. udakasawgaha, ii, 147. Ahpgaiiga, ii, 146. udakasa/ika, ii, 225. udukkhalika, iii, 105. agamma, ii, 237. udda, ii, 16. a^amanakumbhi, uddesa, iii, 280. i, 12. i, 178 seq. a^ariya, uddosita, iii, 363. uddhasudha, a^ariyaka, ii, 140. iii, 174. upa^a, i, 184. a/£ara, iii, 351. upa^aya, a«Uolaka, iii, 348. i, 178 seq. adeyy^va^a, upa^apeti, iii, 186. i, 49. anantarika, iii, 198, 246. iipadhi, i, 85, 138. apayika, iii, 262. upanandhati, iii, 100. ama/akava«fikapi/£a, iii, 165. upanikkhitta, i, 26. amisa, uparipi/^ita, iii, 273. i, 36. amisakhara, ii, 60. upalapeti, i, 49. ayataka, uposathapamukha, iii, 72. i, 252. ayatika, iii, 115. ubba/^a, ii, 314. ayoga, iii, 141. ubbahika, iii, 49. arama, ubbhaWita, i, 23. ii, 210. aramika, ubbhara, iii, 282. i, 19 ii, 157. alambanabaha, ubbhida, iii, 96. ii, 48. iii, 175. ubhatolohitakupa, dhana, alinda, ii, 28 avarawa, iii, 336. ubhatovinaya, iii, 376. avasathapiWa, ubhatovibhanga, i, 37. iii, 376. avasaparampara, ummattakalaya, ii, 371. iii, 21. avi^Mna, ura^^ada, iii, 106. ii, 348. asa^anaw, iii, 264. ullikhita, ii, 153. iii, 183. ulloka, iii, 169. asatti, asanantarika, ii, 292. iii, 202, 301. ussadeti, asanapa^apaka, iii, 408. ussavana, ii, 120. asandi, ii, 27. ussira, ii, 23. asandika, iii, 165. ii, 349. usse/£eti, asadeti, ii, 373. uha^m, asittakupadhana, iii, 117. iii, 277. asevanavitthaka, iii, 95. aha^apadaka, eka^iya, iii, 164. ii, 212. ahundarika, i, 205. ekapariyakata, iii, 341. ekapalasika, ii, 13. ekuddesa, ikkasa, iii, 171. i, it. ii, 136 iddhi,&#160;<a class="footnote-backref" href="#fnref:p445-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-1">
+<p>19 iii, 230. eragu,</p>
+<p>ii, 35. indakhila, i, 52. e/akapadakapi^a,</p>
+<p>iii, 165. ukkapi^aka, ii, 70. okirati,</p>
+<p>ii, 231. ukkasika, okorimaka, iii, 68.</p>
+<p>iii, 40. ukku/ikaw, ogumphiyati, iii, 16.</p>
+<p>ii, 31. ukku/ika, i, 62. otiwza, u^inatha, ottharaka, i, 194.</p>
+<p>iii, 102. u£££edavada, onita,</p>
+<p>i, 83.&#160;<a class="footnote-backref" href="#fnref:p446-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p446-2">
+<p>1 1 u«hisa, onog-ana, iii, 97.</p>
+<p>ii, 386. ii, 236. opana, utu,</p>
+<p>ii, 115. obhoga, uttara&amp;&#36;£ada, ii, 27.</p>
+<p>i, 156. 1:09, 177. iii, kawsapattharika, kopeti, ii, 435. iii, 140. komudi, kakka, i, 324. ii, 58. ka/a£££uparissavana, iii, 100. khaWa, iii, 390. iii, 191. ka/asi, khandhakavatta, i, 185. karisuttaka, iii, 69, 142, 348. ii, 148 seqq. i, 18 seq. khallaka, ii, 15. ksLtbina., iii, khadaniya,&#160;<a class="footnote-backref" href="#fnref:p446-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p447-1">
+<p>seq.</p>
+<p>i, 39.</p>
+<p>kharika^-a,</p>
+<p>i, 132. ka/zag-aka,</p>
+<p>iii, 9.</p>
+<p>khuddanukhuddaka, ka«^usakara«a,</p>
+<p>ii, 153.</p>
+<p>i, 50.</p>
+<p>khurabhaWa,</p>
+<p>ii, 141. ka«»akita,</p>
+<p>iii, 91. katakata,</p>
+<p>iii, 309.</p>
+<p>khurasipa/ika,</p>
+<p>iii, 138. katikasa#/£ana,</p>
+<p>khe^apaka,</p>
+<p>iii, 239.</p>
+<p>iii, kattaradaWa,</p>
+<p>ii, 20.</p>
+<p>ga^amagga,</p>
+<p>i, 269. kattari,</p>
+<p>iii, 138. kattarika,</p>
+<p>iii, 139.</p>
+<p>ga#/£ika,</p>
+<p>iii, 144.</p>
+<p>gaWikadhana,</p>
+<p>i, 29 seq.</p>
+<p>iii, 213, kattika,</p>
+<p>ga«&lt;/umattika,</p>
+<p>iii, 172. kapalla,</p>
+<p>ii, 50. kapisisaka,</p>
+<p>iii, 106.</p>
+<p>gatigata,</p>
+<p>iii, 26.</p>
+<p>gandhabbahatthaka, kappa//£ika,</p>
+<p>iii, 254.</p>
+<p>iii, 67.</p>
+<p>gabbha, kappiyakaraka,</p>
+<p>iii, 173.</p>
+<p>ii, 59.</p>
+<p>gahapatUivara,</p>
+<p>ii, 194. kappiyakutf,</p>
+<p>i, 303.</p>
+<p>gamapoddava,</p>
+<p>iii, 66. kaba/ika,</p>
+<p>ii, 58. kamala,</p>
+<p>gamupaiara,</p>
+<p>i, 256.</p>
+<p>ii, 23.</p>
+<p>giraggasama&amp;ga, kambala,</p>
+<p>iii, 71.</p>
+<p>ii, 23. kambalamaddana,</p>
+<p>giveyyaka,</p>
+<p>ii, 209,</p>
+<p>ii, 154. kammarabhaWu,</p>
+<p>gu«aka,</p>
+<p>i, 200.</p>
+<p>iii, 143. karakataka,</p>
+<p>iii, 112.</p>
+<p>guha,</p>
+<p>i, £74kalabuka,</p>
+<p>geruka,</p>
+<p>iii, 143.</p>
+<p>ii, 50.</p>
+<p>gerukaparikamma, ka/ingara,</p>
+<p>iii, 127.</p>
+<p>iii, 97. ka/imbhaka,</p>
+<p>gokawfaka,</p>
+<p>ii, 34.</p>
+<p>iii, 94.</p>
+<p>gogha*»sika,</p>
+<p>iii, 98, kavate,</p>
+<p>iii, 88, 160. kava/api/^a,</p>
+<p>go^ara, in, 275.</p>
+<p>iii, 105. kasava,</p>
+<p>iii, 172.</p>
+<p>gonisadika,</p>
+<p>ii, 121.</p>
+<p>golomika, ka^a,</p>
+<p>iii, 138.</p>
+<p>iii, 82. kaya,</p>
+<p>ii, 224. kayura,</p>
+<p>gha/aka,</p>
+<p>iii, 130.</p>
+<p>iii, 69. ka/aka,</p>
+<p>i, 25.</p>
+<p>gharika^aha,</p>
+<p>iii, 88. ki«£ana,</p>
+<p>gha/ika,</p>
+<p>iii, 106.</p>
+<p>i, 139.</p>
+<p>gharadinnaka,</p>
+<p>ii, 60.</p>
+<p>iii, 174, 176. kiftka, kukkukata,</p>
+<p>ii, 154. kukkusa,</p>
+<p>^akkabheda,</p>
+<p>iii, 251.</p>
+<p>iii, 367. ku^apada,</p>
+<p>iii, 107.</p>
+<p>iakkalika,</p>
+<p>iii, 163. kuw^/akamattika,</p>
+<p>v&amp;akkavatfaka,</p>
+<p>iii, 112.</p>
+<p>iii, 171.</p>
+<p>£ankama,</p>
+<p>iii, 103. kuttaka,</p>
+<p>ii, 27.</p>
+<p>ii, 7</p>
+<p>iatuka««aka,</p>
+<p>i, 309.</p>
+<p>iii, 145. kupita, kumbhakarika,</p>
+<p>£andanaga#/£i,</p>
+<p>iii, 78.</p>
+<p>iii, 156.</p>
+<p>£ammakhaWa, kumbhatthena,</p>
+<p>iii, 113.</p>
+<p>iii, 325. kuruvindakasutti,</p>
+<p>iii, 67.</p>
+<p>ii, 49.</p>
+<p>£aleti, kulankapadaka,</p>
+<p>ii, 224.</p>
+<p>iii, 174.</p>
+<p>£itta,</p>
+<p>iii, 167. kulava,</p>
+<p>iii, 384.</p>
+<p>/^imilika,</p>
+<p>F f 2 iii, 93. ^akana, daw^aparissavana, ii, 49. iii, 102. daw^asatthaka, iii, 90. ££atta, iii, 133. ^adana, dantaka/Ma, i, 35. iii, 146. dantapowa, ^£anda, i, 277. i, 40. damaka, ^andaso, iii, 150, ii, 71. iii, 239. da/£ikara«a, ii, 153. ££ava, £Mvi, da/^ika, iii, 169. iii, 138. di/^avikamma, £Mdeti, ii, 42 iii, 147. iii, 34. dukka/a, ££inniriyapatha, i, 225. i, xxv. Meppa, dukkha, ii, 224. ii, 24. duta6agaha«ika, ii, 60. ^angheyyaka, ii, 209. dutt^ulla, ii, 316. dubba^a, i, 118 ii, 129, 134. ^aftla, ijz. ^anata, dubbalya, iii, 72. dummanku, ^antaghara, i, 157 i" ? 103* iii, 251. dummaMu, ii, 35iii, 251. ^-antu, de^ubhaka, #ala, iii, 162. iii, 143. dvara, ge,'ri, 217. iii, 160. dvarakosa, i, 35. #Myi, iii, 7* dhamanisantata, ii, 41. dhamma, i, 169. iii, 193, 262. #atti, dhammakaraka, i, 169. iii, 100. #atti£atuttha, dhana, ^attidutiya, i f 169. ii, 28. dhuvakara, ii, 254. dhumakalika, iii, 214, 378. tattika, ii, 35. dhumanetta, tathagata, iii, 107. i, 82. tantibaddha, ii, 256. dhotapadaka, iii, 219. i, 51. talasattika, iii, 28, naw, tassapapiyyasika, iii, 19. natthukamma, iii, 106. tala£££idda, ii, 53. natthukara«i, talavaw/a, iii, 131, 14 5ii, 54. nandimukhi, ii, 211; tavakalika, iii, 217. iii, 299. i, 20 namataka, i, 255. tiiivara, iii, 90, 343. ti»agahana, iii, i4 8 » nalarika, ii, 349. navakamma, iii, 86. tiwasantharaka, iii, 101, 189 seq, navakammika, ii, 15. ii, 359. tittirapattika, iii, i94» nagadanta, Tittiriya, iii, 68, 98. tira£^navigg-a, iii, 15 2 - na/ikagabbha, iii, 173. nasana, tiritaka, ii, 248. i, 236. tumbakafaha, iii, 88. ii, 377. naseti, nigaw^a, iii, 112. i, 41. tula, iii, 167. nigg-Mpeti, tulika, iii, ni^apeti, iii, 225. tula, i, 54. tulapuwwika, ii, 15. nippurisa, iii, 225. tora«a, iii, 178. nibbuggv&amp;ati, ii, 349. nimitta, ii, 9. iii, 161. nimittakata, ii, 154. thakiyati, iii, 293. nillekha^antaghara, thavika, iii, 115. thinna, ii, 206. nissaggiya, ii, 155. palibodha, ii, 157. pawsukula, iii, 367. ii, 157. pallahka, pakata, ii, 343. pallatthika, i, 6 2 iii, 141. ii, 340; pavattamawsa, pakatatta, iii, 266. ii, 81. pakasaniyakamma, iii, 239. iii, 350. pavattini, pakutta, pavananta, iii, 143. iii, 175. pakkhasawkanta, pavarawasawgaha, i, 178. i, 353. pakkhika, iii, 220. pavarita, i, 39. paggahikasala, iii, 383. pavareti, i, 21. paghana, iii, 175. pasata, ii, 178. pa^akkhata, i, 275. paharawi, iii, 156. pa^akkhati, pa^ittiya, i, 32. papaya, Pa^eyyaka, i, 146. ii, 146. pa^uddharati, patimokkha, ii, 152. i, xxvii seq. pa^aka, ii, 155. padakathalika, i, 92 ii, 373. padakhilabadha, pa/z£aparika, iii, 97. ii, 19. pa/ika, padapi/^a, i, 92. 3, 27. pariggaha, papa«ika, ii, 157. iii, 90, 95. pamanga, pari£££adaniya, iii, 69. ii, 8 r para^ika, pa.tikkha.diy&#160;<a class="footnote-backref" href="#fnref:p447-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p449-1">
+<p>1 1</p>
+<p>iii,</p>
+<p>pa/ibhana,</p>
+<p>parisuddhi,</p>
+<p>i, 242, 274.</p>
+<p>iii, 13.</p>
+<p>paliguw^ima,</p>
+<p>pafr'bhana&amp;tta,</p>
+<p>iii, 172.</p>
+<p>ii, 15.</p>
+<p>pa/ibhaneyyaka,</p>
+<p>palibaddha,</p>
+<p>ii, 208.</p>
+<p>ii, 140.</p>
+<p>pasaka,</p>
+<p>parisaramya,</p>
+<p>ii, 364.</p>
+<p>iii, 144.</p>
+<p>pa#a,</p>
+<p>i, 174;</p>
+<p>iii, 341.</p>
+<p>pasada,</p>
+<p>iii, 178.</p>
+<p>pawameti,</p>
+<p>iii, 403.</p>
+<p>pasadika,</p>
+<p>iii, 339.</p>
+<p>pasuka,</p>
+<p>iii, 340.</p>
+<p>pattaka«d?olika,</p>
+<p>iii, 86.</p>
+<p>pattakkhandha,</p>
+<p>pitt^akhadaniya,</p>
+<p>ii, 139.</p>
+<p>iii, 13.</p>
+<p>pi#£amadda,</p>
+<p>pattama/aka,</p>
+<p>iii, 171.</p>
+<p>iii, 86.</p>
+<p>patthaddha,</p>
+<p>iii, 105.</p>
+<p>iii, 244.</p>
+<p>pittbasa.mgha.ta.,</p>
+<p>pWukkhepakaw,</p>
+<p>pannaloma,</p>
+<p>iii, 232.</p>
+<p>i, 64.</p>
+<p>para, ii, 307.</p>
+<p>iii, 237.</p>
+<p>pitta,</p>
+<p>paradavutta,</p>
+<p>pidalaka,</p>
+<p>iii, 232.</p>
+<p>iii, 94.</p>
+<p>paramparabho^ana,</p>
+<p>ii, 157.</p>
+<p>i, 38.</p>
+<p>pilo/ika,</p>
+<p>i, 318;</p>
+<p>iii, 139.</p>
+<p>parikathakata,</p>
+<p>ii, 154.</p>
+<p>pisa&amp;llika,</p>
+<p>parikammakata,</p>
+<p>iii, 218.</p>
+<p>iii, 278.</p>
+<p>pitha.,</p>
+<p>parikkhara,</p>
+<p>pi^ika,</p>
+<p>iii, 165.</p>
+<p>iii, 343.</p>
+<p>pukkba.ti (vassaw),</p>
+<p>i, 310.</p>
+<p>partita,</p>
+<p>iii, 75.</p>
+<p>punkha.m,</p>
+<p>parittanakirika,</p>
+<p>iii, 174.</p>
+<p>iii, 114.</p>
+<p>pu/abaddha,</p>
+<p>parinibbuta,</p>
+<p>ii, 15.</p>
+<p>iii, 183.</p>
+<p>puthupa/ziya,</p>
+<p>iii, 68.</p>
+<p>paribbag-aka,</p>
+<p>i, 41.</p>
+<p>paribha«^a,</p>
+<p>puva,i, 39.</p>
+<p>ii, 154, 231</p>
+<p>iii, 85, 93.</p>
+<p>paribha«^akara«a,</p>
+<p>iii, 213.</p>
+<p>peyyala,</p>
+<p>i, 291.</p>
+<p>paribhoga,</p>
+<p>potthaka,</p>
+<p>ii, 247.</p>
+<p>iii, 208.</p>
+<p>paribho^aniya,</p>
+<p>pothiigganika,</p>
+<p>iii, 230.</p>
+<p>iii, 8.</p>
+<p>posituw,</p>
+<p>parimaw^alaw,</p>
+<p>iii, 169.</p>
+<p>i, 59.</p>
+<p>parimawa,</p>
+<p>ii, 421.</p>
+<p>parimukha,</p>
+<p>phawaka,</p>
+<p>iii, 70.</p>
+<p>iii, 138.</p>
+<p>parimu^a,</p>
+<p>ii, 246;</p>
+<p>phalaka,</p>
+<p>iii, 165.</p>
+<p>ii, 307.</p>
+<p>phatikammattha,</p>
+<p>iii, 217.</p>
+<p>pariyanta,</p>
+<p>ii, 386,</p>
+<p>iii, 191.</p>
+<p>pariyaya,</p>
+<p>i, 47.</p>
+<p>phulla, bidalama^aka, moghasuttaka, iii, 164. iii, 94. mo^a, ii, 132. ii, 48. bila, moragu, ii, 35. bilafiga, iii, 9. bundikabaddha, iii, 164. yathadhammo, bya, ii, 378. i, 203. yantaka, iii, 162. bhanga, yagu, ii, 57. ii, 89. bhangodaka, ii, 57. bhaw^agara, ii, 201. ra^-anapakka, ii, 49. bhaWika, ratanasammata, iii, 213. i, 53. bhatikamma, rupa, i, 201. iii, 83. rupiya^a^aka, bhattikamma, iii, 169. i, 27. bhaddapj/^a, iii, 165. ii, 414. ruhati, bhasma, iii, 264. iii, 334. ropeti, bhikkhugatika, i, 312. ii, 210; iii, 163. latf^ivana, i, 136. bhisi, iii, in. bhummattharawa, iii, 278. hi£g-ati, bho^g-aniya, i, 39. luka, ii, 16. bhogg-ayagu, ii, 89. lekha, iii, 78. lesakappa, iii, 200. makaradantaka, iii, 68. lo«a, ii, 48. makasakurika, loma, iii, 102. ii, 339. ma^^ava/aka, iii, 145. ma&amp;g-aru, vagga, ii, 35. iii, 27. ma^a, iii, 278. vagguli, iii, 163. manuka, va^anapatha, iii, 324. ii, 140. va^apaduka, ma^g-arika, ii, 347. ii, 24. [Skt.] ii, 140. vafawsaka, ii, 347. ma«2ala, ii, 209. iii, 341. vatfi, maw^alika, iii, 107. vawfa, ii, 347. vatthikamma, mataka^ivara, ii, 151. ii, 80. mattikadowika, varaha, iii, 261. iii, 107. maddavina, iii, 143. iii, 69. vallika, madhusitthaka, iii, 92. vassupanayika, i, xxxvii. manaw, i, 254. vatapana, iii, 162. mantha, vatama^alika', i, 39. iii, 85. mandamukhi, Vamaka, i, 130. ii, 130. marumba, iii, 109. varaka, iii, 113. mallaka, iii, 68. vaha, ii, 13. mallamu^ika, ii, 230; iii, 66. vika««a, iii, 92. ma/orika, vikappana, iii, 117. i, 45. masaraka, iii, 164. vikala, i, 53. mahanama, ii, 14. vikasika, ii, 59. maharanga, vigayha, ii, 14. iii, 68. mahaseda, vi^ikalika, ii, 56. ii, 16. Mahi, vinnu, ii, 25. i, 33. matika, i, 273 ii, 157 iii, 143. vidha, iii, 2. masakarupa, iii, 80. vidhutika, ii, 347. migabhuta, vinandhana, iii, 232. iii, 94. mi^anta, vinayapamokkha, iii, 85. i, xiii. midhl, iii, 163. vinayavatthu, iii, 411. sambharaseda, vippakata, iii, 214. ii, 56. sambhinna, vibbhamati, i, 275. ii, 145. vibhahga, sambhuwati, ii, 159. ii, 325. sammukha, ii, 209. ii, 332. vivatfa, sammukhavinaya, visibbana, i, 44. iii, sammosa, iii, 342. visesaka, iii, 87. visesadhigama, sayana, iii, 279. iii, 263. iii, 273. sarakutti, iii, 72. vissara, vihara, ii, 386. sarati, iii, 14. sarabha^a, vihesaka, i, 33. iii, 73. saravaka, vi«a, iii, 108. ii, 8. vuddhapabba^ita, ii, 140. saritaka, iii, 92. vupakaseti, i, 161. saritasarita, iii, 26. vokkamma, iii, 285. saritasiparika, iii, 92. vodaka, iii, 84. salaka, iii, 162. iii, 220 seq. iii, 341. salakabhatta, ve«i, vedika, salakodhaniya, iii, 162. iii, 53. veyyayika, sava^aniya, iii, 185. ii, 338, 386. sahadhammikaw, ve/uriya, i, 12. iii, 82. Sahampati, vyabadheti, iii, 235. i, 86. iii, 223. sa/iya, sawvelliya, iii, 348. Sawavasi, iii, 394. sawsara«aki/ika, iii, 176. saradika, ii, 41. saramya, sawharati, ii, 364. iii, 168. saloka, iii, 343. i, 155. saguraa, ii, 316; samkakkttka, iii, 351. savasesa, iii, 35. sawkassara, iii, 300. sasapakutfa, iii, 171. sawkapayati, i, 298. sikkhasag-iva, sawketa, ii, 234. sitthatelaka, iii, 171. sankhanabhi, ii, 51. sindhava, ii, 48. sawkhara, ii, 47. i, 76. sivarika, sivikagabbha, iii, 173. sawgiti, iii, 355. siveyyaka, sawgha/i, ii, 212. ii, 190. sawgha/ipallatthika, ii, 60. iii, 12. sitalo/i, sawghadisesa, i, 184. sila, sa^atti, sukha, ii, 224. iii, 257. saWasa, i, 54 seq. iii, 140. sugata, iii, 145. sugatavidatthi, satavallika, suwzagara, ii, 10 1. i, 119. sati, i, xxix. sativepullappatta, iii, 16. sutta, iii, 165. suttadhara, i, xxviii. sattanga, i, xxix seq. ii, 209. suttanta, sattalukha, satthaharaka, suttalukha, ii, 209, 230. i, 4 seq. suttavibhanga, i, xxix seq. satthu, iii, 92. suddhaka, santaruttara, i, 21; ii, 233. ii, 433. suddhanta, ii, 417. sannidhikata, ii, 154. suppavayita, sapadana, i, 63. i, 28. sukarantaka, iii, 143. sabhqg-ana, i, 41. samamiddesa, iii, 97. i, 48. su^i, i, 62 su^ika, iii, 106, 162. samatittika, ii, 104. samanubhasati, su&amp;na/ika, iii, 91. hammiyagabbha, seyyagga, iii, 202. iii, 173. iii, 230. sotapattiphala, haritaka, ii, 60. sobhawa, iii, 143. haritakapawzika, iii, 343. hintala, ii, 23. hatthabhitti, iii, 169. huhunkag-atika, i, 79. hatthavattaka, hetu, ii, 27. i, 146.&#160;<a class="footnote-backref" href="#fnref:p449-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="index-of-subjects.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INDEX OF SUBJECTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INDEX OF SUBJECTS
+</div>
+</div>
+</a>
+<a href="transliteration-of-oriental-alphabets.html" class="md-footer__link md-footer__link--next" aria-label="Next: TRANSLITERATION OF ORIENTAL ALPHABETS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+TRANSLITERATION OF ORIENTAL ALPHABETS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
