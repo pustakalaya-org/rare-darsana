@@ -1,0 +1,1528 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-243083-text/post-vedic-system-building.html">
+<link rel="prev" href="chapter-iii.html">
+<link rel="next" href="chapter-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. POST-VEDIC SYSTEM BUILDING - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-post-vedic-system-building" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. POST-VEDIC SYSTEM BUILDING
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Culture through the Ages (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-culture-through-the-ages.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN CULTURE THROUGH THE AGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHAPTER I INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Chapter II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedic-foundations.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. VEDIC FOUNDATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Chapter III
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. POST-VEDIC SYSTEM BUILDING
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="post-vedic-system-building.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. POST-VEDIC SYSTEM BUILDING
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-post-vedic-system-building" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 POST-VEDIC SYSTEM BUILDING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Chapter IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="educational-institutions.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. EDUCATIONAL INSTITUTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Chapter V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="broadcasting-of-culture.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. BROADCASTING OF CULTURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="our-heritage.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. OUR HERITAGE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-post-vedic-system-building" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 POST-VEDIC SYSTEM BUILDING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-post-vedic-system-building">Chapter 4: POST-VEDIC SYSTEM BUILDING<a class="headerlink" href="#chapter-4-post-vedic-system-building" title="Permanent link">&para;</a></h1>
+<h2 id="41-post-vedic-system-building">4.1 POST-VEDIC SYSTEM BUILDING<a class="headerlink" href="#41-post-vedic-system-building" title="Permanent link">&para;</a></h2>
+<p>•manage their husbands’ property when they were away on business.1</p>
+<p>In one verse we are told that womenkind were mightier than Brahmans and priests.2</p>
+<p>But these are, perhaps, ideals conceived by poets fond of exaggeration and imagery.</p>
+<p>W O M E N T E A C H E R S</p>
+<p>It is possible, however, to point out actual cases of women who have played a memorable part in the early history of Buddhism.3 Among the Therls, we are introduced to Dhammadinna, a woman of spirit who, like the Vedic Maitreyi, rejects her husband's offer of treasure, even surpasses him in her know­ ledge of Buddhist doctrines and helps him in the solution of knotty problems.</p>
+<p>Then we have Sona, who is</p>
+<p>‘ strenuous in effort ’</p>
+<p>(Araddha-viriyd), and Kisa Gautami, ‘ the wearer of the rough gar­ ments ’ {lukha^cMvafa-dharanam)-—all alike, women whose secret was not pleasure, but peace ; who were radiant with a divine ardour; in whose heart there was no weakness and on whose brow weariness was ashamed to sit.</p>
+<p>Among those in high rank, who embraced the monastic life, not as a relief from poverty and suffering, but as the crown of self-sacrifice and sellless service, we have the Then Soma, daughter of Bimbisara’s friend and chaplain.</p>
+<p>She<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">1</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">2</a></sup><sup id="fnref:p116-3"><a class="footnote-ref" href="#fn:p116-3">3</a></sup> spurns the taunts of Mara, the tempter who threatens her that ‘ woman cannot with her feeble wit achieve the distant heights.’</p>
+<p>Khema, wife of Bimbisara, left her affectionate husband and tore herself from a life of luxury to join the Buddhist Order. So did Anupama, ‘ the peerless,’ the daughter of a wealthy merchant in Raj agriha.</p>
+<p>These were not instances of isolated escapes from family and society. have early Buddhist tradition to the effect that in nearly every instance the mother or the daughter joining the Order was able to obtain the permission of her family.</p>
+<p>Khema became an Arhat with her husband’s consent, and so did Sujata, wife of a rich merchant. There were similar conversions to Jainism, of ladies of talent who were steeped in the culture of their time.</p>
+<p>Nanda, wife of Bimbisara, and twelve other queens of his, were beatified, according to the Antagada Dasao.1</p>
+<p>We are told by Kautilya that family women who were unable to earn their living were helped by the State with employment at domestic occupations.</p>
+<p>‘ Those women who do not stir out of their houses (anishkasinyafi), those whose husbands have gone abroad, and those who are cripples and young girls may, when obliged to work for subsistence, be provided with work— the spinning of yarn— through the medium of maid servants (of the weaving establishment).’2</p>
+<p>Women teachers became common in this period, (Upadhyayl and Upadhyaya);</p>
+<p>and there were women or girl-students, Kathi and Bahvrchl being known by the different salchas.</p>
+<p>It would appear<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">4</a></sup> that even military training was not barred to women, as may be inferred from the mention by Patanjali of Saktikt, which means a female spear-bearer,1 and from the story in the Ramdyana</p>
+<p>Kaikeyl saving her husband, the emperor Dasaratha, by fighting against his enemies. E L E M E N T A R Y E D U C A T I O N</p>
+<p>T H E P U P I L A T S C H O O L</p>
+<p>Home education ceased at the age of five, when the pupil resorted to a teacher. The weaning of the child from fond domestic influences was signalized by a great ceremony.</p>
+<p>Sometime later, at the age of seven or eight, was the initiation into sacred lore and introduction to a spiritual teacher.</p>
+<p>Our authorities differ as to the earliest age for the commencement of school-life.</p>
+<p>Charaka and other writers on Indian medicine place it at five years, while writers on astrology allow it as early as the third year in the case of precocious children. It is interesting to note that medical works2 insist on the postponement of the school-going age to the fifth year in any case.</p>
+<p>The Siksha enumerates the course of study as comprising the art of writing (lipi), prayers and psalms (stuti), meanings of words and their mutual relationships (nighantu), and elementary grammar, including terminations and<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">5</a></sup><sup id="fnref:p118-2"><a class="footnote-ref" href="#fn:p118-2">6</a></sup> ing to Kautilya’s scheme,1 the boy learnt the alphabet and arithmetic after the ceremony of tonsure was over.</p>
+<p>The Divyavadana2 has reference to the school­ room (lekha-sala), to sciences taught (ketubham), to stories which regaled the young (parikatha), to pencils used in writing (tula), and the abacus (janitra) used in teaching arithmetic.</p>
+<p>The first attendance at school of Gautama Buddha, and his learning to write on a wooden tablet, are found lepresented in the Gandhara sculptures.3</p>
+<p>This elementary education was finished by the eighth year, when the boy was initiated into Vedic lore (upanita) and made the teacher’s house his home.</p>
+<p>IN IT IA T IO N there is substantial agreement among the Grliya Sutras as regards the time of initiation.1 It was the eighth year after conception in the case of a Brahman student, the eleventh year of a Kshatriya, and the twelfth of a aisya. The latest year when initiation was permitted as a matter of course was the sixteenth of a Brahman, twenty-second of a Kshatriya youth, and the twenty-fourth of a Vaisya.</p>
+<p>Those who remained uninitiated even later were regarded as outcastes and could regain admission to Vedic study only after expiatory sacrifices.</p>
+<p>It is reasonable to<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">7</a></sup><sup id="fnref:p119-2"><a class="footnote-ref" href="#fn:p119-2">8</a></sup><sup id="fnref:p119-3"><a class="footnote-ref" href="#fn:p119-3">9</a></sup><sup id="fnref:p119-4"><a class="footnote-ref" href="#fn:p119-4">10</a></sup> suppose that the age-variations noted above were based on the relative ages of the dawn of sense, the Brahman boys being the most precocious as a rule. But it should also be mentioned, that a mystic significance was attached to number in those days, as has already been shown of the number of syllables in each foot of the verses used in Vedic initiation. Apastamba adds that a boy initiated in the seventh year shows progress in learning, while one who begins in the eighth year lives long, in the ninth gets vigour, in the eleventh strength ; and the tenth and the twelfth make for prosperity.</p>
+<p>There is consistency in regard to these views, as we are told that the seasons for the performance of ,the rite of initiation are spring, summer and autumn respec­ tively.</p>
+<p>It may be remembered that spring in India is the season of peace and plenty, that in summer the tropical sun is at the height of his power and glory, and autumn is the season for harvest.</p>
+<p>Initiation meant the beginning of discipline. One of our commentators1 cites an old text to the effect that up to the time of initiation a child was allowed to follow its own inclinations in the matter of diet, talking, and general behaviour ; and that the parents and other relatives of children between the ages of five and eleven were to perform penances vicariously for the misdeeds of the latter.</p>
+<p>When the boy was between eleven and fifteen he was liable to half the prescribed penance.</p>
+<p>It is clear that he was considered as attaining discretion at eleven, but as nut quite past his nonage in social and moral life till he was fifteen;</p>
+<p>though for legal and<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">11</a></sup> political purposes the age of majority was attained far later.</p>
+<p>It is interesting that Hindu law should fix the responsibility on the parents for the indis­ crete acts of children in their teens, as is now the case in China.</p>
+<p>The compilers of sacred laws do not tell us whether boys with an innate propensity for mischief were denied initiation into the sacred lore till they had mended their ways or showed a repentant spirit. The question probably seldom arose when the fond father was also the initiator, but it was, in general, left to the sense of the teacher.</p>
+<p>“ Sacred lore ap­ proached a Brahman and said to him ; ‘ preserve me, I am thy treasure, reveal me not unto a scorner, nor to a wicked man, nor to one of uncontrolled passions;</p>
+<p>so preserved, I shall become strong. Reveal me as the keeper of thy treasure, to the pure, intelligent, attentive and chaste, who will not offend thee or revile thee.’ ” *</p>
+<p>VII ceremonials (Upanayana)</p>
+<p>The rites of initiation are described in all the books of sacred laws.</p>
+<p>The boy is fed at a social feast along with other members of the community, is given a shave and a bath, and a garment ‘ which has been spun and woven in a single day,’ adds Apastamba,2 showing that at any rate in South India, spinning was a domestic occupation even among Brahmans in that age.</p>
+<p>It was an impressive cere-<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">12</a></sup> menial accompanied with music and rejoicing— this first attempt to lisp the sacred texts. He was given a sacred girdle, and placed in custody of the deities. This was symbolical of his consecration to service, and to a life of righteousness, and of his protection from ‘ evil word.’</p>
+<p>The girdle was to be of.sacred grass for a Brahman, a bow-string for a Kshatriya, a woollen thread for a Vaisya— symbolical of the professions to be followed in each case in after-life. When the boy was placed in charge of the gods, there was a prayer for learning if he was to lead a Brahman’s life, for royalty and valour if a Kshatriya, for wealth and prosperity if he was a Vaisya.</p>
+<p>The student was invested with a staff ‘ for the sake of a long life of holiness, and of holy lustre.’ It symbolized his entering a long sacrificial period. It was to reach the tip of the nose if a Brahman, the forehead if a Kshatriya, and the crown of the head if a Vaisya. It may be presumed that the height of the student varied in each case, the Brahman boys being the tallest. The staff was to be made of bilva or palasa wood for a Brahman, symboli­ cal of sacredness and purity; of banyan (nyagrodha) for the Kshatriya, whose widespreading arms giving shade and shelter represented his functions ; and in the case of the Vaisya, of the sacred fig (udumbara), reminding one of strength and increase, or, according to other authorities, the village fig tree (asvattha) representing the religious life of the folk. The staff was to make him ‘ glorious.’</p>
+<p>The clothing of a Brahman student was made of linen or hempen cloth, that of a Kshatriya, cotton, ''-' .of a Vaisya, woollen. On the person they wore also the skin of the antelope, spotted deer and goat respectively.</p>
+<p>The hymns used on these occasions give us a clue to what was considered to be their significance.</p>
+<p>The goddesses of the new robes were ‘ to clothe him with long life/ so that he might ‘ protect the human tribes against imprecation.’ The antelope skin ‘ kept him from forgetting what he had learnt/ apparently a reference to its power of retaining the human force which we now call electricity.</p>
+<p>A new name was given to the student at initiation, generally derived from his family deity or ancestor or after some constellation, showing that he was now admitted into a higher life.</p>
+<p>The duties per­ taining to his new life were now impressed on him ‘ Put fuel into the fire. Cleanse internally with water. Do service.</p>
+<p>Do not sleep in the day-time.’1 was enjoined to move along the Sun’s course, after Him, symbolizing the teaching to follow Nature and her forces as far as possible.</p>
+<p>He was made to tread on a stone ; he was to be ‘ firm like a stone ’ and overcome his foes— the tempta­ tions within and the slanderers without.</p>
+<p>The food eaten by him was to make him ‘ strong, long-lived and covered with splendour.’</p>
+<p>It was after such cleansing with fire and water, and insist­ ing on his taking food of the right sort, that the Initiator made his body the fit recipient of the highest lore.</p>
+<p>The next step was to win the boy to ways of goodness and truth by a sort of hypnotism.</p>
+<p>The<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">13</a></sup> ^teSener touches the chest of the boy with his fingers upwards, and repeats the words1— ‘ Thy heart shall dwell in my heart; my mind thou shalt follow with thy mind ; in my word thou shalt rejoice with all thy heart; may Brihaspati join thee to me.’ ‘ To me alone thou shalt adhere.</p>
+<p>In me thy thoughts shall dwell.</p>
+<p>Upon me thy veneration shall be bent. When I speak thou shalt be silent.’</p>
+<p>* May I be beloved and dear to thee;</p>
+<p>let us dwell here in breath and life.’</p>
+<p>After these prayers for concord the teacher bestows on him his blessing</p>
+<p>' The bliss in which the Fire, the Sun, the Moon and the Waters go their way, even in that bliss go thou thy way.</p>
+<p>Thou hast become the pupil of Breath. May Indra, Sarasvati and the Asvins bestow intelligence on thee.’</p>
+<p>For himself, the teacher prays that he may, through his pupils, ‘ become rich in holy lustre.’</p>
+<p>The ceremonial is equallj' impressive in all the texts ; the only point of divergence one may note with interest is that, instead of styling him the ‘ pupil of life ’ one text has the reading, ‘ the pupil of Kama.’2 It probably indicates that the sensuous raptures and forbidden tastes attributed to Kama in later times were non-existent in this period. have a prayer to Kama by one who, in the weakness of the flesh, was unable to fulfil the vow of con­ tinence.</p>
+<p>' The body was purified by water, internal organs by truth, the soul by sacred learning and austerities, and the understanding by know­ ledge.’</p>
+<p>It was in such an atmosphere of rigorous self-<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">14</a></sup><sup id="fnref:p124-2"><a class="footnote-ref" href="#fn:p124-2">15</a></sup> discipline and sacred vow, that the student wedded to a life of poverty, continence, service and humility, got his first insight into the nature of the Supreme, the Creator and First Cause, whom he looked up to for guiding him unto his destiny.</p>
+<p>This hymn to Savitr was allowed to be repeated at once by all the three castes, though the usual variation of metres is mentioned, and an apprenticeship is indicated, ranging from twelve months to three days.</p>
+<p>The Gdyatri metre was associated with clarity of spiritual vision, the Trishtubh with power and strength, and the Jagatl with economic prosperity.</p>
+<p>T his ceremony of initiation was known as ZJpanayana.</p>
+<p>It goes back to early Vedic times, though it is found described for the first time in the Brahmana literature.</p>
+<p>A close parallel to this rite is found in the Avesta.</p>
+<p>It is apparently the transformation of an ancient rite, by which a boy was received into the community of culture as soon as he attained years of understanding.</p>
+<p>Only, among the Ary as the age was fixed earlier than among the other communities which waited for puberty, on the principle that as the twig is bent the tree is inclined. The Zoroastrian system affords a good parallel.</p>
+<p>Boys were invested with the shirt and kasti between the ages of seven and fifteen. The kasti was made of lamb’s wool spun into a fine thread, and the object of wearing it was the same as in India.</p>
+<p>In both cases, too, we have the forms of preventive magic, like continence, watching the night in silence, holding the breath, and tying amulets.</p>
+<p>The main point of difference is that the relation of teacher to pupil thus created was lasting in India, whereas the Avestic relationship x&#36;was&gt;Yor three years, and terminable even after eighteen months.</p>
+<p>VIII</p>
+<p>DISCIPLINARY RULES</p>
+<p>The rite of initiation was intended to be merely the beginning of a course of study and discipline lasting for years or for life.</p>
+<p>Among the standing duties of a student were frequent bathing— three times a day— to relieve nervous tension in a tropical country, begging for alms in accordance with his vow, offering sacred fuel to the Fire, and speaking the truth. He was to avoid garrulity and calumny, sleep in the day, gambling, forbidden food and drink.</p>
+<p>There was no restriction as to the quantity of food he could take, as there was in the case of elderly people, but he was expected to keep liis ‘ tongue, arms and stomach in subjection.’1</p>
+<p>All these rules of conduct were to ensure his leading a life of continence and daily study. was not to look at dancing or go to places where men assemble for gambling or for gossip, and he was to avoid crowds and festivals.</p>
+<p>He was not to ‘ gaze at or touch women where there was a danger of a breach of chastity.' ‘ The penance for breaking the vow of continence was the sacrifice of an ass on the cross-road to Nirrti.’</p>
+<p>l he guilty man was then to put on the skin of an ass, with the tail turned upwards, and go about for alms for a whole year, proclaiming his deed.2<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">16</a></sup><sup id="fnref:p126-2"><a class="footnote-ref" href="#fn:p126-2">17</a></sup> x^.,. There were definite rules of ceremonial as regards the daily study of the sacred texts. The student was to rise with the lark or even earlier, bathe and cleanse himself with water, and repeat his lessons. was warned not to be fastidious about bodily purity and comforts, lest it should lead to the awakening of the tender passion in the age of adolescence.</p>
+<p>He was not to sit with his teacher in the same seat and never on a higher seat, with his arms under his knees or his feet outstretched, or in any such irreverent attitude.1</p>
+<p>Breaches of discipline were punished with threats, baths in cold water, starvation for a period, temporary suspension of discipleship, or imposition of the vow of silence for a time.</p>
+<p>s t u d e n t s h i p (Brahmacliarya)</p>
+<p>d u r a t i o n</p>
+<p>The annual term began on the Full-Moon day of Sravana for some, and on the fifth day of that month under the constellation Ilasta for others. We are told2 that it was then that the herbs appeared amid the glad grass, and all Nature smiled with the pulsation of a fresh life.</p>
+<p>We have seen already that this was the commencement of the V edic year, when the frogs broke into a croak­ ing harmony and when the Vedic students returned<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">18</a></sup><sup id="fnref:p127-2"><a class="footnote-ref" href="#fn:p127-2">19</a></sup> x^to”S«ieir chant.</p>
+<p>This they termed Upakarma or Vdr shika.1</p>
+<p>The total duration of studentship was twelve years for each Veda, at least one year for each division thereof, and 24, 36, or 48 years in all.2 We thus note the enormous attention paid to Vedic study in the Sutra period.</p>
+<p>Even after the regular term was over and the studentship had terminated, there was no reluctance to continue the study under the teacher.</p>
+<p>Svetaketu declares that a further residence of two months every year was advisable, for by this means he had learnt more than during the period of his formal studentship.3</p>
+<p>VACATION AND h o l i d a y s (Anadhyayana)</p>
+<p>During the academic term there were numerous holidays and interruptions of study— at the com­ mencement and at the close a stoppage for three nights, and for a day and a night at the as!da has and at the close of each season ; a break of 24 hours on the first, eighth, fourteenth and fifteenth day of every fortnight; when the sky was overcast of it thundered, 36 hours;</p>
+<p>when the person of the student was impure, or when some death or disease was prevalent in the locality.</p>
+<p>It is interesting to<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">20</a></sup><sup id="fnref:p128-2"><a class="footnote-ref" href="#fn:p128-2">21</a></sup></p>
+<p>the reason assigned for these breaks.</p>
+<p>Mann says that study in the prohibited lunar days was detrimental to the health of the teacher or of the student, and did not conduce to the growth of learning.</p>
+<p>The first day of the fortnight was con­ sidered the most objectionable, and we have reference to this in the Ramdyana,1 where Sita is described as emaciated ‘ even as the learning of one who habitu­ ally studies on the first day of the fortnight.’ Asoka, in his Pillar Inscription V, attaches special importance to these days, on which he forbids the castration of bulls and the killing of fish and other creatures.</p>
+<p>We are to seek for an explanation probably in the ritualistic importance of these days, and it was based on the phases of the Moon, as was natural among a people following the luni-solar calendar.</p>
+<p>Other prohibitions are less difficult to understand.</p>
+<p>‘ He shall not study when the food is sour, undigested ; in the twilight; at night when the doors are open ; or in the day-time when the doors are closed.’ Nor was he to do it when his ears were attracted by music, or his mind had unhealthy or unpleasant associations.</p>
+<p>The fundamental con­ dition of inspiring thought is peace within oneself and harmony with Nature's forces.</p>
+<p>COMPLETION OF STUDENTSHIP</p>
+<p>The completion of formal studentship was signalized by ceremonies. The student sacrificed in the water<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">22</a></sup> ;IiisTgirdle. staff and sacred thread, which he had been using all these years.</p>
+<p>He parted with the teacher after making him a suitable present.</p>
+<p>Lest his specialized knowledge and erudition should fill him with spiritual pride, we have this provision in Apastamba1 : ‘ The knowledge which Sudras and women possess is the completion of all study. They declare it a supplement to the Atharva-Vcda.’ This was clearly intended to show that the man of culture Was not to be unfit to move in the world, or be in splendid literary isolation.</p>
+<p>The principles of study and discipline which were inculcated at the initiation were observed throughout life.</p>
+<p>There was a special ceremony known as the Godana in the sixteenth year, which was apparently considered as marking the dawn of adolescence; and new provisions are added now, for­ bidding luxurious baths, meticulous cleansing of the limbs, combing the head, using perfumes and ointments, sleeping on high beds, singing, dancing and self-abuse</p>
+<p>(svayamindriyamochanam).*</p>
+<p>The student was to avoid the razor, and remain unshaved the whole year.</p>
+<p>XII</p>
+<p>CRITERIA OF CONDUCT</p>
+<p>After the close of studentship Vedic study was to be practised as usual until the man gave up the world. During the Vedic season for study he was to practise the vow of continence at home.</p>
+<p>He was to get up<sup id="fnref:p130-1"><a class="footnote-ref" href="#fn:p130-1">23</a></sup><sup id="fnref:p130-2"><a class="footnote-ref" href="#fn:p130-2">24</a></sup> rc&lt;i hours before daybreak and recite the ^ eda.1</p>
+<p>The Snataka was not allowed to go to assemblies, or mention anything evil of anybody;</p>
+<p>bathe the night, or to be naked at bath or in bed.</p>
+<p>He might sing at his pleasure, but not dance or play on musical instruments, or attend music parties.</p>
+<p>Gautama adds that his eyes also must be under restraint.</p>
+<p>As if he feared that one might not see the woods of religion in the multitude of these ceremonial trees detail, Paraskara" lays down that speaking the truth alone sufficed, instead of all these other observances.</p>
+<p>As there were numerous schools of thought in this period, the question of how to act in a dilemma received fresh attention.</p>
+<p>The Vedic injunction to act as the doctors did was insufficient in a society where the doctors differed among them­ selves.</p>
+<p>All were agreed that the conduct of the Sishtas was of binding force in the community ; the question was who were to be regarded as such. Vasishtha lays down that they were those who had studied the Vedic and connected scriptures, and ' who were able to deduce proofs perceptible by the senses from the revealed texts.’ 1 That is virtue which the twice-born approve— elderly men of subdued senses, neither avaricious nor hypocritical.’</p>
+<p>‘ Vedas do not purify him who is deficient in good conduct.' Baudhayana attaches much more importance to conduct:</p>
+<p>Sishfas are those who are free from envy, pride, covetousness, hypocrisy, arrogance, greed, vacillation and anger, and who are contented with<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">25</a></sup><sup id="fnref:p131-2"><a class="footnote-ref" href="#fn:p131-2">26</a></sup> a store of grain lasting for ten days.'</p>
+<p>Gautama’s position is apparently a compromise : ‘ One is versed in the Vedas if he knows the ways of the world, besides the Vedic texts, is skilled in disputations and in reciting legends and the I’urana, and lives in accordance with their precepts.’</p>
+<p>Apastamba makes the capacity to take a dis­ interested view the acid test of the fitness for leader­ ship in religious matters. The question was whether study of the Veda was forbidden when there was thunder and lightning.</p>
+<p>The Satapatha Brahmana permitted it;</p>
+<p>but the practice of his time was against the study. Apastamba accepts the practice on the ground that</p>
+<p>‘ no worldly motive was perceptible for the decision of those Aryas who counselled the interruption.</p>
+<p>‘ Such a practice is founded on some lost text inferable from usage.’ But he sounds a note of warning:</p>
+<p>‘ Where a Smriti or practice conduces to worldly pleasure, such inference would be unwarranted.’1</p>
+<p>XIII</p>
+<p>THE TEACHER</p>
+<p>It was generally recognized that the welfare of the student depended on the selection of the Guru or preceptor who wTas to stand in loco parentis to him beyond this stage.</p>
+<p>Various considerations determined the choice of the Guru. First came the question of competency.</p>
+<p>Regard was had not only to Iris powers and erudition but to his conduct and the mode of life led by him.</p>
+<p>Heredity was a<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">27</a></sup> recognized criterion.</p>
+<p>For the teaching of spiritual knowledge, the mystic lore of the Veda and the Vedanta, resort was made to a Srotriya, i.e. a teacher whose ancestors had been Vedic students for at least three generations, who was a specialist intent on meditation as well as study.1 In the Buddhist texts it appears that only a Bhikkhu who had ten years’ experience of the world after his own student life, was entitled to take a student for training.2</p>
+<p>The teacher’s second qualification was skill in exposition. In the Ram ay ana? for instance, Narada is spoken of as well versed in letters. But this qualification was not regarded as essential in spiritual training, where the teacher taught more by example and inspiration than by words. A word was enough for the earnest student intent on the acquisition of knowledge. Even this word was sometimes replaced by a nod or a mudra, i.e. a sign symbolical of some spiritual truth: so much magnetism was supposed to be exercised by the teacher’s personality.</p>
+<p>Thirdly, there were two qualities common to Gurus of a high order, sympathy and large-heartedness. The teacher was to treat his pupil like a son4 and not to conceal from a resident pupil even the recondite recesses of knowledge.</p>
+<p>XIV</p>
+<p>CLASSES OF TEACHERS</p>
+<p>Various classes of teachers are mentioned and differentiated.</p>
+<p>The Acharya was the spiritual<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">28</a></sup><sup id="fnref:p133-2"><a class="footnote-ref" href="#fn:p133-2">29</a></sup><sup id="fnref:p133-3"><a class="footnote-ref" href="#fn:p133-3">30</a></sup><sup id="fnref:p133-4"><a class="footnote-ref" href="#fn:p133-4">31</a></sup> TeaCner of the highest grade, who took no fee and did the teaching for its own sake.</p>
+<p>The Guru was a teacher of a somewhat lower order in erudition who also imparted knowledge gratis, but paid special attention to moral development.</p>
+<p>The Upadhyaya took fees1 and imparted instruction only in some particular subject.</p>
+<p>The Sikshaka gave instruction in arts like dancing.</p>
+<p>Among the teachers that had given up the world were the Buddhist Bhikkhus, Jaina Nirgranthas, and the Ajivikas, who are styled Parivrajakas by Kautilya and Asoka and Sramanas by Megasthenes.</p>
+<p>Comparing the classification of teachers in this period with that in the Tedic age, one will notice simplicity and conformity to certain common types, in place of the Vedic variety and multiplicity.</p>
+<p>The age of rationalism is reflected in Panini's classification of teachers as Astika, Nastiku and Daisika, referring to those who believed in life after death, those who did not, and those who were discussing the question in a vein of scepticism. There are also references to Brahmavadms and Parivrajakas. The former were, as usual, expounders of the sacred texts, but the latter were followers of the nivrlti mdrga or renunciation of works, and held that pursuit of peace was the highest objective in existence.</p>
+<p>Bhikkhus who had renounced the world also acted as teachers.</p>
+<p>Some of these were<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">32</a></sup> nSe&gt;— near populous tracts (naikatikas), while others lived in forests far from human haunts.1</p>
+<p>T H E S T U D E N T</p>
+<p>Students fell into four classes, in accordance with the motives by which they were actuated in seeking a particular teacher.2 The world-weary and forlorn (arta) wanted health and vigour ; those who had a thirst for knowledge and a consuming curiosity (jijnasu) sought enlightenment; those that had a worldly end (artharthi) came in pursuit of means to secure that end ; and the men of vision (jnanl) sought the highest spiritual end.</p>
+<p>The four classes stood apparently in an ascending order of importance in the Gita, and the man of vision who sought the highest end was considered the noblest, the first condition of success in the student was the cultivation of a mental attitude (vishada), by reflecting on the condition of things which were unsatisfactory as apparent to one’s consciousness, and thus evolving</p>
+<p>7^ I VI» l &gt; *54 •<sup id="fnref:p135-1"><a class="footnote-ref" href="#fn:p135-1">33</a></sup><sup id="fnref:p135-2"><a class="footnote-ref" href="#fn:p135-2">34</a></sup><sup id="fnref:p135-3"><a class="footnote-ref" href="#fn:p135-3">35</a></sup> a brood of questioning and contemplation.</p>
+<p>This is the scientific spirit,1 a burning desire to know, a consuming ambition to find out what is good (sreyas).</p>
+<p>Towards the teacher the aspirant for knowledge was to display an attitude of reverential homage.</p>
+<p>He was to think over what was taught, and to make sure of the result by a circumspect questioning of the teacher (pariprasna).</p>
+<p>He was required by custom and tradition to do such service as might be demanded of him.2 The first mention of service is, I think, found in the Chhandogya Upants had,3 where Jabala goes, fuel in hand, to the teacher.</p>
+<p>The Praina Upanishad asks the pupil to go to the preceptor with sacrificial wood (samit) in his hand as a present.</p>
+<p>The Gita makes deferential homage, circumspect questioning and manual service, the marks of an earnest student.</p>
+<p>But the most important thing of all was this very earnestness (sraddha).</p>
+<p>The Buddhist Suttas4 dwell on the spiritual barrenness of pupils who have no sattha. The late Sir R. G. Bhandarkar defined it as the attitude of open-mindedness, the disposition to receive what strikes one as reasonable.J</p>
+<p>XVI</p>
+<p>SELECTION OF STUDENTS</p>
+<p>Personal attention was bestowed by the Guru on the selection of his disciples, and there are some<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">36</a></sup><sup id="fnref:p136-2"><a class="footnote-ref" href="#fn:p136-2">37</a></sup><sup id="fnref:p136-3"><a class="footnote-ref" href="#fn:p136-3">38</a></sup><sup id="fnref:p136-4"><a class="footnote-ref" href="#fn:p136-4">39</a></sup><sup id="fnref:p136-5"><a class="footnote-ref" href="#fn:p136-5">40</a></sup><sup id="fnref:p136-6"><a class="footnote-ref" href="#fn:p136-6">41</a></sup> fgenoral rules on this point in the Smrti texts. Manu lays down that there were ten classes of pupils to be accepted by any teacher— the son of one’s teacher, one who did personal service, one who taught some other subject, a good man, a man pure in mind and heart, a reliable friend, one capable of compre­ hending and applying the knowledge acquired, a patron and a lecluse.1 f he Indian teacher was not a believer in making higher education open to a ll; he imparted to each student only that grade of education for which he was fitted by character and capacity, by heredity and environment.</p>
+<p>To those times may be applied the observations made recently by Lord Hugh Cecil :2 ‘ Uniformity is the essence of any and every system, whereas infinite variety and infinite irregularities are the characteristics of people. The only education, therefore, that deserves the name or is really beneficial, is that which ministers to individual capacity and personality. When that connection and response are lacking, teaching and being taught are a funereal waste of time.’ some extent the caste restrictions arose from these considerations, for in ancient India, as in ancient Greece, there was groat faith in the transmission of virtues by heredity.</p>
+<p>Women and Sudras were not ordinarily admitted to the study of the highest philosophical truths, apparently as they were ham­ pered by their material environments and by the lack of atmosphere at home and in social life. But there were remarkable exceptions to this rule, Sudras being permitted to be not only students but even<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">42</a></sup><sup id="fnref:p137-2"><a class="footnote-ref" href="#fn:p137-2">43</a></sup> ahkcLers of all classes.</p>
+<p>Law givers declare that the earnest student might accept knowledge of the right kind even from a low-born person.1</p>
+<p>We have a classical instance in Vidura of the Mahabharata, who was a Sudra, but whose teaching embodies the highest philosophy.</p>
+<p>Brahmanical qualities were appreciated in students as well as in teachers, whatever the caste to which they belonged.</p>
+<p>XVII</p>
+<p>GENERAL RELATIONS OF TEACHER AND TAUGHT2</p>
+<p>Works on Grammar give us some insight into the relations of teacher and pupil in this period.</p>
+<p>The pupils must be deferential and win the teacher’s affection.</p>
+<p>‘ They must protect each other ; hence the pupil is called Chhatra.’</p>
+<p>The pupil had a staff (danda) and a bowl (kamandalu) in hand.</p>
+<p>He had to beg for alms from the neighbouring householders and present them to the teacher.</p>
+<p>The teacher got a parting gift of cows, or other substantial present, from the discharged disciple.</p>
+<p>Rupture of the relationship was the result of faults of temper on the part of the teacher or failings and offensive conduct of the pupil.</p>
+<p>There were cases of pupils who did not take seriously to study but were with the teacher only for securing some worldly advantage.</p>
+<p>There were</p>
+<p>Iirthakakas, who frequently changed their teachers Odanapaninlyas, who studied Panini only because<sup id="fnref:p138-1"><a class="footnote-ref" href="#fn:p138-1">44</a></sup><sup id="fnref:p138-2"><a class="footnote-ref" href="#fn:p138-2">45</a></sup> thGr maintenance was thereby assured;</p>
+<p>Ghrtarandhryas and Ka mba 1 acharay aniy as, anxious only to secure ghee or some comfortable covering blankets by taking to a life of studentship. There were also students who did not keep the whole term, but entered life before their studies were over (Khatvarudha).</p>
+<p>But these were apparently exceptional cases, laughed at by the literary world of the time.1</p>
+<p>The educational system made for freedom both for teacher and taught. A mistake in the choice of the Guru could be rectified at any time in certain contingencies.</p>
+<p>One of these was incompetence or lack of knowledge on the part of the teacher. Another was the transgression of the law by him. A teacher could be deserted also if he used his pupil’s time to the detriment of his studies.</p>
+<p>This was a necessary provision in an age when the pupil was by law and custom bound to do the teacher service of all kinds, which might by an unkind teacher be pushed far beyond reasonable limits.</p>
+<p>Other legiti­ mate reasons for giving up one teacher and taking to another were the teacher’s neglect of his own study and rituals, his negligence in imparting instruction, and commission by him of the cardinal sins.</p>
+<p>Lastly, there were cases of pupils going to different teachers, apparently one after the other, for learning the different branches of knowledge in which each was proficient.2<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">46</a></sup><sup id="fnref:p139-2"><a class="footnote-ref" href="#fn:p139-2">47</a></sup></p>
+<p>XVIII</p>
+<p>HARM ONY AND FREEDOM</p>
+<p>The conditions of the time were indeed such as to ensure harmony and freedom in the relations of teacher and pupil.</p>
+<p>It is true that education was free, the pupil getting not only the tuition but boarding and lodging gratis.</p>
+<p>It should not be thought, however, that the teacher could afford, therefore, to defy the feelings of the students or lord it over them.</p>
+<p>The desire to teach, to gather bands of students and form an academic atmosphere, was so widespread that we have, since the IJpanishadic times, prayers for more and more students. The teacher was patronized by princes and peoples, but there was no interference in his work or with his methods. He acquired and imparted culture for its own sake. He had to care but for his own conscience. His liberty was limited only by his desire for popularity among the student population and for the appreciation of his work by the public on which depended his social standing and reputation. had no weapon other than moral persuasion for bringing round rebellious and mischievous students, whom the Jaina Sutras compare to bad bullocks. It is true that Manu and other law givers provide for corporal punishment in exceptional cases, but the general opinion was against its infliction.</p>
+<p>But disciplinary difficulties seem to have been of rue occurrence.</p>
+<p>Did an honest difference of opinion lead to a<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">48</a></sup> ■ ' rupiure ?</p>
+<p>Y ouths whose personality was so pro­ minent as to push differences to extremes were rare at all times in a conservative country.</p>
+<p>One classical exception is the great Yajnavalkya of Mithila. He disagreed with his teacher of the Yajur- V eda, who was, according to tradition, his own uncle, aisampayana.</p>
+<p>He repaired in disgust to the Himalayas and compiled a new system, known as Sufda-Yajur-Veda. Here we have the first recorded instance of levolt against the reigning religion of the time, centuries anterior to the great Buddha. Another dissentient pupil was Apastamba, whose differences with his teacher Baudhayana are narrated in the Puranas.</p>
+<p>These were the exceptions which prove the general rule that the pupil parted with his teacher on the most cordial terms and made him a handsome present at parting.</p>
+<p>XIX</p>
+<p>P LA Y OF RATIONALISM</p>
+<p>The system of education also made for liberty of thought and action. The Indian Reformation of the sixth century b .c . was not so much a revolt as the natural result of the forces working in the age. The free ideas of the Upanishads, the leap forward in speculative thought and in social opinions, fructified in the religions of the Buddha and Vardhamkna, in the school of Vasudeva and in the atheistic system of Brhaspati.</p>
+<p>There was a general weakening of the force of tradition. The Bhagavat Glia condemns the men merely steeped in Vedic lore and delighting in ciisputations on details, men of florid eloquence instead of discriminating thought, men who are seekers of pleasure in this world and who bargain for material welfare even after death !</p>
+<p>Elsewhere it says clearly : ‘ The Vedas are concerned with the three gunas.</p>
+<p>Get thou out of their clutches, oh Arjuna! ’</p>
+<p>Again, the cowl ‘ does not make the monk, but an attitude of detachment from the results of works done.'1 We find these ideas echoed in various other parts of the Mahabharata.</p>
+<p>‘ What need has a self-controlled man of the forest, and what use is the forest to one without self-control ? Where the man who has controlled his self dwelleth, there is the forest, there the hermitage.’</p>
+<p>Gautama Buddha pushes this tendency towards rationalism to its logical conclusion.</p>
+<p>‘ When by your personal conviction you recognize that such and such things are bad, and to be rejected, that they are blameworthy, and that they are fit to be discarded, that they lead to evil and to suffering, then you must reject them ! '</p>
+<p>‘ Do not believe in traditions,’ says he, ‘ simply because they have been handed down for generations, or in rumour or report because it purports to be founded on the written statement of a sage.</p>
+<p>Do not believe a thing as truth merely because you have been attached to it, without observation and analysis.</p>
+<p>When the result agrees with reason and is conducive to the good and<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">49</a></sup><sup id="fnref:p142-2"><a class="footnote-ref" href="#fn:p142-2">50</a></sup><sup id="fnref:p142-3"><a class="footnote-ref" href="#fn:p142-3">51</a></sup></p>
+<p>RULES OF DISCIPLINE</p>
+<p>I he prime discipline of the student was to lead the life of Brahmacharya.</p>
+<p>This was regarded as a nitya duty— to be in observance every day and all day long. The vow of continence was absolute, and Grhya and edanta Sutras are very rigorous on the subject.</p>
+<p>In the Buddhist texts we have the same injunction.</p>
+<p>The Buddha inculcates chastity and continence as cardinal virtues binding on all, clergy and laity alike.</p>
+<p>Asoka, in his edicts, lays great stress on meditation and self-control (pativctcha). The Jaina records1 (e.g. Uttaradhyayana) enjoin the devotee ‘ to study and meditate by himself.’</p>
+<p>Vardhamana Mahavira added to the four virtues already insisted on by Parsvanatha the fifth one of Brahma­ charya.</p>
+<p>It is clear that in the educational system of the Hindus, Buddhists and Jainas, Brahma­ charya was the foremost discipline for the disciple. So essentia] was this virtue that Brahmacharya came to denote both continence and discipleship. All our texts agree that discipline more important than study.</p>
+<p>‘ Agni granted Gaya the power to know the Vedas without study, simply as the result of his austerity, chastity, observances, vows, and the grace of the Gurus.’*</p>
+<p>How to make sure of Brahmacharya and to steer clear of passions and temptations when youth passes into adolescence ?</p>
+<p>This subject was one of<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">52</a></sup> ''Yranxious care among the ancieiits.</p>
+<p>Manu has a simple recipe for counteracting sexual inclinations and the premature awakening of the sexual impulse. * Give the mind absorbing work and the body plentiful exercise in the open air.</p>
+<p>Sexual ideas breed in the darkness of the closed room and in the luxury of comfortable beds and belongings.</p>
+<p>Hence the unanimous condemnation in all the scriptures, Hindu, Buddhist and Jaina, of unguents and per­ fumes, flowers and high seats, beds, sandal, music, etc., which capture the mind through the gateways of the senses. Some of the texts, like the Anugtta,1 even forbid secular music to the family man, on the ground that it would stimulate the senses to an undue extent.</p>
+<p>Further, the young men were to go out for alms and do other work of a strenuous and tiring nature.</p>
+<p>A story in the Pausha Parva of the</p>
+<p>Mahabharata illustrates this somewhat Spartan rigour and the privations to which students were inured.</p>
+<p>Lastly, they were trained to regard with a brotherly eye all the tender-eyed maidens of the neighbourhood who bestowed alms, and the Guru’s wife and other members of his household, with whom they were on familiar terms.</p>
+<p>The Hindu system was thus a contrast to the Egyptian. In the latter, the sight of strange girls was to be avoided ; in the former, ladies were looked on as mothers and sisters, so that the carnal idea waput out of place in spite of social freedom. The only exception was in the Buddhist and Jaina monasteiies, where young men lived in bands, and the v i«.« X^ptHlbmo-sexuality appears to have prevailed, as in modern times in hostels and boarding-houses, as described by Havelock Ellis.1 The Buddhist records have severe rules against sexual misconduct.</p>
+<p>Mere talk with a woman was sinful, a wistful look at one was another sin, the very desire to see one was a third.- Monastic asceticism has a catalogue of punish­ ments for falling off from strict Brahmacharya.</p>
+<p>There was a similar contrast between Hindu and Buddhist prescriptions in the matter of diet.</p>
+<p>The ninth commandment of the Buddha expresslv for­ bids gluttony.</p>
+<p>But Manu and the law-givers, excepting only Gautama, allow the student to eat ad libitum and cut down the rations only after student-life.3</p>
+<p>This was reasonable, as the restric­ tions in the case of a growing constitution would make for general debility and result in stunted growth. The Bhagavat Gita makes the position clear. Merely curbing the body and allowing the mind to roam in the pleasures of the senses was a bad discipline.4 T rue discipline consists in withdrawing the mind from sense-objects, instead of merely checking the senses.</p>
+<p>The Gita forbids gluttony because over eating stands in the way of success, in the practices of the Yoga,6 i.e. control of the mind. Elsewhere the Gita admits that both disciplines are necessary— that of the senses and the body as<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">53</a></sup><sup id="fnref:p145-2"><a class="footnote-ref" href="#fn:p145-2">54</a></sup><sup id="fnref:p145-3"><a class="footnote-ref" href="#fn:p145-3">55</a></sup><sup id="fnref:p145-4"><a class="footnote-ref" href="#fn:p145-4">56</a></sup><sup id="fnref:p145-5"><a class="footnote-ref" href="#fn:p145-5">57</a></sup> x&lt;hvell as that of the mind, and considers the latter as a later stage in evolution.</p>
+<p>The great positive discipline for the student was this Yoga.</p>
+<p>The Buddhist called it Vinaya.</p>
+<p>The only difference lies in emphasis.</p>
+<p>T he Hindu s objective was spiritual progress in various stages, which had its relation to conduct as a secondary effect, while the Buddhists emphasized purity of mind and conduct, however attained.1 There was not much difference in practice. The students had to get up in the small hours of the morning, and begin the day with chanting of the sacred texts in concert. Then they went off severally to their daily routine of ablution.</p>
+<p>We have elaborate details in regard to these matters.</p>
+<p>A piece of twig like that of the mango was to be used, so that the juice and the fibre might clean the teeth without weakening the gums.</p>
+<p>Then came the bath in cold water, which toned up the brain and cooled the eye, and kept the hair from turning prematurely grey. For invalids the bath in hot water was allowed, oxeven a hot water towel-bath.</p>
+<p>But a bath every morning was compulsory on all; on Sundays, even on sick people.</p>
+<p>The hot climate required frequent bathing, and the young Indian bathed at least once a day, and often three times a day at the Sandhva worships. When bathing in rivers the students used fine earth where we now use soap.</p>
+<p>T inally came the offering of the Sandhyd, accompanied with prayers to the deity for purification through water, through the vital airs, etc.</p>
+<p>The point to note is<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">58</a></sup> that the Aryan sages were training the young man to look at the ordinary acts of life from the sublimest point of view.</p>
+<p>He might bathe in a mountain ravine, but he saw in it the mighty Ganges or the winding Yamuna, or even the confluence of the seven streams familiar to him from the Vedic age onwards.1</p>
+<p>The waters that washed him reminded him of the vast ocean and of the herbs which grew near the milky brine when the Moon shed her silver radiance on it and cured many a benumbed limb and aching heart.</p>
+<p>Everywhere he learnt to identify his interests with those of Nature’s eternal forces.</p>
+<p>Let us consider for a moment the details of some of the disciplinary rules.</p>
+<p>First, we have rules of sanitation : ‘ One should not use the bed, seat or conveyance of another man.’</p>
+<p>‘ When going to bed change your clothes.’</p>
+<p>‘ Rinse your mouths live times a day.’ Secondly, we have directions for the promotion of intellectual activity:</p>
+<p>‘ One should not sleep in the day-time.’</p>
+<p>‘ Sleeping at Sandhya shortens life.’2</p>
+<p>‘ Eat only morning and evening and abstain from food during the interval.’</p>
+<p>‘ Meat should not be eaten,’ and ‘ continence should be practised.’ Thirdly, we have the ethical and religious injunctions : ‘ Truth must be spoken and untruth abhorred.’</p>
+<p>‘ One should not bathe naked (without clothes on).’</p>
+<p>‘ One should not eat in the house of a man who unseated the sacred fire.’3<sup id="fnref:p147-1"><a class="footnote-ref" href="#fn:p147-1">59</a></sup><sup id="fnref:p147-2"><a class="footnote-ref" href="#fn:p147-2">60</a></sup><sup id="fnref:p147-3"><a class="footnote-ref" href="#fn:p147-3">61</a></sup></p>
+<p>XXI</p>
+<p>MENTAL TRAINING</p>
+<p>For the discipline of the mind there was the eightfold Yoga.1</p>
+<p>The moral discipline implied in yama ■ comprised abstention from causing pain to living beings, truth in speech and action, chastity or continence, and absence of greed and anger. Niyama included the external purity of the body, content­ ment, faith in God and devotion to Him.</p>
+<p>Asana was attuning the body various convenient postures in meditation.</p>
+<p>It should be practised in good premises and on comfortable seats, so that the members of the body might not drag the mind away from contemplation, ‘ as the wind carries the boat off on the high sea.’ Then came the regulation of the breath (Pranaydma).</p>
+<p>It lessened the wear and tear of the body by reducing the routine work of the respiratory system. In the early morning, when the atmosphere is charged with ozone, deep breathing has a curative effect on the body.</p>
+<p>* Breathing exercises are especially useful to literary workers, statesmen, professional men, and others who are unable to take one of the usual methods of exercise.’* It was to be learnt only from an expert, so as to guard against muscular strain in the lungs.</p>
+<p>The other parts of the Yoga discipline aimed at the training of the mind in concentration, at securing calmness of the mind and purity of feeling, so that the sell,<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">62</a></sup><sup id="fnref:p148-2"><a class="footnote-ref" href="#fn:p148-2">63</a></sup></p>
+<p>XXII</p>
+<p>DISCIPLINE OF THE FEELING AND THE WILL Discipline of the feeling and exercise of will­ power were also integral parts of early Indian training.1</p>
+<p>1 he former is clear from an examin­ ation of the single sub-discipline of the Yoga— /I hivisd.</p>
+<p>11 meant not only the not doing harm, but even the not rejoicing at the results of harm done by another to any being with life, human, animal or egetable.</p>
+<p>1 he fact that not only animals but even plants had life and feeling, and must therefore be treated as our kin, was put in mind at every religious ceremony.</p>
+<p>The milk of the cow might be used, but only the surplus, such as might be thrown away after the calf had had its fill. The flower and the fruit might be used as this involved no harm to the tree, but a twig could be cut only in such a way as to facilitate further sprouting from the branch.</p>
+<p>Directions to this effect abound in the Srauta Sutras, the rites and rituals prescribed in the Grhya Sutras imply not only discipline of the self but also development of will-power.</p>
+<p>In the training of the will due attention was paid to the social duties of man and the calls of society on him.</p>
+<p>i ill-power was to be developed not for selfish purposes, but in order to advance the Dharma. The greatest object-lesson was Ramachandra, who developed the iron will in order that Dharma might<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">64</a></sup> ^^rgvail, regardless of personal inconvenience and pain to relatives, as expounded in the Ramayana. The Bhagavat Gita is intended to strengthen the will of the weak-willed Arjuna, in order that he might do his duty on the field of battle instead of giving way to fainthearted dereliction.</p>
+<p>Readings, as of the Gita, the Puranas and the Epics, formed part of the daily study, and they served a very good purpose in training the will to live and to act one’s part in life to the best of one's ability.</p>
+<p>There was a rigid adherence to the special duties assigned to each man, according to his class and grade ; and a determined effort to follow the scheme of the first lessons in the exercise of will-power.</p>
+<p>XXIII</p>
+<p>METHODS</p>
+<p>The usual method of study was by rote.</p>
+<p>The Srotriyas were the most favoured students of the Veda learnt in this fashion.1</p>
+<p>The recitation was sometimes in a loud and sometimes in a low voice.2 Pupils who could repeat correctly after a single repetition by the teacher (Ekasandhagrahi) were rare, and the usual number of repetitions by the teacher was five,* which enabled the pupil to repeat without any mistake. The success of a student was judged from his capacity to repeat the whole Veda thus learnt without any fault whatever. There were some who made mistakes, and they w ere nicknamed<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">65</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">66</a></sup><sup id="fnref:p150-3"><a class="footnote-ref" href="#fn:p150-3">67</a></sup></p>
+<p>the number of mistakes they committecf ranging from one to fourteen.1</p>
+<p>Pupils were to read among themselves the texts they had learnt, and the secret of memory was repetition.</p>
+<p>But they were also expected at such repetition to reflect on the meaning of what they had memorized."</p>
+<p>the Brahmanas declare, as we have seen, that the man who knew the meaning and the significance of the ritual attained as high an end as the performer of the ritual. By Panini’s time there was so much of subsidiary Vedic studies, that there was a clear differentiation of the passages to be learnt by rote from the subjects to be known.3</p>
+<p>There was a rigorous insistence on clearness of thought and accuracy of expression.</p>
+<p>The method of learning a foreign language through translations was not approvable in India. In regard to teaching foreign languages, the Indians were believers in the direct method. Strabo4 informs us that the method of teaching by translations was laughed at in India. Onesicritus, one of Alexander’s officers, interchanged ideas with the Brahmans through three interpreters. The Hindu sages said that attempting to learn philosophy in that manner wras ‘ to expect wrater to flow pure through mud.’</p>
+<p>XXIV</p>
+<p>C O N V E R S A T IO N</p>
+<p>The greatest contribution made by the Guru to the development of the mentality of the Sishya is<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">68</a></sup><sup id="fnref:p151-2"><a class="footnote-ref" href="#fn:p151-2">69</a></sup><sup id="fnref:p151-3"><a class="footnote-ref" href="#fn:p151-3">70</a></sup><sup id="fnref:p151-4"><a class="footnote-ref" href="#fn:p151-4">71</a></sup> probably to be traced to the informal conversations which were held between them. We have analogues in the Socratic method in Greece and in the instructions found in the Talmud: ‘ Haunt the company of learned men.’</p>
+<p>‘ Even the ordinary conversation of the wise is instructive.’</p>
+<p>It is significant that most of our didactic and philosophi­ cal stories, as, for instance, in the Ramayana and the Mahabharata, are in the form of dialogues and conversations.</p>
+<p>The Mahdmangala</p>
+<p>Sutra1 recommends inter­ course with Sramanas and religious conversations at due seasons.</p>
+<p>Hindu books analyse the latter into vada or samvada, like that between Arjuna and Krishna in the Gita, jalpa or the raising of difficulties to be cleared, and vitandavada or casuistry and sophistry.2</p>
+<p>By these conversations every confusion was un­ ravelled, every lurking error dragged to light, and enquiry on the right lines stimulated and directed. But the most valuable result was obtained by the close association with the teacher that these dis­ cussions entailed, and the realization that virtue was no mere subject for Speculation or academic discussion, but had to be practised with consistency of aim and power of will.</p>
+<p>The atmosphere of student-life in those days had a great deal of social liberty and communion. gave opportunity for mutual contact and social service among students. Manu says : ‘ The student learns only a fourth part from his teacher, a fourth<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">72</a></sup><sup id="fnref:p152-2"><a class="footnote-ref" href="#fn:p152-2">73</a></sup> by self-study, a fourth from his fellows, and the last fourth by experience in after-life.'1</p>
+<p>There must have been informal discussions among disciples who were free to roam at large and ramble in the woods and amidst mountain scenery, and conic in contact with Nature in its sublime and beautiful aspects; and the problems of life and philosophy were sought to be solved in those walks and discussions.</p>
+<p>is stated in the Artliasaslva that secular branches of lean ling</p>
+<p>V idyas and Silpas— were discussed at the meetings of the tribal republics.2</p>
+<p>In the Buddhist schools there was not so much attention paid to abstract metaphysics as to practical know­ ledge leading to righteous living.</p>
+<p>The Buddha himself was not concerned with the subtleties of a vague and fruitless philosophy, or with the dream­ lands of delight beyond the tomb.</p>
+<p>The practical aspect of Buddhism reacted on the general attitude towards life and learning, and created an atmosphere where the useful arts flourished along with the fine arts, and secular branches of knowledge along with the spiritual.</p>
+<p>XXV</p>
+<p>T H E B U D D H A A S T E A C H E R</p>
+<p>Buddhism and Jainism introduced a few changes in the methods of teaching.</p>
+<p>They emphasized the use of the vernacular.</p>
+<p>The Buddha even refused to permit his</p>
+<p>Brahman disciples to put his teaching into Sanskrit verse. He allowed every one<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">74</a></sup><sup id="fnref:p153-2"><a class="footnote-ref" href="#fn:p153-2">75</a></sup></p>
+<p>his doctrines in his own dialect.</p>
+<p>But lie did not put his teaching into writing, and it was handed down by word of mouth, as was the ancient custom.2 The sacred works were written down only in the first century B.c.</p>
+<p>So also did the Buddha use the ancient method in regard to the use of illustrations by allegories, parables and stories and by laying stress on example in preference to precept, each one living the religion he taught. The Mahamangala Sutra considers religious conversation at due season as the greatest of the mangalas, i.e. good deeds, having in mind its educational value.</p>
+<p>Asoka and the later Buddhists added concrete visual illustra­ tions for teaching the Dhamma.3</p>
+<p>The greatest contribution of Buddhism lay in its introduction of newer methods of maintaining dis­ cipline.</p>
+<p>Hindu records of early date are content with leaving the sinner to think over his sins in private, and thus to adjust his relations with his God ; but Buddhism introduced the system of public confession. The Uposatha was not a confession before a priest, but confession before the assembled brethren in public.</p>
+<p>Again, corporal punishment, which was unusual till then, was sanctioned and came into common use.</p>
+<p>Manu and other law givers hedge it about with restrictions, confining the flogging to the back part, of the body, the only instruments allowed being a thin rope or a piece of split bamboo.</p>
+<p>The teacher who flogged otherwise was ‘ guilty as a thief.'*</p>
+<p>But corporal punishment is usual in the 1<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">76</a></sup><sup id="fnref:p154-2"><a class="footnote-ref" href="#fn:p154-2">77</a></sup><sup id="fnref:p154-3"><a class="footnote-ref" href="#fn:p154-3">78</a></sup> V'^ J,atakas, In the 7 ilamutthi Jdtaka,1 for instance, the teacher at I axila whips his pupil, the prince of Benares, for stealing.</p>
+<p>He strikes him thrice with a piece of bamboo, ordering two pupils to hold him by his hands.</p>
+<p>Still, the general feeling was towards mildness, as may be gathered from Kautilya’s dictum, which has passed into a proverb, that the period of discipline for a boy terminates at the age of sixteen, and that he should thenceforth be treated as a ‘ friend.’</p>
+<p>The Buddha respected the independence of the teachers and enforced deference from the pupils. To the former he said : ‘ Be a light unto yourselves.’ In the Avariya Jdtaka2 the law is taught to the king of Benares, who listens with folded hands, behind the teacher, sitting on the ground.</p>
+<p>In the Chdvaka Jdtaka,3 a king of Benares is taught the sacred texts. The pupil is on a high seat, under the mango tree, the teacher on a lower seat, during the lesson.</p>
+<p>1 he Bodhisatva realizes that it is against good form.</p>
+<p>At the same time the freedom of the student was not hampered unduly, and his individuality was respected.</p>
+<p>The teacher, as of old, issues no ‘ com­ mandments,’ but only precepts, pointing out errors and their consequences, and desiring the pupil to avoid them.</p>
+<p>The Adesa and the Upadesa of the cdic period and later were recommendations rather<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">79</a></sup><sup id="fnref:p155-2"><a class="footnote-ref" href="#fn:p155-2">80</a></sup><sup id="fnref:p155-3"><a class="footnote-ref" href="#fn:p155-3">81</a></sup> thanrommands.1 *</p>
+<p>This idea was retained by the Buddhist teachers in their records like the Petavatthu}</p>
+<p>It was a noteworthy mark of the Buddha as a teacher that he adapted his teaching to the needs and the capacity of his disciples. As Watters well puts i t</p>
+<p>‘ the Buddha suited his sermons and precepts to the moral and spiritual attainments and requirements of his audience.’ Those who were low in the scale were led on gradually by the setting forth of simple truths, by parables and lessons and by mild restrictions as to life and conduct. At a later period of his ministry he taught higher truths and inculcated a stricter purity and more thorough self-denial.</p>
+<p>A good instance of the last is the gradual leading from flesh-eating, through stages of restric­ tions, to total prohibition. All these remarks apply only to the ‘ gradual' teaching, as we have it in earlier scriptures and Viuayci rules. But the instantaneous teaching ’ took no note of the circumstances and environments, revealed sublime spiritual truths to comprehended and accepted once higher minds, taught for these a morality absolute and universal, and instituted for the professed disciples rules of eternal unchanging obligation.3 The followers of the Buddha's cousin, Devadatta, were more puritanical, but less practical.</p>
+<p>they<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">82</a></sup><sup id="fnref:p156-2"><a class="footnote-ref" href="#fn:p156-2">83</a></sup> insisted on total abstinence at the start, not only 1 h°m meat but even from milk and its products.</p>
+<p>XXVI</p>
+<p>KRISHNA AS TEACHER</p>
+<p>The methods employed by Sri Krishna in the Bnagavat Gita may be considered in detail, as they represent the methods used by the best teachers of the highest knowledge from the Hindu point of view.</p>
+<p>His pupil, Arjuna, was a prey to a conflict of duties and had convinced himself that the best thing for him was to desist from fighting, though in a righteous cause, since it would come to the slaughter of his kith and kin, cousins and relations ranged in battle.</p>
+<p>Sri Krishna energizes him and pulls him up from the slough of despond and melancholy.</p>
+<p>‘ Cast off this faint-heartedness,’ says he. ‘ Be thyself— a hero and man of action ! ’ Arjuna is now in an argumenta­ five mood, and fashions all manner of reasons in support of his attitude of pseudo-asceticism.</p>
+<p>The sweetness and light of the teacher are evidenced by a ‘ significant smile ’ (prahasan iva) at this exhibition of a semblance of knowledge (prajnavada).</p>
+<p>Sri Krishna draws him away from the pursuit of pleasure to a disinterested discharge of duty irrespective of the results.1</p>
+<p>Two incidents in the story of the Gita are parti-<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">84</a></sup> ^icolazly interesting from the point of view of methodology.</p>
+<p>The</p>
+<p>Visvarupadarsana1 indicates the fact that known and familiar incidents gain in significance when the proper point of view (Divya chakshus) is offered. This is what Asoka means by Chakshurddna (Chakshuddne).</p>
+<p>The educator’s real work consists in evolving in the opening mind the full significance of the things that are imperfectly known or comprehended.</p>
+<p>Secondly, knowledge realized fructifies into action after the example of the teacher.2 ‘ He is dear to me who does my work, having my ideal always in mind, and consequently at peace with all beings.’</p>
+<p>Sri Krishna suggests3 and Arjuna replies towards the close of the Gita that he has now understood things in the proper light, and that he will translate into action the word of the teacher.</p>
+<p>The catechetical method is also in evidence. 1 Know it after paying homage to the teacher, questioning him when doubts cross thy mind, and doing the service he would have thee do.</p>
+<p>Arjuna pays homage, surrendering himself unto the hands of the teacher.</p>
+<p>‘ I am thy pupil, seeking refuge in thy counsel: order me as to which is the best course for me to follow.’ At every step he puts questions; sometimes, too, by way of respectful protest. ‘ You say that knowledge is better than action ; why then do you insist on my doing this horrid deed of slaughtering my kindred in battle ?’</p>
+<p>‘ You praise renunciation (sanyasa) and action (karma yoga) in<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">85</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">86</a></sup><sup id="fnref:p158-3"><a class="footnote-ref" href="#fn:p158-3">87</a></sup> the-same breath. Tell me, please, for certain, which of these two is the better course.'1</p>
+<p>‘ You say you discovered this knowledge, and the others like Vivasvat and Manu learnt it after you.</p>
+<p>But you were born later than the others.</p>
+<p>How am I to understand this ? '</p>
+<p>And Sri Krishna makes his position clear, pointing out that by renunciation he meant not that of all action, as Arjuna understood it, but only that of the results of action ; that both the paths are good, but that of action is the better ; and that there are a series of births for any being, the previous births being known only to men of spiritual vision.</p>
+<p>The teacher’s sympathy with the difficulties of the pupil stands clearly out.</p>
+<p>When Arjuna suggests that control of the mind is more easily preached than practised— ‘ that the mind like the wind is unsteady and goeth as it listeth and is impossible of restraint,’ Krishna quietly replies : ‘ Truly, oh man of action ! mind is most difficult to restrain; but by slow and steady effort and by detachment from sense-objects it is brought gradually under control.’ He is anxious to know, after the teaching is over, whether it has been fully comprehended and<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">88</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">89</a></sup></p>
+<p>XXVII</p>
+<p>TECHNICAL AND VOCATIONAL EDUCATION</p>
+<p>We have seen that there were several arts and crafts in the Vedic period, but we had little inform­ ation as to how education in these was imparted. We are enabled to gather some idea from the Buddhist records.</p>
+<p>The Indian system was primarily one of hereditary transmission of skill in arts and crafts. The Bodhisatva is a conch-player when he is a conch-player’s son, a merchant when a merchant’s son, a doctor when born to a doctor.1 But instruction was also imparted to pupils by teachers in centres of renown like Taxila, on various terms. Knowledge of medicine was acquired by Jivaka by serving an apprenticeship for seven years under a famous teacher.</p>
+<p>The apprentice rendered personal service, but teachers of inferior grade (UpadhySya) charged fees for instruction.</p>
+<p>In any case, the artist’s or artisan’s workshop was the industrial school.</p>
+<p>The State encouraged very liberally the craftsmen who introduced highly-trained apprentices to the king.2 Even princes did not scorn manual labour or the humbler arts of the spade and the wheel. We have a prince becoming an apprentice to a potter, a gardener, a florist, and a cook.3</p>
+<p>In the story of j Tvaka we are told that even in royal families idlers were not habitually tolerated, and that it was not easy to eke out one’s living without the knowledge of some art. There were various practical and useful<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">90</a></sup><sup id="fnref:p160-2"><a class="footnote-ref" href="#fn:p160-2">91</a></sup><sup id="fnref:p160-3"><a class="footnote-ref" href="#fn:p160-3">92</a></sup> X5iart#/in which the youths of the time could get technical education and vocational instruction. Ar­ chery of a high order was taught at Taxila, as we learn from the Bhwnasena J at aka.</p>
+<p>The Campayya Jutaka refers to the instruction in snake-charming which was possibly included under the general art of medicine, the apprentices helped the mastercraftsman at his work, and their labour doubtless added to his earnings.</p>
+<p>XXVIII</p>
+<p>LOCALIZATION OF ARTS AND CRAFTS</p>
+<p>In course of time there was a specialization of centres and agencies of industrial and vocational education.</p>
+<p>Special localities in towns became the residence of master-craftsmen who had both com­ pany and some sort of guild-organization to keep them in those places. The ivory-workers were thus quartered in one locality in the city of Benares,1 and the dyers, perfumers and the florists in other parts.*</p>
+<p>At Sr&amp;vasti the weavers had a special corner.3 Sometimes the crafts were localized in the rural suburbs of the cities, such as those of potters, carpenters, blacksmiths and mariners.4</p>
+<p>To any of these pupils could resort as apprentices, irrespective of caste or creed. The only crafts which they could not learn were the building of ships and the making of armour : the armour-makers and the ship-builders<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">93</a></sup><sup id="fnref:p161-2"><a class="footnote-ref" href="#fn:p161-2">94</a></sup><sup id="fnref:p161-3"><a class="footnote-ref" href="#fn:p161-3">95</a></sup><sup id="fnref:p161-4"><a class="footnote-ref" href="#fn:p161-4">96</a></sup> worked for the king alone.1</p>
+<p>Ship-building was a monopoly of the Admiralty department. The manu­ facture of salt, too, was a government monopoly ;2 while manufacture of mineral products was confined to a particular spot.</p>
+<p>There were also social restric­ tions on the choice of a career, as some callings were looked down upon as undignified (hinasippani).</p>
+<p>Artisans enjoyed special protection and encourage­ ment.</p>
+<p>Those who conspired to lower the quality of the work of artisans, to hinder their income or to obstruct their sales and purchases were severely punished.3</p>
+<p>Strabo informs us that anyone who caused an artisan the loss of a hand or an eye was liable to capital punishment.4</p>
+<p>XXIX</p>
+<p>HIGHER TECHNICAL EDUCATION</p>
+<p>Of higher technical education, too, we get a few glimpses in the Buddhist sources. The Suttas refer to Upali’s study of Riipa, Lekha and Ganana, which cause some trouble respectively to the eye, the finger, and the heart.</p>
+<p>that this much of commercial education was part and parcel of the training of princes, we learn not only from the Kautillya but from the Hathigumpha inscription of Kharavela of<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">97</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">98</a></sup><sup id="fnref:p162-3"><a class="footnote-ref" href="#fn:p162-3">99</a></sup><sup id="fnref:p162-4"><a class="footnote-ref" href="#fn:p162-4">100</a></sup> m those three subjects.</p>
+<p>Riipa has been differently interpreted by scholars as referring to money­ changing, to commercial and agricultural arithmetic and to .the science of coinage.</p>
+<p>Kautilya1 speaks of Rupya-rtipa and Tamra-rupa.</p>
+<p>It is possible to interpret these terms as referring to silver and copper coinage, but it is hard to see how Upali’s . eye-trouble could be accounted for in this connec­ tion.</p>
+<p>lo determine the relative value of coins was the principal function of the Rupa-darsaka of the Maurya court, and may have entailed close application of the eye. But these terms might refer also to plastic and pictorial arts. Image-casting in metal, probably copper, was one of the State industries yielding revenue in the Maurya period. In the Kv.sa Jdtaka2 the prince casts a. golden image of his ideal bride, which was more beautiful than that fashioned by the chief smith of the palace.</p>
+<p>The story goes to show that image-making was part of the curriculum in the education of a prince.</p>
+<p>With this agrees Patahjali’s statement that the Mauryas, greedy for gain, dealt in images of gods.</p>
+<p>In the Lalitavistara Rupakarma is reckoned among the Kalas, and casting of coins would be an impossible meaning. Lekha means, of' couise, the art of calligraphy and communication of ideas by signs and symbols of various kinds, as implied in lipimndra in the Lalitavistara, 3</p>
+<p>Ganana clearly means arithmetic, accounts and book-keeping.</p>
+<p>The whole expression reminds one of Muddagananasankhalekhaiilpatthanesu in the Milinda Praina.*<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">101</a></sup><sup id="fnref:p163-2"><a class="footnote-ref" href="#fn:p163-2">102</a></sup><sup id="fnref:p163-3"><a class="footnote-ref" href="#fn:p163-3">103</a></sup><sup id="fnref:p163-4"><a class="footnote-ref" href="#fn:p163-4">104</a></sup></p>
+<p>X X X</p>
+<p>ORGANIZATION</p>
+<p>We now pass on to the organization of teaching in the period. The school was usually the teacher’s house, and, as more and more students came in, some sort of organization was necessary. There is no evidence yet of Acharyas or Kulapatis with thousands of students, but there were many more students than a single teacher could control. Hence the resort to the monitorial system, the senior boys teaching the junior.</p>
+<p>In the monastic schools this was the only system possible, and the senior pupil acted as Pitthi-Acharya (under-teacher). It appears to have worked well on the whole, as we have no instances of complaints against the seniors pro­ minently mentioned in the Buddhist texts, which are naive enough to cite instances of silly quarrels among the Bhikkhus.</p>
+<p>It would appear from the Lalitavistara that there were secular schools for teaching the three R’s and moral stories to the young.</p>
+<p>As learning grew more specialized, there were different, classes of schools for teaching different subjects.</p>
+<p>For instance, Yajnavalkya had to study the four Vedas under four different Gurus.</p>
+<p>Parti­ cular places acquired a reputation for special branches of knowledge, like Taxila for medicine, Ujjain for astronomy, and Benares for theology. We get an idea from the Jataka literature1 how new centres of learning grew up in this period,</p>
+<p>'there<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">105</a></sup> xjtwe^l7 teachers of great renown in different places, e.g. at Taxila.</p>
+<p>At Benares was a world-renowned professor teaching Vedas to live hundred students. City-life meant disturbance to him and distraction to his students. So he betook himself to the forest and put up a leafy hut for his residence, near which his disciples erected similar habitations against wind and weather.</p>
+<p>Presents of the necessaries of life poured in, first from the kinsfolk of the students and, later on, from the people of the country.</p>
+<p>' The foresters also olfeied their gifts, and a certain donor endowed them with a milch-cow.’</p>
+<p>This was how seats of learning were encouraged and endowed by people in ancient India. These specialized seminaries of learning were neither jealous nor exclusive. Intercourse of the highest kind continued as before in the Parishads, where men of all sorts and of diverse views met and mingled, and questions of importance were discussed and decided.</p>
+<p>Scholars who gave proof of original work and independent thought were liberally rewarded by kings and chieftains, who patronized these discussions and honoured them with their presence.</p>
+<p>Jaina Sutras enjoin reverence to all teachers, Brahmana as well as Sramana.1 A^oka s inscriptions show that he counted Brah­ mans as well as Ajlvikas among his teachers.</p>
+<p>Specialized studies and research were helped largely by the ‘ Forest-Colleges.’</p>
+<p>Sages sat in the cool and scented shade, beneath a dense canopy of<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">106</a></sup> green foliage, to meditate and improvise poems. Many rested for hours on end in this paradise of nature, and gazed and thought in silence.</p>
+<p>The scholar wandered at will amidst dim twilight lawns and stream-illumined caves.</p>
+<p>He got instruction which aimed at profound rather than at swift and alert thought. The harmonies of nature permeated the consciousness, and her calm soothed the restless­ ness of the mind.</p>
+<p>It was an education of the kind that lifted the savage to the sage and the saint, the barbarous to the fraternal, the warring to peace. Men surrounded with beauty and joy could not but grow into harmonious relations with each other. Such were the men whose muses found vent in lyrical poetry and philosophical speculation of inestimable value.</p>
+<p>Of the University centres, the earliest were those of Benares, Ujjain and Taxila.1 * We learn from the Dhammapadatthakathd3 that a student went to Taxila from Benares for studying the silpa and had five hundred class-mates.</p>
+<p>fhe Jfuhdvcigga has reference to teachers at Taxila, to whom students were going for the study of the silpas (the Arts), while we are told in the Rdmdyana4 that vyavahara (Law) was a specialized subject there.</p>
+<p>So much reputation had been gained by Taxila as a centre of learning that we are told by Panini that Takshasila<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">107</a></sup><sup id="fnref:p166-2"><a class="footnote-ref" href="#fn:p166-2">108</a></sup><sup id="fnref:p166-3"><a class="footnote-ref" href="#fn:p166-3">109</a></sup> as the surname of a person denoted that his ancestors had lived at Taxila,1 while the Mahabharata declares the men of Taxila to be unrivalled in'discussions on matters of learning.2</p>
+<p>XXXI</p>
+<p>EDUCATIONAL IDEALS3</p>
+<p>The Bhagavat Gita makes it clear that the training of the Indian was to enable him to fill his place in social life with credit to the community to which he belonged.</p>
+<p>It should teach him the rights and duties ‘ holding all together’ (Dharma). Arjuna was told to fight because it was his duty as a man actuated by the Kshatriya spirit.</p>
+<p>‘ You cannot keep quiet,’ says Krishna. ‘ You cannot stem the current of your natural tendencies and proclivities ; therefore, use your innate power in the right direction.’</p>
+<p>Working in accordance with in-born tastes and aptitudes was much better than going against the grain and copy­ ing another’s conduct.</p>
+<p>Individuality of effort in discharging the duty of social service expected of a man was a greater gain than victory achieved in a field where there was no call from society.</p>
+<p>It is satisfactory to note that modern opinion is veering round to this view, and seeks to curb the individual impulse and sectarian or compartmcntal aims in the interests of society as a whole.</p>
+<p>Sciences and arts<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">110</a></sup><sup id="fnref:p167-2"><a class="footnote-ref" href="#fn:p167-2">111</a></sup><sup id="fnref:p167-3"><a class="footnote-ref" href="#fn:p167-3">112</a></sup> Sarg^CCTiiverging to social service instead of aiming at abstract specialization. Medical thought is escaping from hospitals and post-mortem rooms to look after public health in the open air. It is addressing itself to prevention, rather than cure, of the vicious circle, in which the poor find themselves, of poverty, ignorance, vice and crime. Lawyers are going beyond crimes and criminals to the social origins and the psychological causes of crime. Engineers have under­ stood that town-planning, with due regard to the habits of the people and their social needs is as important a consideration in techtonic art as strength of material or economy in construction.</p>
+<p>Teachers have come to realize that a smattering of some subjects or specialized knowledge in one of them no longer meets educational requirements, but that there should be an educational structure planned broad and deep and in accordance with the ends in view, individual, social, national and universal.</p>
+<p>But the Indian educator went a step further. His task was to prepare his material not only for organized social life in the world, but for the spiritual evolution in progress through eternity, the Hindu, Buddhist and Jaina regarded this life but as a link in the endless chain of eternity.</p>
+<p>They never lost contact with this profound truth even in the darkest days of political servitude or social humiliation. The past had been crystallized into the present experience of the individual; and in the present lay the womb of futurity.</p>
+<p>Hence in all faculties of the ancient scheme of the arts and sciences, the dominating force was ethical, social and spiritual.</p>
+<p>hardly necessary to refer to the Dharma- 'iubjects in this connection, as they correspond to law in modern times— civil, canon, moral and scientific. The daily insistence on the need for Vedic study was based on the principle that there is an infinity of force pent up in the human soul, and that it is made kinetic by degrees, by dwelling on omni­ potence ; and that the best and the easiest passport of success, even in this world, is to keep in line with cosmic forces.</p>
+<p>Even the professedly secular studies comprised in the Arthasastras and having worldly ends in view are to some extent based on Dharma.</p>
+<p>Kautilya builds discipline on the Vedas and includes Dharmasastras and Puranas in the curricula of studies drawn up for Indian princes. He sums up the object of study thus:</p>
+<p>‘ From hearing ensues knowledge, thence Yoga (steady application), thence Atmavatta (self-possession.)’1 it is interesting to notice that he regards knowledge only as a means whereby to attain the end— self-possession.</p>
+<p>We have evidence writ large in the pages of the Kautiliya to the effect that its author has no compunction of conscience, and fights shy of no ignoble methods in state-craft and diplomacy, when it comes to the king’s building his fortune on the ruins of a formidable rival or even of his own recalcitrant subjects.</p>
+<p>We can, therefore explain his ethical flight in this passage only by supposing that he was giving the general view of the end and aim of education in his own time. emphasises the social aim of education in his mjunc-</p>
+<p>Ariha&amp;dsit a, 1</p>
+<p>It appears likely that the Dharma&amp;V.trab are. elaborations of the principles originally hinted at in the two Mfmdmsds and in H aifa</p>
+<p>(See p. 55 supra). tionto the king to follow the Sastras, which meant, of course, an injunction to follow the course pre­ scribed by the best minds and hearts of India from time to time.</p>
+<p>‘ A man who is misled into ignoring the sociological rules laid down in the Sastras brings, by his lawlessness, ruin both on himself and on his kingdom.’1 The law herein implied is the social and moral order of the universe which the king was expected to preserve and to protect. One is reminded of exactly the same teaching in the Bhagavai Gita ‘ Sastras shall be your search-light in discriminating what may and what may not be done.2</p>
+<p>He who neglects this guidance cometli to no good.’</p>
+<p>The scheme of studies that aimed at furthering the department of human desires and endeavours, Kama, was certainly an exception. The accomplish­ ments comprised under this department were those that ministered to pleasure in worldly life.</p>
+<p>Even ■ sexual science and eugenics were not included in this category; they were taught in the Dharmasastras, which have detailed rules regarding the relations of the sexes. This circumstance accounts for the fact that orthodox opinion came gradually to boycott the Kamasastra.</p>
+<p>But this situation had not been reached even by the early centuries after Christ. The Mahdbhdrata states that Dharma, Artha, and Kama Sastras were the triad constituting the Great Epic.3<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">113</a></sup><sup id="fnref:p170-2"><a class="footnote-ref" href="#fn:p170-2">114</a></sup><sup id="fnref:p170-3"><a class="footnote-ref" href="#fn:p170-3">115</a></sup> .'hv^ x</p>
+<p>X X XII</p>
+<p>E D U C A T IO N O F P R IN C E S The curricula of studies mentioned in the Arthasdstra1 refers primarily to the education of princes.. After Upanayanam the prince learnt the Three Vedas, and the Vedic study included not only inter­ pretation, but sciences ancillary to it, which are referred to in the Divyavadana as Nighantu and Ketubham.</p>
+<p>then studied the</p>
+<p>AnvikshikI under men of good conduct (Sishta).</p>
+<p>This term comprised Sankhya, Yoga, and Lokayata systems — general philosophy, discipline of the mind, and doctrines about the origin of the world.</p>
+<p>Kautilya emphasizes the importance of this course, on account of its scientific and critical method and considers the study a good preparation and training for the other branches of knowledge.2</p>
+<p>After the necessary discipline, mental and moral, provided by these two subjects, the prince entered on his study of Economics (Varta) and Politics (Dandaniti).</p>
+<p>The former is defined as the knowledge relating to agriculture, cattle-breeding and merchandise. do not know whether treatises or text-books actually existed on these subjects.</p>
+<p>But Kautilya s general discussions and differences with his predecessors, which he takes pains to reiterate, seem to show that some body of doctrine on the subject was trans-<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">116</a></sup><sup id="fnref:p171-2"><a class="footnote-ref" href="#fn:p171-2">117</a></sup> mitted orally, if not in writing.</p>
+<p>To mention one point of detail, Kautilya discusses the relative importance of the trade with the Himalayan tracts and that with South India, differs from hisAcharya, and establishes his own view.</p>
+<p>What is important ■ to note is, that princes and politicians in those days were expected to have clear views on such economic questions.</p>
+<p>Lessons in Dandanlti were to be taken from theoretical as well as practical politicians (Vaktr-prayoktrbhyah), probably high officers of the State and superintendents of the various depart­ ments.</p>
+<p>There is no mention of. instructors for the common people on the various callings and trades. It is stated that Economics was to be studied by princes under State superintendents.</p>
+<p>After the tonsure, the prince learnt the alphabet (lipi) and arithmetic.</p>
+<p>This was at the age of three or five. After the Upanayana were learnt the Three Vedas, Logic, Economics and Politics. Elementary education was finished before the Upanayana, which took place, usually, between the ages of five and eight, but was put off till ten or twelve in the case of less advanced lads.</p>
+<p>The prince was allowed to marry after sixteen.</p>
+<p>Then the routine of the day was thus arranged for him : He learnt the military arts in the forenoon and Itihasa in the afternoon. The latter included Purana (tradition), Itivrtta (history preserved in legends), Akhyayika (tales) and Udaharana (illustrative stories), Dharmasastra and Arthasastra (ethics, politics and economics).1 During the rest of the day and night he was to receive new<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">118</a></sup> lessons, and revise the old ones.</p>
+<p>He was ‘ to hear over and over again what has not been clearly understood.’</p>
+<p>Princes were sent abroad in their sixteenth year for instruction, and though there might be a famous teacher living in their city, kings often used to send their sons to far-off countries, to complete their education, that ‘ by this means they might learn to quell their pride and highmindedness, and endure heat and cold, and be made acquainted with the ways of the world.’1</p>
+<p>On finishing their education they ‘wandered through towns and villages and'all the land ’ before returning home, in order to acquire a know­ ledge of all practical usages and varying observances.2</p>
+<p>The importance of the science of Varta was well appreciated in the period. This we know not only from the references to several earlier writers in the Kautiliya, but from the mention of the importance of the subject in the Epic and Sutra literature and in the Jatakas.</p>
+<p>We find in the Sabha parva of the Mahabharata3 Narada asking Yudhishthira whether there were tanks in suitable places to supplement the rainfall, whether the rate of interest was as low as one per cent, whether efficient men were administering the Varta, for, ' in Varta lies the happiness of the people.’1</p>
+<p>The last statement was apparently an old adage, as we find it also in the Ramayana.</p>
+<p>Varta was practically the same as the Arthasastra, on which the ministers<sup id="fnref:p173-1"><a class="footnote-ref" href="#fn:p173-1">119</a></sup><sup id="fnref:p173-2"><a class="footnote-ref" href="#fn:p173-2">120</a></sup><sup id="fnref:p173-3"><a class="footnote-ref" href="#fn:p173-3">121</a></sup><sup id="fnref:p173-4"><a class="footnote-ref" href="#fn:p173-4">122</a></sup><sup id="fnref:p173-5"><a class="footnote-ref" href="#fn:p173-5">123</a></sup> ''depended for guidance.1 The subject-matter of tne study may be gathered from these passages and from Kautilya's description of the work of officers in various departments.</p>
+<p>It embraced the most important divisions of Economics in relation to practical ad­ ministration.</p>
+<p>Not only production but equitable distribution and convenience of transport were objects of attention. These included implements of agricultural well-being, bullock and cattle-diseases, hides and skins and wool; smithy, carpentry and rope-making;</p>
+<p>reservation of produce, enforced especially to serve in times of famine; weights and measures and the relation of the weight of the material to that of the manufactured product;2 prices, wages and coinage ; toll and passport regula­ tions ; manufacture of rice, oils, etc., and weaving as a domestic industry for old and helpless women, widows, girls and orphans.</p>
+<p>I he Arthasastras were regarded not only as the curricula for princes and servants of governments, present or prospecti e, but as accomplishments of cultured people. We find in the Sukasaptati merchandise, story-telling,^ painting and Arthasastras included among the Kalas.3</p>
+<p>The life-stories of the Buddha and Mahavlra show that several of these arts were actually the subjects of training in the schools of the time. These were Kshatriya princes, and, as was natural, military training predominated in their early education. When Goyame was past eight years, they sent him to a teacher of the arts on an auspicious day. learnt the eighteen vernaculars, delighted in song,<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">124</a></sup><sup id="fnref:p174-2"><a class="footnote-ref" href="#fn:p174-2">125</a></sup><sup id="fnref:p174-3"><a class="footnote-ref" href="#fn:p174-3">126</a></sup><sup id="fnref:p174-4"><a class="footnote-ref" href="#fn:p174-4">127</a></sup> x ^ n ^ c and dance, was able to fight with his arms on horse, elephant and chariot, and became clever in boxing and night-sallying.1</p>
+<p>Gautama's training included leaping, running and wrestling; walking, jumping and swimming;</p>
+<p>riding, boxing and archery.</p>
+<p>Here we have for the first time a detailed description of what the Aryan boys did in the open air both in the morning and evening. Then we have the general sciences and arts</p>
+<p>Writing, book-making and story-telling, poetry, grammar, arithmetic, glossary, Nigamas, Puranas, Itihasa, Vedas, Nirukta, Siksha, Chhandas, Yajna ritual and ceremonial;</p>
+<p>Sankhya, Yoga and Vaiseshika doctrines ; logic, economics and ethics ; medicine, surgery and anatomy ; characteristics of men, women, horses and cattle, and several esoteric branches of knowledge, such as cries of animals and birds, divining other’s thoughts, unravelling enigmas and explaining dreams. Lastly, came the aesthetic train­ ing and accomplishments, music, dancing and drama; recitation and symphony;</p>
+<p>lac-work, wax-work, needle-work, and basket-making ; leaf-carving, dye­ ing clothes and tinting jewels ; and hair-dressing, decoration, pantomime and masquerade.</p>
+<p>We have to note particularly the mixed nature of the curri-<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">128</a></sup> cula. They gave a broad culture and did not seek to turn out a specialist.</p>
+<p>Specialization was the efflores­ cence of culture, springing up spontaneously and not laboriously built up by training.</p>
+<p>XXXIII</p>
+<p>C U R R IC U L A</p>
+<p>Panini distinguishes between the various classes of literature which were the subject-matter of study in his age.</p>
+<p>First, are placed the Vedic texts as originally revealed by inspired sages like Vamadeva.1 He differentiates this Drshta literature from the Prokta, which comprises the texts as arranged by teachers for convenience in exposition and recitation or for purposes of rituals, comments or directions by the redactors, and summaries and formulae for daily use. To this second class belong the Taittiriya and Kathaka recensions of the Yajur-Veda, the Paippalada the Atharva-Veda, and the Saunaka and Sakala of the Rg-Veda ;2 some ancient Brahmana and Kalpa works;</p>
+<p>Nata-Sutras and Bhikshu-Sutras.</p>
+<p>The Brahmana and Kalpa works were included because of their significance in Vedic ritualism, and the Bhikshu-Sutras were manuals for the conduct of ascetics. It is not easy to see what the Nata-Sutras may have meant, but there is reason to believe that they referred to the primitive dramatic performances of a sacred character, like the killing of Kamsa by Krishna.</p>
+<p>Thirdly, Panini mentions the work<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">129</a></sup><sup id="fnref:p176-2"><a class="footnote-ref" href="#fn:p176-2">130</a></sup> p£original thinkers and system-makers like himself.1 The term Upajna apparently denotes that their works were the result of reflection and meditation on the raw-materials supplied by the earlier writers. In the fourth category he places works of imagination like ancient tales or works of fiction dealing with mythological subjects.</p>
+<p>He cites Sisukranda, Yamasabha and Indrajanana, and the Vartikd cites as instances the Devasura and Rakshasura, evidently mythical stories of the relations of Devas and Asuras and of the Rakshasas and Asuras.</p>
+<p>Patanjali adds to the list old tales like those of Vasavadatta, Sumanottara and Bhaimavatl, which were styled Akhyayikas in contrast to Akhyanas, or historical tales;</p>
+<p>Kavya or poetical works like those Vararuchi and slokas known as Jaluka.</p>
+<p>These latter are described by Panini2 as verses in praise of some one, distinguished from Gathas, which were old adages.* Verses in praise of men remind one of the Narasamsis of the later Vedic age, which have the same meaning and apparently the same purport. But they are perhaps as old as the Gathas, with which they are clubbed in the Vedic passages.</p>
+<p>Perhaps by Panini's time the composition of the Gathas was discontinued, but that of Narasamsis continued, which raises the presumption that all Gathas are earlier than Panini. It is possible that in Katyayana’s refeience Rakshasuram denotes the ancient conflict of the Dravidians and Assyrians of which faint echoes were preserved in the post-Vedic period.<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">131</a></sup><sup id="fnref:p177-2"><a class="footnote-ref" href="#fn:p177-2">132</a></sup><sup id="fnref:p177-3"><a class="footnote-ref" href="#fn:p177-3">133</a></sup> Commentaries (vyakhyana) on sacrifices, on gram­ matical sections, on hymns and on Vedic divisions generally— Chhandas, Brahmanika, Archika, Adhvarapaurascliaranika and on miscellaneous matters, are placed by Panini in the last class.’ Patanjali mentions some of these by name : Pakayajnika (relating to Pakayajna),1 Navayajnika, etc., commentaries on Nirukta, Vyakarann, and Kalpa, such as Agnishtoma, Rajasuya, and Vajapeya.</p>
+<p>The Anu-Brahrnanas mentioned by Panini may also be placed under this head.</p>
+<p>That grammatical activity was at its height in Panini’s time we gather from the names of numerous illustrious predecessors mentioned by him, such as Apisali, the founder of a school, and from his reference to the Eastern and Northern schools of grammarians.2</p>
+<p>XXXIV</p>
+<p>T H E K A I.A S</p>
+<p>Some of the Kalas were considerably anterior to the Christian era, as we gather from the mention of details regarding the same in Patanjali.</p>
+<p>Patanjali mentions experts in augury from observation of the habits and doings of crows (Vayasa-vidyika), in the interpretation of signs and omens (lakshanika), in the knowledge of auspicious or inauspicious marks in men and women (anga-vidy&amp;), horses (aivalakshanika) and cows (gaulakshanika) ; in military science (kshatra-vidya), archery (dhanurvidya) and<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">134</a></sup><sup id="fnref:p178-2"><a class="footnote-ref" href="#fn:p178-2">135</a></sup> Akhyanas and Akhyayikas.1</p>
+<p>All these references show that at least as early as the second century B.c. training in some of the Kalas was part and parcel of a sound system of popular education.</p>
+<p>Ihe science and art of aesthetics was developed in this period and the Kalas are the consequence. The Jaina Sutras2 mention sixty-four accomplishments of ladies, and say that the seventy-two Kalas include lekha and ganita.</p>
+<p>The former included eighteen scripts corresponding to the eighteen vernacular tongues in which Mahavlra was proficient.3 4</p>
+<p>Then follow arithmetic (ganita), and impersonation (rupa). The latter term is apparently explained in the Ramayana,* which speaks of courtesans as going to the city under the guise of sages. Dancing, singing and instrumental music (nrtya, glta and vadya), drum and cymbals (pushkaragitam and shampatalam) are referred to in Buddhist as well as Jaina books.3</p>
+<p>Then come gambling, a favourite amusement of the period, and the game of chess on a board of eight columns square.</p>
+<p>Next appear the charming arts of vulgar and civilized conversation, of composing verses and riddles, of reciting Magadhi verses, gathas and sagas ; rules regarding the pre­ paration and service of food and drink, house­ keeping, processes of making ornaments in gold, and<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">136</a></sup><sup id="fnref:p179-2"><a class="footnote-ref" href="#fn:p179-2">137</a></sup><sup id="fnref:p179-3"><a class="footnote-ref" href="#fn:p179-3">138</a></sup><sup id="fnref:p179-4"><a class="footnote-ref" href="#fn:p179-4">139</a></sup> toilet, perfumes and powders.1</p>
+<p>Then follows the knowledge of the qualities of men and women, of beasts and birds, of coins, gems and precious metals, and of staves, bracelets and swords. Besides, there were the arts of engineering and building camps and cities ; the softer recreations of mixing water with clay for plastic a rt; the engraving on metal-leaves and bracelets (patrachhedam and katakachhedam) ; and playing with cells, threads and lotus-stalk.</p>
+<p>Military arts and sciences were also included, which comprised the formation of arrays, columns and counter-columns, such as the flying, wheel, cart, and kite ; and the methods of heavy fighting, fist-fighting, branch-fighting (niyuddha), arrow-shooting and wielding the sword.2</p>
+<p>In the face of these facts it is difficult to believe Strabo when he says : ‘ The Indians do not pursue accurate knowledge in any line, except medicine; in the case of other arts, it is even accounted vicious to carry their study far, the art of war, for instance. Their mining and smelting industries were piimitive, says he; but the finished products of Indian industry were much in demand (not the raw material) in the markets of Persia and the west. Strabo’s confession as to the skill of the Indian craftsman is more creditable as he supports his observation by references to concrete instances. The Indian craftsmen cleverly learnt from the Greeks the art of making sponges, oilflasks, and scrapers.</p>
+<p>Here is evidence that Indian genius was not prejudiced against foreign influences, but could easily absorb what wTas good in them.<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">140</a></sup><sup id="fnref:p180-2"><a class="footnote-ref" href="#fn:p180-2">141</a></sup><sup id="fnref:p180-3"><a class="footnote-ref" href="#fn:p180-3">142</a></sup></p>
+<p>X X X V</p>
+<p>COMPARISON WITH FOREIGN COUNTRIES</p>
+<p>Comparing the Indian education of this period with that of other countries, it strikes one as possible that there may have been in Kautilya’s day government schools of the kind there were in Egypt, where instruc­ tion was given by one of the higher officials under whom the pupil served a sort of apprenticeship. The Hindu student was not sparingly fed like the Egyptian who had only three rolls of bread and two jugs of beer daily brought from home by his mother. There was some such restriction in the Buddhist monas­ teries. But the Egyptian precepts, ‘ share thy bread with others,' and ' do not be greedy to fill thy body,’ applied to both Hindu and Buddhist students. The Indian disgust at men proud of their learning, which is reflected in the Buddha’s placing spiritual pride in the list of cardinal sins, has its analogue in Egypt. The Indian injunction to weigh one’swords in spealdng, and the rules of etiquette prescribed for the student remind on** of Egyptian advice dating from the days of the empire.</p>
+<p>‘ A man’s ruin lies in his tongue.’ ‘ L&gt;o not sit down while another stands who is older than thee or who holds a higher office than thine.’1</p>
+<p>Among the Chaldaeans, philosophy was a matter of family tradition, and instruction was given to the youth by the father even from the earliest years.</p>
+<p>Education was imparted in schools connected with temples.</p>
+<p>1 he clay tablets of grammars and lexicons, and epic and lyric poetry were auxiliaries</p>
+<p>Hrmaii ; Ltjo in Ancient Egypt. Lto:-eaucation.</p>
+<p>There was a library in every city, and a famous one in Sippara, the city of the Sunperhaps a sort of University town like Sepher in Palestine and Heliopolis in Egypt. Students excelled in History, Geography and Ethnology, in Mineralogy, Botany and Zoology ; but their art, though colossal, is graceless, and their ethics is bound up with fanaticism, incontinence, cruelty and superstition; contrasting with Indian attention to self-discipline and general neglect of sciences.</p>
+<p>The synthetic effort of Indian genius stands in contrast to the separatist tendency of the Semites.</p>
+<p>In the Avcsta1 the master of priestly learning is canonized. The student was to be under a teacher for three years, but could change him after eighteen months and twice again, if necessary.3</p>
+<p>We have seen that the Indian custom revered the Acharya, and that a change of teacher was usually allowed by society only in certain contingencies.</p>
+<p>In Persia, as in India, moral and spiritual education was regarded as of the highest value. Xenophon tells us that Persian schoolboys passed their time in learning justice.</p>
+<p>Cyrus was educated in ‘ righteousness and truthfulness’ (Dharma and Satya).</p>
+<p>The Persian child was under the women till five years of age, under the father from five to seven, and at school after seven.8 The completion of study was apparently at different ages, at sixteen or seventeen, according to Xenophon’s, twenty in Herodotus’, and twenty-four<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">143</a></sup><sup id="fnref:p182-2"><a class="footnote-ref" href="#fn:p182-2">144</a></sup><sup id="fnref:p182-3"><a class="footnote-ref" href="#fn:p182-3">145</a></sup> in Strabo's accounts.</p>
+<p>We know that in India the ages of home-training and school-going were the same, and that the Sutras prescribe different durations of study, in accordance with the mental acumen and predisposition of the child.</p>
+<p>Alcibiades says that Persian princes were given over to Royal tutors only, at fifteen, whereas Kautilya would allow it, as we have seen, at a much earlier age.</p>
+<p>In Persia there was a differentiation of curricula and methods in the case of priests and princes.</p>
+<p>If Kautilya s scheme be regarded a practically existent one, we have even more of such differentiation and specialization in India.</p>
+<p>The Arabs valued knowledge on account of its practical bearing on the affairs of life, and not from any scientific interest.</p>
+<p>As to knowledge of philosophy, God did not endow them with much of it, or make their nature suitable for taking any trouble about it.</p>
+<p>‘ For the last time in Arab history A1 Ghazzali avails himself of the right of free specula­ tion.</p>
+<p>Like the despairing critic he leaps with suicidal intent into the All-God in order to kill all artificial reflection.’</p>
+<p>To compare Greek with Indian education.</p>
+<p>Aris­ totle reflects the Indian sentiment in favour of the home-education of children, whereas Plato would send them to the public infant schools or to temples. Children wrere to be given a milk-diet, but there was no objection to consigning the new-born to the ‘ mean dwelling of a hireling nurse.’</p>
+<p>Roman senti­ ment and practice were more like the Indian in this respect, as they disallowed wet-nursing. The Greeks ^ 5faglcl that plenty of movement was essential, but exposure of the babe to cold was to be guai'ded against; this caution was not so necessary in the warm climate of India. Education of the child in Greece began at seven, in India at five, apparently owing to climatic considerations.</p>
+<p>Aristotle is puritanical like the Indian sages, and finds fault with Plato for allowing the orgiastic Phrygian ' mode of music in education.</p>
+<p>As regards educational ideals, Plato is at one with the Indian in holding that education in virtue alone is worthy of the name. His curricula of studies com­ prised music and gymnastics till twenty; arith­ metic, geometry and astronomy from twenty to thirty ; " finally, the pursuit of ‘ beauty ’ through ‘ musical ’ studies, including belles-lettres ; and of truth through the ‘ scientific subjects.</p>
+<p>I he all-absorbing aim is the ' good that supreme souice of light, of which everything good, everything true and everything beautiful in the world is but the reflection.’</p>
+<p>‘ That other sort of training which aims , at the acquisition of wealth, or bodily stiength or mere cleverness apart from intelligence and justk c, is mean and illiberal, and is not worthy to be called education at all.’1</p>
+<p>The most important part of education is right training in the nursery.® Educa­ tion aims at the ‘ beauty of the inward soul so that ‘ the outward and inward man be one ’ ;3 at wisdom backed by courage, controlling the passions and accepting the reign of justice.<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">146</a></sup><sup id="fnref:p184-2"><a class="footnote-ref" href="#fn:p184-2">147</a></sup><sup id="fnref:p184-3"><a class="footnote-ref" href="#fn:p184-3">148</a></sup><sup id="fnref:p184-4"><a class="footnote-ref" href="#fn:p184-4">149</a></sup> ^Omf^rtance attached to conduct than to learning. ‘ Entire ignorance is not so terrible or extreme an evil, and is far from being the greatest of a ll; too much cleverness and too much learning, accompanied by an ill-bringing up, are more fatal.'1 Plato attached great importance to story-telling in education, in order to stimulate the child’s fancy, which was to roam free along sun-kissed highways and shadowy glens, as in India, but he sounded a note of caution, the lack of which was a great defect here.</p>
+<p>The child was always to be reminded that it was a world of makebelieve, not of fact.</p>
+<p>In some of his passages Plato seems to have struck even the highest note we hear in India’s education : ‘ There are certain professors of learning who say that they can put knowledge into the soul like sight into blind eyes ; whereas, in fact, the capacity exists in the soul already, the 1 organ of learning,’ as the eye is of sight; and the art of education is the turning of this from darkness to light.’2</p>
+<p>In Assyria temples were centres of educational activity till the sixth century n.c., as they came to be in South India in later times.</p>
+<p>The priestly orders were conservers of learning, as in India, and special attention was paid to their education.<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">150</a></sup><sup id="fnref:p185-2"><a class="footnote-ref" href="#fn:p185-2">151</a></sup></p>
+<p>curricula included arithmetic, astronomj^, religion, legend and writing.</p>
+<p>But commerce, law and banking were popular subjects.</p>
+<p>In China in the sixXth century B.c. Confucius led a reform in education, but its aim was not religious and spiritual as in India, but moral and politicalto turn out a prince who would rule justly and a people who would live righteously and obey the laws.</p>
+<p>His method was merely memorizing and did not develop the thinking power.</p>
+<p><em>Scan pages 116–186 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Culture_through_the_Ages/nid=243083">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p116-1">
+<p>Ibid., iii, 433.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>Jdtaha, iv, 439.&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-3">
+<p>As i , clear from the Thcrlgfitha.</p>
+<p>Vide Transactions of, the Ntni* International Congress of Orientalists 1, Articles 15 and 16.</p>
+<p>Th- rc is men tion of tw o woiii It-hermits near Kurukshef a, who had become Tapassiddhus, in the Mahabhdruta (ix, 54),&#160;<a class="footnote-backref" href="#fnref:p116-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>Chap. VII, B arnett’s Tr., p. 47. a Atthasustra (2nd Ed.), p. 1x4. tenses, declensions and inflections (sabda). Adcord-&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>Pdnini, iv, i. 48, 63 ; Patafljali, on IV, 1. 15.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-2">
+<p>Charaka Sam hiid, for instance.&#160;<a class="footnote-backref" href="#fnref:p118-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Arthataslra, Bk. I, chap 5.&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-2">
+<p>Cowoll &amp; Neill’s lid., p. 532.&#160;<a class="footnote-backref" href="#fnref:p119-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-3">
+<p>Modern Review for 1024.&#160;<a class="footnote-backref" href="#fnref:p119-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-4">
+<p>Alvaliyam x, 1, 19;</p>
+<p>Sankhyriyana, 11, 1-9;</p>
+<p>PSraskara, 11, Gobhila, X, 1 ; Kli&amp;dira, tv, 1 -6 ; Hiratjyakc-in, 1 . 1 , 1 ; Apastamba, x, 4.&#160;<a class="footnote-backref" href="#fnref:p119-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>Ilaradatta, commenting on Gautam a, li, r.&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>Quoted in Vasishfha, ir, 8, 9.</p>
+<p>a Apastamba, x , 10,&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>Viva rna sushupthah (Mantra pafha, n, 6, 14).&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>This hypnotism induced into the boy stronger personality.&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-2">
+<p>S&amp;nkhySyana, iv, 4, 1,&#160;<a class="footnote-backref" href="#fnref:p124-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>Gautama, u, 22. Cp. Buddhist rules in the Patimohhha&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-2">
+<p>Pdraskara, hi, 12.&#160;<a class="footnote-backref" href="#fnref:p126-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>&amp;dnkhyayanci, iv, 8, 5 - 1 1.&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-2">
+<p>Ibid., iv. 5, 2.&#160;<a class="footnote-backref" href="#fnref:p127-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>The duration of the term varied in the case of different schools and according to circumstances.</p>
+<p>It was 6J months or 5J (SankhySyar :i, iv, 7). 6 months (Aivaldyana, 111, 5, 14), 5 or 4&#36; (Gautama, xvi, 1 ; Vasishtha,</p>
+<p>The term closed on the Full-Moon day of Tisliya, or 011 the Kohini constellation of that month.</p>
+<p>a Ruwihdyana, 1, 2, 3.</p>
+<p>The twice born who practises Brahmacharyu for 36 years is called an llpahurvdna.</p>
+<p>(Vydsa, 1, 41).&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-2">
+<p>Apaiiatnba, 1, 4, 13, 19.&#160;<a class="footnote-backref" href="#fnref:p128-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>Ram&amp;yana : Sundarakunda, PralipalpathaiMasya vidytva tanulam gat a.</p>
+<p>(Lix. 36).&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-1">
+<p>Apastamba, n, n , 29.&#160;<a class="footnote-backref" href="#fnref:p130-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p130-2">
+<p>Gobhila. in, 1. 26.&#160;<a class="footnote-backref" href="#fnref:p130-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>Vasishtha, [Skt.] 46.&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-2">
+<p>Pdraskara, 11, 8, 8.&#160;<a class="footnote-backref" href="#fnref:p131-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>Apastamba, I, 4, 13 ; 10 ; 11.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>Cf. Rdntayana, I, I. I.&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-2">
+<p>Mahiivagga, 1 , 3 2 1&#160;<a class="footnote-backref" href="#fnref:p133-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-3">
+<p>VBgviddm varak.&#160;<a class="footnote-backref" href="#fnref:p133-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-4">
+<p>Cf. MahSvagga, I, 25, for sim ilar relationship of the VpajjhSya and</p>
+<p>the Sjddhivilt&amp;rika.&#160;<a class="footnote-backref" href="#fnref:p133-4" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>Cf. the lower grade teacher in the Tuiniud.</p>
+<p>T he opinion of the tim e was againrt those teachers who took fees, * who m ade learning their stock</p>
+<p>(Jndnapanyam vanijam vadard in K ul dasa’s Malaviha£nmitxi)- in trade.’ People of a city * used to give d ay b y d ay com m ons of food to pool lad • and had them tau gh t free.'</p>
+<p>{Jdf, i. 23Q).&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-1">
+<p>Pdftini, iv, 4, Go ; cf. also v, 2. 92 ; vi, 1, 4, 9 I n l» rv, 4» 73-&#160;<a class="footnote-backref" href="#fnref:p135-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-2">
+<p>The philosophers have their abode in a grove in front of th6 city within a moderate-sized enclosure.</p>
+<p>They live in a simple style, and he on beds of rushes or deer-skins.</p>
+<p>They abstain from animal food and se xual pleasures, and spend their time in listening to serious discourses, and imparting their knowledge to such as will listen to them. The hearers arc not allowed to speak or even to cough, and much less to spit, and if anyone offends in auy of these ways he is cast out from the society that very day as being a man who is wanting in self-restraint.</p>
+<p>After living in this manner for seven and thirty years, each individual rctiies to his own property, where he lives for the rest of his days in ease and security. They then array themselves 111 fine muslins, and wear a few trinkets of gold on their fingers and in their cars ’ (Meg as thence).&#160;<a class="footnote-backref" href="#fnref:p135-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p135-3">
+<p>A&gt;to jiji'ur ararlluir/Jtl jnanl cha in lihag. Gita. Vil, l6»&#160;<a class="footnote-backref" href="#fnref:p135-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>Vat ireyah ay an nisch.tam brUhi tanwe.</p>
+<p>Stshyasteham sduhiman: fvJtn ptapannam.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-2">
+<p>hag. GMd, n, 7&#160;<a class="footnote-backref" href="#fnref:p136-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-3">
+<p>i'adviddhi prayipatcna pariprainena sevayiI in Bhag. Glid, iv, 31- Cp., Mahavagga 1, 26.&#160;<a class="footnote-backref" href="#fnref:p136-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-4">
+<p>c k . Up , I V . 4.&#160;<a class="footnote-backref" href="#fnref:p136-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-5">
+<p>Sacred Book* of the Fast, vol. XI. )). - O t-&#160;<a class="footnote-backref" href="#fnref:p136-5" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-6">
+<p>l ’residential Address to the First Oriental Conference</p>
+<p>PO oM , ‘&#160;<a class="footnote-backref" href="#fnref:p136-6" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>Manusmriti. n, 138, 240 und 241.&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-2">
+<p>Sunday Tunc: , London, August 7, 1923.&#160;<a class="footnote-backref" href="#fnref:p137-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-1">
+<p>Mam*, it, 138, 240 and 241 ; Gautama, chap. vu.&#160;<a class="footnote-backref" href="#fnref:p138-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-2">
+<p>HAny. GUd, 11 ; m , O5 and vl, 1.&#160;<a class="footnote-backref" href="#fnref:p138-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>P&amp;nitii, I, 4, 3&#36;, 28 ; ir. 1, 41 ; 11, 1, 26.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-2">
+<p>slpBstomba, i, 5. 26 ; I, 4, 25.</p>
+<p>Six ' false teachers * (asarvajnaf:) are mentioned in J)ivydvadd)ia 21. Asarvajfiah is safvajftew.lit:mah. Cf. Speyer in Vienna Oriental Journal, vol. xvi.&#160;<a class="footnote-backref" href="#fnref:p139-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>Jacobi : Jaina Sutras, pp. 149 and 152.&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>benefit of all, then accept it and live up to it.&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-2">
+<p>Bhagaval Cltd, 11. 45 ; vi, 1.&#160;<a class="footnote-backref" href="#fnref:p142-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-3">
+<p>Angutiara Nih&amp;ya : Tika Npdtd, 65, p. 7.&#160;<a class="footnote-backref" href="#fnref:p142-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>JacoLi : Jama SiUru , S.B.R., x l v. a ftffih&amp;bhayata ; Adi Parva, 66, 2 f. Vol. viii, p. 208. Compare Gautama. t&gt;, Af anusmriti, n, 17S.&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>Studies in the Psychology of Sex, Vol I, p. 97.&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-2">
+<p>V it! ay a (S.JJ.E., vols. x iii, xvii and xx).&#160;<a class="footnote-backref" href="#fnref:p145-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-3">
+<p>Baudhdyanu, n, 7, 13, 7 ; Apastamba, 11, 4, 9, 13.</p>
+<p>Similar rultM are found -n Antagada Dasao, p. 42. Cf. Strabo&#160;<a class="footnote-backref" href="#fnref:p145-3" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-4">
+<p>It is impossible to extirpate vice quite till eating and drinking be put down.'&#160;<a class="footnote-backref" href="#fnref:p145-4" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-5">
+<p>Mithydchdrak sa whyate.</p>
+<p>Set* Bhagavat Cltd,</p>
+<p>h i , 6.</p>
+<p>Natyai &gt;1 at a s t u yog us ft in Biiag. Gltii.</p>
+<p>A to tnanah chunchalatvam yayau iihara&amp;avayd in Sukasaptati, 1. 56.</p>
+<p>(See Z.D.M .G. for 1900, p. 6.13).&#160;<a class="footnote-backref" href="#fnref:p145-5" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>Mifinda, 35, 117.</p>
+<p>A&#36;oka (Pillar Inlict IV) seems to liuve rcgaukK upavfisa or fasting as ;» means to this eml.&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-1">
+<p>Imam me Gangs Yamunc, etc.&#160;<a class="footnote-backref" href="#fnref:p147-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-2">
+<p>Muhabharata ; AnuSisana Parva, 104, 27 ; 120, 87 ; too, 56 ; 120, 29.&#160;<a class="footnote-backref" href="#fnref:p147-2" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p147-3">
+<p>Cf. Buddhist ethical practices in the Sigalavida Suita (Angutlara Niftdya, III, 7O, 8). purged of its frailties, might realize its identity with the Universal Spirit.&#160;<a class="footnote-backref" href="#fnref:p147-3" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-1">
+<p>Patufijali : Yoga Sutras.&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-2">
+<p>Sir H. Weber : The British Medical Jour&#160;<a class="footnote-backref" href="#fnref:p148-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>Mah&amp;vlra is described as Sinilraka (reminding), Varaka (guarding Iroui profanity) and DhAraku (holding or retaining).</p>
+<p>These were the essential qualities of a good teacher.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>P&amp;nini, v, 2, 84.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>I b i d , u, 12.&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-3">
+<p>I b i d , v</p>
+<p>1, 58.&#160;<a class="footnote-backref" href="#fnref:p150-3" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>P in ini, iv, .4, 63, 64.&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-2">
+<p>YSSka : Niruhta, 1, 1H.&#160;<a class="footnote-backref" href="#fnref:p151-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-3">
+<p>Hence the Sutra ‘ tadadhlte tadveda '— ' That lie learns by heart, that other he understands.'&#160;<a class="footnote-backref" href="#fnref:p151-3" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-4">
+<p>Strabo, p. 716.&#160;<a class="footnote-backref" href="#fnref:p151-4" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>S.B.E., x. p. 43.&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-2">
+<p>Cf. Vatsyayana on the Nyayu Sutras of Gautama.&#160;<a class="footnote-backref" href="#fnref:p152-2" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>Acharyat padamadaik* pSdam iiskyah svamedkayd Pddam sabrakmachdnbhyah pSdam h&amp;lakratmna tu. I&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-2">
+<p>AHhaiastrn, xi, j.ara. 3.</p>
+<p>Vidya iilpa dy</p>
+<p>, -rUicshu.&#160;<a class="footnote-backref" href="#fnref:p153-2" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>Chullavagga, v, 33, 1.</p>
+<p>a Dipavamia, x x , 21.&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-2">
+<p>Rock Edict, iv.</p>
+<p>Vimdnadasaftd hostidasand cha aytgkamdhdnt i.ha&#160;<a class="footnote-backref" href="#fnref:p154-2" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-3">
+<p>M anu, vjii, 30 o. an ant ch a divyani rtipant daiayitvd.&#160;<a class="footnote-backref" href="#fnref:p154-3" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>Waka, II, 177.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-2">
+<p>Ibid.' m&gt; 22g&#160;<a class="footnote-backref" href="#fnref:p155-2" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-3">
+<p>Ibid . x, 309. ‘ The sage after previous meditation should preach with a courageous heart, taking a lofty seat in a clean place, and dressed in</p>
+<p>a and coloured robes.</p>
+<p>He should use myriads of examples, delight and please the company, and not ask for anything.’ (Saddhanna-Purtfarlka, chap, x n i, stanzas 24, 26-29, 32-35),&#160;<a class="footnote-backref" href="#fnref:p155-3" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>Journal of the American Oriental Society, for 19 :0, p. 89</p>
+<p>a Tig., 11, 8, 8.</p>
+<p>There need be no reference to the " tr.msfer of gifts ' in the passages, as is supposed by Mr. l ay in J.A .O .S. for i o ’ .t&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-2">
+<p>Yuan Chwang, 1, 56.</p>
+<p>Aioka refers to the two methods in vogue in his time also, and prefers prohibition to restriction, which was ‘ of ■ mall account ' and which he had adopted without much avail.</p>
+<p>{Pillar lidict VII),&#160;<a class="footnote-backref" href="#fnref:p156-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-1">
+<p>Asamiayam mahabiho matio duniipraham chalam.</p>
+<p>(vi. 3s). ASoka uses chapala in the -:ime sense in bis Ptllar Edict, 1. Krislnjn aska Arjuna :— Kacchidetat irutam Partha tvayaihiigryeva chetasi.</p>
+<p>(xvm , 72).&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>Ibid., c h a p . X I ; cj Pillar Edict II.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>Matkarmakrt matp iramnh B.hag. 011,1, XI, 55.&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-3">
+<p>Karishyt vachanam lava. Ibid., x v m . 73. whether difficulties have been finally cleared.2&#160;<a class="footnote-backref" href="#fnref:p158-3" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>Sanydsam karnlanam Krishna punaryogam cha Samsasi Jyayasl shed harmanasle maid buddhir Janurdana Tatkim karmani ghore mam niyojayasi K eiava Vy&amp;mtirenaiva vdkyena buddhim mohayasiva ms [Skt.]&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>Bhagavat Gild, vr, 3 5 ; x v m , 72.&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>J&amp;taka, i, i, Go, 69, 98, 194, 312.&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-2">
+<p>Milinda,</p>
+<p>vi, 9 and IO.&#160;<a class="footnote-backref" href="#fnref:p160-2" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-3">
+<p>Jataha, 331.&#160;<a class="footnote-backref" href="#fnref:p160-3" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>Jataka, J, 320 ; 11, 197.&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-2">
+<p>Ibid., iv. 81, 82.&#160;<a class="footnote-backref" href="#fnref:p161-2" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-3">
+<p>Ibid., 1, 356.&#160;<a class="footnote-backref" href="#fnref:p161-3" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-4">
+<p>Ibid , 11, 137, 208 ; m , 281, 376, 308. Kalinga,5 a prince who claims to have been proficient&#160;<a class="footnote-backref" href="#fnref:p161-4" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>Strabo, x v, 46.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>Arthaidstra, u, 12 (p . S4).&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-3">
+<p>ArthaSastra, iv, 2 (p. 205).&#160;<a class="footnote-backref" href="#fnref:p162-3" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-4">
+<p>Ibid., x v 54.</p>
+<p>Lekha riip a n a ru &gt;:d vyavahdra (vaivithdra) vid hivi • irauena sarvu vidyavaddtcr.a. See jo u rn a l of the B ih a r and Orissa Research Society £01 1916 and 1918.&#160;<a class="footnote-backref" href="#fnref:p162-4" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>Arthaidstra, u, 12.&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-2">
+<p>Jdtaka, No. 531.&#160;<a class="footnote-backref" href="#fnref:p163-2" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-3">
+<p>Page 178.&#160;<a class="footnote-backref" href="#fnref:p163-3" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-4">
+<p>Siifindd 59, 13.&#160;<a class="footnote-backref" href="#fnref:p163-4" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>Jataku, in, 353 ; iv. 487 ; m , 436,&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>NaiiniSiranya was a University in the MakSbhirala, and there were taught Vedas and Aftgas, Atraavijflans, Brahmopajuna, Mokshadliarnia. I .okay at a and</p>
+<p>VaiSeshika, N yaya and Tark.i, natural and physical suuncea, a o i Geometry.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>Jacobi : Jain a Sutras, p. 403.&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-2">
+<p>Pali Text Society Ed., 1. 250. A tlti Vdrdrtasl nagata vaso eko mSrtavo Takkasilam gatvd sippatn uggrtha:: a thy fry a</p>
+<p>vis&amp;pomaddhassa</p>
+<p>Asiriyassa</p>
+<p>dhammatiUv&amp;st/to</p>
+<p>hanva paiichanvam</p>
+<p>mdpavahasat&amp;Ham</p>
+<p>an tare</p>
+<p>ahviya</p>
+<p>Acharyassu ahnsi&#160;<a class="footnote-backref" href="#fnref:p166-2" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-3">
+<p>[Skt.] 101 s flfah&amp;vamta, [Skt.] 1, *5 and 6,&#160;<a class="footnote-backref" href="#fnref:p166-3" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>Patnni, iv, 3. 93.&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-2">
+<p>MakSbkdrata ; Adi Larva, in, 172,&#160;<a class="footnote-backref" href="#fnref:p167-2" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-3">
+<p>Artkatdstfa. r, 2. M■ihaOharala</p>
+<p>Adi Larva, 1, z, 383&#160;<a class="footnote-backref" href="#fnref:p167-3" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>ChaUtaiastrabuddhih.</p>
+<p>(p 324.</p>
+<p>Cp. p. 0)&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-2">
+<p>Tasrndt iastram pramiitnm to karyakdryavyavasthilau.</p>
+<p>(xvi, 24).&#160;<a class="footnote-backref" href="#fnref:p170-2" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-3">
+<p>Adi, 1, 2, 383.&#160;<a class="footnote-backref" href="#fnref:p170-3" title="Jump back to footnote 115 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>Artha&amp;dstra, I, 2.</p>
+<p>The curricula of studies prescribed for princes in 'lie Hdmdyana arc: Dhanurveda, NitiSastra, Siksha (lore) of elephants and chariots, Alckhya and Lekhya (painting and writing), Langhana (jumping), and Plavana (swimming).</p>
+<p>(Bala. K&amp;^d, «o, *7 f.).&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 116 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-2">
+<p>JSldsam hclubhiranvlkAiam&amp;qtl.</p>
+<p>Vaiseshika and N yaya appear in Buddhist texts in place of Lokayata in this scheme.&#160;<a class="footnote-backref" href="#fnref:p171-2" title="Jump back to footnote 117 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>Including the ethics of warfare and the principles of inter-:*lot*’ diplomacy.</p>
+<p>{Vide. S. V. Visvvanatha:</p>
+<p>International Line in India, Longmans, 1925).&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 118 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-1">
+<p>ja t., H, 277.&#160;<a class="footnote-backref" href="#fnref:p173-1" title="Jump back to footnote 119 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-2">
+<p>Jat., h i, 238.&#160;<a class="footnote-backref" href="#fnref:p173-2" title="Jump back to footnote 120 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-3">
+<p>Sabha. Parva, v. cf. Yana Parva, i, 50.</p>
+<p>VSrlayi dharyate sarvam.&#160;<a class="footnote-backref" href="#fnref:p173-3" title="Jump back to footnote 121 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-4">
+<p>Itamayana : AyOdhya Kand., VSrtaySm samirit.:' 1 tata lotto hi sukha-&#160;<a class="footnote-backref" href="#fnref:p173-4" title="Jump back to footnote 122 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p173-5">
+<p>riiiiate.</p>
+<p>(C. 48) Cp</p>
+<p>K autilva's</p>
+<p>Arthanayau «&amp;rtd im .’&#160;<a class="footnote-backref" href="#fnref:p173-5" title="Jump back to footnote 123 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>JStaka, n, 30, 74.&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 124 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-2">
+<p>ArthaiSstra, u, 13-15. 23. *5,&#160;<a class="footnote-backref" href="#fnref:p174-2" title="Jump back to footnote 125 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-3">
+<p>4l&#160;<a class="footnote-backref" href="#fnref:p174-3" title="Jump back to footnote 126 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-4">
+<p>Story 50.</p>
+<p>Z.D.M .G. for 1901, p. 41.&#160;<a class="footnote-backref" href="#fnref:p174-4" title="Jump back to footnote 127 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>A ntag ad it Daiito, p. 81.</p>
+<p>Dr. Barnett translates 1 n ag ara-v accham '</p>
+<p>city-police.'</p>
+<p>Kakani is ' jewel, insignia of a Cliakravarti ’ or a coin as I take it (cf. Arthasastra, n, 19, p. 103).</p>
+<p>He translates sajivam and riirjlvam as the giving and taking of life, apparently after Childers’ iPali Dictionary)</p>
+<p>B ut the reference is really to the game of chess, which along with archery and other accomplishments of the Buddha is mentioned by Yuan Chwang (Watters</p>
+<p>Yuan Chwang, 11, 2, 9, 14).</p>
+<p>Chess was sometimes played with living pieces— slave girls— as in the Pachisi court of A kbar’s time.</p>
+<p>Dr. Vcnkatasubluah considers it as gambling but the game of gambling has already been mentioned as dyiilam.</p>
+<p>The first reference to chess is, 1 believe, in 7 A .T</p>
+<p>i t : mrtam jlvjtn cha.&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 128 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>Panini, iv, 2.</p>
+<p>The Diirsanas are apparently 30 styled because they are systems based on this drshta literature.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 129 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-2">
+<p>Ibid., IV, 3 , 12 8.&#160;<a class="footnote-backref" href="#fnref:p176-2" title="Jump back to footnote 130 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>Patitni, iv, 3, 10 1-111;</p>
+<p>iv 3, 115.&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 131 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-2">
+<p>iv, 3, 87 ; iv, 3, 83 ; iv, 3. 101 , in, 1, 25.&#160;<a class="footnote-backref" href="#fnref:p177-2" title="Jump back to footnote 132 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-3">
+<p>Paijim mentions also the Mah&amp;bharat* in vi, 2, 38. lac-work (lakshika). He mentions Itihasas, Puranat.,&#160;<a class="footnote-backref" href="#fnref:p177-3" title="Jump back to footnote 133 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>Tati. Sam., t. t&gt;.&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 134 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-2">
+<p>Paotni, iv. 3, 06 ; iv, 3, 70. 73;</p>
+<p>j v , 3, 68 ; iv, 2, 63 ; m , 4. 18.&#160;<a class="footnote-backref" href="#fnref:p178-2" title="Jump back to footnote 135 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-1">
+<p>P t i f i i m , iv, 2, 60.</p>
+<p>Specialists in story-telling are referred to in IV. 4, 102 (kathaka) ; in dance and song (natyam) in iv, 3, 129; in playing on the tabor (mardangika) in iv, 4, 85 ; in fighting w ith swordsmen or with cavalry (asibhiryuddhatn an 1 • (•vat yyuddhuni) in iv, x, 59.</p>
+<p>- Kalpas&amp;lra, p. 74.</p>
+<p>Chatusshashti muhilagune.&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 136 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-2">
+<p>Samavdya Sutra, p. 54 ; Nandi Sutra, pp. 376 f,&#160;<a class="footnote-backref" href="#fnref:p179-2" title="Jump back to footnote 137 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-3">
+<p>Ualakanda, 9, 5.</p>
+<p>Munivtsha pratiMiannah.&#160;<a class="footnote-backref" href="#fnref:p179-3" title="Jump back to footnote 138 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-4">
+<p>t it^hu Nih'lyu, 1, 0 JtittU.ci. vi, 0, 2j. 277.&#160;<a class="footnote-backref" href="#fnref:p179-4" title="Jump back to footnote 139 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>Ibid., i, 5 and 6.&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 140 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-2">
+<p>Vi nay a, iv, 107.&#160;<a class="footnote-backref" href="#fnref:p180-2" title="Jump back to footnote 141 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-3">
+<p>McCrindle : Mcgasthcnes and Arrian,</p>
+<p>P'r-ij. 25&#160;<a class="footnote-backref" href="#fnref:p180-3" title="Jump back to footnote 142 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>Yasht, xm , 105.&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 143 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-2">
+<p>Ibid., hi, 805, in</p>
+<p>iv, 311, 3x5.&#160;<a class="footnote-backref" href="#fnref:p182-2" title="Jump back to footnote 144 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-3">
+<p>Among the Parsis the parents were responsible for the acts of their children up to seven years, and had half the responsibility from seven to ten.&#160;<a class="footnote-backref" href="#fnref:p182-3" title="Jump back to footnote 145 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>Here we sec an approach to the Indian ideal, as also in the greatei&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 146 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-2">
+<p>Republic, Jow ett’s Trans., v, 22.&#160;<a class="footnote-backref" href="#fnref:p184-2" title="Jump back to footnote 147 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-3">
+<p>Phaedrus, i, 4S0-&#160;<a class="footnote-backref" href="#fnref:p184-3" title="Jump back to footnote 148 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-4">
+<p>Ibid., v, 21.&#160;<a class="footnote-backref" href="#fnref:p184-4" title="Jump back to footnote 149 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>Laws, v, 202.&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 150 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-2">
+<p>Republic, Jowett s -Frans.,</p>
+<p>v i i , 5, 18.</p>
+<p>Diodorus Siculus complained that among the Greeks, people took up the study of philosophy late and unprepared, pursued it. awhile, and then gave it up, drawn aw ay by material interest*.</p>
+<p>(Jiib. Ilis., book 2, sec. 29).</p>
+<p>Home-education at Rome is deprecated by Quintilian (a .d . 68). Rhetoric, the power of saying, took (he place of philosophy, the power of flunking.</p>
+<p>School-sessions extended from dawn to sun-set.</p>
+<p>Schools wer.: private enterprises, and the profession of teacher was despised, taken to by freed me 11 and slaves, and degraded by payment.&#160;<a class="footnote-backref" href="#fnref:p185-2" title="Jump back to footnote 151 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-iii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. Chapter III">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. Chapter III
+</div>
+</div>
+</a>
+<a href="chapter-iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. Chapter IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. Chapter IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

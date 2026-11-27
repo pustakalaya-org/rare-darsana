@@ -1,0 +1,837 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-243634-text/knowledge-and-error.html">
+<link rel="prev" href="the-syncretism-of-the-schools.html">
+<link rel="next" href="perception.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. KNOWLEDGE AND ERROR - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-knowledge-and-error" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. KNOWLEDGE AND ERROR
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Logic and Atomism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-and-development-of-the-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ORIGIN AND DEVELOPMENT OF THE SYSTEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-syncretism-of-the-schools.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SYNCRETISM OF THE SCHOOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. KNOWLEDGE AND ERROR
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="knowledge-and-error.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. KNOWLEDGE AND ERROR
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-knowledge-and-error" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 KNOWLEDGE AND ERROR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="perception.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PERCEPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inference-and-comparison.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. INFERENCE AND COMPARISON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="logical-errors.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LOGICAL ERRORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-and-authority-of-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE NATURE AND AUTHORITY OF SPEECH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dialectical-categories.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE DIALECTICAL CATEGORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ontology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ONTOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE PHILOSOPHY OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-spirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PHILOSOPHY OF SPIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-existence-and-nature-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE EXISTENCE AND NATURE OF GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+ENGLISH INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANSKRIT INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-knowledge-and-error" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 KNOWLEDGE AND ERROR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-knowledge-and-error">Chapter 3: KNOWLEDGE AND ERROR<a class="headerlink" href="#chapter-3-knowledge-and-error" title="Permanent link">&para;</a></h1>
+<h2 id="31-knowledge-and-error">3.1 KNOWLEDGE AND ERROR<a class="headerlink" href="#31-knowledge-and-error" title="Permanent link">&para;</a></h2>
+<p>tion, however, fails to include the case of indeterminate perception, which is equivalent to bare sensation, and cannot be expressed in language.</p>
+<p>More complete and fundamental is the other definition given by the same author, which makes cognition the knowledge which forms the content of the consciousness expressed in the plnase ‘I have this consciousness’. -The essence of this aspect of cognition is the recognition of the reference to sell, which is implicit in ordinary consciousness.</p>
+<p>From the contact of the external thing and the organ of sense, mediated by mind, the sell has the cognition ‘ This is a. jar</p>
+<p>This cognition of a jar (ghata-jnma) is, there­ fore, a property of the self, a fact expressed in the judgement ‘ I am possessed of the knowledge of a jar ’ or more simply ’I know a jar’.</p>
+<p>Cognition thus con­ ceived is styled aimvyavasdya ~ because it is consequent upon mere consciousness of an object, a point iir which the Nyaya-Vaicesika departs from both the Sarhkhya;; aird the V edanta,4 who do not recognize that tire simple consciousness is thus the content of a further conscious­ ness involving reference to the self, and give to a single consciousness the duty both of cognition of an object and of cognition.</p>
+<p>In the Sarhkhya view all is mechanical process without consciousness, until enlightenment takes place through the soul, which at the same time is<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">1</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">2</a></sup> revealed.1 In the Vedanta doctrine there is nothing ultimately save knowledge which reveals itself, and this also is the position of the Vijnanavada, or Idealist, school of Buddhism, though it differs fundamentally from the Vedanta in denying the existence of a single intelligent abiding principle, and admits only a series of impressions, which in some way or other must be conceived as giving self consciousness. To this view the logicians are entirely opposed; they insist on the distinction of the self which knows, the cognition, and the object cognized, and refuse to permit consciousness to play all three parts. Thus they differ from the Sautrantika and Vaibhasika schools of Buddhists, which accept external reality, either as inferred or directly apprehended, but unite in one the agent and the cognition itself, and agree with the Prabhakara school of Mlmansa, which, however, does not accept the principle that mental perception gives know­ ledge of the self as cognizing, but assigns this function to the form of inference classed as presumption, the existence of a cognizing self being essential to explain the fact of cognition.1 2 The position of Kumarila is less clear, but he seems to have more closely approximated to the Nyaya view, while admitting the Vedantic doc­ trine of the self as consisting of pure conscious­ ness.3 Knowledge, therefore, is primarily directed to some­ thing not the knower himself, who is only apprehended either directly by mental perception as cognizing, feeling, or willing, or, as the Vai9esika holds, inferred as the substrate of these mental acts which it admits, unlike<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">3</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">4</a></sup><sup id="fnref:p44-3"><a class="footnote-ref" href="#fn:p44-3">5</a></sup> ^xrabhakara, to be the objects of mental perception. Knowledge, whether true (yathartha) 2 or false (ayathdHha), pramd or apramd in the Vaicjesika terminology, is a representation of reality.</p>
+<p>In each judgement there is an object of knowledge (vicesya), which possesses in reality certain attributes (vicesana) ; this attribute is represented in the judgement by a characteristic (prakdra) which, if the judgement is to be true, must correspond to the attribute as it really exists.</p>
+<p>The judgement ‘This is a flower’ asserts that a portion of reality presented to us has certain attributes which are summed up in the characteristic of being a flower.</p>
+<p>‘ This flower is blue ’ does not differa in any essential from such a judgement, both being equally analytic and synthetic ; in both reality presented is accorded a characteristic, which ought to correspond to the real attributes of the object.</p>
+<p>Correct apprehension may, therefore, briefly be described4 as that which attributes to an object with a certain attribute the corresponding5 characteristic (tadvati tatpraltaralia), while false apprehension is one which ascribes a charac­ teristic to a thing which has not the corresponding attribute (tadabhdvavati tatpmkdrahim jndlutm).6</p>
+<p>This is a perfectly definite if difficult theory of judge­ merit, and it is defended with energy against opposing views.</p>
+<p>To Prabhakara consciousness, not involving memory, alone gives true knowledge;' in the view of<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">6</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">7</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">8</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">9</a></sup><sup id="fnref:p45-5"><a class="footnote-ref" href="#fn:p45-5">10</a></sup><sup id="fnref:p45-6"><a class="footnote-ref" href="#fn:p45-6">11</a></sup> .y'KAmarila1 a means of proof is that which determines as such a thing not previously experienced.</p>
+<p>To these views the Nyaya has the obvious objection that in any judge­ merit which is articulate there must be recognition which involves memory, but the Mhnansa answer is that cog­ nition essentially consists in the production of a quality of cognizedness (jndtatd) in the Object which then be­ comes the object of perception as e.g!1 This jar is known and that this quality is generated on each occasion. this the Nyaya reply is that cognition has no special form, but is rather a potency which receives in each case its special character from the attribute abiding in the object.</p>
+<p>Cognition must not be regarded as transforming what it cognizes; to be cognized is no quality of the object but a relation sui generis (svarupa-safnbandha) existing between the object and cognition.</p>
+<p>The Miman doctrine of the grounds of validity of ideas is also criticized. The most advanced form of the doctrines is that of Prabhakara. who maintains flatly the truth of every cognition as such, as is indicated by the fact that the water we actually see and the water seen in a mirage produce similar tendencies to action on the part of the percipient. All direct apprehension is valid, indirect apprehensios due to memory introduces invalidity.</p>
+<p>When a piece of shell is mistaken for silver the process is due to memory which, through properties common to the shell and silver, pi’oduces recollection of silvei’, not differentiated as it should be with the mark of its past character.</p>
+<p>So also memory accounts for the apparent seeing in dreams of non-existing things.</p>
+<p>In other cases, where there is apparent error, it does not lie in the cognition.</p>
+<p>The man whose vision is defective sees two moons, the images not being fused in one as usual; the man who sees the whi<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">12</a></sup></p>
+<p>as yellow fuses the perception of the conch with thtr ^yellowness of the bile which prevents his eyes seeing true. 1 umarila is equally clear that the cognition is really true; what is in any case corrected is not the cognition but what is cognized, giving the doctrine of the self evidence (svatcih- /•rdmanya) of cognitions subject to external invalidation, l he two forms of such invalidation are discovery by ' her means of the real character of the object, and dis­ covery of defects in the instruments of cognition, such</p>
+<p>Though the older Nyaya1 tradition es bile in the eyes. is not so emphatic on the subject as the later, it is claimed by both that the self evidence of cognitions is unsustainable.2</p>
+<p>The truth of a cognition must be estab- 1 shed by an inference, ultimately by an appeal to facts. ' f every cognition carried with it its validity, it would be impossible for us to feel, as we unquestionably do, doubt.</p>
+<p>In point of fact the real process is that on the judgement ‘ This is a horse ’ there arises the further judgement • 1 see a horse and its validity is proved by actually handling the object.</p>
+<p>Similarly a cognition of water is held valid only because we have been accustomed to verify it by drinking the water, and come to hold its ruth without verification in each case, but subject always t o such verification.</p>
+<p>The true nature of false cognition, herefore, does not lie in any confusion of what is peroived and what is remembered; through some defects of the organs of perception we apprehend something incorrectly, and then ab extra correct, not our cognition, which was as accurate as its mode of production per- • nitted, but the result of the cognition; the silver which we believed we saw is replaced by the shell we really had *<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">13</a></sup></p>
+<p>fore us.</p>
+<p>Error thus lies not as in the Mlmansa view in non-apprehension (a-khyati)),1 whether of the tiling or of difference between what is seen and what is re­ membered, but in misapprehension (anyatha-khyati) The divergence of view between the two schools as to the self evidence of cognition was of the greater interest to either, as the Mlmansa view allowed its supporters to maintain the self-evident truth of the uncreated Veda, while the Nyaya maintained that the authority of the Veda must rest on its production by an omniscient creator.</p>
+<p>The Nyaya refuted also the Sautrantika Buddhist view which, following Dharmaklrti,3 regards a means of pi’oof as that which determines an object.</p>
+<p>This, it is argued, cannot be sense, for the eye gives us diverse colours, but must be the form (dka/rci) of the object which, cognized, affects cognition with its specific character and thus determines the object.</p>
+<p>Similarity with the object is thus declared to be the means of proof, since by reason of it apprehension of anything takes place.4 This view also is rejected; the form can be nothing but the idea, and the idea can neither produce, nor make known, nor determine itself : it cannot act on itself to create itself; it cannot make itself known in view of its very nature; nor can it give rise to a judgement ‘I know this as black ’ based on itself as ‘ This is black ’, for in a cogni­ tion which is self illuminating, like that assumed by the Sautrantika, these two sides are inseparably connected. At best the idea could only be deemed a means of proof by virtue of its pointing to the external reality whence<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">14</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">15</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">16</a></sup><sup id="fnref:p48-4"><a class="footnote-ref" href="#fn:p48-4">17</a></sup></p>
+<p>derived, and the use of language forbids us to regard as a proof a thing which does not produce, even if like the supposed form it determines in this sense, true knowledge. It is obvious, also, that in the Sautrantika view the Nyaya criterion of truth, conformity with external reality, disappears, and nothing is left but ideas, whence the mere existence of an outer reality is inferred as an &lt; xplanation of their existence, but not of their specific forms.1 Still less does the Nyaya accord with the purely idealist theory of Buddhism, which regards ideas as the sole reality, and finds that there is identity between cognizer, cognition, and its object; externality thus is due to an error which causes what is really part of an internal series of cognitions to be regarded as something '-remal (dtma-lchyati).2</p>
+<p>The Nyaya naturally objects strongly to a theory which deprives the external world of all reality ; they insist, moreover, that, if ail is but idea, it would be impossible to have such judgements as ' This is blue ’, since the judgement would necessarily take the form ‘ I am blue which is absurd.</p>
+<p>It is not lenied that there may be confusion of what is external and what is merely internal in individual cases, but that is simply a special instance of the general doctrine of tr'ior as misapprehension accepted by the Nyaya.</p>
+<p>Still more objectionable, if possible, is the nihilist docti’ine of</p>
+<p>Madhyamikas, according to which all apprehension oi the non-existence (asat-kkydti),3 and is itself non­ existence, a view based on the allegation of the incom­<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">18</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">19</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">20</a></sup> x^T&amp;dge.1</p>
+<p>Perception plainly rests largely on recognition, which alone makes it articulate, but is recognition valid ? Sense is sense, and impression impression ; how can they fuse to produce a whole or give testimony to the continued existence of a substance in time ?</p>
+<p>Assuming that there is a fusion, what is perceived can only be either a pure case of remembrance, if it refers to the past, or imagination if it refers to the future, or of present apprehension, for, as the previous cognition is past, it cannot be possible to appre­ hend a thing as qualified by a previous cognition. To this argumentation the Nyaya reply is simple: the sense organ as affected by the impression is ample to produce the re­ sult ; when in eating fruits we come to our hundredth we recognize it as such by reason of those we have consumed • already ; the past is gone, but the relation with the past is real.</p>
+<p>Recognition gives us knowledge of present objects as qualified by the past or, if we prefer, as qualified by previous cognitions of themselves.</p>
+<p>In the Nyaya Sutra2 itself a determined effort is made to meet the Buddhist argument that correct know­ ledge Avas impossible of attainment by reason of the impossibility of any of the three possible time relations (traikcllya) between means of proof and its object. Thus, if perception precedes colour, it cannot be, as held by the Sutra, due to the contact of sense organ and object; if it follows on colour, then you cannot say that perception as means of proof establishes colour; if simultaneous, then we would have at one moment two cognitions, which is impossible on the Nyaya view, and similar arguments can be applied to the other means of proof. The reply given is that, if there are no means of proof, you cannot prove that fact.</p>
+<p>The difficulty of time is<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">21</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">22</a></sup></p>
+<p>; there are in fact diverse relations, thus a drum precedes its sound, illumination succeeds the sun, and smoke and fire are contemporaneous, and so with means ot proof and what is proved.</p>
+<p>An object of proof is weighed as it were in the balance of means of proof, and so with the means itself.</p>
+<p>If it is objected that, as each means of proof has to be established by another means, 'hen the object will need a series of means of proof, and not one only, or, if means of proof establish themselves then why not the object of proof?</p>
+<p>the reply is that means of proof are established like the illumination of a lamp, an expression which suggests that to Gautama perception and other means of proof proved themselves.</p>
+<p>Another difficulty as to knowledge presents itself from the Nyaya view of its transitory character,1 which is proved by the fact that recollection is only possible because knowledge does not last, but is a constant series of cognitions.</p>
+<p>If so, how can things be known dis­ tinctly, for there is no clear perception of colour in the lightning flash ?</p>
+<p>The example, it is replied, does illus­ trate the truth of the Nyaya proposition ; we have only ’ hasty vision of the lightning and so an imperfect per­ ception, but a clear perception is attainable when there s continuity of momentary impressions as in the case f the rays of a lamp which themselves are transitory, ut of which by the continuity of the experience we - otain clear knowledge.</p>
+<p>The answer is ingenious, for he Nyaya dot trine of the transient character of cogni- ;ou kaci obviously dangerous affinities to the Buddhist octrine of the momentary character of cognitions and Meir falsity. On the other hand, the N yaya2 equally rejects the</p>
+<p>Cf. the difficulty as to the possibility of anuryaxasdya</p>
+<p>11,1 ‘seussed xe. j. sot a.; below, ch. vii, § 5.</p>
+<p>t 1-?0 ; pf- Kumarila, &lt;?V., pp. 382-408; SS, i. 145; NBh., conception of knowledge as a permanent abiding thing like the intellect (huddhi) of the Samkhya.</p>
+<p>The recog­ nition of objects does not mean the permanency of intellect, which on the Samkhya theory is not conscious, but of a conscious subject.</p>
+<p>It is impossible to admit the view that the intellect is abiding, and that appearance of difference arises in it as colours appear in a crystal, through the reflection of objects on it by the senses. For this assertion of the unreality of the modes of consciousness there is no evidence whatever, the idea being merely an invention of the Samkhya to meet a difficulty of its own creating. If knowledge as a mode of the intellect is not different from it, it follows that knowledge would be permanent which it is not, and that we could receive various kinds of knowledge simul­ taneously which is not true, while when recognition ceased, as it in fact does, we would cease to have intel­ lect.</p>
+<p>The facts of successive apprehension and inability to attend to one thing when observing another are inex- ' plicable on the Samkhya view, for a permanent intellect could not connect itself successively with different senses in order to receive impressions, as it would possess, unlike the mind in the Nyaya view, no power of motion. The Vedanta 2 doctrine of a single consciousness is equally open to objection as it does not permit of any reasonable explanation of our cognition.</p>
+<p>In its theory of error moreover (anirvacamya-khyati) .it has to postu­ late three forms of existence, the absolutely real, the empirical which is illusory, and the apparent which is still more illusory, nescience operating through the internal organ to produce the false cognition.</p>
+<p>On the other hand, the Vedanta doctrine has the merit of in­ sisting on the distinction between cognizer and cognition, it admits an empirical if illusory external reality, and it<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">23</a></sup> permits ot the apprehension by the internal organ of the self as modified by that organ and empirically existent, thus in some degree aiding the Nyaya contention.</p>
+<p>The fain 1 view again recognizes the distinction of cognizer, cognition, and cognized, but tends to accept the Mimansa view of the self evidence of cognitions.</p>
+<p>It is possible, as we have seen, that this was Gautama’s own view, for his commentators2 are driven to argue that the regressv.s cd (nfinituvi of the proof of perception, Ac., by other means of proof is evaded by the fact when being proved a means of proof ceases to be such and becomes an ''bject of proof.</p>
+<p>The more fruitful conception of truth as a system was evidently impossible for them as rigid realists.</p>
+<p>Knowledge for them is rendered possible by the reality of generality and particularity whose simul­ taneous presence in perceptionlies at the root of all judgement and inference.</p>
+<p>2. The Forms of Knowledge and Proof. Cognition is variously divided in the texts of the</p>
+<p>Pranastapada1 adopts as the principium schools. drvisionis the distinction between true knowledge and ■ lse knowledge: the former is subdivided into four categories: (1) perception, subdivided as omniscient, which 1R Possessed only by a divine intelligence, and non-omni- ■wient, which is appropriate to man, and manifests itself u indeterminate or determinate; (.2) inferred knowledge; (b) remembrance; and (41 the insight of seers (drsa), is a peculiar form of perception possessed by these, adepts alone.</p>
+<p>In the accepted doctrine of the syncretist chool,’ which follows the Nyaya tradition, cognition is<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">24</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">25</a></sup><sup id="fnref:p53-3"><a class="footnote-ref" href="#fn:p53-3">26</a></sup><sup id="fnref:p53-4"><a class="footnote-ref" href="#fn:p53-4">27</a></sup></p>
+<p>ided into the two great heads of apprehension (mmbhava) and remembrance (smvti).</p>
+<p>The former is then divided into (1) perception (pmtyaksa); (2) inferred knowledge (commiti): (3) analogical judgement (upaoniti); and (4) verbal knowledge (cabda).</p>
+<p>The latter has no distinct species, though the question is raised, and decided in the negative, of the inclusion in it of recognition (pratyobhijm).</p>
+<p>Of perception there are two distinct kinds, that of God which is omniscient and eternal, and that of man which is transient, and which may either be true or false.</p>
+<p>The other kinds of know­ ledge are proper to man as opposed to God, and admit therefore of truth and falsity. In the case of perception there is recognized also for man an essential difference between indeterminate and determinate perception in the former of which man comes into direct contact with the world of reality without him.</p>
+<p>This division of forms of knowledge covers the whole field: axioms in so far as they receive any recognition in the system fall under transcendental perception, which is a special form of determinate perception, and belief is included under verbal knowledge.</p>
+<p>The four kinds of apprehension are ascribed to four kinds of means of proof (pramclna) by Annam Bhatta, as by Gange&#36;a, making explicit a relationship which does not so explicitly appear in Gautama.</p>
+<p>The term pramdno,, however, is not without ambiguity. Vatsyayana1 it is defined merely as an instrument of knowledge, ‘ that by which the knowing subject knows the object The ambiguity left by this definition, which is applicable in a purely psychological sense, is cleared up in the definition of Civaditya,2 which ascribes to a prartidna association with true knowledge (pramd),<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">28</a></sup></p>
+<p>which brings out at once the fact that a pramdiik plbuuces knowledge, and that, if it is to deserve its name, that knowledge must be true, i. e. in accord with reality. Annam Bhatta1 and Ke9ava Mi^ra2 recognize that the logical implication is as necessary as the psychological, and Madhava 3 gives a fuller definition which emphasizes this and other features necessary in a true pramaim. Means of proof, in this view is that which is always accompanied by true knowledge, and at the same time is not disjoined from the appropriate organs or from the seat of consciousness, i. e. tire soul.</p>
+<p>The expression ' Accompanied ’ (vyapta). which here takes the place of cause (learana) in describing the’relation of pramdim to pramd, is used to convey the fact that the means of proof does not merely produce knowledge but assures its correctness, while the addition to the definition makes it clear that means of proof is different from the self, the mind, or the organs of sense, though all these have their parte to play in mental activity.</p>
+<p>The true sense of pvamdmi thus appears not as a mere instrument of proof, but the mode in which the instrument is used, the process by which the knowledge appropriate to each 1 neans of proof is arrived at. The definition of Madhava has in his view the further recommendation that it !ncludes implicitly the doctrine of the N yaya4 that God is the fountainhead of all true knowledge, since God is he seat of all knowledge, and is ever conjoined with it. As all truth depends on agreement of laiowledge and reality, each of the modes of proof must conform to this &gt;est in the mode appropriate to it.</p>
+<p>In the technical phraseology of the Nyaya this doctrine takes the form diat each cognition is true in virtue of a quality (guna),<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">29</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">30</a></sup><sup id="fnref:p55-3"><a class="footnote-ref" href="#fn:p55-3">31</a></sup> .&lt;w ie!) it possesses, and is false in virtue of a defect (dosa) ; or more simply a cognition is true or false as it fulfils or fails to fulfil some requisite. Thus a perception is true if the object really possesses the attributes which correspond to the notion expressed in the judgement of perception; an inference if the process of inferring is busied about a subject which really possesses the qualities which in the conclusion are inferred of it; a comparison if the similarity is rightly apprehended as existing; and verbal knowledge if the compatibility of the words heard is known.</p>
+<p>These conditions are defeated by such conditions as in the case of vision bile in the eye or excessive distance, or in the case of inference by logical errors of any kind.</p>
+<p>There is, however, a serious divergence of view between the Nyaya and the Vai9esika regarding the number of means of proof.</p>
+<p>The syncretist school, with the exception of Qivaditya, follow the N yaya] and accept four; perception which inconveniently enough bears the same name as the resulting knowledge, though saksdthara is occasionally used for the latter ; inference (anamdna as distinct from anumiti), comparison (uparadna as opposed to v.pamiti) ; and word or verbal testimony (cabda as opposed to qabda).</p>
+<p>From the normal Nyaya list there is, however, a departure in the case of Bhasarvajha by whom comparison is included under word, the means of proof thus being reduced to three, while the Vai^esika refuses to accept the separate validity of comparison and word which they reduce to inference.</p>
+<p>The Buddhists likewise accept in a sense perception and inference as pi’oofs, while the Jains in one school divided means of proof into direct and indirect and included perception under the first, inference and<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">32</a></sup></p>
+<p>under the second.1</p>
+<p>The same three were adopted - by the Samkhya,2 the Yoga,! and in part by the Vedanta, though in the strict sense revealed truth alone exists for the Vedanta.</p>
+<p>The Mimansa and the normal Vedanta view accept, in addition to the four of the Nyaya, intui­ tion or presumption (arthapcitti), and, save Prabhakara, also non-perception (anupalabdlii). The latter in the Nyaya view in only an accessory condition of the direct perception of non-existence,4 while the former is i educed to a form of inference.5</p>
+<p>The number was ltiised to eight by the Pauranikas who included tradition (&lt;litihya) and equivalence or inclusion (sambhava) among the means of proof: the former the Nyaya naturally i educed to word, while the latter falls under inference.'' A ninth, gesture (cestd) added by the Tantrikas falls under word, and elimination (parleesa), which some Mimansa authorities made a separate proof, is plainly part of inference.</p>
+<p>On the other hand, the Carvaka school reduced to perception alone, understood in the narrowest sense, the means of proof, a doctrine which they had to establish, unhappily for themselves by inference, while like the materialism which it accom­ panied it was entirely opposed to the whole system of the Nyaya.7 Remembrance as a rule lies outside the field of the<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">33</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">34</a></sup><sup id="fnref:p57-3"><a class="footnote-ref" href="#fn:p57-3">35</a></sup><sup id="fnref:p57-4"><a class="footnote-ref" href="#fn:p57-4">36</a></sup> X^~^^operation of the means of proof; Laugaksi Bliaskirra alone frames his definition of means of proof so as to cover remembrance.” The reason for the omission is clear: remembrance itself has no independent value being based on previous experience, and the normal opinion is satisfied with referring its character as true or false to the original whence it is derived.</p>
+<p>There is the obvious difficulty, moreover, that a remembrance may be hard to verify as compared with the original impression, if time has elapsed or the subject of the experience has gone to another place. It is obvious, however, that the mere reference for their truth or falsity of remembrances to the sources whence they were derived is not com­ pletely satisfactory: if the original impression were correct there may be forgetfulness in whole or part, but the nature and condition of such errors are not the subject of investigation.</p>
+<p>Remembrance is traced to an impression (samsJcara, bhdvct na), produced by experience, which must be regarded as in some manner a mental operation (vydpdrci/), which functions until it results in remembrance when an idea is recalled by an appre­ hension which awakens it (udhodhaka) by relations of various kinds.3 As the product of an abiding impression alone,4 remem­ brance differs from recognition (pratyabhijm), which is also in part due to an impression but has as its imme­ diate cause the presence to perception of some object of previous experience, recognition thus being due to sense accompanied by an impression produced by a previous<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">37</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">38</a></sup><sup id="fnref:p58-3"><a class="footnote-ref" href="#fn:p58-3">39</a></sup> ^^L^^^ecognition is the knowledge of the identity of the new and old experiences rather than an intermediate process of remembrance, or, as Qivaditya has it, recog­ nition is the perception of an object qualified by the idea of being past.</p>
+<p>The importance of the part played by memory, however, is not denied, and in the developed doctrine of determinate perception some recognition is given to the part played by memory in our actual concrete perceptions. Apart from its character as knowledge, cognition is of vital importance from the standpoint of the interests of man.</p>
+<p>Taking the traditional fourfold division1 we have that which is to be avoided (heya), that is pain and its soul’ces, ignorance, desire, merit, and demerit; that which destroys pain (hana), the knowledge of truth; that which brings this about, the science ; and the final end, the removal of pain; and of these the knowledge of truth, or the instruments which produce that knowledge, ranks highest.</p>
+<p>Knowledge, we must remember, is not for its own sake alone;</p>
+<p>Civaditya2 recognizes an essential feature of the system when he classifies it, at first sight irrationally, according to its nature as mere recognition, acceptance as attractive (upuda na), rejection as painful (hana), or treatment as indifferent (upeksd)'. 3</p>
+<p>3. The Nature and Forms of Error.</p>
+<p>The essence of false knowledge (aprama or error results immediately from the conception of true know­ ledge: it consists in having the knowledge of an object as possessed of attributes, which are not in accord with the real nature of the thing, and it is manifold in kind.<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">40</a></sup></p>
+<p>mode of division of error, however, is much Kss matter of agreement than that of knowledge, though the principles on which a division can be attempted are simple enough, and generally recognized.</p>
+<p>Thus false knowledge may be deliberately held and believed in. man may have a certainty which is yet untrue, and his position constitutes error proper (bhrama).</p>
+<p>Or he may merely be lacking in certainty, in which case his con­ dition is that of doubt (savicaya).</p>
+<p>Or again his ignor­ ance may be real and involuntary arising from causes which he is unable to control, or he may deliberately for his own purposes make a false assumption with a view to a reductio ad abmrdum (tarka).</p>
+<p>Or again there is the peculiar form of error seen in dreams. In the classification of Prayastapada1 the division is fourfold, possibly not uninfluenced by a desire to make the subdivisions of error correspond in number with those of true knowledge, which in his system are also somewhat artificially reckoned as four. rL hey are doubt, error, indeterminateness, and dream.</p>
+<p>This division, which is in essence found in Kanadft,i 2 is retained as it stands by Jagadiya3: but the other members oi the school endeavour to effect a reconciliation between the view of Prayastapada and that of Gautama4 with whom doubt and reductio ad abmrdum form two distinct categories. The most interesting of the attempts to follow Praya­ stapada is that of Qivaditya 5 who reduces the subdivisions to two. but manages to find a place in them for the others.</p>
+<p>His classification assumes the two classes of doubt and error: in the former he includes conjecture (ilka) and indeterminateness,0 as well as reductio ad absurdum; in the second he includes dreams.</p>
+<p>Annam i pp. 172 ff.<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">41</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">42</a></sup></p>
+<p>a(lopts a triple classification into doubt, error, and redudio ad absurdum, a view also taken by Ke&#36;ava Mi&lt;?ra.2 Laugaksi Bhaskara,0 on the other hand, contents himself with the bare categories of doubt and error, without subdivisions, while Vi^vanatha4 treats doubt and error as the classes of false knowledge, but gives a separate place by itself to the topic of redudio ad absurdum.</p>
+<p>The efforts to rearrange the views of the two schools to form a harmony thus show different</p>
+<p>On the one hand the Nyaya category redudio aspects. ad absurdum loses its place as of equal rank with doubt, while on another view it appears as a third class alongside doubt and error, thus according it a higher rank than the Vaicesika was prepared to give.</p>
+<p>Doubt is essentially knowledge which has for its characteristic the absence or presence of contrary attri­ butes in the same object, as defined by Vigvanatha,0 or more simply, in the words of Annam B h a t t a i s the knowledge of contrary properties in one and the same</p>
+<p>Doubt, therefore, has three characteristics: there object. must be knowledge of several qualities; they must be irreconcilable (viruddha) with one another; and they</p>
+<p>The must be apprehended in one and the same object. question of what is meant by irreconcilable is obviously difficult, but must be resolved, according to the principles of the system, by experience which alone affords us knowledge of what attribxxtes may consistently be attri­ buted to one and the same object at the same time. More precisely still the nature of doubt is defined by Laugaksi Bhaskara7 as knowledge consisting in an alternative between vaidops contradictory attributes in regard to one and the same object (ekasmin dharmini<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">43</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">44</a></sup><sup id="fnref:p61-3"><a class="footnote-ref" href="#fn:p61-3">45</a></sup><sup id="fnref:p61-4"><a class="footnote-ref" href="#fn:p61-4">46</a></sup><sup id="fnref:p61-5"><a class="footnote-ref" href="#fn:p61-5">47</a></sup> ^i^SMruddhananakotilcam jnanawi).</p>
+<p>This last definition makes it clear how doubt differs from indeterminate perception which is in reality mere sensation, and which therefore lies far behind the stage at which doubt can possibly arise.</p>
+<p>On the other hand, doubt in the precise sense of the word differs from conjecture,whichQivaditya1 classes under it : in the former case, if, for instance, we see at a distance an indeterminate object which we conclude must either be a man or a pole, that is doubt: if we advance to the stage at which we decide tentatively and without assurance in favour of it being a man, con­ jecture is reached.</p>
+<p>Indeterminateness, which Qivaditya makes another subdivision of doubt, is exemplified by the uncertainty which one may have regarding the precise species of a tree: it is therefore a modified and limited form of doubt. The various causes which can give rise to doubt are variously given by Madhava,1 2 Vifvanutha, and Ke?ava Migra.</p>
+<p>The most obvious, and the stock case, is that where' the object is seen to possess attributes which are generic in character, and therefore may belong to several different things, as in the usual example of the object which with outstretched arms or branches seen at a distance may be taken for a tree trunk or a motionless ascetic. The alternatives here, it is pointed out, are really four : the thing may be a man, or a tree trunk, or some-<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">48</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">49</a></sup> -l^ n&amp; which is not a man yet not a tree, or something which is not a tree, yet not a man.</p>
+<p>Or two opinions may be before the subject which lie has no means to decide between.</p>
+<p>Or the object may have qualities too ill defined to secure its recognition. Or on another inter­ pretation even if the object has a specific quality as the earth lias odour, yet one who knows that the quality of odour is quite different from the quality of being eternal or the reverse, but does not know the position of the earth in this regard, may doubt whether or not the earth is eternal or not. While doubt shares falsity in virtue of the fact that it is the knowledge of an object, but only in an indetermi­ nate manner, error is absolutely false, as it consists of certainty of the opposite of the truth, the object pre­ senting itself with attributes winch are repugnant to those which it possesses in reality.</p>
+<p>Thus error is simply equivalent to false knowledge, consisting as it does in perceiving an object differently from what it actually is.</p>
+<p>Doubt, if the doubter decide in favour of the wrong alternative, becomes error, but that is only when certainty, though in the wrong sense, has replaced the former doubt. Again, error to be such must, properly speaking, be involuntary, due to physical or external causes, apart from the will of him who commits the error.</p>
+<p>Such are the errors which occur in the case of perception through debilities of the organs or circum­ stances such as excessive distance or too diminutive size which preclude the due functioning of the means of</p>
+<p>From eri’or of this type which is involuntary differs entirely the form of error which consists in the reductio ud abmrdv/m, and which plays a great part in logic,</p>
+<p>&gt; Cf. VS. ix. 2. 10; BP. 131. -yGoeing dignified by Gautama with the rank of a category. The error involved, of course, is the false assumption which forms the basis of the reasoning, and which essentially differs from real error by reason of its deliberate assumption for the purpose of proving some proposition, or of confirming a proof arrived at in some other way.</p>
+<p>From doubt it differs essentially also: in doubt there must be several alternatives available: the reductio ad abmrdum is intended to show that sometiring must exist in some determined mode, or else some absurd result will be obtained. The utility and force of the process may be seen at its best in the stock example, which seeks to prove the truth of the conclusion that the mountain is fiery, because it has smoke.1 2</p>
+<p>Where this inference is set out, when the propounder of the theory has enunciated the proposition and the reason, he proceeds to give tin general proposition, ' Wherever there is smoke, then there is fire ’.</p>
+<p>At this point, however, he may find that his antagonist will not admit the truth of this proposi­ tion, and denies the universal concomitance of smoke</p>
+<p>He then resorts to a reductio ad abmrdum with fire. He asks his adversary whether the mountain is fieiy 01 not: if the reply is in the affirmative, obviously he need not proceed further as his conclusion is proved. If in the negative, he proceeds to the proposition, ‘ If the mountain is not fiery, then it cannot be smoky.’ If the adversary will not admit this, then he is challenged to produce an instance in which smoke is found in the absence of fire: this he cannot do, and therefore must admit the truth of the proposition, ‘ Where there is no<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">50</a></sup><sup id="fnref:p64-2"><a class="footnote-ref" href="#fn:p64-2">51</a></sup> A-Nl; .ffi’Q, there is no smoke ’.</p>
+<p>From this it follows that, as there is no lire on the mountain, there can be no smoke, a conclusion which manifestly contradicts the truth, and drives the adversary to admit his error -in opposing the original demonstration.</p>
+<p>In the technical jargon1 of the schools the procedure of recluctio ad absurdum appears as the admission of the concomitant (vyupaka), i. e. in the supposed ease the non-existence of smoke, as a con­ sequence of having admitted that of which it is the concomitant (vyapya), i. e. the non-existence of fire.</p>
+<p>The propriety of classing reductio ad absurdum as error lies technically in the conclusion which is reached by the process, and which is palpably false.</p>
+<p>The account given by Gautama is simpler: reductio ad absurdum appears as an investigation regarding an object, whose nature is unknown, carried on for the purpose of ascertaining that nature, and based on the fact that there must be some cause involved.</p>
+<p>As Yatsyayana2 explains the process, the knowing subject confronted by an object recognizes that it may possess one or other of two contradictory attributes, and finally reaches a conclusion based on causality, a view which represents the process as it presents itself to one who is seeking to find for himself the truth, while the later texts give the process as used in controversy in order to convict an opponent of error. The older Nyaya—not Gautama or his exponentsadmits eleven divisions of the general class tarhx: of these the modern school admit only five, the last of which prarnchuxbddhita/rthaprasaiiga is reductio ad absurdum as just described : the other four are properly forms of logical error; they are reasoning in a circle (cakra); regressus ad infinitum (anavasthci) ; dilemma (anyouyacraya);</p>
+<p>and ignoratio elenchi (dtmdcraya).<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">52</a></sup> ^^Ssj^phcse and other logical errors, whether due to sophistry or incapacity for correct argument, have no real affinity with the process of reductio ad absurdum, Which in effect is a valuable means of proof. The dream state appears with Pracastapada as the fourth form of false knowledge, and Ke&#36;ava Mi?ra makes the matter more precise by explaining that in the waking state memory may be true or false, but that the dream is always false, because we erroneously substitute</p>
+<p>In remembrance in fact we the idea ‘this ’ for ‘ that recall an object as past: I remember that flower which I saw yesterday.</p>
+<p>In the dream state, which is really memory, I fall into the delusion that I actually see this flower, which in reality I merely remember before my eyes.2 The exact process of the dream is indicated by Pratjastapada3 and Qankara Micra developing Kanada’s 4 doctrine that dream arises, like remembrance, from a previous impression and a special contact between mind and the self.</p>
+<p>Dream knowledge is the appre­ hension which arises when the senses have ceased to be active and the mind is quiescent. It is of three kinds: it may be due to the vividness of the impression received in the waking state previous to slumber; it may arise from a disorder of the humours, wind, bile, and phlegm; it may be caused as in the Vedanta view by merit or demerit arousing pleasing or terrifying visions, quaint details of which the texts give, including among the ill-omened the spectacle of one’s own marriage.</p>
+<p>From dream knowledge is distinguished that which inheres in or lies near to sleep or dream (sva'pnantika)?’</p>
+<p>Praca- &gt; TB., p. 89.<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">53</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">54</a></sup> %^!!S%pida tells us that this is the cognition which spriiVk*^ m a dream in the form of the recollection or something actually expci’ienced in the dream state.</p>
+<p>Thus the visions of a dream are accorded power to leave impressions, though themselves nothing save impressions of experience, a suggestion which might have evoked the idea that the dream was really the expression of a personality other than that dominant in waking life, had not any form of panpsychism been abhorrent to the school.</p>
+<p>Other interpretations of the phrase were also current; in one view it denotes a. prophetic dream, in another that dream experience which is felt as actual perception owing to its vivid character.</p>
+<p>1’he dream state is possible only in that form of sleep (nich'd) in which contact of mind and self is possible, though contact between mind and the other sense organs has ceased,1 a condition which Yogins can artificially</p>
+<p>In deep sleep (susu pti) all contact of mind produce. and self ceases, and the self, as in Prabhakara’s view, ceases to have consciousness, for which mediation by mind is requisite, while on the Vedanta view shared by Kumarila it regains its condition of pure consciousness, in which of course no dream is possible.2</p>
+<p>The physical possibility of this severance of mind and self rests on -He atomic si/.e of the latter and on the view that in deep •deep mind retires to the p u r ita t, apparently conceived as ft fleshy bag near the heart, in which in some unexained way it is severed from the all pervading self.2 ns grotesque speculation of the school is due as in the s amk)rya and Vedanta which have an analogous doctrine,<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">55</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">56</a></sup><sup id="fnref:p67-3"><a class="footnote-ref" href="#fn:p67-3">57</a></sup><sup id="fnref:p67-4"><a class="footnote-ref" href="#fn:p67-4">58</a></sup><sup id="fnref:p67-5"><a class="footnote-ref" href="#fn:p67-5">59</a></sup></p>
+<p>CHAPTER II</p>
+<p>1. Normal Perception. I n its widest sense perception includes two things which differ in vital respects, the normal or human per­ ception, which is transient, and the perception of God, which is immediate and eternal, and which possesses only so much in common with normal perception that, like it, it does not depend on any prior knowledge. Man, however, is not totally devoid of a perception which has in it something analogous to that of the deity, though unlike that it is transient and conditioned, but his normal perception stands on an entirely different basis, bringing him into immediate contact with the world of reality.</p>
+<p>Knowledge which arises from the contact of sense and organ is given by Gautama 1 as the meaning of perception ; when not subject to error, when not re­ quiring further determination, and when definite it reaches the standard of correct knowledge.</p>
+<p>Vatsyayana i 2 renders more precise the process of perception ; the self is united with the mind, the mind with the sense, the sense with the object, with the result that perception thus arises.</p>
+<p>In doing so he definitely brings mind into the position of a quasi-sense, though in that quality it i i. 1. 4 : avyupadepjam avyabhicari ryavasdyatmalcam ■ for the first epithet see Jacobi, -TAOS. xxxi. 20, n. 2.</p>
+<p>The s-econd excludes erroneous perception, e. g. of water in lieu of sun rays ; the third cases of doubt. a NBh. i. 1.4; NS. ii. 1. 21 ; NV., pp. 40ff. appears neither in Gautama or Kanada, and the formter classes it among the category of objects of knowledge as opposed to instruments of proof.</p>
+<p>Despite, however, its connexion with the self and the mind in this manner, the proximate cause of perception is the sense, or more strictly its contact with the object, a distinction which permits the classification of the apprehension of pain or pleasure by the mind as perception, while excluding from the category other mental processes, such as inference, in which mind is active, but not as the proximate cause.</p>
+<p>The place of mind in the process of perception is established by a series of proofs.1</p>
+<p>The self is all-per­ vading consciousness, but experience shows that, despite the presence of objects of sense and organs of sense, frequently perceptions do not result, a state of affairs which can be explained only on the assumption that there is requisite something to establish a special contact between the self and the sense organs with their objects. Again, the fact that we experience things not all at once, hut in reality, as analysis shows, successively, proves the intervention of something between the self and the senses.</p>
+<p>Mind, however, has not merely this function of intervention: feelings like pleasure and pain are actually • xperieneed just as much as sensations of colour and smell, and it is a fair argument from analogy to assume that there must be for their apprehension an instrument comparable with an organ of sense.</p>
+<p>The facts of re­ membrance 2 point in the same direction : if it is argued that feelings, thoughts, and volitions are directly pre­ sent in the self, it is impossible to explain why they are not always and invariably presented, which experience hows not to be the case.</p>
+<p>Mind, therefore, has a double<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">60</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">61</a></sup> ^.^Tunction to perform; on the one hand it mediates be­ tween the senses and the self; on the other hand it plays the part of internal sense, and has as its objects the ' working of the mind.</p>
+<p>It is interesting to note that feeling and volition are thus ranked on a par with cognitions as the object of internal perception.</p>
+<p>Further light is thrown on the definition by the dis­ cussion in the Sutra1 of the argument that perception is itally inference since, when we see a tree, we really per­ ceive only a part, the rest being supplied by inference, the part serving as mark of the whole. This view is rejected, it is pointed out that admittedly there is per­ ception of a part, and that all perception is not inference, but it is further maintained that perception of the whole is real and direct, and is verified by our ability to hold and pull the tree or other object as a whole.</p>
+<p>The dis­ cussion is then linked to the dispute between Buddhism and the Nyaya on the relation of the whole to its parts, the Nyaya maintaining firmly the reality and distinct character of a whole.</p>
+<p>This passage makes it somewhat difficult to be assured of the correctness of the interpre­ tation of the epithet ‘ not requiring further determina­ tion' in the definition as meaning ‘not expressible by words ’ which Vatsyayana and Uddyotakara give ; other commentators, the latter tells us, interpreted the phrase as excluding inference, and indeed a perception, which is to be exempt from confusion of objects and to negative doubt, seems almost necessarily to involve expressibility in language. The interpretation 0f the Sutra was early affected by the necessity of bringing it into relation with the important doctrine of Dignaga, who, from the stand­ point of a modified form of idealism, propounded the<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">62</a></sup> lition of perception as free from determination by •</p>
+<p><em>Scan pages 43–70 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Logic_and_Atomism/nid=243634">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p43-1">
+<p>[Skt.]</p>
+<p>[Skt.] pp,</p>
+<p>H8-17, 178 ; TC. i. 784 ff.</p>
+<p>On the implication of SC0 ^aseioiisuess in knowledge cf. IV. Sorley, Moral Values, pp. 202 -7. &lt; r inr'" V’</p>
+<p>Garbe’s note ; Vijfmnabhiksu. i. 147.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>ff., 53, 250, 253; ii. 115.&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-1">
+<p>Keith, Samkhya System, p 95.&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>[Skt.] pp. 25 ff. ; cf. SSS. vii. 7, 8.</p>
+<p>Cognition is self cognized but as such, not as object; Keith, Karma-Mnnaitsa, pp. 20-22, 68-71.&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-3">
+<p>[Skt.] pp. 27 ff. ; cf. Keith, [Skt.] 1916, pp. 371 ; &#36;V., pp. SS-3- 408.&#160;<a class="footnote-backref" href="#fnref:p44-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Below, ch. ix, [Skt.] 1.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>NBh., p. 2 ; SP. [Skt.] ; [Skt.] p. 89; [Skt.] p. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>As suggested by Sunli, Inlr., p. 278.&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>NSilra, p. 1; Kus. iv. 1; TA., p. 12; TR., pp. S -ll ; TS. [Skt.] 35; [Skt.] pp. 5 tr. c How correspondence exists is unanswered, realism ignoring lioio the problem ; ef. Pringle-Pattison, The Idea of God, pp. 110 -30.&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-5">
+<p>TC. i. 401 ff. ; PBb., p. 177.&#160;<a class="footnote-backref" href="#fnref:p45-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-6">
+<p>[Skt.] pp. 19-21, 28, 29 ; PP., p. 42 ; Kus. iv. 1 ff. ; TR , pp. 19 39; [Skt.] pp. 151</p>
+<p>352- SS v. 53; Bhandarkar Comm. Volume, pp. 167-70.&#160;<a class="footnote-backref" href="#fnref:p45-6" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>[Skt.] PP- 21-5, 29-31; &lt;?V., pp. 28 ff.; £1)., pp. 15. 85; TR.</p>
+<p>pp. 39-54; [Skt.] pp. 106, 107; BP. 135.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>NM., p. 174&gt;</p>
+<p>19S</p>
+<p>; NM„ l. c., TA„ p. 16 ; TB., pp. 55 ff.; TK„ p. 18; o i,V io 2: BP‘ 136: Nv" pp' 8’ 4 ; NVTv pp' S’4; [Skt.] pp‘ 47“&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>[Skt.] pp. 01-3 ; [Skt.] pp. 55 ff. ; [Skt.] pp. 417 ff. ; KICK. i. 244; [Skt.] comm., pp. GO If.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>TC. i. 430 ff. ; NM., pp. 180-3; KKK. i. 141,145.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>NB., p. 103, is reproduced [Skt.] pp. 152, 153; cf. JR AS. 1910, p. 135, n. 4 ; Madli. Vrtti, p. 71.&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-4">
+<p>[Skt.] p. 15 ; [Skt.] , pp. 152-4, 177-80. patibility of all notions.&#160;<a class="footnote-backref" href="#fnref:p48-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>the other hand the Buddhist schools have strong</p>
+<p>ments to urge against the Nyaya doctrine of know-&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>\: ? ! r ’ ch- ih [Skt.] 1 ; eh. iii, [Skt.] 2.</p>
+<p>■v A-&gt; p. 54 ; [Skt.] pp. 409-12 ; [Skt.] i. 85 ff.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>VT-&gt; P- 58 ; [Skt.] pp. 412, 418 ; KKK. i. 141; ii. 189, 240.&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>NM., pp. 448 ff. ; TC. i. 889 ff.; cf. [Skt.] i. 177-81. KKK. i. 166 ff. demolishes all the proofs of Nyaya ; [Skt.] p. 12.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>ii. 1. 8-19.</p>
+<p>Cf. NSftra, pp. 20, 21 ; Nfigfirjuna, in Ui,*p. 85.&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>[Skt.] i. 85 fl'. ; KKK. ii. 145 ; AdvaUasiddhi, trnns., pp. 81 ff.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>Siddhusena, NA. 5 with commentary.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>NBh., NV., [Skt.] ii. 1. 19 ; TC., i. 278 ff. Criticized in Advaitasiddhi, trans., pp. 93 ff.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-3">
+<p>Pp. 172 ff.&#160;<a class="footnote-backref" href="#fnref:p53-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-4">
+<p>Cf. NS. i. 1. 8ff.&#160;<a class="footnote-backref" href="#fnref:p53-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>yp,, [Skt.] 144 ; TO. i. 401 ff.</p>
+<p>j NBJi., y. 1.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>TS. [Skt.] 84.</p>
+<p>Cf. NSara, p. 1 ; TR., p. S.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>PP- 8, 9. ;*fi&gt;S.,p.92.&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-3">
+<p>NS. ii. 1. 69 ; Kus. iv. 5, 6; TR., pp. 11, 12, 58 ; [Skt.] p. 2,&#160;<a class="footnote-backref" href="#fnref:p55-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>1C. i. 508 , iv.</p>
+<p>8G0-G ; TR., pp. 55, 56.</p>
+<p>Some Vaigesikas allowed verbal testim ony; SSS. v. 33; Vyomajiva, [Skt.] xx. 63.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Vidyabhusana, Mtd. Log., pp. 10 ff., SO ft'. ; [Skt.] pp. 108, 109. Keith, SSiiikhya System, p. 72. J Deussen, Vedanta, ch. v; [Skt.] pp. 117, 118; P. Tuxen, Yoga, PP. 106 ff.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>abhava is given in NS. ii. 2. 7-12 as included in inference ; cf. Kus. m .- 0 and commentary; [Skt.] pp. 72,73; contra gV., pp. 215 ft.</p>
+<p>NV- 1UKl [Skt.] do not differ from NS., but see NV.. p. 23.&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-3">
+<p>2. 1-6 ; pp., p. 223. tr NS’</p>
+<p>2‘2 5 cf- for a11 thcsc VSU‘ ix• 2l 5 : NSfira&gt; PP- 80&gt; 82"4;</p>
+<p>PP- 90-118; SS. i. 88 ; PBb., pp. 225, 230 ; in one version sambhava [Skt.]</p>
+<p>lity, Pate-0,f(raft!am^T, pp. 19, 20.&#160;<a class="footnote-backref" href="#fnref:p57-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-4">
+<p>•&gt; 0,1 • i ; contra, N il., pp. 86, 64. apprehension. ' Or from another point of view the cause 1 2&#160;<a class="footnote-backref" href="#fnref:p57-4" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>p. 7; contrast Kus. iv. 1, and cf. TR., pp. 10 ff.;</p>
+<p>[Skt.] pp. 445, &amp;c.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>[Skt.] p. 257, already recalls the position of PBh., pp. 172, 186. s NS. iii. 2. 48, 44 ; VS. ix. 2. 6 ; PBli., p. 256 ; below, cli. ix, [Skt.] 1.&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-3">
+<p>TB., p. 100; of. NBli., pp. 177, 178 ; NV., pp. 68 ff.; NSara,pp. 37, 200, 267 ; NM., pp. 458 ff. ; TC. i. 889 ff. ; [Skt.] p. 0 : SP., [Skt.] 167 ; CV., PP- 473, 474 ; [Skt.] pp. 19,20 ; [Skt.] i. 11 ; Ragliunatha, [Skt.] pp. 58,&#160;<a class="footnote-backref" href="#fnref:p58-3" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>; PadarlkaratnamCda, p. 10.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>ix. 2.1011'.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>p. 12.</p>
+<p>&lt; i. 1. 23, 30.</p>
+<p>c SP., [Skt.] 32 ; ef. CV., p. 29.</p>
+<p>o So NSftra, pp. 1, 2.&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>[Skt.] pp. 89 ff.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>TS., [Skt.] 64.</p>
+<p>s [Skt.] pp. 6, ?.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-3">
+<p>BP. 127 ff.&#160;<a class="footnote-backref" href="#fnref:p61-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-4">
+<p>BP. 130.</p>
+<p>B TS,, [Skt.] 64.&#160;<a class="footnote-backref" href="#fnref:p61-4" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-5">
+<p>TS., p. 7.&#160;<a class="footnote-backref" href="#fnref:p61-5" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>SP., [Skt.] 16* ; NSara, pp. 1. 2.&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>[Skt.] pp. 92, 98.</p>
+<p>Cf. NS. i. 1. 23, where perception and non­ perception make up five ; so NSara, l. c. ; the number is reduced to three in TR., pp. 105-8, refuting NSara, and explaining NS.</p>
+<p>Cf. also</p>
+<p>NB. accepts five NS. ii. 1. 1-7 for a proof of the reality of doubt. classes, NV. and [Skt.] three ; NM., pp. 556-02, five ; cp. [Skt.] p. 32; KKK. ii. 187-96.</p>
+<p>Deussen (Allgem. Oesch. I, iii. 377) suggests that originally it referred to two opposing views only.</p>
+<p>PBh., pp. 174 if. divides doubt as internal and external ; criticized by Iiaghunatha, [Skt.] pp. 67-91.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>i. 1. 40 ; N B li, pp. 65-7 ; NV., pp. 161-5.&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-2">
+<p>Jacobi, [Skt.] 1901, pp. 464, n. 2, 469, n. 1 ; see TC. ii. 219 42; TR., PP- 185-204 ; [Skt.] pp. 41, 42; [Skt.] pp. 325-38; KKK. ;l 206-45.&#160;<a class="footnote-backref" href="#fnref:p64-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>TS., [Skt.] 04.</p>
+<p>a In NS. i. 1. 40.</p>
+<p>2SU&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>Cf. Kutn&amp;rila, £V., p. 178; [Skt.] i. 97: &lt;?D., p. 39; [Skt.] pp. 31, 32.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>pp. 183, 184.</p>
+<p>&lt; ix .2 . 7. a is. 2. 8; Chatterji, Hindu Realism, p. 181-&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>the influence of the B y h adatm iyalca U p a n isa d which&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>- Is 11of the departure of something—the soul according&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-3">
+<p>^he Vedanta—into the p u n te d in sound sleep.&#160;<a class="footnote-backref" href="#fnref:p67-3" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-4">
+<p>[Skt.] 105 ; PBh., p. 25S.&#160;<a class="footnote-backref" href="#fnref:p67-4" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-5">
+<p>NS. iv. i. 63 ; [Skt.] pp. 73, 76.</p>
+<p>thalye, TS., up. 148. 146; Densaen, Vedanta, ch. xxviii: ftarbe,</p>
+<p>pp. 274 ff.&#160;<a class="footnote-backref" href="#fnref:p67-5" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>NS. i. 1. 10 ; ii. 1. 24 ; iii. 2. 00-3 ; VS. iii. 2. 1-3 ; vii. 1. 23;</p>
+<p>pp. 80-93; TC. i. 784ff.</p>
+<p>Cf. Deussen, Phil, of Up., pp. 273 ff.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>NS. iii. 2. 22-35; y V., p. 97.&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>ii. 1. 30-6 ; below, eh. vii. [Skt.] o,&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-syncretism-of-the-schools.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE SYNCRETISM OF THE SCHOOLS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE SYNCRETISM OF THE SCHOOLS
+</div>
+</div>
+</a>
+<a href="perception.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. PERCEPTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. PERCEPTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,783 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-243634-text/logical-errors.html">
+<link rel="prev" href="inference-and-comparison.html">
+<link rel="next" href="the-nature-and-authority-of-speech.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. LOGICAL ERRORS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-logical-errors" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. LOGICAL ERRORS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Logic and Atomism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-and-development-of-the-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ORIGIN AND DEVELOPMENT OF THE SYSTEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-syncretism-of-the-schools.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SYNCRETISM OF THE SCHOOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-and-error.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. KNOWLEDGE AND ERROR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="perception.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PERCEPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inference-and-comparison.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. INFERENCE AND COMPARISON
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. LOGICAL ERRORS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="logical-errors.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. LOGICAL ERRORS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-logical-errors" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 LOGICAL ERRORS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-and-authority-of-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE NATURE AND AUTHORITY OF SPEECH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dialectical-categories.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE DIALECTICAL CATEGORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ontology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ONTOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE PHILOSOPHY OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-spirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PHILOSOPHY OF SPIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-existence-and-nature-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE EXISTENCE AND NATURE OF GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+ENGLISH INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANSKRIT INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-logical-errors" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 LOGICAL ERRORS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-logical-errors">Chapter 6: LOGICAL ERRORS<a class="headerlink" href="#chapter-6-logical-errors" title="Permanent link">&para;</a></h1>
+<h2 id="61-logical-errors">6.1 LOGICAL ERRORS<a class="headerlink" href="#61-logical-errors" title="Permanent link">&para;</a></h2>
+<p>cRytifein is there more clear proof of the lack of an authentic tradition of his meaning, unless perhaps in the confusion as to the significance of the three kinds of inference which he recognizes. The case with Gautama is very different from that with Kanada.1</p>
+<p>The doctrine of Kanada as now restored to the text of the Sutra is perfectly plain : it states a definition of a fallacious reason or non-reason (anapadecn in his terminology, in which apadeca replaces hetu) as that which is unproved (aprasiddha), that is which is not shown to he in invariable concomitance with the consequence.</p>
+<p>Of the fallacious reason two species are mentioned, the unreal (asat), and the doubtful (seemdigdlui), which correspond accurately enough to the later a&amp;iddfut and savyabhiedra.</p>
+<p>The examples given are for the unreal the argument, ‘ Since it has horns, it for the insufficient1 2 reason, ‘ Since it has is a horse horns, it is an ox ’.</p>
+<p>A horse of course is not horned, but there are other animals besides an ox which are so adorned.</p>
+<p>As the traditional text stands, this clear outfine has been brought into confusion by an interpretation which may probably enough be little if at all anterior to Pra9astapada himself.3</p>
+<p>2. Digndga and Pniytstapdda.</p>
+<p>The evidence already adduced in the account of the development of inference gives ground to su'ppose that Dignaga can claim to have enunciated the principle of invariable concomitance as the fundamental principle of the syllogism.</p>
+<p>The investigation of this question<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">1</a></sup><sup id="fnref:p133-2"><a class="footnote-ref" href="#fn:p133-2">2</a></sup> x^T^jilevitably led to the exposition of the conditions which must mark the middle term if it were to serve the purpose for which it was destined, and the dfydyapra- Veca 1 lays down the three essential conditions in explicit terms.</p>
+<p>The whole of the subject must be connected with the middle term; all things denoted by the middle term must be homogeneous with things denoted by the major term ; none of the things heterogeneous from the major term must be a thing denoted by the middle term. Dharmaklrti in the Xydyabindxi2 reproduces the same rules for the three characteristics of the middle term ; if must exist in what is to be inferred (anumeye saitvani evil) ; it must exist in tilings only which are homogeneous with the major term (supulceci) ; and it must not exist in thijigs heterogeneous with the major term {yipidtscC). The division of fallacies in both is based on the principle that, if one or more of these rules is violated, there arises a fallacious reason. Three classes of such fallacies are recognized by Dignaga, the unreal (asiddha), the indeterminate (a naikdntiJMi), and the contrary (virudvlhci) as they are styled by Dharmaklrti, who follows with modifications and improvements the scheme set out by his predecessor.</p>
+<p>Four subdivisions of the unreal reason arc recognized: when the unreality is recognized by both parties to the discussion ; when it is conceded by one party only-; when its reality is called in question; and when it is doubtful whether the middle term can be</p>
+<p>Of the indeterminate there predicated ‘of the subject. are six forms: when the middle term abides both in the major term and in the opposite, which is the too general middle term of later logic (sddhdram) ; when the middle term abides neither in the major nor its opposite, the too restricted (aeddharana) form of later logic; when the<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">3</a></sup><sup id="fnref:p134-2"><a class="footnote-ref" href="#fn:p134-2">4</a></sup> middle term abides in some of the things homogeneous with, and in all of the things heterogeneous from, the major term ; when the middle term abides in all the things homogeneous with, and some of the things hetero­ geneous from, the major term ; when the middle term abides in some things homogeneous with, and some heterogeneous from, the major term; and lastly the discrepant (viruddhavyabhicdrin) contrary but not middle term, that is when a thesis and its contradictory are both supported by equally valid reasons,</p>
+<p>The stock example of the last is the argument adduced by a Vaic^esika to prove that sound is not eternal because it is a product ; while the Mhnahsa, responds that it is eternal, because it is audible.</p>
+<p>Finally, there are four1 sub­ divisions of the contrary, according as the middle term contradicts the major term, or the implied major term, or the minor term, or the implied minor term.</p>
+<p>Of these he fallacy which is contrary to the implied major term is akin to the contrary but not discrepant, since it depends on the fact that it is contrary to a principle of the school by which it is used, and it is therefore termed that which cuts across one’s principles (istavighdtakrt) -die example given by Dignaga is the argument that the ‘ yes, &amp;c., are of service to some being, because they are made of particles, like a bed, seat, &amp;c.</p>
+<p>Here the major erm ‘of service to some being’ is ambiguous: its apparent meaning is ‘of service to the body’, but the implied meaning is ‘of service to the soul’.</p>
+<p>But the bamkhya system holds that, though things made of particles are of service to the body, they are not of service to the soul which has no attributes.</p>
+<p>Hence the middle term contradicts the implied term as understood ]&gt;y the Samkhya.</p>
+<p>Kumarila, 9V., pp. 195-7, clearly refers to tills view, and the ’tfavighCtlakrt.</p>
+<p>Dharmaklrti1 presents us with the same classification but with a diminution in the subdivisions. The four of the unreal reasons remain, but of the indeterminate only tiie first two are kept, the too general and the too res­ tricted, and the contrary, likewise, is reduced to two varieties, depending on the fact of the existence of the middle term in what is heterogeneous from the major, or its non-existence in what is homogeneous with the major. It is of interest that he recognizes and disallows the two varieties of contrary but not discrepant, and that which cuts across one’s principles.</p>
+<p>The former he holds not to concern inference at all, as it arises from the ‘fact that the two different sides in such a case rest on the authority of scripture, and this is for him, as in theory it was for Dignaga, no true source of knowledge.2 The latter he dismisses because it is included in the general conception of contrary, which indeed in the definition of Gautama is that which is contrary to the principles admitted by the reasoneiv8</p>
+<p>In the case of Prayastapada the question is compli­ cated bv the existence of the vernus memuriales which he cites as embodying the views of (Kanada) Kayyapa, and in which the division of fallacies is based on the conditions for the correctness of the reason for inducing proof.</p>
+<p>They4 run : 1 That mark is the means of inference which is connected with that which is to be inferred, is known to exist in that which is accompanied with that<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">5</a></sup><sup id="fnref:p136-2"><a class="footnote-ref" href="#fn:p136-2">6</a></sup><sup id="fnref:p136-3"><a class="footnote-ref" href="#fn:p136-3">7</a></sup><sup id="fnref:p136-4"><a class="footnote-ref" href="#fn:p136-4">8</a></sup> ■ , winch is to be inferred, and does not exist at all where ^~tiiat docs not exist.</p>
+<p>That which departs therefrom in one or two points is declared by Kayyapa to be no reason,</p>
+<p>The similarity of the as contrary, unreal, or doubtful statement of the three conditions (tralrupya) of the middle term to that in the Buddhist formulation is obvious, but it is important to note that the parallelism is not complete as regards the first essential condition. In the case of the Buddhist formula this condition is stated as the connexion of the middle term with the subject (anumeya), the sense of the latter term being made clear by its definition, in the Xydyabindv, as the thing possessing an attribute (dharmin), whose peculiarity is to be known (jijhds'da-viqesa)d</p>
+<p>It is natural to read the same meaning into the versus niemoriales, and this has been repeatedly done,2 but only at the cost of com­ plete disregard of the language.</p>
+<p>While that which is to be inferred (anumeya) can, like sadhya in its earlier sense, denote the subject of the inference, it equally easily and naturally like sadhya is employed of the conclusion, and that this is here the senseis proved by the expression ‘ which is to be accompanied by that ’ for the ‘ that ’ (tadanvite) can only refer to anumeya which precedes it, and it is of course common ground that the characteristic of the similar instance (sapaksa in the Xydyabindv, here tadanvite) is to present the major and middle terms, not the middle term and the subject.</p>
+<p>The apparent objection that thus the reference to the subject is omitted must be recognized, but the remedy is not to read into the verses<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">9</a></sup><sup id="fnref:p137-2"><a class="footnote-ref" href="#fn:p137-2">10</a></sup><sup id="fnref:p137-3"><a class="footnote-ref" href="#fn:p137-3">11</a></sup></p>
+<p>qualification that the first condition, connexion with 1. the conclusion, is to exist in the subject, which of course</p>
+<p>The Vai&#36;esikas deliberately adopted begs the question. the view that the knowledge of the middle term was the proximate cause of inference, and were criticized by their opponents precisely because thus they failed to emphasize the element of existence of the middle term in the subject. The explanation of their attitude is perfectly simple: the three conditions as set out represent a precise state­ merit of the third member of the syllogism, the example (addharaua) when completed as it was in Praeastapada’s time by the enunciation of the general proposition. the first part of the example wc have a reflection in the first condition, the invariable concomitance between the middle term and the major term, between smoke and Are, ‘ Where there is smoke, there is lire ’; the second condi tion corresponds to the affirmative example of the con­ comitance of smoke and tire as in a kitchen; the third with the negative example of the absence of smoke when there is no fire, as in a lake.</p>
+<p>The reference to the subject is of course implicit: the conception of a middle term is essentially relative to a subject on the one hand and a major term on the other.</p>
+<p>In the Buddhist formulation in its turn there would be inadequate reference to the in­ variable concomitance as a principle if it were not that the middle term is essentially relative to the major and is related to it, in the view of Dharmakirti, by way of identity, cause and effect, or non-existence.</p>
+<p>The divergence of emphasis, however, is very far from diminishing the probability of borrowing on the part of the Vaie” sika: it is in entire accord with the natural wish of i school, when it has to appropriate fruitful ideas fro anothei to disguise and adapt them m form if not in substance. The impression of borrowing is confirmed by the fa that Prasastapada, or some predecessor, if we admit that tile versus memorudes were really composed before him, thought it necessary to remodel the text of the Vaicesika Sutra in order to bring the new doctrine into har­ mony with the accepted text.</p>
+<p>The correction was in­ genious : the two aphorisms of the original text, which, as we have seen, defined fallacy and set out two classes, were combined into a single clause and read as giving the varied classes of fallacies.</p>
+<p>But the complication did not eud there, for it was not sufficient to I’niyastapada to establish three classes of fallacies : he had to assume that the enumeration gave room for the four classes which he himself accepted.</p>
+<p>The terms of the text as changed gave the old classes of unreal (asat), doubtful (samdigdhci), and also aprasiddha, a new term, while the versus memoriales gave asiddha, viruddha, and sumdigdha, and Pranas tapfula added the anadhyavasita, or void reason.</p>
+<p>To effect a harmony between these views and the Sutra Pracastapada1 declared the identity of aprasiddha with viruddha and his new addition, regard­ less of the utter violence he thus did to the text. later hand 2 endeavoured at least to avoid the incoherence thus created in the Sutra by the interpolation of a word at the end of the second of the two aphorisms which Pracastapada read as one: the text thus gave once more two clauses, but in lieu of a definition of fallacy, fol­ lowed by an enumeration of two classes, we have first the statement that the aprasiddha is a fallacy, and then that the unreal and the doubtful are fallacies, the absurdity of which is self evident. Pracastapada2 himself gives in prose practically the<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">12</a></sup><sup id="fnref:p139-2"><a class="footnote-ref" href="#fn:p139-2">13</a></sup><sup id="fnref:p139-3"><a class="footnote-ref" href="#fn:p139-3">14</a></sup> same account of the conditions affecting the reason or middle term : the mark must be associated in respect of time or place with the thing to be inferred, be found in all or one case where the attribute to be inferred is present, and be proved to be non-existent in everything opposite from what is to be inferred.</p>
+<p>The slight divergence of wording brings out clearly the essential realism of the system, the reason is a reflex of reality. At the same time the wording confirms the view that the first con­ dition refers to the relation of middle term and major, not of middle term and subject: the thing to be inferred is the fire on the mountain, not the subject which is not a thing to be inferred, but a thing whose attribute is to</p>
+<p>In the second condition be inferred from the mark. a new element appears, which forms also the subject of observation by Uddyotakara in his examination of the formulation of the subject of the three conditions of the reason by Dignaga: it is expressly recognized that the extension of the middle is not equivalent to that of the major: fire may exist without smoke. This point the earlier formulation ignored, for the simple reason that it was irrelevant to the business in hand : the third member of the syllogism must give an affirmative example, and it is irrelevant to note that the major may exist without the middle term.</p>
+<p>On the basis of the threefold conditions of the reason Prayastapada bases his division of fallacies: departure in one or two points brings about tire invalidation of the reason to attain the conclusion, just as in the Buddhist view.</p>
+<p>Moreover, the divisions of the unreal reason are similar to those which were already given by Dignaga, from whom he doubtless borrowed them.1<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">15</a></sup></p>
+<p>ily he deemed due to anything save a deliberate effort to improve on tlic Buddhist scheme which he leally takes as the basis ot‘ liis own.</p>
+<p>The antinomic leason, contrary but not discrepant, which Dignaga had classed among the indeterminate reasons, would normally lull into the class of doubtful reasons, which takes the place ot that category in Pra^astapada’s scheme.</p>
+<p>But Pi acastapada divides the cases covered by it into two, assigning one part to the category of contrary reasons, and the other to the new class of void reasons, which is his own invention.</p>
+<p>The explanation of the reference of the antinomic reason to the category of contrary pure and simple is easy; to Dignaga,1 if a thesis were sup­ ported by one school on the strength of their scriptures and a contrary thesis were set up by another school on the strength ot their scriptures, the result was that the middle term, being denied or asserted on equal authority, tell into the category of doubtful: more consistently still, Dharmaklrti1 ruled out the reason altogether as falling outside the subject-matter of inference; Pracastapada,3 on his part, who accepted the binding force of the declarations of Kanada, treats a view which is contrary to the tenets of his school as downright contrary (agamci-badJiita).</p>
+<p>Similarly, of course, the variety istdvighdtakrt, which Dharmaklrti also rejected as a distinct species of contrary falls under the general head. The other part of the antinomic reason as classed by Pracastapfida under the new class of void reasons consists of cases in which two arguments cancel each other, and there being no means of decision between them the reason which it is desired to set up is null and void. The rest of this class is made up by the too restricted form of the doubtful reason of the Buddhist system, in<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">16</a></sup><sup id="fnref:p141-2"><a class="footnote-ref" href="#fn:p141-2">17</a></sup><sup id="fnref:p141-3"><a class="footnote-ref" href="#fn:p141-3">18</a></sup></p>
+<p>iich the middle term is present neither in the major term nor in its opposite.</p>
+<p>The stock example is the reasoning, ‘ Sound is eternal, because it is audible Dharmakirti,1 however, classifies in the same count the argument which the Nyaya and Vaicesika accept, ‘ Living bodies have a soul, because they have animal functions ’, which the later theory makes an inference with purely negative concomitance (kevala-vyatirekin).2</p>
+<p>It is not certain how far Pracastapada would have accepted the classification of these two kinds under the same head, for, though he does not actually recognize the classes of purely positive and purely negative inference, he appears to admit the truth of the argument, ‘ Sound is a quality, because it is audible or ‘ Sound differs from other things, because it is audible</p>
+<p>The distinction between the two instances is plain: in the first the major term ‘eternal’ is wider in extension than the subject and the middle term, which are of equal exten­ sion, sound alone being audible; in the second, the three terms are all of like extension, and in the later view at least the conclusion is legitimate.</p>
+<p>Whether in any case the too restricted reason is deemed doubtful or void seems little more than variation of terminology designed to mark the independence of the new writer.</p>
+<p>The dis­ tinction is the more noteworthy in that Pracastapada himself x'ecords an objection to this view in the fact that Kanada4 in treating of sound appears to have reckoned the too restricted reason as a source of doubt, although Prayastapfida 1 has not much difficulty in explaining away this seeming obstacle to his theory.</p>
+<p>It is in keeping with his determination to avoid too close<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">19</a></sup><sup id="fnref:p142-2"><a class="footnote-ref" href="#fn:p142-2">20</a></sup><sup id="fnref:p142-3"><a class="footnote-ref" href="#fn:p142-3">21</a></sup> L^^rt^olierence to Lis predecessor that he never mentions the name of the antinomic reason, despite his elaborate discussion of its character.1</p>
+<p>The Final Form of the Doctrine of Fallacies.</p>
+<p>In the syncretist school2 the classes of fallacies (hetvd- Lhasa) depends on the correctness of the middle term, but the number of conditions has been increased to five in lieu of three.</p>
+<p>A middle term to be valid must be *ound in the subject (pa/cso). that is the thing in which the existence of what is to be ascertained (sdclhya), e.g. fire, is doubtful; be found in tire similar instances (sapalcsa), in which the existence of the thing to be ascertained is already known, e. g. a kitchen ; be absent from the contrary instances (vipaksa), in which the absence of the thing to be ascertained is already known, e. g. a lake ; not be contradicted (badhita) by the facts; and not be counterbalanced by another proof (asatpraiipaksa). If any of these conditions is not complied with in the ordinary inference the reason is only apparently a reason (hetvabhdsa), but in the purely positive inference the third condition, and in the purely negative, inference the second condition are ex hypolhesi excluded. apparent reason is a faulty reason (dusta-hetu), and much subtlety is wasted in making precise the definition of a fault in a reason (hetu-dosa).</p>
+<p>Annum Bhatta declares it to be that which is the object of a correct knowledge which prevents an inferential judgement;<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">22</a></sup> X^vszi^uigaksi Bhaskara more generally as that which is tiuJ-Li X^A^object of a knowledge which renders impossible the in­ ferential judgement or the process which leads up to it, the latter phrase being wide enough to cover what is held on any of the theories to be the proximate cause of inference, whether knowledge of the middle term, know­ ledge of the concomitance, or the reflection (pammarca). Annam Bhatta 1 insists on requiring that the knowledge should be correct, since otherwise in the familiar reason­ ing, ‘ The mountain has fire, because it has smoke,’ a fault might be suggested through the erroneous perception of the absence of fire on the mountain. The classes of fallacies are also increased to five, an artificial symmetry designed doubtless to imitate the Buddhist system, which recognizes three conditions and thi’ee sets of fallacies.</p>
+<p>Presumably the increase in the number took place first in the classification of fallacies, and thence was extended to the number of conditions. The five classes are in the order of Gange&#36;aJ the dis­ crepant (savyabhicdra), which is also Styled indeterminate (anaikdntiha) ; the contrary (yiruddha); the counter­ balanced (satfmtvpaksu) ; the unreal (asidclha) ; and the contradicted (btidhita), but they may be examined in the order of the Buddhist list with the addition of the two new members of the series.</p>
+<p>I. The indeterminate or discrepant,15 which is styled in the Vaisesika terminology the doubtful (samdigdha) lies in the fact that one or both of the second and third conditions is violated, whence the conclusion ceases to<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">23</a></sup><sup id="fnref:p144-2"><a class="footnote-ref" href="#fn:p144-2">24</a></sup> possess any certainty, and remains therefore an object oi doubt.</p>
+<p>It falls into three species</p>
+<p>The too general reason (tddhdrana) is found not only in the similar instances, but also in the opposite instances: the possession of horns does not make an annual an ox, nor has the mountain fire because it can be known.</p>
+<p>(~) The too restricted reason (asadhdrqna), on the other hand, offends against the second condition, for it occurs nowhere outside the subject itself.</p>
+<p>Its absence r°m fche opposite instances or counter examples tends to establish the validity of the conclusion, but its absence iroin the similar instances or examples tends to invalidate the result which remains therefore a matter of doubt. ‘ Sound is eternal, because it is audible ’ is the standing example; as we have seen, the fallacy is distinguished in the modem school from the purely negative inference by reason that in the fallacy the major term has greater extension than the other terms, while in the inference which is valid all three terms have the like extension.</p>
+<p>(3) The reason which does not subsume (anupasamharin) is that which is alleged of a subject which is so extensive as to permit neither of examples or counter examples, as in ‘ All is eternal, because it can be known The nature of ‘ all forbids the possibility of any universal concomitance, and thus prevents either the second or the third of the conditions being complied with.</p>
+<p>Or equally well the opposite argument can be used, ‘ All is transitory, because it can be known</p>
+<p>The modern school1 object that the individual things of this world might serve as examples, and therefore define the fallacy as one in which there exists only a positive connexion between reason and consequence, a definition which is open to the<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">25</a></sup> 'jw' r'7'^ i retort that it covers the case of the purely positive inference which the modern school accepts as valid as does the older school, as in ‘ All can be named, because it can be known</p>
+<p>There exists, however, a clear differ­ ence between the last proposition and those quoted to illustrate the fallacy : in the latter there is a real ground of connexion between naming and knowledge, in the former it is not so, and the test of reasoning is always in the school correspondence with reality. II. The contrary reason (viruddha) 1 is one which serves to prove exactly the opposite of the thesi it is adduced to establish. It thus does not exist in examples, but does exist in counter-examples, and so violates the second and third conditions alike.</p>
+<p>Sound is not eternal, because it is a product, nor is an Minimal a horse because it has horns. III. The unreal reason (asidclhn) 1 2 falls into three species in accordance with the three factors involved in the reflection (parumarca) which brings about inferential knowledge; the subject, the relation of the middle term<sup id="fnref:p146-1"><a class="footnote-ref" href="#fn:p146-1">26</a></sup><sup id="fnref:p146-2"><a class="footnote-ref" href="#fn:p146-2">27</a></sup></p>
+<p>ie subject, and the relation of the middle and major terms.</p>
+<p>(1) The subject may be unreal in either of two ways: it may be a wholly imaginary thing, as in the case of the reasoning,' The sky lotus is fragrant, because it is a lotus ’, where the unreality of the subject renders the conclusion, which else is necessary, impossible.</p>
+<p>Or the subject may be deprived of the essential characteristic which makes it fitted to be a subject of a syllogism, the desire to establish some proposition of it; if we have the inference, ‘ The cylinder is round, because it is round ’ we merely prove what is proved (siddJui-sddhana). The modern school, however, decline to reckon this a fallacy, and include it instead under the category of Occasions for Reproof (nigrciha-sthana).</p>
+<p>In either case the reflec­ tion on the elements of the syllogism is impossible, since unreal things or things already known cannot be made the objects of such reflection.</p>
+<p>Hence this species ranks as ‘ unreal as regards the substratum ’ (acrayasiddha). (2) The unreal in itself (svcirupasiddha) is that reason which does not exist in the subject, and therefore cannot afford the basis of any reasoning, as in the proposition, ‘ The lake is a substance, because it has smoke ’.</p>
+<p>With the usual needless love of subdivision this is again sub­ divided, six kinds being given by Ke£ava Migra. (3) The reason which is unreal in regard to the con­ comitance (vyapyatvasiddha) is one in which the con­ comitance between the middle term and the consequence does not present itself as inevitable and invariable. The similarity of this case to the variety of indeterminate reason called too general (sadharana) is obvious, but</p>
+<p>In the former case there is a real distinction of nature. there is a clear disturbance of the universal concomitance necessary for a conclusion; in the latter the concomitance 1S a^ent, or at least is not known certainly to exist. 5::: -rphere are two forms of this class: in the first the con­ comitance simple does not exist; in the second there is concomitance but only a conditional (aupaclhika) one, which is of no value for inference. In the first ease we have such inferences as ‘ The mountain has fire, because it has golden smoke for the addition of golden destroys the -concomitance, since golden smoke does not, in the Indian view, exist.</p>
+<p>Even if we substitute black for golden, the older school denies the validity of the infer­ ence, though the modern school admits it, apparently on the ground that otherwise it might be thought that the quality black formed a necessary part of the concomi­ tance which is between the smoke and fire as such. More interesting is a third example: the reasoning, 4 Sound is momentary, because it exists which represents the Buddhist view is rejected because it involves the proposition that all which exists is momentary, and the Nyaya-Vaitjesika insists that a sound lasts for three moments, that of its production and that of its destruc­ tion with that intervening between them.</p>
+<p>The conditional concomitance 1 is illustrated by such a case as the argument, ‘The mountain has smoke, because it has fire’.</p>
+<p>The proposition is conditioned by the fact that there is no universal concomitance between fire and smoke, but only between fire produced from wet fuel and smoke.</p>
+<p>Laugaksi Bhaskara and Annam Bhatta treat this as a fallacy, and indeed Annam Bhatta’s definition of the third form of the unreal reason seems strictly speaking to cover the conditional concomitance only.</p>
+<p>On the other hand, there exists a view which declines to accept such a case i i On upddhi see TC. ii. 294-406; TB,, pp. 43, 44, 106 ; TK„ pp. 15,</p>
+<p>Max 16; TSD., § 56; BP. 188-40; VSU. iii. 2. 14 ; TR., pp. 65-70. Miiller’s view (Six Systems, pp. 570, 572) is clearly wrong.</p>
+<p>Cf. NSM., x^.^sjfallacious, since it does not fulfil the requirement of a fault in reasoning, namely that it should prevent the taking place of the reflection (pardvuirca).</p>
+<p>In truth if the condition is borne in mind, it is possible to reason accurately.</p>
+<p>Thus we can reason correctly, ‘ If the lightning were to fall on a heap of hay, it would give out smoke since in such a case the condition for the truth of the concomitance would actually be verified. This is an interesting example of the effort to extend the process of inference beyond the bounds imposed upon it by the demand that nothing save an absolutely universal concomitance should be taken as a basis of reasoning.</p>
+<p>The counter-balanced reason (mtpmtipak&amp;a) 1 is one for which there exists another reason which proves the contrary of the consequence.</p>
+<p>The later texts apply to it also the term prakara,aasa nut taken from Gautama, ■ mating the two ideas by interpreting the prakara natsama as a reason which, though intended to give a certain proof, leaves us with the desire for an argument to establish the conclusion, and hence is called ‘ like an argument ’ (prakaranasama). This form of reason differs from the contrary, because in the latter the reason in</p>
+<p>If proves the opposite of what was intended, while *n this case the reason is simply rendered inconclusive dy the existence of an argument opposed to it of equal weight.</p>
+<p>In the contradictory reason (badhita) again, the consequence is in flat contradiction with the truth, and this contradiction may be proved not merely by argument, but by direct perception or other recognized<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">28</a></sup><sup id="fnref:p149-2"><a class="footnote-ref" href="#fn:p149-2">29</a></sup><sup id="fnref:p149-3"><a class="footnote-ref" href="#fn:p149-3">30</a></sup> ' -- --'-'means of proof.</p>
+<p>Again, to make this case of fallacy, there must be equal weight in the two reasons which can he opposed: in the triple division suggested by Kefava Micra the first two cases where the first or the second is of prevailing weight cannot be properly reckoned here.</p>
+<p>If there is scriptural authority for either argument, it must prevail, and the reason would become not counter-balanced, but contradicted.</p>
+<p>A reason is said to be contradicted (budkita)' in the definition of Ke^ava Migra when by means of another proof, perception, or otherwise, it can be established that there is present in the subject the negation of the con­ sequence which the argument is intended to establish. It can be illustrated, therefore, by such a proposition as ‘ The fire is cold, because it is a substance, like water ’, while for the counter-balanced reason we must have resort to such arguments as ‘ The mountain is fiery, because it has smoke’ opposed to ‘The mountain is not</p>
+<p>With the contradicted fiery, because it is bare rock ’. reason the later school identifies the IdildtUa fallacy of Gautama, on the ground that it is inopportune and inteinpestive (IcdlCilita) to adduce a reason of this sort to prove a conclusion which other evidence has already established the contrary conclusion. From this general classification and description none of the syncretist writers departs in substance, though Ke^ava Aliijra omits entirely the non-subsuming variety of the indeterminate reason.</p>
+<p>Qivaditya,” however, in­ creases the number of classes to six by accepting as a separate class the void reason (anadhyavasita) of Praijastapada, which he defines much as in that writer, ing that at his early date the fusion of the Vai9eslka views was not yet completely carried through. The earlier Vaicesika, too, had not recognized the classes of counterbalanced and contradictory reasons as such: Qahkara Mi(;ra1 tells us that they were interpreted into the text of the Sutra by a Vrttikara, or writer of a commentary, but the identity of this author is wholly unknown.</p>
+<p>There is, of course, a rough distinction between the new classes and the old, but it can hardly be contended2 that the Vaicesika school acted on an attempt to distinguish between formal and material fallacies in omitting them, for, as we have seen, there were approximations to these classes in the classification</p>
+<p>Thus the contradicted reason figures of Prapastapada. in Pra^astapada as part of the contrary (viruddha) in the shape of the reason contradicted by the text of the school (agamabadhita), and this can be traced further back to the antinomic reason (viruddhavyabhicarin) of the Buddhist logic.</p>
+<p>The counter-balanced reason (satpratipaksa) again figures with Pranastapada as part of the void reason (anadhyavadta), and again can be traced</p>
+<p>Nor in truth to the antinomic head of the Buddhists. is it really possible to attempt a -serious distinction of formal and material in fallacies, since the Indian logic is never formal but always realistic. It is characteristic that there should have been made a serious effort to induce the categories set up by Gautama to enter into the new division, nor is it at all unlikely that the fivefold classification was stereotyped precisely in order to suit the fivefold classification of the Nyaya Sutra. The efforts to equate prohxranasarm and satpratipaksa, kdlatUa and bddhita have been men­ tioned ; the compilers ignored the fact that Gautama’s<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">31</a></sup><sup id="fnref:p151-2"><a class="footnote-ref" href="#fn:p151-2">32</a></sup> '^■'iii toiitraiy (viruddha) is really equivalent to contradiction by scripture (dgamabadhita) or Dignaga’s istavighdtakrt,</p>
+<p>The sddhyaand equated it with the later viruddha. sama was equated with the unreal reason;1 but the divisions of that head may be traced in part through Praijastapada to the Buddhist logic, though the details are dubious.1 2 3</p>
+<p>4. Other Logical Errors.</p>
+<p>On the theory of the Buddhist logic a train of reason­ ing is fallacious, not only if the middle term is defective, but also if the subject-matter or thesis cannot be sus­ tained, that is, if it is refuted in advance by the proof of the opposite, or if the examples which serve to show the correctness of the middle term are not valid, being</p>
+<p>On this basis are set up fallacies of the badly chosen. thesis (pahsdbhasa) and fallacies of the example (drstdntdbhdsa), details of which we have both from Dignaga and from Dharmaklrti.4 It is significant that Prayastapada 5 accepts the whole theory, and follows closely the Buddhist model even to the extentG of closely copying, but with characteristic variation of phraseology, the description given of the defective thesis.</p>
+<p>The doctrine,<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">33</a></sup><sup id="fnref:p152-2"><a class="footnote-ref" href="#fn:p152-2">34</a></sup><sup id="fnref:p152-3"><a class="footnote-ref" href="#fn:p152-3">35</a></sup><sup id="fnref:p152-4"><a class="footnote-ref" href="#fn:p152-4">36</a></sup><sup id="fnref:p152-5"><a class="footnote-ref" href="#fn:p152-5">37</a></sup><sup id="fnref:p152-6"><a class="footnote-ref" href="#fn:p152-6">38</a></sup> to the combined school, and only the Jains2 agree with the Buddhists and Prayastapada in recognizing it.</p>
+<p>The reason is clear : as Uddyotakara and Vacaspati Hiyra 1 plainly say, if the theses are to be deemed as in them- • selves true or false, there would be no purpose served in recourse to the middle term, and an examination of the fallacies adduced in the Buddhist school shows that the ivision involves useless repetition.</p>
+<p>Vatsyayana5 and the schools after him accept clearly the doctrine that the thesis is neither true nor false in advance; it is a subject of doubt which is resolved by the use of the middle term, or, as Annam BhattaG has it, the subject (paksa) is that which possess the conclusion in a doubtful form (m m digdhasadhyavdn).</p>
+<p>So little, indeed, did Prayastapada impress the doctrine he had borrowed on his school = hat Vacaspatimiyra7 ascribes the fallacies of thesis and example to the Buddhists without hinting that he knew that Prayastapada himself had adopted the principle. The possibility of borrowing * by Buddhism must there­ fore be entirely negatived.2</p>
+<p>On the other hand, the syncretist school10 treats errors ’a the definition (lakm na) as being closely connected ith errors in the reason or middle term.</p>
+<p>A definition may be too general (a tiv y d p ti), and include the charac­ teristics which are found in other things than the subject of the definition, as in ‘The cow is a horned animal ’.</p>
+<p>This form can be compared with the unreal 1'eason in respect of concomitance (v yap pa t van iddha) or<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">39</a></sup><sup id="fnref:p153-2"><a class="footnote-ref" href="#fn:p153-2">40</a></sup><sup id="fnref:p153-3"><a class="footnote-ref" href="#fn:p153-3">41</a></sup><sup id="fnref:p153-4"><a class="footnote-ref" href="#fn:p153-4">42</a></sup><sup id="fnref:p153-5"><a class="footnote-ref" href="#fn:p153-5">43</a></sup><sup id="fnref:p153-6"><a class="footnote-ref" href="#fn:p153-6">44</a></sup><sup id="fnref:p153-7"><a class="footnote-ref" href="#fn:p153-7">45</a></sup><sup id="fnref:p153-8"><a class="footnote-ref" href="#fn:p153-8">46</a></sup><sup id="fnref:p153-9"><a class="footnote-ref" href="#fn:p153-9">47</a></sup><sup id="fnref:p153-10"><a class="footnote-ref" href="#fn:p153-10">48</a></sup></p>
+<p>too general form of the indeterminate reason. a definition may be too narrow (avydpti), as when a cow is defined as tawny, and other coloured cows are ex­ cluded. Or the definition may be impossible (asaihbhava) as when the cow is defined as whole hooved, both this and the preceding being varieties of the unreal in respect • of the substratum.</p>
+<p>A correct definition is negatively defined as one which is free from any of these three faults, and more positively by Vatsyayana1 as an attri­ bute which differentiates what is defined from all things other than itself.</p>
+<p>This characteristic results in the definition of the schools being largely reduced to the statement of the specific difference possessed by any thing, and in many cases definition takes place by nega­ tion of certain attributes within a wider conception."</p>
+<p>In addition to fallacies Gautama devotes three other categories to logical errors, but the later texts ti’eat them with as scanty consideration as they deserve.</p>
+<p>The first is the fraud or cheating [chain), which consists merely in the giving of false interpretations to the words of an</p>
+<p>The forms of this device are adversary in discussion. three ; a word may be understood in the sense which appertains to another word of the same form, as for instance rtavic may be meant as ‘ new ’ and interpreted as ‘ nine ’.</p>
+<p>Or the word may be given too wide a sense (mmanyacliala), or a metaphorical expression may be interpreted literally (apa.cdrachala The second class consists of futile objections {jail)) of 1 2 * 4<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">49</a></sup><sup id="fnref:p154-2"><a class="footnote-ref" href="#fn:p154-2">50</a></sup><sup id="fnref:p154-3"><a class="footnote-ref" href="#fn:p154-3">51</a></sup><sup id="fnref:p154-4"><a class="footnote-ref" href="#fn:p154-4">52</a></sup></p>
+<p>tist texts barely mention them. The examples given show clearly enough their nature: to serious arguments, the opponent replies by other reasons ana­ logous in character, but lacking the serious nature of true inference.</p>
+<p>Thus, if it is argued that the soul is inactive, because it is all-pervading like ether, it may be answered that it is active, because it is the seat of union like a pot.</p>
+<p>Or if it is said that sound is non-eternal, 1 iccause like ether it is a product, the reply is that it is eternal, because as an object of auditory perception it is dissimilar to a pot.</p>
+<p>It is characteristic of the nature of Gautama’s work that Chapter I of Book V of the Fydya Siltra should be devoted to the detail of this topic. The third class consists of Occasions for Reproof (mgraha-stlmna) 1 of which Gautama enumerates and defines twenty-two in the next chapter of Book V. They represent occasions when a disputant exposes himself to rebuke and humiliation by committing some error of an obvious character, such as arises when a man allows himself to wander from the subject or be distracted from i he matter under discussion. Thus a man may be guilty of giving away in the example his own proposition (2&gt;ratijna-liani), of departing from it (pratijmntaro.:■), of opposing it (pratijnd-virodha), of renouncing it (pratijm - suiimydsa), of shifting the reason (hetv-ardara) or of shifting the topic (arthiintara).</p>
+<p>His remarks may be mearuUgless, unintelligible, incoherent, or inopportune; he may say too little or too much.</p>
+<p>Or he may repeat himself or be reduced to silence or to display ignorance, m an argument has thrice been repeated before him onder the eyes of the assembly.</p>
+<p>Again, he may show 'ck of ingenuity (dpratibka), or evade discussion on V'% fS ^ le a of business, or admit a defect on his own side while criticizing one on the other, or fail to censure an error or censure what is correct, or depart from a tenet which forms the basis of reasoning (apasiddhanta), while the fallacies proper are naturally included as a specially appropriate occasion for rebuke.</p>
+<p>These miscellaneous classes have, it is clear, for the most part but little direct connexion with logical errors, and fall rather within the sphere of dialectic.</p>
+<p>Strictly logical are only such cases as those of inconsistency with the proposition in its various aspects or the shifting of the reason enunciated in the second member of the syllogism by the use of a different reason in the third</p>
+<p>In cases such as the regresuus ad infinitum member. (anavastfui), the reasoning in a circle (cakraka), the ignoratio elenchi (dtmdcraya), and others,1 the errors which occur can be regarded as series of syllogisms partly invalid. Nor is it difficult, if it were worth while, to show that the various sorts of logical errors can be reduced to the violation of one or other of the five conditions laid down for the correctness of the middle term. From the Nyaya school it is at least probable that the other schools borrowed their criticism of invalid reasoning.</p>
+<p>It is true that the claim has been made by competent authority1 2 that the conception of the Tegretstum ad infinitum as a means of argument is to be referred to the Samkkya school.</p>
+<p>But already in Gautama the principle is adduced in the discussion of the indivisibility of atoms to which exception is taken on the ground that, if each atom is capable of division, the process will continue ad infinitum, which involves a regressus ad<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">53</a></sup><sup id="fnref:p156-2"><a class="footnote-ref" href="#fn:p156-2">54</a></sup><sup id="fnref:p156-3"><a class="footnote-ref" href="#fn:p156-3">55</a></sup> --vnfinitum and, as such, is not permissible. The doctrine, however, on which the conception is based is not ex­ pounded by Gautama: perhaps to him it seemed obvious that such a conception was not permissible, and the possibility that an explanation could only be found in a perfect^ coherent system did not occur to him or his successors.</p>
+<p>CHAPTER V THE NATURE AND AUTHORITY OF SPEECH</p>
+<p>1. The Na ture of Speech. The recognition by the Nyaya and ot the syncretist school, save Qivaditya, of verbal knowledge (cabda) as a means of proof imposed upon them a careful survey of the nature and origin of language, in which, however, their freedom of thought was strictly limited by the presuppositions which they inherited.</p>
+<p>Each word bas, they hold,1 a significance (eakti), which is the convent it ) (pumaya.) made by God that such and such a meaning should be understood from such and such a word.</p>
+<p>A i i language is, therefore, conventional, but the modem school varies the rigour of the ancient by admitting in the case of proper names the exception that the con­ vention is imposed by human instrumentality, w bile some supporters at least of the older view argued that. though the immediate instrument was man, yet in giving a proper name the father was obeying the command of scripture to assign a name to his son, and therefore the action was ultimately divine, a subtlety which even Viijvanatha l’ejects.</p>
+<p>Of more value is the further defini­ tion of significance given by Annam Bhatta, which makes it that relation between word and object w hich serves to call the object to memory when the word is spoken.</p>
+<p>The nature of significance, as the power in i i TK., p. 1C; TS., § 59 ; SM. on BP. 81 ; NSara, pp. 29, 209-19.</p>
+<p><em>Scan pages 133–158 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Logic_and_Atomism/nid=243634">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p133-1">
+<p>iii. 1. 15-17.&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-2">
+<p>unailcantika evidently = samdigdha.</p>
+<p>aptasiddho ’napad^ah; asan samdigdha? ca i i the original text; Praijaslapada (p. 204) read it as one Sutra.&#160;<a class="footnote-backref" href="#fnref:p133-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>Mid. Lorj; pp, 93 ft-. ; XV., pp. 58, 59.&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-2">
+<p>NB., pp. I ll ft’.; [Skt.] pp.&#160;<a class="footnote-backref" href="#fnref:p134-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>KB., pp. I ll -15 ; so the Mimansa, [Skt.] p. 217.</p>
+<p>For tho unreal sec yV., pp. 102, 193.&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-2">
+<p>KB., p. 115.</p>
+<p>It is retained with the other two in yV., p. 193. s KB., p. 113 ; KS. i. 2. C.&#160;<a class="footnote-backref" href="#fnref:p136-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-3">
+<p>p. 200: emumeyena sambaddham prasiddhaiii ca tadanvitc ladabhilce ca nasty eoa tal liTigam anumBpakam viparltam ato yal sydcl ekena dvitayena vft&#160;<a class="footnote-backref" href="#fnref:p136-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-4">
+<p>iruddhusiddhasamdigdkam alingam KCifyapo ’bravit.&#160;<a class="footnote-backref" href="#fnref:p136-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>NB., p. 104; this view as in Dignaga is controverted in NV.. pp. 52 -4, where (p. 122; PBli., p. 200, seems to be referred to.</p>
+<p>Dignaga’s own case is given in Padartharatnamuld, p. 18.</p>
+<p>Cf. p. 100, n. 2.&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-2">
+<p>Jacobi, [Skt.] 1001, p. 480; Stchcrbatskoi, Museon, v. 146; Suali, Intr., p. 393 ; Faddegon, Fatf. System, p. 303.</p>
+<p>But cf. [Skt.] p. 44.&#160;<a class="footnote-backref" href="#fnref:p137-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-3">
+<p>Athalye, TS., p. 282 ; but cf. [Skt.] vi. 285 ; Garbe, trans of SS., p. 58 ; G-anganatlia Jha, NS. i. 346.&#160;<a class="footnote-backref" href="#fnref:p137-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>pp. 238, 239.&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-2">
+<p>Jacobi, [Skt.] 1901, p. 481, n. 2.&#160;<a class="footnote-backref" href="#fnref:p139-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-3">
+<p>p. 201,</p>
+<p>ya d</p>
+<p>a n u m eyendrihen a</p>
+<p>d efa v ip se kdla vifisc va</p>
+<p>sahacarilam d n u m eya d h a rm a m ite ednyaira</p>
+<p>sa rva sm in n</p>
+<p>c k a d tf: vii pra sid d h a m an u m eya vip a ri/e cu sa rva sm in p r a m d m lo ’sa d eva tad aprdsiddharthasyanuindpakm h liugam . For my interpretation cf. NY., p. 122. But in the other categories there is a significant variance which can&#160;<a class="footnote-backref" href="#fnref:p139-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>Stcherbatskoi, Miiseon, v. 1G8, 148-58; contra, Faddegou, p. 822.&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>[Skt.] p. 85.&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-2">
+<p>NB., p. 115.&#160;<a class="footnote-backref" href="#fnref:p141-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-3">
+<p>p. 239 ; NV., p. 171.&#160;<a class="footnote-backref" href="#fnref:p141-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>[Skt.] p. 79; NB., p. 114.</p>
+<p>t NV., p 125 s p. 289.</p>
+<p>On the validity of this form of. [Skt.] pj(&lt; 77 73 219 •</p>
+<p>Cf. also Faddegon, pp. 307 393. [Skt.] p. 47, disallows it.&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-2">
+<p>ii, 2. 21-8.&#160;<a class="footnote-backref" href="#fnref:p142-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-3">
+<p>p. 239 ; [Skt.] pp. 245, 246.&#160;<a class="footnote-backref" href="#fnref:p142-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>The void reason in six varieties appears in NSara, pp. 10, 11, 124-0. PS PM., pp. 40, 47, has only the too general, too restricted, unreal, and badhita in the sense of viruddha.</p>
+<p>SP., [Skt.] 157 ; [Skt.] p. 13; TB., p. 101 ; the five conditions in lieu of three appear to have been due to Udayana’s Atmatattoavireka, TR., pp. 177-9, 217 ; NV., pp. 165 ft’., has three only, but [Skt.] has five. The Buddhist list is followed, not PR1).&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>T.C. i. 762 ft'. ; NSfira, p. 7, keeps Gautama’s names, but adds a sixth ; T R , l.c., follows Gautama.</p>
+<p>KKK. i. 866 ff. refutes them all.&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-2">
+<p>SP. [Skt.] 160 ; TC. i. 784-841 ; TA., p. 19 ; TB., pp. 44, 107, 108; [Skt.] pp. 13, 14 ; TS., [Skt.] 53 ; BP. 72-4.</p>
+<p>Ke^ava omits the third form ; so also TR., pp. 217-20 ; NSfira, pp. 7, 10,123-G, makes eight varieties-- the first two are in NV., p. 173; PSPJb, p. 46.&#160;<a class="footnote-backref" href="#fnref:p144-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>Athalye, TS., pp. 303, 304.</p>
+<p>S 3U&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-1">
+<p>SP., [Skt.] 159 ; TC. i. 842-04 ; TA., p. 19; TB., pp. 44,107,108 ; [Skt.] p. 14 ; TS., [Skt.] 54 ; BP. 74 ; NSara, pp. 7, 9, 119-23, gives eight varieties; TR., p. 224, gives the same definition as NSara and TB. In NB., NV. i. 2. 6, it still is really a badhita ; the new sense is in [Skt.]&#160;<a class="footnote-backref" href="#fnref:p146-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p146-2">
+<p>SP., [Skt.] TC. ii. 897-937; TA., pp. 19, 20; TB., pp. l2 4, 102-6 ; [Skt.] pp. 14, 15 ; TS., [Skt.] 56 ; BP. 75-7.</p>
+<p>NSara, pp. 7-9, 113-9, gives fourteen divisions (twelve in commentary) defining it as cti ■■■citapaksavrtti; TR., pp. 223-8, follows Udayana’s Ldktanamdld (acci</p>
+<p>ling to the commentary) in the threefold division, but adds a fourth class of ajnanCisiddha (in three varieties) and mentions five of Bhasarvajiia’s as subvarieties. Both record the more general divisions of ubhayasiddki and anyatarasiddhi.</p>
+<p>NV., p. 177, has a triple division with divergent nnmi for (2) and (3) ; but [Skt.] recognizes the new names, while [Skt.] has four classes (svariipa, ekadega, ucmya, anyatlui) ; PBli., p. 238, has anumeya, tadbhuva, and two varieties of what is equivalent roughly to NB., p. 112,11. 2-7, where three varieties occur ; NB. has also dharm*/- and samdigdhdeiddha.&#160;<a class="footnote-backref" href="#fnref:p146-2" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>SP., [Skt.] 163; TC. ii. 865-90 ; TA., p. 19 ; TB., pp. 14, 45, 108, 109; TfL, p.</p>
+<p>. TS., [Skt.] 55 ; BP. 77 ; the view of NSara, pp. 7,12, is refuted in TR , pp. 221-3; when the viruddharyabhic&amp;rin appears as a variant h's form, while Bhasarvajiia seems to reduce it to an anyatardsidclha&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-2">
+<p>wise the commentary, pp. 133-5).</p>
+<p>The identification with&#160;<a class="footnote-backref" href="#fnref:p149-2" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-3">
+<p>- &gt;}asama is inNVT. i. 2. 9. &gt; SP., [Skt.] 162 ; TC. ii. 938-82 ; TA., p. 20 ; TB., pp. 44, 45, 109, 110; [Skt.] p. 16 ; TS., [Skt.] 57; BP. 78; NSara, pp. 7, 11 ; TR., pp. 229-31. SP., [Skt.] 161. The NSara, pp. 7-12, has the old five of Gautama and the void reason as a sixth ; the last TR., pp. 235, 236, rejects.&#160;<a class="footnote-backref" href="#fnref:p149-3" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>vsu. iii. 2. 1 7.&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-2">
+<p>Atlnilye, TS., p. 300.&#160;<a class="footnote-backref" href="#fnref:p151-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>NV., p. 177.&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-2">
+<p>Stcherbatskoi’s views (il/useow, v. 169,170) are open to doubt. Tho decisive approach to the modern view is in NV., pp. 176, 177.&#160;<a class="footnote-backref" href="#fnref:p152-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-3">
+<p>Med. Log., pp. 90 ft'., 96 ft'. ; Sugiura, Hindu Log., pp. 59 ft’., 68 ft'.&#160;<a class="footnote-backref" href="#fnref:p152-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-4">
+<p>NB., pp. I ll, 116 ft.&#160;<a class="footnote-backref" href="#fnref:p152-4" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-5">
+<p>pp. 284 ft., 247 ft.&#160;<a class="footnote-backref" href="#fnref:p152-5" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-6">
+<p>avirodhi (p. 231) replaces Ctnirdkrlah, NB., p. 110; Stcherbatskoi, Museon, v. 158.</p>
+<p>Dignaga’s definition (cf. NV., pp. 119, 120) was sddhgatvenepsitah paksah, viruddhdrlhdnir&amp;krtah, the last half being con­ demned by NV. Subandhu (not Vasubandhu) seems to have defined it as pakso yah sudhayitum istah [Skt.] pp. 184,186).</p>
+<p>Ganganatlia Jha’s view (NS. i. 441 n., 454 n.) that he is the author of the Vadavidhdna [Skt.] PP- 120, 156) is improbable, in view of the positive evidence of the Thibetan trans., [Skt.] 1914, pp. 601, 602.&#160;<a class="footnote-backref" href="#fnref:p152-6" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>Save Bhasarvajna, NSfira, pp. 13, 14, 138-44 ; ef. [Skt.] p. 50.&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-2">
+<p>Siddhasena, NA. 21, 24 : Manikya, PMS. vi. 12, 40.&#160;<a class="footnote-backref" href="#fnref:p153-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-3">
+<p>NV., pp. 116-20.&#160;<a class="footnote-backref" href="#fnref:p153-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-4">
+<p>* [Skt.] p. 32.&#160;<a class="footnote-backref" href="#fnref:p153-4" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-5">
+<p>NBh. i. 1. 1.&#160;<a class="footnote-backref" href="#fnref:p153-5" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-6">
+<p>TS., [Skt.] 49.&#160;<a class="footnote-backref" href="#fnref:p153-6" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-7">
+<p>[Skt.] p. 239.&#160;<a class="footnote-backref" href="#fnref:p153-7" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-8">
+<p>Jacobi, [Skt.] 1901, p. 483.&#160;<a class="footnote-backref" href="#fnref:p153-8" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-9">
+<p>Stcherbatskoi, Museon, v. 156-8.&#160;<a class="footnote-backref" href="#fnref:p153-9" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-10">
+<p>TB., pp. 110, 111 ; [Skt.] p. 21 ; [Skt.] 3.&#160;<a class="footnote-backref" href="#fnref:p153-10" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>NBh. i. l. 2.&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-2">
+<p>[Skt.] pp. 75, 70, shows that a definition is really a purely negative inference.&#160;<a class="footnote-backref" href="#fnref:p154-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-3">
+<p>NS. i. 2. 10-17 with commentary; NSara, pp. 16, 17, 161-6; TB., p. i l l ; [Skt.] ; [Skt.] xix. 312ff. ; NSara, pp. 16, 17, 161-6; TR., PP- 239-46.&#160;<a class="footnote-backref" href="#fnref:p154-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-4">
+<p>NS. v. 1; NSara, pp. 17-23, 167-91 ; TB., pp. I ll, 112; [Skt.] s i ; [Skt.] pp. 81-7; TR., pp. 247-317. NS. V. 2 ; NS&amp;ra, pp. 23-S, 1!)1-S; TB., pp. 112, 113 ; [Skt.] 81; S°ST., pp. 87-93 ; [Skt.] pp. 318-64.&#160;<a class="footnote-backref" href="#fnref:p154-4" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>Cf. KKK. ii. 218 ff.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-2">
+<p>Garbe, Samkhya, pp. 157-60 (cf. ed. 2, pp. 21611'.); contra, Suali, Inlr. p. H7.&#160;<a class="footnote-backref" href="#fnref:p156-2" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-3">
+<p>iv. 2. 25.&#160;<a class="footnote-backref" href="#fnref:p156-3" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="inference-and-comparison.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. INFERENCE AND COMPARISON">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. INFERENCE AND COMPARISON
+</div>
+</div>
+</a>
+<a href="the-nature-and-authority-of-speech.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. THE NATURE AND AUTHORITY OF SPEECH">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. THE NATURE AND AUTHORITY OF SPEECH
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

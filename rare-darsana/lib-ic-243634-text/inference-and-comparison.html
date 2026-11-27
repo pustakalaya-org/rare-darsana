@@ -1,0 +1,971 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-243634-text/inference-and-comparison.html">
+<link rel="prev" href="perception.html">
+<link rel="next" href="logical-errors.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. INFERENCE AND COMPARISON - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-inference-and-comparison" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. INFERENCE AND COMPARISON
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Logic and Atomism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-and-development-of-the-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ORIGIN AND DEVELOPMENT OF THE SYSTEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-syncretism-of-the-schools.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SYNCRETISM OF THE SCHOOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-and-error.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. KNOWLEDGE AND ERROR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="perception.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PERCEPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. INFERENCE AND COMPARISON
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="inference-and-comparison.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. INFERENCE AND COMPARISON
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-inference-and-comparison" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 INFERENCE AND COMPARISON
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="logical-errors.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LOGICAL ERRORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-and-authority-of-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE NATURE AND AUTHORITY OF SPEECH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dialectical-categories.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE DIALECTICAL CATEGORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ontology.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. ONTOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE PHILOSOPHY OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-spirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PHILOSOPHY OF SPIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-existence-and-nature-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE EXISTENCE AND NATURE OF GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+ENGLISH INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANSKRIT INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-inference-and-comparison" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 INFERENCE AND COMPARISON
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-inference-and-comparison">Chapter 5: INFERENCE AND COMPARISON<a class="headerlink" href="#chapter-5-inference-and-comparison" title="Permanent link">&para;</a></h1>
+<h2 id="51-inference-and-comparison">5.1 INFERENCE AND COMPARISON<a class="headerlink" href="#51-inference-and-comparison" title="Permanent link">&para;</a></h2>
+<p>— -" velopment of the topic included the removal of these members which in the conclusion have, as his commen­ tator observes, no just place but pla a part in the dis­ cussion of a topic.</p>
+<p>These are the desire to know (jijnaad), the doubt (samqaya), the belief in the possi­ bility of a solution (qalcyaprapti), the purpose in view in attaining the conclusion (prayojcina), and the removal of doubt (samcciya-vyuddsri). With its full ten members we have before us in miniature the course of the kind of discussion which preceded the development of formal investigation of the logical process, and we can recognize the substantial improvement involved in omitting all that did not directly bear on the attainment of the conclusion.</p>
+<p>In the later logic of the schools the scheme of Gautama is illustrated by the formal syllogism</p>
+<p>The hill is fiery</p>
+<p>Because it has smoke</p>
+<p>Whatever is smoky is fiery, like a kitchen</p>
+<p>So is this hill (smoky) Therefore is the hill fiery.</p>
+<p>The argument, therefore, rests on a general assertion of the concomitance (vyapti) which exists between smoke and fire.</p>
+<p>But can this generalization be attributed to Gautama himself?</p>
+<p>The answer must assuredly be in the negative. The only principle laid down by Gautama is as follows2: The reason proves what is to be estab­ lished through its similarity with the example, not through dissimilarity.</p>
+<p>The example has the charac­ teristics of the thing because of its similarity with it or has not the characteristics, because of dissimilarity. i<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">1</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">2</a></sup> It is impossible to resist the conclusion that the third member of the syllogism is nothing more than an example, and that the original process knew no formu­ lation of a genera] rule.</p>
+<p>This conclusion is supported not merely by the fact that the term example is only with great difficulty to be reconciled with a real general proposition, but by the form of the syllogism in its fourth and fifth members, which run in the original: ‘ Thus is this ’ (tat,ha cdyam), ‘ Therefore thus (is it) ’ (tasmdt tatlid).</p>
+<p>The summing up in the application is expressly said by Gautama to be dependent on the example, and this is entirely borne out by the word thus ’ which can only be referred to the word ‘ as ’ in the example ‘as a kitchen’ (yathd mahdnasah) as the example originally ran.1</p>
+<p>Similarly the ‘thus’ in the fifth member of the syllogism is only to be explained as a reference to the ‘ as ’ of the third.</p>
+<p>In both cases, however, if the third member had the full form which t possesses in the later system, the inference would be unintelligible.</p>
+<p>With this conclusion accords perfectly the literary use of the syllogism : the last two members are not used, and the third appears merely in the reduced iorm of the example, while in Yatsyayana, where, if it had existed, the general proposition would have been expected to appear it is never found ; although he frames oany syllogisms especially in Ahnika I of Book V in ‘ns commentary, the most that he does is to adopt the form: ‘It is observed that the kitchen has smoke and also has fire’.</p>
+<p>The fact that reasoning can only be by means of a general proposition had thus not yet been •ppreciated in the school, for this reasoning still was h'°m particular to particular by analogy in the manner [•proved by J. S. Mill.</p>
+<p>The origin of the syllogistic<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">3</a></sup> ■'ii' form can then be recognized as arising from the effort to expound a proposition to another : the proposition is stated; the reason for it is asked; the ground is given; its validity is called in question; an example familiar and therefore cogent is adduced, and the similarity of the subject to the example is emphasized, and the con­ clusion is finally drawn.</p>
+<p>It is characteristic of the conservatism of the schools that the scheme was retained long after it had ceased to be the real form of the reasoning employed.</p>
+<p>The other important contribution by Gautama to the theory of the syllogism is contained in the solitary aphorism1 devoted to the conclusion, which thus fares badly compared with the members of the syllogism to which eight aphorisms are devoted, while fallacious reasons have six.</p>
+<p>There inference is declared to be dependent on pei’ception (lat-purvdkam), and to be of three kinds—purvavat, qesavat, and sdmdnya.to dystam. These phrases are in themselves hopelessly obscure, and Vatsyayana gives two explanations of fundamentally different character, a fact which may be interpreted either as indicating that even before Gautama there were different views prevalent in the school, or that there intervened a considerable interval between Gautama and his follower, during which conflicting interpretations of his aphorisms had come into vogue. According to the first of these interpretations inference purvavat, ‘ as formerly ’, is inference from cause to effect: thus from the sight of clouds it is inferred that rain will fall. Inference eesavat is from effect to cause, as when from the swelling river it is inferred that rain has fallen. i ^ ^ ^ rciice sdmdnyato drsta is illustrated by such a case, differing from the two previous as that in which from observing the different positions assumed in the course. of the day by the sun we conclude by analogy of ordinary motion that it moves, although such motion is not open to our perception.</p>
+<p>The second explanation offered by Vatsyayana makes yurvavat an inference based on previous experience of the concomitance be­ tween two things, such as smoke and fire, which we still therefore accept later on when we no longer have the actual perception of the concomitance before our eyes. Qesavat is proof by elimination; thus sound can be proved to be a quality by showing that it must be either a substance, quality, or activity, and that it can be neither the first nor the last, and therefore must be the</p>
+<p>Sdmdnyato drsta is an inference in which, the second. relation between the reason and the consequence not being a matter of perception, something which is not perceptible is proved to exist by virtue of the abstract similarity with something else of the reason, a definition which is rendered more intelligible by the instance adduced which shows that the self or soul is proved to exist by the fact that desire, &amp;e., are qualities, and that qualities must abide in some substance, namely, the self. It is doubtful whether either of these theories has any claim to represent the true state of affairs, for in an obscure aphorism in a later part of his work1 Gautama refers to objections to inference based on the fact that'it sometimes misleads: thus to the argument that, if we see a river swollen, we infer that there has been rain may be objected that the cause may be an embankment;<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">4</a></sup></p>
+<p>the argument that, if we see ants carrying off their eggs, we infer there will he rain, may he objected that the real cause is that some one has damaged their nest, while, if we infer from the scream of a peacock the coming of rain, we may really he hearing a human cry, from which no such inference can be drawn.</p>
+<p>It can scarcely he denied that the three instances given must he deemed to correspond with the three forms of inference previously defined, and in that case it is clear that to Gautama inference purvavat is from the later to the earlier, from the effect to the cause, and that vice versa inference qesavat is from the earlier to the later, hut the precise sense of sdmdnyato drsta must remain obscure, perhaps denoting similarity as a basis of inference. is difficult to doubt, however, especially in view of the tradition and the use of the phrase later, though in a different context, by Prapastapada, that the term applied to some abstract form of reasoning in which perception could not directly be applied. This conclusion receives reinforcement from the further development given to the scheme at some later period, for which we have the solitary testimony of Vacaspati Mi^ra in his exposition of the Samkhya system.1</p>
+<p>The decisive advance made is that the three forms are reduced to two classes: the first of these styled direct (vita) comprises purvavat and sdmdnyato drsta; the second styled indirect (avita) is comprised by qesavat.</p>
+<p>The latter is a means of proof by elimination, and is used to establish, for example, the Samkhya doctrine of the pre-existence of the effect in the cause; the clay and the pot arc one, because neither the relation of union or separation between them is possible : for, if they were different, then they must either be in a relation<sup id="fnref:p90-1"><a class="footnote-ref" href="#fn:p90-1">5</a></sup> or union like the pot and its contents, or m one of separation, like two mountains; neither of these con­ ditions is the case ; therefore clay and pot are one.1 the same way the existence of the soul is established by the argument that if it did not exist there would be no self consciousness, which is manifestly contrary to fact. Between the two forms of direct proof the difference consists in the nature of the knowledge which results, not in the process itself. In pwrvavat that knowledge is concerned with a general principle which is perceptible; in aamanyato clrsta the peculiar nature of the knowledge involved lies in the fact that the general relation exists, but is not open to perception (adrstci&amp;ialalcsana-samdnya as opposed to dr8tasvalalcsana*8armdnya).2</p>
+<p>The form of inference purvavat is of minor importance to a system which is concerned with higher things than those of sense: the other form of direct proof is invaluable to establish such things as the existence of the soul.</p>
+<p>All that has the characteristics of joy, sorrow, and confusion, it is argued, is guided by another, like a chariot by the iriver; all the world has these characteristics; therefore all the world has a ruler.</p>
+<p>Or, again, thus we can prove that the perception of colour requires sight; perception °f colour requires an instrument, namely sight, for it is an activity ; every activity requires an instrument, as lelling trees requires an axe ; perception of colour is an • ctivity; therefore perception of colour requires an instrument.</p>
+<p>The skilled use made of the arguments is bvious, but it must remain doubtful to what school is to be ascribed the adaption to this end of the older</p>
+<p>It is plain that it existed ivision of the Nyaya. before Vacaspati Miera, and it may be" that it was devised by some member of the Nyaya before it was<sup id="fnref:p91-1"><a class="footnote-ref" href="#fn:p91-1">6</a></sup><sup id="fnref:p91-2"><a class="footnote-ref" href="#fn:p91-2">7</a></sup> "^ adopted by some adherent of the Sarnkhya. The failure of the doctrine to become accepted in either school is clearly remarkable, for it plainly offered a convenient means for giving effect to the traditional theory more explicitly than was done by the contending view of its significance. But, of course, it would be a mistake to seek to find in it the parallel of the distinction between induction and deduction in the terminology of formal logic1: the character of the reasoning corresponds strictly neither to deduction or induction, and the dis­ tinction between these two forms, in itself of no ultimate importance, is not reproduced in any form of the Indian doctrine.</p>
+<p>To Gautama it is clear the distinction could not possibly have occurred, content as lie was with reasoning by analogy from particular instances. The terminology of Gautama and of Vatsyayana naturally reflects the stage of their researches: the normal terms of the later logic, paksa, palctsadharmatci, vydpti, anvaya, vyatireka, and pardmarqa, are unknown to the Sutra, and the term sadhya,8 which later denotes the conclusion to be proved of the subject, has the not unnatural sense of the subject itself as that of which an attribute is to be established. If the eai’ly Nyaya school had made little progress in the scientific examination of its subject, it is not sur­ prising that Kanada, whose interest was essentially in reality, has little to add to the doctrine of inference. The fact that he mentions in the chief passage in which he touches on the matter the technical term avayava,1 2 3 which denotes a member of the syllogism, and in the<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">8</a></sup><sup id="fnref:p92-2"><a class="footnote-ref" href="#fn:p92-2">9</a></sup><sup id="fnref:p92-3"><a class="footnote-ref" href="#fn:p92-3">10</a></sup> context has the meaning example, is a clear mchcation that he contemplated logical doctrine much as it stands in Gautama. His own interest is devoted to a statement of the real relations which afford the basis of the logical relation between reason and consequent.</p>
+<p>They are enumerated as cause and effect, conjunction, opposition, and inherence: inference can be from the effect to the cause or vice versa.</p>
+<p>2. Pracastapada and Digndga.</p>
+<p>In Pra§astapada’s exposition 1 of Kanada’s doctrine of inference an advance of first rate importance is made. The attempt at an exhaustive enumeration of real rela­ tions as a basis for inference is abandoned in favour of the wider conception of concomitance (sdhacarya in his terminology, as opposed to the later vydpti) between the ground (sahacarita, avinabhuta, later vydpta or vyopya) and the consequence.</p>
+<p>He does not, however, admit that this is an innovation; he claims that Kanada’s list of real relations is not intended to be complete but illustra­ five, every form of relation being meant to be included. His own doctrine is simple2; if anything is indissolubly connected with another in time or space it is legitimate for us, finding ourselves confronted with one of the two, to conclude the existence of the other also. The affirma­ five judgement is therefore analysed as follows : a man first takes cognizance of the connexion of fire and smoke expressed in the propositions, * Where there is smoke, then there is fire; in the absence of fire there is no smoke and when he sees smoke so as to have no doubt of its existence, he proceeds to conclude the presence of<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">11</a></sup> .ffl^nre.</p>
+<p>There is no departure from the realism of Kanada, but the precise list of real relations which he expounded has proved to be too limited to meet all needs, and a more general relationship has been propounded, which covers such cases as the appearance of one set of lunar mansions at the setting of the other, or the inference of the presence of water from the sight of cranes.</p>
+<p>In close connexion with the new conception stands the account given by Pratjastapada of the conditions for the validity of the reason or middle term as a means of proof.</p>
+<p>In his account he cites1 as a view of Kacyapa the rule that ‘ that middle term is capable of producing. a correct conclusion which is connected with the major, present in similar cases, and absent in dissimilar cases’, a classification on which a theory of fallacies is based. This theory goes, it is certain, far beyond Kanada who knows two kinds of fallacy only, but later tradition assumes that Kacyapa2 is a reference to Kanada by his family name, and it may be regarded as proved that Pra9astapada intends us to accept the view set out as Kanada’s.</p>
+<p>What remains doubtful is whether in this he is deliberately attributing to the Sutra a view, which he desired to read into it, or whether the process of change dates from before his time.</p>
+<p>It is a point in favour of the latter theory that he himself puts forward four classes of fallacy, but this is not of decisive weight. is of importance, however, that, concomitantly with the doctrine of defects of the middle, appears one of defects of thesis and conclusion, a treatment which is almost peculiar in the school to Praoastapada. A further important innovation is the appearance of the distinction, wholly unknown to Gautama and Kanada, of the process of inference for one self (svu nic-<sup id="fnref:p94-1"><a class="footnote-ref" href="#fn:p94-1">12</a></sup><sup id="fnref:p94-2"><a class="footnote-ref" href="#fn:p94-2">13</a></sup> is one which is accepted by the syncretist school, though lot adopted by commentators on the Nyaya like Uddyotakara and Vacaspati Micra, who remain faithful to the texts they explain. It is clear that for him the inference for oneself was the only true form of inference: after defining it, he proceeds to show that the other means of proof beside perception and inference allowed by the Nyaya and Mimansa schools have no claim to separate rank, and can be included in inference.</p>
+<p>This form of inference he divides into two classes,1 in contradistinction rom the three which the Nyaya set up, namely clrsta and 8dmdnyato drsta.</p>
+<p>The former is the form of infer­ ence, when the middle term and conclusion2 are not heterogeneous; the latter is the form when they are heterogeneous, and the result depends on an idea common to the reason and the conclusion.</p>
+<p>The distinction, though far from clearly expressed, is evidently between matters of inference which fall under the sphere of sense perception, and those which escape that test, and therefore must rest on abstract reasoning.</p>
+<p>The definite acceptance of this doctrine by the Vai9e.sika stands in harmony with the acceptance in place of the crude realism of Kanada of the wider idea of logical connexion, with a more vaguely conceived physical counterpart. The inference for another is definitely identified with the five-member syllogism, which in Gautama forms a category, and is not classified formally as a means of proof, though inference itself is so classed.</p>
+<p>The names<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">14</a></sup></p>
+<p>live members, however, differ from those given m</p>
+<p>They appear as pmtijnd, apadeca, the Nyaya school. nida/rcana, upasamdMna, and pratyamndya, the first alone therefore coinciding with the Nyaya names.</p>
+<p>It is not probable that the new terms were the invention of Pracastapada; the second, the name for the reason, is given by Kanada1 himself.</p>
+<p>The different terminology may be interpreted as denoting some measure of inde­ pendence of the Nyaya in the development of logic in the Vai9esika school, but too much stress cannot be laid on this conclusion; the influence of the Nyaya is plain on Pra£astapada; he divides the example into the two cases of similarity and dissimilarity,1 2 which precisely reproduces the older division of the Nyaya and follows its precise terminology.</p>
+<p>But the treatment shows one great distinction which is the inevitable result of the new conception of invariable concomitance. In the third member of the syllogism the principle is expressly set out, and the example sinks to the level of an illustration, though not until the last days of the schools was the further step taken and the example omitted as super­ fluous.</p>
+<p>With these changes the whole system of the Nyaya appears transformed; what was a mere technical discipline has been changed into a deliberate effort to formulate the principles involved in inference, and the result achieved is largely adhered to by the following authors of both schools.</p>
+<p>As yet, however, the terminology of Pra9astapada differs largely from the later norm : nothing shows this more clearly than his avoidance3 of the terms vydpti, vydpalca, and vydpya, or paksa, vipnksa and<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">15</a></sup><sup id="fnref:p96-2"><a class="footnote-ref" href="#fn:p96-2">16</a></sup></p>
+<p>though the ideas with which later these terms are connected arc, as has been seen, familiar to him; a'iivaya and vyatireha occur once1 each only; the doctrine, later a commonplace, of kevedanvayin and kevalayyatirekin is not accepted, and sadhya is still sometimes 2 used for the subject of the syllogism.</p>
+<p>^ hat, it is natural to ask, were the causes which produced so great a development in the analysis of the logical process? The assumption that the growth of logical doctrine took place without external influence within the school itself is prima facie natural, and has been strongly maintained.</p>
+<p>But there are substantial argu­ ments which may be adduced to prove that the contrary " as the case, and that the new development of Indian °ftic was directly caused by the influence of the Yogacara or idealist school of Buddhism, and in particular of the logical Writings of Dignaga.</p>
+<p>That scholar directed against Vatsyayana a strong attack, to which a reply in due course came from Uddyotakara; to Uddyotakara an answer was given by Dharmaklrti, whose Nydyabindu expresses the views of Dignaga, and who was fortunate to find a commentator of capacity in Dharmottara whose ^ ydyabindu-tika is happily extant along with the work on which it comments.</p>
+<p>Dignaga’s own works3 are preserved, so far as they are extant, in Thibetan transations: among them were the Pramdnasamuccaya with a commentary by the author himself; the Nydyapntveca; 4 the Hetucalcrahamarw5; the Alambanapa- 11 vsd, with his own commentary, and the Pranianacastrcvpraveqa, and enough is known of them to confirm m view that the Nyayabindu expresses with adequate<sup id="fnref:p97-1"><a class="footnote-ref" href="#fn:p97-1">17</a></sup><sup id="fnref:p97-2"><a class="footnote-ref" href="#fn:p97-2">18</a></sup></p>
+<p>racy his tenets.</p>
+<p>Some of his precise arguments an; also given in Uddyotakara’s commentary, the attribution to Dignaga being vouched for by Vacaspati Micra, ; o that it is possible to form a definite view of his contri butions to logical theory. The date of Dignaga is obviously of the greatest importance for this question, but it is involved in obscurity.</p>
+<p>The tradition of his life preserved in th&lt;- Thibetan Lama</p>
+<p>Taranatha’s</p>
+<p>History of Buddhism ascribes his place of birth to Kahci, now Conjeeveram in the Madras Presidency, and makes him the son oi a Brahman.</p>
+<p>Taught by Nagadatta of the Vatsiputrlvu sect, he became expert in the doctrines of the Hinayan.; school of Buddhism, but later acquired from his teacher Vasubandhu, the brother -of Asanga, knowledge of the doctrines of the Mahayana school and in special of the idealism (Vijnanavada) of which Asanga and Vasubandhu were the leading representatives.</p>
+<p>He defeated his opponents in disputes at Nalanda, travelled widely in Maharastra and Orissa, and finally died in the latter country. If the record has any claim to truth, it enableus to aasign to Dignaga a date shortly after the jlovv of his teachers, and in fact on the strength of arguments, which seem to make a . t&gt;. 480 a plausible date for Vasu­ bandhu, Dignaga has often been assigned to the early part of the sixth century A. d !</p>
+<p>This view, however, can hardly now be maintained, for there are strong reasons to suppose that Vasubandhu can more safely be dated in the first half of the fourth century a.d.1 2 so that Dignaga may have flourished before A. D. 400.</p>
+<p>A famous ve -e of the Meghaduta 3 has been interpreted by the ingenuity<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">19</a></sup><sup id="fnref:p98-2"><a class="footnote-ref" href="#fn:p98-2">20</a></sup> ; X^w^gQinmentators as a reference to the logician’s heavy hand, and, if the tradition is accepted, it would tend to confirm the date suggested for Dignaga, since Kalidasa is more probably to be dated at the end of the fourth than of the fifth century. But there is no cogent ground ior accepting the tradition.</p>
+<p>It is, however, clear that, so far as chronological grounds go, there is nothing to prevent the supposition that Prafastapada was indebted for his system largely to Dignaga, whose fame is attested not merely by the attacks of the Nyaya school, but by the onslaught of Kumarila Bhatta, the famous Mhnansist, and his commentator Parthasarathi Mi&lt;jra, and the of Jain writers like Prabhacandra and criticisms Vidyanatha.</p>
+<p>The Prumaaasamuccaya in his treatment of topics already presents a close similarity to Pranastapikla. is divided into six chapters, the first dealing with per­ ception ; the second with inference for oneself; the third with inference for another; the fourth with the three characteristics of the reason or middle term and the claim of comparison to be a separate means of proof, which is disallowed; in the fifth verbal testimony is similarly rejected ; and in the last the parts of a syllogism</p>
+<p>The Hetucakmhamiru contains an in­ are treated of. teresting examination of the different forms of syllogism with a view to determine which are valid, and the Pydyapraveca illustrates fully the different forms of fallacy. The essence of the doctrine of Dignaga is the exposi­ tion of a theory of logic, in modification of the established doctrine of the Nyaya, to harmonize with the funda­ mental idealism of the school of Asanga.</p>
+<p>The views of Asanga were historically a modification of the extreme scepticism and nihilism of the doctrine of vacuity (qunyaviulu), which is associated with the name of 5r;.-^Na'farjiina.1 While Nagarjuna deduced from the utter incompatibility of our ideas that there was no reality either beyond them or in them, the new doctrine was compelled to admit that so radical a doctrine contra­ dicted experience too widely to be acceptable, and it fell back on the theory that, while there were no realities external to the mind, nevertheless thought itself was not unreal, though in accordance with the essential tenets of Buddhism they could not admit the existence of a soul or self. This thought for them assumed two forms: consciousness proper (alaya-vijndna), which lasts until the individual reaches Nirvana, and which serves in lieu of the substantial soul, and the thoughts of the individual about things (pnwrtti-vijftana).1 2 *</p>
+<p>It seems, however, that Dignaga s ’ logic went beyond this standpoint: his doctrine of perception manifests elements which are not in harmony with the view that all reality is thought. As has been mentioned, he distinguished perception sharply and definitely from imagination, and declared that what it gave was what was without name, class, &amp;c., an idea which recurs in the indeterminate perception</p>
+<p>Whereas on a strictly idealistic theory of the schools. in the ultimate issue perception should not have remained distinct from other mental processes,4 he appears to have held the view that in it man came into contact with a reality which though lasting but an instant ([ksana) was in truth real (vaetw, parmn&amp;rthasat), but at the same time, because of its momentary character, was<sup id="fnref:p100-1"><a class="footnote-ref" href="#fn:p100-1">21</a></sup><sup id="fnref:p100-2"><a class="footnote-ref" href="#fn:p100-2">22</a></sup><sup id="fnref:p100-3"><a class="footnote-ref" href="#fn:p100-3">23</a></sup><sup id="fnref:p100-4"><a class="footnote-ref" href="#fn:p100-4">24</a></sup></p>
+<p>C1 knowable.</p>
+<p>For the actual formation of any idea, to the datum of perception or sensation there fell to be added the working- of imagination ( v ih a lp a ) , a conception w iich is, certainly not without justice, to be compared ^ itli the Kantian doctrine. In a similar strain Dharmakirti develops a doctrine of perception which he defines, i ~c Dignaga, as distinct from imagination, but qualifies as without error (abhranta)}</p>
+<p>In perception there is a tv o-fold object, that which is immediately apprehended, 01 contributed by the datum (grdh.ya), and that which I’csults from the operation of thought (niqcaya) set to ■work by the force of the apprehension.</p>
+<p>The first corre­ sponds to the momentary element, the second to the Rories oi momentary impressions (Jcsana-samtdna) as they are worked up by thought into a unity, and this js hat is known, not the momentary impression which les beyond knowledge.2 According to the proximity or remoteness of an object of perception the perception varies: tins is its peculiar characteristic (sva-laksana), and proves it to be a reality (pa.ramarthasat), and it shows that it possesses practical efficiency. In this view there is further advance towards an assertion of the reality of something beyond thought, but the position is not inconsistent with that of Dignaga; 3 and it is clearly analogous to the view of the Vaibhasikas, who appear in e /Sarvadar^anasamgi'aha as adopting the terminology of Dharmaklrti. 1 oi Dignaga, therefore, the whole of knowledge, espite its contact at one point with an unknowable reality, iS made up of ideas involved in both perception<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">25</a></sup><sup id="fnref:p101-2"><a class="footnote-ref" href="#fn:p101-2">26</a></sup> d inference : these ideas arc the product of our mental activity (prapanarakti, pmpah:t.-vyd/para)? and are not</p>
+<p>In a passage happily created by any external cause. preserved for us by Yacaspati Migra2 lie denies emphati­ cally that there can be any real thing indissolubly con­ nected which can be the logical ground of anything, since the relationship of logical reason and consequent does not depend on external reality, but on the relation­ ship of attribute and subject which is a creation of the mind.</p>
+<p>The ideas thus obey laws of connexion not imposed by reality, hut by the action of our own thought (buddhy-amdha, niccaydncclha •°'), and thus a priori in character. The nature of these laws is further made explicit by the division of the syllogism on the basis of the relations of identity, cause, and negation.</p>
+<p>It is impossible to ignore the principle underlying this division : it corresponds to a classification of judgement based on the relation of subject and attribute, first into positive (vidhi) and negative (anupalabdhi — proivsedha), while the positive judgement is then divided according as it is based on identity, i. e. is analytic (svabhdvanumdna), or is based on causality, empiric (hdryanumdaa). Re­ duced to a Kantian form we can recognize, without too much pressing, the ideas a priori of substance and attribute, being, non-being, identity, and cause, a list which has sufficient affinity with the Kantian categories to be more than a mere curiosity of speculation.</p>
+<p>All<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">27</a></sup><sup id="fnref:p102-2"><a class="footnote-ref" href="#fn:p102-2">28</a></sup></p>
+<p>(leas or the objects which we know are indissolubly linked with one another, since they are either inferable 1 lom them by means of analysis, or related as cause and effect.</p>
+<p>The real relations between the unknown things w hich be beneath our knowledge are indifferent to us, „ ari(l have no part in forming our ideas.1</p>
+<p>Tlie division of the syllogism in this way is not lccouled of Dignaga and by Sure9vara1 2 is expressly attributed to Dharmakirti.</p>
+<p>This view is confirmed by a passage from Dharmakirti quoted by Qridhara,3 where A is said: ‘ The rule according to which there exists an indissoluble connexion between ideas or objects does not arise from observation or non-observation, but from the laws of causality and identity, which have a universal application.</p>
+<p>There is, of course, nothing inconsistent here with the view of Dignaga, which rather acquires greater precision by the new matter thus added.</p>
+<p>The theory of the ideal nature of the indissoluble con­ nexion v liicli lies at the base of reasoning thus presented stands in close relation to the idealist view of the world of the ogacara school, and therefore there is a priori no ground for supposing that the idea was borrowed by Dignaga. from Prapastapada or from one of his predecess°is.</p>
+<p>In truth it is obviously easier given an idealistic hypothesis to conceive an indissoluble connexion which it lies in the power of the mind to impose than to arrive •it such a result from the standpoint of realism.</p>
+<p>How can it possibly be said on the basis of our imperfect experience that things are indissolubly connected ?<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">29</a></sup><sup id="fnref:p103-2"><a class="footnote-ref" href="#fn:p103-2">30</a></sup><sup id="fnref:p103-3"><a class="footnote-ref" href="#fn:p103-3">31</a></sup> x^^fflrt^Trajafitapada does not attempt to answer this problem the theory of a peculiar variety of .perception (jnanalajcsana) is a later effort to meet the need of an explana­ tion of how a universal connexion can be assumed from experience. A priori, therefore, it is more reasonable to assume that Pra?astapada owes the principle to a school in which it had a natural right to exist.1 The argument1 2 against this view that, had the Buddhists invented for themselves the concept of indissoluble con­ nexion they would never have set up the real categories of identity, causality, and non-existence, which on the other hand are comparable with the older Vaifesika li of Kanada, loses all its force when the true nature of these divisions is realized; moreover, the argument i. based on ignorance of the fact that the doctrine as it first appears in Dignaga has not this addition.</p>
+<p>There is, however, positive evidence that the intro­ duction of the idea of indissoluble connexion v,. recognized in the Nyaya school as due to Dignaga. Uddyotakara 3 carefully refutes a doctrine which attri­ butes the name of syllogism to the demonstration of something as indissolubly connected with something c1 by one who has certain knowledge. Uddyotakara object ■ that, as in the Buddhist view everything is indissolubly related to everything else, the knowledge in question of a thing as indissolubly connected is no more than kno - ledge sans phrase, and not inference.</p>
+<p>Now not only have we the assurance of Yacaspati4 that Uddyotakarc’s criticisms are usually directed against Dignaga, but i o actually assigns the doctrine impugned to that authority,<sup id="fnref:p104-1"><a class="footnote-ref" href="#fn:p104-1">32</a></sup><sup id="fnref:p104-2"><a class="footnote-ref" href="#fn:p104-2">33</a></sup><sup id="fnref:p104-3"><a class="footnote-ref" href="#fn:p104-3">34</a></sup><sup id="fnref:p104-4"><a class="footnote-ref" href="#fn:p104-4">35</a></sup> x^!^wj^n explains that it stands in close relation to his theory of knowledge, which admits as the basis of reasoning the power which the understanding has to create its own objects, distinguishing in them the aspect of subject and attribute, while not dealing with real relations. It is significant that here and elsewhere Uddyotakara1 admits that there are exceptions to the rule of indis­ soluble union even in the case of smoke and fire, since not only does fire occur without smoke, as is generally admitted, but also smoke without fire, which contradicts the fundamental assumption of the stock syllogism of the schools. In yet another place Uddyotakara,1 2 dealing with inference from effect to cause, discusses and rejects the idea of indissoluble connexion, and Yacaspati 1 again attributes the doctrine to Dignaga, and emphasizes its accordance with the Buddhist theory of knowledge. There is also a significant verbal similarity in the account of indissoluble connexion given by Pra^astapada* with that of Dignaga as reported by Uddyotakara. In Dignaga5 * and in Dharmaklrtic' we find clearly expressed the three conditions which must be fulfilled by the middle term if the syllogism is to be correct, the conditions being further used for the purpose of explain­ ing the classes of defective middle term. We find the fact recognized clearly in Uddyotakara,7 who criticizes the doctrine evidently, as Vaeaspati8 assures us, as he found it in Dignaga himself.</p>
+<p>The formula runs, ‘ The middle term must be present in the subject, also in similar cases, and be absent in dissimilar cases.’ The<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">36</a></sup><sup id="fnref:p105-2"><a class="footnote-ref" href="#fn:p105-2">37</a></sup><sup id="fnref:p105-3"><a class="footnote-ref" href="#fn:p105-3">38</a></sup><sup id="fnref:p105-4"><a class="footnote-ref" href="#fn:p105-4">39</a></sup><sup id="fnref:p105-5"><a class="footnote-ref" href="#fn:p105-5">40</a></sup><sup id="fnref:p105-6"><a class="footnote-ref" href="#fn:p105-6">41</a></sup><sup id="fnref:p105-7"><a class="footnote-ref" href="#fn:p105-7">42</a></sup><sup id="fnref:p105-8"><a class="footnote-ref" href="#fn:p105-8">43</a></sup> •ferine objects that the language should have made it clear that the middle term must be present in the whole extent of the subject, and not in part alone ; that, while it must only appear in similar eases, it need not appear in each of them ; and that it must be absent from all dissimilar cases.</p>
+<p>The nuance indicated is expressed in Sanskrit by the word eva, and Vacaspati assures us, what would otherwise be plausible, that the formulation of the doctrine of the three conditions has been affected by the Buddhist doctrine of the negative or rather relative signification (apohu) 1 of words.</p>
+<p>On this view a word has not the powrer (qakti) attributed to it by the Mhnahsa to communicate to objects the verbal form under which we conceive them, or to express the rea nature of anything: it merely serves to distinguish if from other things, and in a proposition, in view of the necessity of making clear the precise implication of terms, it is usual to append eva to the word to which special significance attaches as a mode of reminding the hearer or reader of the need of attending to the implica-</p>
+<p>Now it is recorded that in this special case cation. Dharmakirti criticized Dignaga, apparently because the latter held that one eva was sufficient to bring out the full implication of the rule regarding the three conditions of the middle term, while Dharmakirti hold that in each case the important term must be stressed in this manner, and in face of this fact Uddyotakara’s criticism reveals clearly its Buddhist origin, which is the less surprising since we now know that Dharmakirti and the Uddyotakara were contemporaries.</p>
+<p>Yet a further proof of the dependence of Pra9astapada on Dignaga tnay be derived from the fact that the . 'Sties', distinction of reasoning for oneself and reasoning for another, which gives syllogism, is present in Dignaga, and is expressly stated by Dharmottara in his com­ mentary on Dharmakirti1 to have been introduced by him, and to stand in relation to his theory of the function of language in knowledge. Denying as Dignaga did the authority of either the sacred scriptures or even of a master, he reduces the authority of verbal testimony</p>
+<p>In the Pramanusamuccaya 2 the to its true character. rejection of verbal testimony as a separate and inde­ pendent source of knowledge is based on the argument: does credible testimony mean that the person averring it is credible, or that the testimony is credible ?</p>
+<p>If the former, it is mere case of inference from the credibility of the speaker: in the latter, it is a case of perception. In the work of Dharmottara3 the same view of the credibility of testimony is emphasized in a new form; testimony is a product of the true external fact, with which it is immediately connected. Thus the syllogism, in so far as we draw from it true knowledge, is not a source of knowledge by reason of its words, but by reason of the facts on which these words rest: a syllo­ gism, therefore, is a source of knowledge only in a metaphoric sense (aupacanka), for it is the facts, not the words, which are the source of knowledge. Pracastapada’s debt to Dignaga in this regard is clear, despite his slight change in terminology,4 which may legitimately be attributed to a desire to conceal his borrowing, for he retains in practice, if not in theory, verbal testimony as a separate means of proof, while adopting the principle<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">44</a></sup><sup id="fnref:p107-2"><a class="footnote-ref" href="#fn:p107-2">45</a></sup></p>
+<p>listinction between reasoning for oneself and reason­ ing for another, which in truth rests on the fact that verbal testimony is no true-means of proof at all.</p>
+<p>The same dependence of Prac;astapada on the Buddhist logic can be traced in detail in the doctrine of fallacies, and it is significant that he alone accepts the fallacies of the subject and of the example which play a marked part in the logic of Dignaga.</p>
+<p>Nor is it fanciful to ascribe to the same influence the adoption by Pra&#36;astapada of the form of exposition which he uses, and which makes no effort in the manner of Vatsyayana to follow the order of the text of the original Sutra.</p>
+<p>So deeply indebted was Pracastapada to Dignaga that to ascribe this point also to his influence is natural and convincing.</p>
+<p>To preserve the theory of the priority in invention of the conception of invariable connexion to the Vaifesika school we should be compelled to postulate its appear­ ance in that school at some period before Dignaga, and assume that the tradition of its discovery had been lost so early that Vacaspati Miijra found no trace of it in the works which he could use in compiling his ti’eatise on the Nyaya.</p>
+<p>The conjecture, in the absence of any positive evidence, would be unsatisfactory, and the originality of Dignaga is supported by the fact that we can trace in his immediate predecessors an interest in the pi'oblein which suggests that it formed the subject of investigation to an extent likely to result in the precise formulation of the true doctrine.</p>
+<p>Thus from Chinese sources we know that Maitreya, who is stated to have been a teacher of Asanga, framed the syllogism as follows: Sound is non-eternal Because it is a product Like a pot, but not like ether A product like a pot is non-eternal Whereas an eternal thing like ether is not a product.</p>
+<p>gii himself framed the fourth and fifth of these es differently so as to run</p>
+<p>Because a pot is a product, it is non-eternal; so is sound because it is a product</p>
+<p>Therefore we know sound is non-eternal.1</p>
+<p>I o Maitreya, therefore, the argument was simply from nstance to instance : the form accepted by Asanga, though it still is based on the example, shows a clear * ffect to attain the general principle which alone is effective as a reason.</p>
+<p>In Dignaga’s 2 formulation the syllogism runs:</p>
+<p>The hill is fiery</p>
+<p>Because it has smoke</p>
+<p>All that has smoke is fiery, like a kitchen, and what­ ever is not fiery has no smoke, like a lake. &gt; he retention by Dignaga of the homogeneous and heterogeneous examples is interesting: . it recalls the rule of Gautama, and is re-echoed by Pra^astapada.'-</p>
+<p>A further step is taken by Dharmaklrti,4 whose ex­ position in the Nyayabindn is divided into three parts only in lieu of the six of the Prumnmsamuccaya, namely, perception, inference for oneself, and inference for another.</p>
+<p>He maintains that the example is no real part of the syllogism, since it is implicit in the middle Cllu‘</p>
+<p>In the reasoning ‘ The hill is fiery, because it is smoky, like a kitchen ’, the term ‘ smoky ’, which implies foe, includes a kitchen and other smoky things, and e example is all but unnecessary.</p>
+<p>Nevertheless the - ample has so far value in that it points out in a<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">46</a></sup> - "--'"' particular and therefore more impressive manner what is implied in the general proposition.</p>
+<p>With Dignaga and Dharmakirti the progress in logic made by the Buddhists appears to have come to a head: it was the logic of Dignaga which was carried to China by the famous pilgrim, Hiuen-tsang, who acquired it in the course of his long stay (a .d . 630-45) in India, and introduced into Japan by a Japanese pupil of his, the monk Dohshoh.1</p>
+<p>In India the Nyaya school was driven by the necessity of making headway against the new doctrine of the heretical school to revive the study of lo«-ic, the movement taking form in the elaborate commentary of Uddyotakara, in which he sought to refute Di£raa&lt;ni. The work, however, is not confined to this end: it takes into account, as was inevitable, the views of Pra^astapada on logic, and it marks a definite stage in the process of amalgamation of the schools.</p>
+<p>Dhar­ makirti answered Uddyotakara, but after him no new element of vital importance appears to have been intro­ duced into the study.1 2 The questions which have occupied the earlier writers were the subject of minute examination: difficulties real and fancied were developed and explained in abundance, and the doctrine received in Ganges’s TaUvucialumani its final form save in detail. It was in this shape that the doctrine passed into the syncretist school of Nyaya-Vai&lt;;esika; all of whom save Qivaditya accepted the Nyaya logic as the basis of their system without substantial change.<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">47</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">48</a></sup></p>
+<p>3. the Final Form, oj the Doctrine of Inference.</p>
+<p>Inference in the normal definition of the modern school1 is the proximate cause of the inferential judgement or know ledge (unumiti), and this knowledge is of a special chaiacter, distinct from that attained in perception. To Ruddhist logic - the distinction lies in the fact that per­ ception gives, though inexpressible in words, the peculiar character (sva-laksaua) of the momentary object, while inference deals with the ideal generality (sdmdnyaaltiaua), but this view is not, as has been suggested, that of the Nyaya.</p>
+<p>In the strict sense of the term, as Nddyotakara3 points out, the peculiarity of the object is inexpressible, lor all the terms denote at once gener­ ality, individuality, and form.</p>
+<p>Moreover,4 the doctrine ot perception insists that in it we grasp at once generality and individuality in the determinate form, which is the only one known to us, and all means of proof give us knowledge of generality, particularity, and that having</p>
+<p>The distinction between the knowledge we obtain ltj' by perception and that given by inference rests, there­ fore, on the fact that in perception we know the indi­ vidual in its concrete detail as well as its generality, &amp;c., hi inference we deal with generality, Ac., in an abstract orrn alone ; we have on the one hand before us the ciaekling fire ; on the other hand we infer the existence 0 fire past, present, or future as a generality connected *<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">49</a></sup><sup id="fnref:p111-2"><a class="footnote-ref" href="#fn:p111-2">50</a></sup> x^-w^with smoke, and the precise detail of the fire which causes the smoke never appears to us. As the nature of the knowledge obtained by inference differs from that gained in perception, so the inferential process differs from the process of perception.</p>
+<p>An in­ ferential judgement is defined as the knowledge which is due to reflection or consideration (paramcirca), and consideration in its turn is defined as the knowledge that the reason is an attribute of the subject and is invariably connected with the conclusion which is to be proved of the subject. The definition of consideration is of first importance in the doctrine of inference, and this is emphasized in an early doctrine recorded in Uddyotakara,1 which defines inference as consideration or re­ flection regarding the reason (lingci-paramarca). The process as explained by Ke9ava Miora is as follows : the first stage in the operation leading to inferential judge­ merit is the perception of the invariable connexion between smoke and fire, a result due to frequent observa­ tion of the concurrence of the two in a kitchen or else­ where. Then smoke is observed arising on the mountain. Thirdly, through remembrance of the relation which perception has established between the smoke and the fire, there arises reflection in the form that there is on the mountain smoke, which is always accompanied by fire, upon which supervenes the inferential judgement, &gt; The mountain is fiery The value of the conception of inference as a mental process is obvious, and is enforced with minute detail by the school.</p>
+<p>Merely to set the two premisses, 1 The moun­ tain is smoky; Smoke is always accompanied by fire ’, side by side, would amount only to the assertion of » perception actually present and the result of past per­ ception.1</p>
+<p>The second premiss again must be made an attribute inherent in the first, if there is to be any result, for the middle term or reason must be brought into direct connexion with the subject1 2 3 to be proved, if there is to be any inference.</p>
+<p>It is not enough that the in­ variable concomitance should bo made an attribute of the reason, as in fact of course it is true that the reason and consequence are invariably connected, but the mere fact is not enough for inference.</p>
+<p>There the knowledge of the concomitance must be simultaneous with the perception of the smoke on the mountain : in other terms, the con­ comitance must be an attribute of the perception of the smoke on the mountain and not of the smoke in itself. Similarly, from another point of view, stress is laid on the fact that the subject (paksa in the new terminology) cannot be a thing per se: it must be something regard­ ing which there is a desire to establish something else (sisadhciyisa), for only then does it come within the</p>
+<p>The desire may of course be for sphere of inference. one’s own sake or for the sake of some one else, and it does not matter that we may have the same knowledge from some other source, as long as we have the desire to establish it by inference. This recognition of the mental activity of inferring as the decisive feature in inference leads to an important discussion between the older and later schools as to the precise factor which is to be deemed the proximate cause °f inferred knowledge, or in other words what precisely ls to be deemed the inference as a process.</p>
+<p>The answer obviously depends in part on the meaning assigned to<sup id="fnref:p113-1"><a class="footnote-ref" href="#fn:p113-1">51</a></sup><sup id="fnref:p113-2"><a class="footnote-ref" href="#fn:p113-2">52</a></sup><sup id="fnref:p113-3"><a class="footnote-ref" href="#fn:p113-3">53</a></sup> ^ e ^ r o x im a te cause (karana).</p>
+<p>Its sense in the normal use of language is instrument, and therefore one definition of karana makes it to he a cause possessing an activity (vyap&amp;ravat Icaranam), that is to say a cause which, by means of its function or activity, produces a result. Accepting this definition two interpretations of what is the real cause of inferential knowledge are possible. the first place, the view, which is more or less clearly expressed by Kanada1 and emphasized in his commen­ tators, that the cause is the reason or middle term may be held, subject to the correction that the knowledge of the reason (linga-jnana,) must be substituted for the reason (linga). This view is, however, rejected for the obvious reason that mere knowledge of the reason pro­ duces no inference: it is only knowledge of the reason as existing in the subject and invariably concomitant with the consequence.</p>
+<p>In the stock example, mere knowledge of smoke as such or as existing on the mountain yesterday is no ground for the inference of fire on the mountain to-day: the smoke is gone and cannot, therefore, since it has ceased to be, become the instru­</p>
+<p>The other alternative which mental cause of anything. is the view of the older Nyaya, followed by Vi^vanatha/ is to treat the knowledge of the invariable concomitance as the proximate cause, assigning to it as its function the reflection (paramarca), which in that case must be regarded as consisting of the knowledge of the presence of the reason in the subject (paksadha/rmatajmna). The more recent theory is that adopted by Qivaditya/ iii. 1. 14; ix. 2. 1 ; PBh., p. 201 ; TA., p. 17 ; cf. lingadartana as one view in NV., p. 47; conceivably a reference to PSPM., p. 48.<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">54</a></sup> "-adopt the view that the cause is that which immediately and always precedes the effect: the reflection therefore which regards the middle term as an attribute of the subject and invariably concomitant with the consequence is, therefore, the cause of inferential knowledge, a view which is supported by an appeal to the facts of language: the term instrument applies naturally to some material thing which can possess an activity, not to know­ ledge whether of the reason or of the invariable con­ comitance. The view, however, which thus insisted on a mental activity as the essence of inference was not accepted universally : the Mimahsa adopted a view more akin to the concept of formal logic which sets the major and minor premisses side by side without insisting on the mental act of combination.</p>
+<p>But this view the Nyaya decidedly3 objected to, and definitely rejected, on the simple, but conclusive, ground that the mere setting together of propositions gave no result, and that equally the memory of the concomitance and the perception of the presence of the reason in the subject remained fruitcss, unless they coalesced in a single mental act. The essence of inference therefore rests on the invariable ■ concomitance (vycipti) between the reason or middle term (vyapya) and the consequence or major (vyapaha), terms which, if perhaps in origin having a real inference* are " eveloped as logical, for the school abandons any idea of netting out in detail the real relations at the basis of 1 nference.</p>
+<p>But reality5 underlies inference, and we must 1<sup id="fnref:p115-1"><a class="footnote-ref" href="#fn:p115-1">55</a></sup><sup id="fnref:p115-2"><a class="footnote-ref" href="#fn:p115-2">56</a></sup><sup id="fnref:p115-3"><a class="footnote-ref" href="#fn:p115-3">57</a></sup><sup id="fnref:p115-4"><a class="footnote-ref" href="#fn:p115-4">58</a></sup><sup id="fnref:p115-5"><a class="footnote-ref" href="#fn:p115-5">59</a></sup> ask, bow is tlic invariable concomitance known ? In the first place we must admit that mere observation of con­ comitance in a special case or a few cases is not enough for logical purposes: to attain certainty the knowledge of coexistence must be accompanied by the absence of knowledge of any contrary case, i.e. we must use the method of positive and negative instances.</p>
+<p>If a dis­ crepancy can be adduced or is suspected, then it must either be shown to be merely apparently an exception, or the doctrine of concomitance must be admitted to be conditional (aupadhilca) and therefore useless for logic. If, however, no concrete case is adduced, but it is argued on general grounds that not even all the cases which have been observed, though numerous, are enough to give certainty of universal concomitance, the only reply is to show that a contrary instance is really impossible. This may be done by careful examination of the coneomitance itself, which may prove to be irresistible, or it may be shown by the use of the reductio ad abmrdum (itarka).’</p>
+<p>The man who denies that from smoke we can infer fire is confronted with the result that he must con­ tend that there are cases in which smoke is not connected with fire, but arises from some other cause, which is con­ trary to all experience, and he is driven to admit that after all we are entitled to deduce fire from smoke. for the moment we escape the danger of arguing in a circle, which is obvious if we try to show that it exists because it is found in so many cases, since for such an inference as for all others a concomitance is an essential prerequisite, and ex hypothesi no concomitance has yet been established.</p>
+<p>It is obvious, however, that the question is not yet solved, for the validity of our indirect proof in the ultimate issue rested upon concomitance, 1<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">60</a></sup> ^iai^Tms case a negative one, so that the real character of concomitance is as far from solution as ever. The definitive reply to the question of the mode in which a concomitance is known is, therefore, based on the view expressed in Gautama1 that inference depends on perception, but the crude idea which doubtless dominated the earlier view has made room for a more subtle doc­ trine, in which supernormal or transcendental (alaukika) perception takes the place of the simple contact of organs of sense and object. When we see any object we see also its generality (sdmdnya), including all other possible members of the class : thus by this peculiar mental con­ tact (sclma ilyaltiksand pratydsatti) we appreciate the generality of smoke and of fire. Further by yet another contact, whose characteristic is knowledge (jndna-laksand),'1 2 we realize the universal concomitance of the two, smoke and fire, so that the moment we see smoke we at once have knowledge of fire as connected with it.</p>
+<p>This is not a process of inference, for there is no possibility of the operation of reflection (pardmarca) in its pro­ duction, and it differs from ordinary perception, as there is not a connexion between the object and the senses in all the times and places in which the former exists. The nature of the red actio ad abmrdum now becomes plain; it does not serve to prove or create the knowledge of the universal concomitance; it is only accessory or contributary to remove doubts and to make the knowledge o': the concomitance free from uncertainty.<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">61</a></sup><sup id="fnref:p117-2"><a class="footnote-ref" href="#fn:p117-2">62</a></sup> the generality which Ave perceive a mere mental figment in the view of the school of this period; it is an absolute reality,1 but it exists only in the individuals in which it appears, and is not hypostatized as something apart from the individual substances or attributes or activities in which it resides.</p>
+<p>The concomitance,1 2 as we have seen, can be either positive or negative, and in the normal case in regard to a subject and an attribute it is possible to establish both relations. Tims in the judgement, ‘ Where there is smoke, there is fire ’, we have a positive concomitance, to which there is the negative counterpart, ‘ Where there is no fire, there is no smoke</p>
+<p>The rule of the school to append the examples of both to the statement of concomitance is duly carried out in both cases; a similar case (scqxxlcm) is a case in which the conclusion, i. e. fire, is present, but, as smoke need not be present with fire, a concomitance must be illustrated by something more, a demonstrative example (druteLnta),3 that is one in which not merely fire blit smoke is present, as in the kitchen.</p>
+<p>The countercase (vijxifaa) does not admit of such duality: it includes all that has no fire, and therefore all that has no smoke. In other cases we do not find the possibility of positive and negative concomitance.</p>
+<p>In the proposition, ‘The pot can be named, since it is knowable ’, the concomitance can be positive only (kevaldnvayiri), since while it is true that ‘What can be known can lie named’, the pro­ position, ‘ What cannot be named cannot be known ’ cannot be established, since no probative example can be adduced for it, seeing that only of what can be known<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">63</a></sup><sup id="fnref:p118-2"><a class="footnote-ref" href="#fn:p118-2">64</a></sup><sup id="fnref:p118-3"><a class="footnote-ref" href="#fn:p118-3">65</a></sup> X^Miam^^ything, ex leijpothesi, be known. On the othei band, in the proposition, ‘ Living organisms have souls, since they possess animal functions’, there can be a negative concomitance only (Icevala-vycdiTekin), since the proposition, * What has no soul has no animal functions can be illustrated by the case of the pot, but the positive proposition, ‘ That which has animal functions has a soul’, cannot be illustrated, since the conclusion has precisely the same extension as the subject, and cannot therefore be found anywhere outside it.</p>
+<p>In the case of negative concomitance only it is, therefore, impossible to adduce any example (sapaksd) ; in the positive concomi­ tance only it is impossible to adduce any counter example (vLjxiksa).</p>
+<p>The relations thus stated may be illustrated by the accompanying diagram: 1</p>
+<p>The circle S represents the subject, the circle M the reason, and the circle P the conclusion (scidhya).</p>
+<p>The space between the circumference of S and that of P represents the whole field of examples, part of which falls within, part without the circle M, the former alone giving the probative example (dystdntct).</p>
+<p>All the space outside P represents the counter-examples (vipo.ksa).<sup id="fnref:p119-1"><a class="footnote-ref" href="#fn:p119-1">66</a></sup></p>
+<p>normal concomitance, which is at once positive and negative (anvaya-vyatirekin) we have the positive sphere, ‘ Where M, there P ’; and the negative, ‘ Where no P, there no M’.</p>
+<p>To represent the purely negative concomitance it is necessary to assume that S expands to the dimensions of P, in which case, of course M must expand likewise; there then remains no room for an example, and only a counter-example is possible, illustrate the purely positive concomitance it is necessary to assume that the circumference of P disappears and the possibility of a counter-example is abolished. In place of basing the distinctions of positive-negat ic, positive only and negative only on the concomitance, it is also possible to classify the middle terms on the same principle,1 a procedure which does not differ in substance from the more natural one here adopted, of treating he concomitance as the seat of the distinction.</p>
+<p>Applied to the inference or the middle term, however, the scheme, tended to produce results, which were early criticized, and which, though ascribed by Qrldhara1 2 to Pragastapada would apparently not have been accepted by hat author.3 It is a less serious matter that the positive inference operates with a conclusion which is co-extensr with existence, and thus departs widely from the normal form of conclusion.4</p>
+<p>The objections, however, to the purely negative inference {kevala-vijatirelcin armmam) are overwhelming.</p>
+<p>AH the terms in it have the same extension, and thus the essential characteristic of in­ ference the use of a general principle to demonstrate something, disappears as there is no particular case to<sup id="fnref:p120-1"><a class="footnote-ref" href="#fn:p120-1">67</a></sup><sup id="fnref:p120-2"><a class="footnote-ref" href="#fn:p120-2">68</a></sup></p>
+<p>the principle can be applied. Moreover, to arrive at a positive conclusion from a negative is in itself an unusual procedure, and if Pra&lt;;astapada denied that either form was a. correct syllogism, he had much reason to support his action.</p>
+<p>The Nyaya contends, indeed, that as every negation has a positive opposed to it, there is sufficient positive element available to produce a reflec­ tion (pardmarqa) and to induce a result, hut the effort is plainly unsatisfactory and unconvincing.</p>
+<p>But the doctrine 1 was held firmly against the contention of the Vedanta and the Mhnausa1 2 that, in such a case there was to he recognized the mental process, constituting a separate means of proof, called presumption (arthdpatti). The stock example of this is the inference, ‘ Devadatta, though he is fat, does not eat during the day, and there­ fore must eat at night.’ The Nyaya formulates the proposition as a purely negative inference, ‘ Devadatta eats at night, because he is fat without eating in the daytime.’</p>
+<p>The positive concomitance, ‘ He who is fat without eating during the day eats at night,' cannot he observed, hut the negative proposition, ‘ He • who never eats is.never fat ’ falls under our immediate experience. Similarly the reductio od o.bmvdwn in its formal aspect is defended by the Nyaya as an example of the purely negative inference. The validity of inference was assailed by the Car Yak a school who maintained the impossibility of legitimately establishing an invariable connexion: the Buddhist reply rests on an ideal construction as expressed in the concomitance, not on a real relation.</p>
+<p>A somewhat similar view is attributed in one version of the SdrhJchya<sup id="fnref:p121-1"><a class="footnote-ref" href="#fn:p121-1">69</a></sup><sup id="fnref:p121-2"><a class="footnote-ref" href="#fn:p121-2">70</a></sup></p>
+<p>to Paficacikha, probably without regard to historic fact, as that author was probably anterior to the period of the discussion of concomitance.</p>
+<p>The Sutra itself assumes an innate power in the things which arc con­ comitant. Caiikara also admits the validity of inference, subject however to the superior authority of scripture which alone gives us absolute truth, while the Nyaya contends for the absolute value of inference as based on</p>
+<p>4. The Final Form of the Doctrine of Syllogism.</p>
+<p>The syncretist school2 follow without question the doctrine of Pracastapada that there is a fundamental distinction between inference for oneself which is true inference, and inference for another which is styled inference therefore only by an analogy.</p>
+<p>Inference :i for another is the exposition by means of a proof consisting of live members of a thing which has already been ascer­ tained for oneself.</p>
+<p>Or, in other words, as stated by Dharmottara,4 the inference for oneself is notional (jlidnatmaka), as opposed to that for another which is verbal (cabcldtinalca), though, unlike the Buddhists, t: logicians do not carry the concept to the natural result of recognizing that there is no place in their system for the concept of verbal testimony as a special kind of means of proof. Syllogism, therefore, is inference in a modified<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">71</a></sup><sup id="fnref:p122-2"><a class="footnote-ref" href="#fn:p122-2">72</a></sup><sup id="fnref:p122-3"><a class="footnote-ref" href="#fn:p122-3">73</a></sup> -iin^ secondary sense, since it is the cause which produces in the mind of the hearer or reader the knowledge of the universal concomitance, which is the true base of infer­ ence. In the Nyaya view there is an essential distinction between the effect of verbal testimony and that of syN°gism p in the first place the information imparted is accepted without any activity on the part of the hearer: in inference as communicated by the syllogism the hearer must perform the necessary mental operation, which tire teacher has already performed, and which lie now aids by syllogistic exposition the hearer to perform for himself.</p>
+<p>There can, therefore, be no vital distinction in principle between inference and syllogism: any in­ ference can be thrown into syllogistic form for one’s own satisfaction if desired, and it must be so treated if it is to be communicated +o- another. The difference therefore reduces itself to a difference of aspect, the one deals with the process of inference, the other with its formal expres­ sion, or as Qivaditya1 has it the one is characterized by substance (artha/rupatva), the other by sound or words (qabdarupatva). Syllogism, which bears the name nyaya, then consists of a collection of propositions arranged in due order, or m the formal definition of Gahgeipi2 is an exposition which produces a verbal knowledge whence arises in the hearer the knowledge of the invariable concomitance and of the presence of the characteristic in the subject, knowledge which is the last cause of inferential know­ ledge. The number of members remains fixed at five as in Gautama, with the traditional names of proposition (pm tijM ), which states the subject with the conclusion as an attribute; reason (hetu), which ascribes to the subject the middle term which serves as the means of<sup id="fnref:p123-1"><a class="footnote-ref" href="#fn:p123-1">74</a></sup><sup id="fnref:p123-2"><a class="footnote-ref" href="#fn:p123-2">75</a></sup> ^ ^ O T n e c tin g it with the conclusion; example (ucldhamna), in which the concomitance is given in lull with an example, either positively or negatively; the application (vbpanaya) in which there is attributed to the subject the middle term characterized as being a member of the concomitance; and the conclusion (nigamana), in whHi it is dcclai’ed that the consequence is an attribute of the subject.</p>
+<p>The purpose of the five members is stated formally1 to be to teach the knowledge of the subject; the syllogistic mark ; the knowledge of the concomi­ tance; the knowledge of the syllogistic mark as an attribute of the subject; and that there is nothing opposed to the final result reached in the conclusion. In its typical form the syllogism is thus exemplified:</p>
+<p>The mountain is fiery</p>
+<p>Because of smoke</p>
+<p>Where there is smoke there is fire, as in a kitchen, or</p>
+<p>Where there is no fire, there is no smoke, as in a lake, And so (i. e. provided with smoke which is invariably accompanied by fire) is this (mountain) Therefore is it so (i. e. provided with fire). I11 the example,2 now misnamed, the concomitance may be expressed in two ways: either as given above or in the adjectival form, 'Whatever has smoke, that also has fire ’, or ‘ Whatever has the absence of fire that lias also the absence of smoke</p>
+<p>The latter mode of expres­ sion is the more frequent in harmony with the tendency of the language to nominal expression.</p>
+<p>The application and conclusion in Sanskrit are framed in the enigmatic tatha caycim and tasmeit tatlia, the historic ground of which we have already seen. The scheme which is normal must be modified slightly for the purely positi and the purely negative inferences, since in these only •<sup id="fnref:p124-1"><a class="footnote-ref" href="#fn:p124-1">76</a></sup><sup id="fnref:p124-2"><a class="footnote-ref" href="#fn:p124-2">77</a></sup> x5:! {flic form of concomitance can appear under the example, and in the latter a negative is necessary in the second last member of the syllogism.1 The characteristics of the syllogism are obviously not without relation to the nature of the Sanskrit language. The preference carried out to the full extent of a. positive result is rendered easy by the fact that every proposition can be thrown into a positive form by the simple ex­ pedient of using the qualification of non-existence (abhdva), and saying that the mountain possesses absence of fire in place of saying that the mountain is not fiery. Similarly no hypothetical result is necessary; as we have seen, the concomitance can be expressed in the form of two correlative clauses, but it can be easily, and is more frequently, expressed in adjectival form. The subject is capable of wide extension thanks to the power of the language; where a thing is not a convenient subject, a place or time may be converted into one.</p>
+<p>But the subject must either be individual,2 or a class denoted by a class name and capable of being considered as a single object. If a number of things do not form a real class,3 there cannot be any single judgement about them; there can only be a series of judgements arising from a series of independent inferences regarding each individual.</p>
+<p>An inference, again, as we have seen, must correspond to reality, and there can be no formal correctness, as opposed to real representation of truth.</p>
+<p>This demand excludes partial or in the school terminology contingent (aupadhika) judgements, which would not correspond to</p>
+<p>Jacobi, NGWG. 1901, p. 170, says in the fourth and fifth members, but this would give a negative conclusion ; cf. NSara, pp. «, 108, 110; TR.,pp. 75-7. The negative form is sometimes adopted, however; e. g. TB., p. 39 ; cf. NBh., pi 43 ; Colebrooke, i. 315, 316 ; Padnrthdratnamulu, p, 54.<sup id="fnref:p125-1"><a class="footnote-ref" href="#fn:p125-1">78</a></sup><sup id="fnref:p125-2"><a class="footnote-ref" href="#fn:p125-2">79</a></sup> ''A? ■ANality, for in the Nyaya view the knowledge that some S is P is not true knowledge, which would require a knowledge of exactly what S were P. The similarity of the syllogism of the Nyaya to that of formal logic is as obvious as the dissimilarity,1 and the cause of the difference is plain.</p>
+<p>The Nyaya syllocrism represents the form developed in discussion.</p>
+<p>The proposition which heads it represents the starting-point: without something to represent the object of a desire (akankm) to obtain information no discussion can begin. The reason is the answer to the question why the pro­ position is asserted: the example, or rather the statement of concomitance, replies to the question why the reason is sufficient to produce the conclusion, the general state­ merit being made clear by an example.</p>
+<p>It remains then only in the two last members of the syllogism to apply the general, rule to the particular case, and then to express the conclusion, which thus appears at the end of the syllogism not as a mere idle repetition, but as the assurance of a reasoned conclusion. What is remarkable, however, is the fact that the example remains almost to the last an essential part of the system, indeed in practice it is the example which is given rather than the formal statement of concomitance: it remained for Laugaks Bhaskara in his comment, the Xydyasiddhantariiafijctrlprakdea - to say that the use of the example is conven­ tional and not essential.</p>
+<p>While in practice the Nyaya syllogism is frequently reduced to the first three members, the third in the mere form of the example as in ‘The mountain has fire, because it has smoke, like a kitchen’, the Mlmafis formally reduces the number to three, namely the firs set of three; another view accepted the second, third,<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">80</a></sup></p>
+<p>fourth members as adequate, while the Vedanta was satisfied either with the first or the last three.1 The later Buddhist view accepted as necessary only the third and the fourth (ucldharana and upanaya). Dharmaklrti’s 2 view, differing- from that of Dignaga,3 treats the proposition and the reason, in which the example is included, as sufficient for inference.</p>
+<p>The Vaicesika agreed with the Nyaya, though the tradition of the distinguishing names given by Pranas tapada was preserved.</p>
+<p>5. A nalogy or Comparison. r The Nyaya school4 and the authorities of the Nyaya- ^ aicesika, with the exception of Qivaditya, treat analogy or comparison (upamdnci) as a third means of proof, the establishment of something unknown through its simi­ larity to something already known.</p>
+<p>The stock example of the process is already given by Vatsyayana; a man who has never seen a buffalo is told by a forester, who as an expert is worthy of credence, that it resembles a cow.</p>
+<p>On entering a woody region he sees a strange animal, whose shape reminds him of a cow, and there comes to liis remembrance the name buffalo taught by he forester. The essence of the process involves both he knowledge imparted by the forester, and the percep ion of similarity in the object presented, and there is direct divergence of opinion between the ancient and nodern schools6 on the part played by these two factors<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">81</a></sup><sup id="fnref:p127-2"><a class="footnote-ref" href="#fn:p127-2">82</a></sup><sup id="fnref:p127-3"><a class="footnote-ref" href="#fn:p127-3">83</a></sup><sup id="fnref:p127-4"><a class="footnote-ref" href="#fn:p127-4">84</a></sup> .w^SjA the production of the result.</p>
+<p>The older view holds that the immediate cause of the knowledge obtained by comparison is the verbal knowledge given by the forester, while the perception of resemblance is but an accessory</p>
+<p>The modern school inverts the cause of the result. relationship, thus laying greater emphasis on the simi­ larity which lies at the bottom of the process, but without fundamentally altering the view of the process. Simi­ larity, however, is not to be deemed the only cause of knowledge of this kind; dissimilarity or a peculiar property may serve the same end; thus a man may recognize a camel because, unlike a horse, it possesses a humped back and a long neck, or a rhinoceros by the single horn which adorns its nose. There is disagreement also between the ancient and modern schools as to the precise nature of the judgement in which the process of comparison results.</p>
+<p>The older view, held also by Kecava Micra, I.augaksi Bhaskara, and Annam Bhatta, gives the judgement as an assertion that the animal perceived bears the name buffalo. The more recent opinion of Vigvanatha treats it as a recogni­ tion that the thing seen is an individual of the species buffalo, and this accords with the fact that the result of the experience is to enrich the subject of the experience with the recognition by its name of a new animal species. The weakness of the Nyaya concept was not ignored by the rival school. Vacaspati Migra,1 in expounding the Samkhya doctrine, which does not admit comparison as a separate means of proof, analyses the process, and proves that there is nothing permitting of the setting­ up of comparison as a special means of attaining know­<sup id="fnref:p128-1"><a class="footnote-ref" href="#fn:p128-1">85</a></sup> ^ ^ ^ ^ e r b a l knowledge1 as a means ot‘ proof; similarity is recognized by perception, and inference accounts for the rest.</p>
+<p>The Vaifesika school include comparison in in­ ference 1 2: the syllogism runs: 1 This object is to be styled buffalo, since it is like a cow, and whatever is like a cow bears the name buffalo.’</p>
+<p>The reply of the Nyaya3 is an appeal to experience which shows that in ordinary life judgements of comparison are formed without going through the process indicated, a reply which shows a complete inability to distinguish between a logical and a psychological analysis, and to the conservatism of the Nyaya rather than any other cause must in all likelihood be attributed the maintenance even in the latest state of the school of a distinction between inference and com­</p>
+<p>The parison as fundamentally different modes of proof. whole subject receives elaborate discussion by Ud ay an a,4 who rejects the Vedanta and Mlmansa defence which regards the instrument in comparison as the cognition that this animal is like a cow, and the conclusion as the judgement, ‘The cow is like this buffalo’.</p>
+<p>He defends comparison on the ground that it implies more than verbal testimony, which only teaches us that the term 1 buffalo ’ is applicable where likeness to a cow is found; comparison, on the other hand, gives us the knowdedge 'hat the term ‘ buffalo ’ applies to a species, which we comprehend from perceiving a specimen in quite a diffei’ent manner from our previous knowledge based on verbal testimony.</p>
+<p>Comparison, therefore, teaches us the direct signification of a ■word; it does not teach anything about the existence or non-existence of anything; hence<sup id="fnref:p129-1"><a class="footnote-ref" href="#fn:p129-1">86</a></sup><sup id="fnref:p129-2"><a class="footnote-ref" href="#fn:p129-2">87</a></sup></p>
+<p>there is an attempt to prove the non-existence of a creator by the comparison, ‘ Whatever is like the omniscient individual soul is not omnipotent, and this being which is like the individual soul is what is meant by the name God the reply is that the use of comparison as means of proof in this way is invalid. In the Nyciya Sutra 1 itself the case for comparison is defended against a difficulty made as to the possibility of argument from mere similarity by the statement that the reasoning is based on recognized and patent simi­ larity.</p>
+<p>Against the argument that it, like inference, leads to the establishment of what is not perceived bjr means of what is perceived, it is urged that it is the perception of the buffalo which leads to the result of the comparison, and that the verbal expression of a com­ parison diverges from that of an inference, whence the difference of the things follows. i‘ ii, l. 44-8 ; NBh., pp. 90, 9] ; NV., pp. 258-GO. Cf. KICK. i. 319-35.</p>
+<p>CHAPTER IV</p>
+<p>1. The Origin and Development of the Doctrine of</p>
+<p>Fallacies. T he treatment of fallacies in both the Nyaya Sutra and the Voicesika Sutra is brief and simple, standing in curious contrast to the elaboration of this topic by the later texts.</p>
+<p>Fallacies rank as one of the categories of of Gautama,1 but, in accordance with the lack of develop­ merit of any theory of the true nature of inference, there is no attempt to explain the reasons underlying the classes of fallacies enumerated.</p>
+<p>Naturally enough, the commentators find in the list the prototype of the scheme which they recognized in the contemporary syneretist school, but it is difficult to believe that this view had any legitimacy.</p>
+<p>Of the list of five given the first and second alone are named with familiar terms: the first is savyahhicara, ‘ discrepant which is defined as a reason which leads to more conclusions than one (ancrikaritilcri), and this definition applies to the form of fallacy through­</p>
+<p>The second is the contrary (vimddha), out its history. which is marked by the fact that the reason leads to a result opposite to that which is established, and it also—though with change of sense—passes into the ater terminology. The third, praharaiwsama, seems by ds literal sense, ‘ equal to the question ’, to mean a reason<sup id="fnref:p131-1"><a class="footnote-ref" href="#fn:p131-1">88</a></sup> which provokes the very question which it was intended to answer; the later view classes it as equivalent to the counterbalanced reason (satprati'paksa), but with doubtful propriety, for it may equally well be equated to the contradicted reason (badhita), or more probably differ from either.1</p>
+<p>The third form, styled ‘ equal to the con­ clusion ’ (sadhyammct), is explained as one in which the I'eason is as much in need of proof as the conclusion: later it is classed among the unreal reasons (asiddha). The last is ‘that for which the time has gone by ’ (kdldtitci): on one interpretation, which Viltsyayana rejects, it applies to a fault in the form of the syllogism, when the reason is adduced in the wrong place in the order of propositions.</p>
+<p>This interpretation, however, is open to the objection that mere formal order is not essential to the meaning of a Sanskrit sentence, and that the mis­ placement of any member of the syllogism is described in the Nyaya as falling under a special form, ‘ the un­ timely ’ (aprdptakala) of the category styled ‘ Occasions for Rebuke’ (nigraha-stlana).2</p>
+<p>The accepted explana­ tion," however, is hardly easy to believe.</p>
+<p>It is based on the view that an effort is made to argue the abiding character, and therefore eternity of sound from the fact that it is manifested by union (e.g. between a drum and the rod), just as colour, whose existence is admitted, is manifested by union with light. The fallacy lies in the fact that the manifestation of sound is not due to the union, but takes place at a subsequent moment (Icaldtitu) after the union has ceased. The later doctrine forces it into the category of contradicted i’eason, but manifestly without plausibility.</p>
+<p>Indeed, in no part of Gautama’s<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">89</a></sup><sup id="fnref:p132-2"><a class="footnote-ref" href="#fn:p132-2">90</a></sup><sup id="fnref:p132-3"><a class="footnote-ref" href="#fn:p132-3">91</a></sup></p>
+<p><em>Scan pages 86–132 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Logic_and_Atomism/nid=243634">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p86-1">
+<p>i O f. Bliatlialmhu’s 10-nlelmber argument for Jainism • M ed. l o g pp. Off., which, however, is very different.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>i 1.34-6; Athftlye, TS., p. 279; Jacobi, [Skt.] 1901. pp. 469, 477 ; GSnganath Jhii, NS. i. 386 n .; NBh., pp. 4 2, 43&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>Originally presumably ta th d y a m. i. 1. 5. Other views are given by Vaeaspati and by Uddyotakara, l. c., who prefers the idea that it is inference from something com­ monly seen, e. g. water from the presence of cranes ; cf. [Skt.] viii. 3. The reading ’d r s ta m is impossible.&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>ii. 1. 37, 38 ; Jacobi, [Skt.] 1901, p. 478 ; NBli., pp. 86, 87 ; NV., pp. 253-5. The answer insists on the specific character of the facts on which inference is based.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p90-1">
+<p>Biirk, [Skt.] xv. 251-64 ; ef. the use of v ita and ante in NV. p. 126 • Vijoanabhiksu, SS. i. 103.'&#160;<a class="footnote-backref" href="#fnref:p90-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-1">
+<p>Cf. NV., p. 231, which favours the early use of the argument. Cf. [Skt.] pp. 47, 48.&#160;<a class="footnote-backref" href="#fnref:p91-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p91-2">
+<p>C ontra Vacaspati on i. 1. 35.&#160;<a class="footnote-backref" href="#fnref:p91-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>Jacobi, Giitt. Gel. A n z . 1895, p. 204 ; Garbe, S arn kh ya, pp. 153, 154; Burk, [Skt.] xv. 262, 263 ; Max M u l l e r , S y stem s, pp. 496-500 ; Suali,' J n tr ., p. 414.&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-2">
+<p>Cf. Gang&amp;n&amp;tha Jha, NS. i. 4S3; NBh., p. 41.&#160;<a class="footnote-backref" href="#fnref:p92-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-3">
+<p>ix. 2. 1, 2; cf. iii. 1. 7-14.&#160;<a class="footnote-backref" href="#fnref:p92-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>Jacobi, [Skt.] 1901, pp. 479 ft'.; Stcherbatskoi, Museon, v. 183 ff. a p. 205; of. Kum&amp;rila, £V., pp. 202 ff. ; NSara, p. 5 : samyngavindoh&amp;vena paroksamtbhavasudiianant anumunam ; [Skt.] pp. 48 ft1.&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-1">
+<p>P- 200.&#160;<a class="footnote-backref" href="#fnref:p94-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p94-2">
+<p>Cf. TR,, p. 144.&#160;<a class="footnote-backref" href="#fnref:p94-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>p. 205 ; so NSara, pp. 5, 93 if.</p>
+<p>Jacobi [Skt.] 1901, p. 4S1) and Suali (Intr., p. 417) render Prasiddhasudhyayoh as referring to the subject and example, but this is ontrary to the analogy of sumdnyato drsta in the Nyaya : cf. apratyalcsc liiigalinginoh sembandhe, NBh., p. 14 ; cf. (j)V.. p. 195, vv. 92, 93; Pp. 201 ff. the double division is discussed ; [Skt.] pp. 81, 82; PS PM., PP- 47, 48.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>iii. 1. 14.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-2">
+<p>This the Ml m lift si rejects, [Skt.] p. 51;</p>
+<p>, p. 44. a Jacobi, [Skt.] 1901, p, 482; Btcherbatskoi, Museon, v. 152, n, 3, 155, n. 2.&#160;<a class="footnote-backref" href="#fnref:p96-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-1">
+<p>[Skt.] p. 203 ; so NB„ p. 104. on t / dyabhfl?a*«, Med- lng"&gt; PP- 80</p>
+<p>\: 011 Dharmaklrti, pp. 103ff.;</p>
+<p>Cf. Pathak, [Skt.] xix. 47 57.</p>
+<p>PP. 130ff.&#160;<a class="footnote-backref" href="#fnref:p97-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p97-2">
+<p>A sB. iii. 600 17 ; hut see Ui, p. OS, n. 2.</p>
+<p>= [Skt.] iii, 627-32.</p>
+<p>2311&#160;<a class="footnote-backref" href="#fnref:p97-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>Takakusu, [Skt.] 1905, pp. 1 ff.&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-2">
+<p>N. Peri, Bull, de l’JZcolefran&lt;;aised’£:‘ trtine-Orient, xi. 355 ft'. ; cf, Kei' ;• [Skt.] 1914, p. 109J.&#160;<a class="footnote-backref" href="#fnref:p98-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-1">
+<p>itndhyamika Sutra (Bibl. Buddh. iv) ; M. Walleser, Die mittlerc lehre des Nagiirjana, Heidelberg, 1911, 1912.&#160;<a class="footnote-backref" href="#fnref:p100-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-2">
+<p>Asaiiga, Mahayanasutrdlamkdra (ed. and tr. S. L6vi. Paris, 1907,1911), ii. 20 ; [Skt.] xxxiv. 408, 427 ; de !a Vail tie Poussin, Bmiddhisine, p 202.&#160;<a class="footnote-backref" href="#fnref:p100-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-3">
+<p>Steherbatskoi, M nation, v. 162-4; NBT„ pp. 4, 14, 20; above, eh. ii» 4 !•&#160;<a class="footnote-backref" href="#fnref:p100-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p100-4">
+<p>SSS. m 2. 5-9 ; £V., pp. 121 ff., 169 ft’. ; Mahayun., xi. 1 ff,, 15 ff.; i. IS-&#160;<a class="footnote-backref" href="#fnref:p100-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>,NB-&gt; P- 103 ; Cf. on h a lp a m ; NV.. pp. 43-5 ; TR., pp. 60, 61 : above,</p>
+<p>[Skt.] 1 5 SBNT--PP-32-6&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-2">
+<p>[Skt.] p. 16.</p>
+<p>,raCnbl’ JA0S- xxxi- 3. n. 1, whose view that the ksamsamlann</p>
+<p>seems to be untenable ; sva'.aksana is not the samldna, A B T -’ P- 1 7 ; N V ., p . U.&#160;<a class="footnote-backref" href="#fnref:p101-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>[Skt.] p. 18 ; cf. p. 16 : tamtam eva ca prettyakfasya pnlpanV/ah. - sayvo ’yam anum&amp;n&amp;numeyabhdvo btiddhyamdhenadhamcuihannibMmia na bahihsaltcam apeksnte, [Skt.] p. 127 ; with °nydyena in Kdfikti on £V. JSiralambanava'Ja, 167. 168 (Jl&gt;hAS. xviii. 230): Kumiirila’s reference is clear. For the Sautr&amp;ntika and Vaibli&amp;sika views seeSDS,, pp. 14fl’.. J8; SSS. iv. 3. 1-7 ; 4.18,19. The parallelism with the former(de la Vallee Poussin, Huston, ii. 67) seems less than with the latter, who appropriate Dharmaklrti’s definition of perception : cf. [Skt.] pp. 16-20.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-2">
+<p>[Skt.] p. 80. Cf. Berkeley, Siris, [Skt.] 305.&#160;<a class="footnote-backref" href="#fnref:p102-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-1">
+<p>Stcberbatskoi, Museon, v. 144.</p>
+<p>Cf, SD8., p. 6; Kant, Kritik dcr</p>
+<p>pp. 80 fl'., 285 ff. rcinen&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-2">
+<p>BjhadaranyalcavS,rtHka, ch. v i;</p>
+<p>Pathak, [Skt.] xviii. 92; so Munisundara, ibid. six. 57. It is criticized in TR., pp. 82-4,&#160;<a class="footnote-backref" href="#fnref:p103-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p103-3">
+<p>[Skt.] p. 207 ; Museon, ii. 56; TR., p. 82; [Skt.] p. 5; Deussen’s n ndeiing (AUgem. Gesch. I. iii. 204) is impossible; cf. PadMharatnamUlcL,&#160;<a class="footnote-backref" href="#fnref:p103-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-1">
+<p>Stcherbalskoi, Musion, v. 134-45.&#160;<a class="footnote-backref" href="#fnref:p104-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-2">
+<p>Jacobi, [Skt.] 1901, p. 488.&#160;<a class="footnote-backref" href="#fnref:p104-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-3">
+<p>NV„ p. 56. Cf. the Samkhya definition, SS. i. 100; an older definition is given in NV., pp. 5 9j qo&#160;<a class="footnote-backref" href="#fnref:p104-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p104-4">
+<p>[Skt.] pp. 1, 127 ; [Skt.] p. 28.&#160;<a class="footnote-backref" href="#fnref:p104-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>NV., p. 53 ; cf. Surejvara iu [Skt.] xviii. 92, v. 2.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-2">
+<p>NV„ pp. 52-4.&#160;<a class="footnote-backref" href="#fnref:p105-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-3">
+<p>* [Skt.] pp. 120-2.&#160;<a class="footnote-backref" href="#fnref:p105-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-4">
+<p>p. 205 ; prasiddhasamayasya (prasiddhdrinabharasya, [Skt.] = ladvidah (i. e. nantarlyakavidah, NV., p. 56).&#160;<a class="footnote-backref" href="#fnref:p105-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-5">
+<p>iI e d. Log., pp. 91 ft'.&#160;<a class="footnote-backref" href="#fnref:p105-5" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-6">
+<p>NB., pp. Ill ff.&#160;<a class="footnote-backref" href="#fnref:p105-6" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-7">
+<p>NV., pp. 58, 59.&#160;<a class="footnote-backref" href="#fnref:p105-7" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-8">
+<p>[Skt.] p. 127. Eatnaklrti. A p o h a sid d h i, SB NT., pp. 1-11); Stclierbatskoi, M u st on, v 165-7 ; 9V., pp. 205-828 ; [Skt.] pp. 317-20 : A tm a ta itva viv eka , pp. 35. 48, 51 ; [Skt.] pp. 340 fl„ [Skt.] p. 74 ; NV., pp. 824 ff.&#160;<a class="footnote-backref" href="#fnref:p105-8" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>[Skt.] pp. -16, 17.</p>
+<p>Log., pp. 88, 89 ; criticized in NV., p. 63. Cf. NSara, com­ mentary p. 91. [Skt.] pp. 63-5: kUfyalingajam amtndnam pramdnam cdbdam : cf. pBti., p. 213.&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-2">
+<p>WfcifcUartha in lieu of svdrtfia ; NSara, p. 8, lias svfirtha.&#160;<a class="footnote-backref" href="#fnref:p107-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>M ed. L og., pp. 74 ft'. ; Sugiura, H in d u L og., pp, 30 ft'.</p>
+<p>Log., pp, 05, DC. The thing to be proved in his view is the as possessed of fire, a view rejected in NY., pp. 52-4, in favour of T [Skt.] qualified by fire ; so [Skt.] p. 45, a opposed to Kumariln. ow *,!1 Yasubandhu anticipated Dignaga’s doctrine of vijdpti does aPPenr from our scanty information ; M ed. Log p 77 M e d . T .o g ., pp, H 4 u s.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>Sugiura, Hindu Log., pp. 38 ff.&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>Digniigu and Dharmakirti were much criticized in other schools, e. g. by Kumfirilft and Sureijvara.</p>
+<p>The Miniansa school in logic and metaphysics alike shows abundant traces of Nyaya-Vaicesika influence. Prabliakara’s date is unfortunately uncertain ; the tradition (e.g. SSS. i. It); vii. 15) of his posteriority to Rumania is implausible; [Skt.] pp. 11-17. Uddyotakara (e. g. NV., pp. 55, 50) criticizes views like his on inherence [Skt.] pp. 89, 100) but not so as to prove his priority.&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>TC. ii. iff.; SP., [Skt.] 142-53; TA„ pp. 17-19; TB., pp. 31-42 *•, pp. 10-12 ; TS., [Skt.] 44-51; BP. 00-70, 142, 143 ; TR, pp. 05 -70. 1, Arc!'’’ Pv " )3;’ Madh- VTlti’ PP-60, 00, 201 ; Jacobi, [Skt.] 1901,&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-2">
+<p>NVh PP- 44, 45.</p>
+<p>N v ,p. 5; [Skt.] pp. 12-14 ; [Skt.] pp. 139-50 ; PBh., p. 186; p. 95 PP' 189’ 190; ^DST- 07 i cf- ?V., pp. 282-93, 332-4; PS PM., l NV., P- 4? ; cf. Udaynna in TB., p. 65; TB., pp. 31, 35, 36; or tyfiyaUnga0, the; first, and second stages being knowledge of smoke in the distance, then knowledge of the concomitance, [Skt.] p. 88.&#160;<a class="footnote-backref" href="#fnref:p111-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-1">
+<p>Cf. TS., [Skt.] 44, with Athalye’s note.&#160;<a class="footnote-backref" href="#fnref:p113-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-2">
+<p>paktadharmata ; cf. TC. ii. 407-41 ; NStint, p. 6.</p>
+<p>Tho reason is styled linga, hetu, or sudhana.&#160;<a class="footnote-backref" href="#fnref:p113-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p113-3">
+<p>Cf. the modern doctrine, e. g. Bosanquet. Logic, Book II, ch. vii.&#160;<a class="footnote-backref" href="#fnref:p113-3" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p114-1">
+<p>BP. 66 ; cf, lingalingisamhandhasmi ti, or that aided by perception of the concomitance, as viewR in NV., p. 47. s [Skt.] 146 ; see NV., pp. 47, 48. when this aided by recollection of ooneomitnnce (lingalingisa/mbandha) is accepted.&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-1">
+<p>TC. ii. 2 : vyaplivifiatapaksadhai-fiiatapUlnani.&#160;<a class="footnote-backref" href="#fnref:p115-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-2">
+<p>TS., [Skt.] 47,&#160;<a class="footnote-backref" href="#fnref:p115-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-3">
+<p>[Skt.] pp. 86, 87.&#160;<a class="footnote-backref" href="#fnref:p115-3" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-4">
+<p>The vydpaka need not be more extensive than the vydpya; 50 i* 'dpaka of 100.&#160;<a class="footnote-backref" href="#fnref:p115-4" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p115-5">
+<p>TBh., p. 201; TO. ii. 27 ff.; TR., p, 65 ; [Skt.] p. 11 ; TS., [Skt.] 44.&#160;<a class="footnote-backref" href="#fnref:p115-5" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-1">
+<p>Above, cli, i, [Skt.] 8, Nor, again, is&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>i. 1. 5 ; of. &lt;pv., pp. 68 ft-., 200 ft'.; [Skt.] pp. 61, 62.</p>
+<p>Proof &gt;»y positive and negative instance is applied to every conceivable topic. Cf. SS. v. 28 ft'.</p>
+<p>Cf. B. Seal, Positive Sciences of Ancient Hindus, cb. vii.&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-2">
+<p>Above, cli. ii, [Skt.] 3.</p>
+<p>PaiicaQikha is credited in SS. v. 32-6 with a view suggesting that concomitance is a mental concept imposed on things, not an expression of a reality, but the value of so late evidence is minimal.</p>
+<p>The perception of generality is accepted in Mimansa; [Skt.] p. 95.</p>
+<p>Cf. [Skt.] pp. 81 ft.&#160;<a class="footnote-backref" href="#fnref:p117-2" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>samanyasya vasiubhiitatoU, TB., p. 31 ; svabhavikas tu sarnbaudho v’/aplih, ibid., p. 35; below, ch. vii, [Skt.] 3.</p>
+<p>Cf. [Skt.] p. 212.&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-2">
+<p>Not in NS., but in NV., p. 48 ; TC. ii. 736 ff.&#160;<a class="footnote-backref" href="#fnref:p118-2" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-3">
+<p>Only this is recognized as valid for reasoning by [Skt.] p. 51; £D„ P. 48.&#160;<a class="footnote-backref" href="#fnref:p118-3" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p119-1">
+<p>Jacobi, NGWCt. 1001, p. 166.&#160;<a class="footnote-backref" href="#fnref:p119-1" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-1">
+<p>TC. ii. 735-9.&#160;<a class="footnote-backref" href="#fnref:p120-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p120-2">
+<p>[Skt.] pp. 203, 201 ; U a teo n , v. 152, n. 3. s At p. 239, however, he stems to admit a keralavyatirekin argument all appear in NS&amp;ra, p. 6 ; TI?., pp. 70-80; below, cli. iv, [Skt.] 2 ; [Skt.] pp. 123-32 elaborately justifies all the cases. i N'SM., pp. 67 ff, replying to Mini sin-aka and Buddhist views.&#160;<a class="footnote-backref" href="#fnref:p120-2" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-1">
+<p>TC. ii. 682 ff., 645 ff. ; NSara, pp. 32, 83, 237 42 ; TR., pp. 96 -101; Kir., p. 104 ; Kus. iii. 19; [Skt.] pp. 87, 89; cf. KKK. i. 347-56.&#160;<a class="footnote-backref" href="#fnref:p121-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p121-2">
+<p>&lt;?V.,pp. 230-48; VP., p. 14; PSPM.,pp. 70, 71, bases presumption on doubt, 9V. on inconsistency ; Keith, [Skt.] 1910, p. 370.&#160;<a class="footnote-backref" href="#fnref:p121-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>[Skt.] Oh. i ; KKK. i. 181 ff.; [Skt.] oh. ii ; SS. v. 27 ff. with Aniruddha; 11S. ii. 1. H ; Bhatnall, pp. 293, 561 ; NV., pp. 190, 192; [Skt.] . i&gt;. 255 ; Kus. iii. 6-8 ; [Skt.] pp. 76 ff. ; [Skt.] xix. 54-6.&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-2">
+<p>[Skt.] , pp. 37, 38 ; TS., [Skt.] 45 ; TC. ii. 689 ff. ; cf. £V., pp. 182-2 7; [Skt.] p- 48.&#160;<a class="footnote-backref" href="#fnref:p122-2" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-3">
+<p>PBh.. p. 281 ; NS&amp;ra, p. 5.</p>
+<p>Max Muller’s ascription of the tinction to rhetorical ends is erroneous (Six Systems, pp. 567 ff.) ; of, [Skt.] pp. 117&gt; 1I8- &lt; [Skt.] p 21.&#160;<a class="footnote-backref" href="#fnref:p122-3" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-1">
+<p>SP., [Skt.] 154.&#160;<a class="footnote-backref" href="#fnref:p123-1" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p123-2">
+<p>TC. ii. 691, 692. ForNyu'ja ns reasoning generally ef. NV. iv. 1.14.&#160;<a class="footnote-backref" href="#fnref:p123-2" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-1">
+<p>Cf. NBh., p. 45.&#160;<a class="footnote-backref" href="#fnref:p124-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p124-2">
+<p>T.O. i. 74011'.; NSara, pp. 12. 135-8: TR,, p. 180.&#160;<a class="footnote-backref" href="#fnref:p124-2" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-1">
+<p>NS. ii. 2. 66,&#160;<a class="footnote-backref" href="#fnref:p125-1" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p125-2">
+<p>Below, ch. vii, [Skt.] 3, &gt; Athalye, TS., pp. 28G ft’,, 2G5 ft,&#160;<a class="footnote-backref" href="#fnref:p125-2" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>Ibid. p. 281.&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>VP., p. 14; TC. ii. GS9n.; [Skt.] p. 49; £D., p. 44.&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-2">
+<p>NB., p. 118; cf. [Skt.] p. 90.</p>
+<p>Ilis acceptance of these members is criticized, NY., p. 141.&#160;<a class="footnote-backref" href="#fnref:p127-2" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-3">
+<p>NS- '• b c 1 '*• b 44-8 ; TC. iii. 1 -101; TA., p. 20; TB., p. 45; „ •&gt; P- 16 i TS., [Skt.] BP., 79, 80; TR.. pp. 85-94; cf. CY„ pp. -22-80 ; SDS.,p. 70.&#160;<a class="footnote-backref" href="#fnref:p127-3" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-4">
+<p>NKo9a, p. 147 ; the first view in NBli., pp. 21, 22; the latter, ■ V-&gt; r‘P- 50, 61 ; [Skt.] pp. 20-8 follows NBh. ledge. The instruction of the forester falls in the sphere&#160;<a class="footnote-backref" href="#fnref:p127-4" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p128-1">
+<p>BUmkhyataUmkmmudi, 5 ; cf. [Skt.] p. 69.&#160;<a class="footnote-backref" href="#fnref:p128-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-1">
+<p>In NSiira, pp. 30-2, 222-37, it is reduced to verbal testimony.&#160;<a class="footnote-backref" href="#fnref:p129-1" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p129-2">
+<p>[Skt.] ix. 2. 5.</p>
+<p>s miakanthl, p. 11G.</p>
+<p>Kus. iii. 8-12: ef. TC. iii. 10 ff. ; TR., pp. 02-4; the Mimansfi [Skt.] p. G8) makes likeness a separate category, a view refuted both in SS. v. 94-G and by Kumarila.</p>
+<p>2811&#160;<a class="footnote-backref" href="#fnref:p129-2" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p131-1">
+<p>i. 2. 4-9 ; cf. TR., pp. 216 fV.&#160;<a class="footnote-backref" href="#fnref:p131-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-1">
+<p>Cf. NBh., p. 53 ; NY., pp. 175, 170.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-2">
+<p>NS. v. 2. 1J.&#160;<a class="footnote-backref" href="#fnref:p132-2" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p132-3">
+<p>NV., p. 177 ; NBIi., p. 54; [Skt.] gives the later view that it = biidhita.&#160;<a class="footnote-backref" href="#fnref:p132-3" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="perception.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. PERCEPTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. PERCEPTION
+</div>
+</div>
+</a>
+<a href="logical-errors.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. LOGICAL ERRORS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. LOGICAL ERRORS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

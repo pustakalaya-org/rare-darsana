@@ -1,0 +1,829 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-243634-text/ontology.html">
+<link rel="prev" href="the-dialectical-categories.html">
+<link rel="next" href="the-philosophy-of-nature.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. ONTOLOGY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-ontology" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. ONTOLOGY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Logic and Atomism (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+PART I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-and-development-of-the-systems.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE ORIGIN AND DEVELOPMENT OF THE SYSTEMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-syncretism-of-the-schools.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SYNCRETISM OF THE SCHOOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowledge-and-error.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. KNOWLEDGE AND ERROR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="perception.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. PERCEPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="inference-and-comparison.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. INFERENCE AND COMPARISON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="logical-errors.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LOGICAL ERRORS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nature-and-authority-of-speech.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE NATURE AND AUTHORITY OF SPEECH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dialectical-categories.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE DIALECTICAL CATEGORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. ONTOLOGY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ontology.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. ONTOLOGY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-ontology" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 ONTOLOGY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE PHILOSOPHY OF NATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-philosophy-of-spirit.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE PHILOSOPHY OF SPIRIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-existence-and-nature-of-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE EXISTENCE AND NATURE OF GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="english-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+ENGLISH INDEX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanskrit-index.html" class="md-nav__link">
+<span class="md-ellipsis">
+SANSKRIT INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-ontology" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 ONTOLOGY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-ontology">Chapter 9: ONTOLOGY<a class="headerlink" href="#chapter-9-ontology" title="Permanent link">&para;</a></h1>
+<h2 id="91-ontology">9.1 ONTOLOGY<a class="headerlink" href="#91-ontology" title="Permanent link">&para;</a></h2>
+<p>YV^qS^^he categoiy of non-existence is implied thougfi^ unexpressed, explaining' its omission as due to ti. relation in what it stands to existence generally, and in another work of the same centuryd XTdayana divides the categories, into existence (bhava) and non-existence (abhava), and then subdivides the former head into the usual six. Thus by this date the recognition of non­ existence as a separate category parallel in a sense to the six positive categories had come into being, but the full step of reckoning tire categories at seven had not yet been definitely accepted. We find this process complete in the work of Civaditya, which is styled Saptapadarth7, the sevenfold character of the categories thus appearing as definitely established. It is less certain whether the six categories as such were recognized by Kanada. The text of the Sutra2 in one place expressly enumerates the six, and, though Pra§astapada’s 3 treatment of the topic may be invoked as proof that the Sutra was not in this condition when lie used it, this is not sufficient proof in view of the fact that Pra^astapada is not a commentator proper. What is much more important is the fact that Kanada4 evidently conceived the first three categories to stand apart from the others; he applies to them only the term object (artha), and in treating of the contemplation attained by Yoo-a he deals with the vision thus acquired of the first<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">1</a></sup><sup id="fnref:p180-2"><a class="footnote-ref" href="#fn:p180-2">2</a></sup></p>
+<p>categories only.1</p>
+<p>It is still more important that Kanada specifically declares generality and particularity as relative to the intelligence,2 which at once gives them a different place from that of the first three categories, while inherence appears only as the relation between cause and effect.3 The conception of the categories as a complete division of the real universe is therefore to be ascribed either to Pra^astapada or to some predecessor in the school.</p>
+<p>Gautama’s categories, as we have seen, are rather divisions of a treatise on logic, and it is the second object of proof (prameya) which most nearly corresponds to the categories of Pra9astapada.</p>
+<p>The heads of that category are the soul or self, body, the senses, the objects of sense, cognition, mind, activity, error, transmigration, the effect of good and evil deeds, pain, and liberation. The list is completed by purpose (prayojana), which</p>
+<p>The confusion appears as the fourth of his categories. involved in such a division is obvious, and explains fully why the syncretist school, save Ke&#36;ava Mir;ra, follow the Yaifesika in their treatment of categories.</p>
+<p>2. Substance, Quality, atul Activity. Substance is a distinct genus, but a positive definition can only ascribe to it either the possession of qualities4 and action 5 or being the intimate cause of a product/’<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">3</a></sup><sup id="fnref:p181-2"><a class="footnote-ref" href="#fn:p181-2">4</a></sup><sup id="fnref:p181-3"><a class="footnote-ref" href="#fn:p181-3">5</a></sup><sup id="fnref:p181-4"><a class="footnote-ref" href="#fn:p181-4">6</a></sup> The first suggestion, however, is contrary to the prinS^I^ X^^that at the moment of its coming into existence a ~ubstanee has no quality, while the latter expresses a funda­ mental principle that only substance can give rise to a product. Quality again, as defined by Kanada,' has substance as its substratum, is without quality, and is not a cause in conjunction and disjunction, a point which differentiates it from activity or motion, which is defined as abiding in substance, devoid of quality, and the immediate cause of conjunction and disjunction.'- Motion again differs from quality in that the latter resides permanently in substance, the former temporarily. Be­ yond this definition does not go: the Vedanta recognized the impossibility of defining it, and called it inexpressible (an i r meanly a), while the Buddhists denied its existence in toto, a tenet which the Nyaya-Vai^esika wholly rejected, as well as the Buddhist doctrine of activity or causal efficiency3 as the one mark of reality. To the Buddhist argument that all is non-eternal, the Nyaya Sutra4 replies that then non-eternity is eternal, nor can it be argued that what is non-eternal perishes utterly like a fire when its fuel is burnt out.</p>
+<p>I here is a distinct divergence in our perception; what we can sec produced and destroyed is non-eternal, the rest is eternal, and the counter argument that, if the atoms are eternal, then their products should be so is opposed to facts of 1 2 3 4<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">7</a></sup><sup id="fnref:p182-2"><a class="footnote-ref" href="#fn:p182-2">8</a></sup><sup id="fnref:p182-3"><a class="footnote-ref" href="#fn:p182-3">9</a></sup><sup id="fnref:p182-4"><a class="footnote-ref" href="#fn:p182-4">10</a></sup> X%, .„„j?&amp;rception and the conception of time. Nor is it true to contend1 that there is no substance apart from its quali­ ties, or whole apart from its parts.</p>
+<p>The substance is marked out by its possession of parts or qualities as one: we recognize the jar we saw yesterday which we could not do, if there were nothing but sensations of touch and colour.</p>
+<p>If it is argued that nothing is really exis­ tent, because it is non-existent as regards any other thing, ‘ A horse is not a cow the reply is that each thing has a true existence which necessarily excludes the other.</p>
+<p>If the same argument.2 is based*on the necessary relativity of all things, the answer is that relations imply terms as much as terms relations. Elsewhere 3 the question of whole and part is defended against the argument of unreality in connexion with the suggestion that perception is really inference, as we see only part of any object and not the -whole.</p>
+<p>If there were no whole, it is pointed out there could be no per­ ception, for without a unit everything would be liable to resolution into its ultimate atoms, which are not per­ ceptible. Yet another attempt is made to meet this issue.4 The Buddhist opponent asserts that the whole (avayavin) cannot exist, since the parts cannot reside in it either as a whole or partially, nor can it reside in them nor apart from them, nor is it identical with them. The answer given is that the attempt to treat the conception of a whole as a matter of spatial location is mistaken; a whole is something over and above the parts, which stand to it not in a spatial relation, but in a unique<sup id="fnref:p183-1"><a class="footnote-ref" href="#fn:p183-1">11</a></sup><sup id="fnref:p183-2"><a class="footnote-ref" href="#fn:p183-2">12</a></sup><sup id="fnref:p183-3"><a class="footnote-ref" href="#fn:p183-3">13</a></sup></p>
+<p>of inherence. The question stands, of course, m immediate relation to the kindred one of cause and effect; the Buddhists1 deny that an effect before its production can be described as existent, non-existent, or both- the Nyaya1 2 contends that a whole which is an effect is non-existent .before its production from its causes, thus keeping in harmony with their doctrine that a whole is something entirely other than the parts from which it is made up.</p>
+<p>There are nine substances, the four atomic, earth, water, fire, and air; -ether; time and space; the self, or soul, and mind. The existence of yet another is postu­ lated by the Mimansa of Kumarila3 to explain darkness, whose claim to be a substance rests on its possession of blue colour and motion. These attributes are denied y Annam Bhatta,4 5 who declares darkness to be no more than the absence of large illuminating light in general, a view akin to that of Prabhakara, who held that it was the absence of knowledge of light, while Qrldlnra ’ suggests that it the imposition on something else of blue colour. Darkness, therefore, is classed with non-existence pure and simple, as it is illegitimate to attempt to set up special categories of non-existence corresponding to each form of being.</p>
+<p>The qualities enumerated by Kanada6 are seventeen colour, taste, smell, and touch; numbers, dimensions, individuality, conjunction and disjunction, priority and posteriority, cognitions, pleasure and pain, desire and aversion, and volitions. The list has obvious imperfec-<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">14</a></sup><sup id="fnref:p184-2"><a class="footnote-ref" href="#fn:p184-2">15</a></sup><sup id="fnref:p184-3"><a class="footnote-ref" href="#fn:p184-3">16</a></sup><sup id="fnref:p184-4"><a class="footnote-ref" href="#fn:p184-4">17</a></sup><sup id="fnref:p184-5"><a class="footnote-ref" href="#fn:p184-5">18</a></sup> -waids are unanimous in interpreting the word ‘and’ used in connexion with the last member as implying others.</p>
+<p>Ihe orthodox list is made up to twenty-four by adding gravity, fluidity, and viscidity; merit and de­ merit , sound and faculty; the last vague term being extended to cover velocity, elasticity, and mental impres­ sion.</p>
+<p>But some reduce the number by three, omitting piiority and posteriority as depending directly on time and space, and individuality as the special form of non­ existence styled mutual non-existence (anyonyabhava). Others, however, increase the number by three or four, adding lightness, softness or hardness, and laziness, but these are rejected by Annam Bhatta2 on the ground that lightness and laziness are the mere negatives of gravity and volition, while the other two depend on the degree of conjunction or disjunction.</p>
+<p>Of these qualities3 five belong to all substancesnumber, dimension, individuality, conjunction and dis­ junction, and may therefore rank as general4 qualities. Time and space have no others; the ether has sound also.^ Ihe four atomic substances have the five general qualities and priority and posteriority; air has also tangibility or rather temperature, and velocity; fire has temperature, colour, fluidity,and velocity; water has the qualities of fire with the addition of taste, gravity, and Viscidity; earth has the same qualities as water, less x isciclity, and smell. Mind which is regarded as corporeal (mitrta) has the seven qualities of the atomic substances<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">19</a></sup><sup id="fnref:p185-2"><a class="footnote-ref" href="#fn:p185-2">20</a></sup><sup id="fnref:p185-3"><a class="footnote-ref" href="#fn:p185-3">21</a></sup> % W l i 5 W / 'i - and velocity. The self has the five general qualities, and nine of its own, cognition, pleasure and pain, desire and aversion, volition, merit and demerit, and mental impression, while God has the five general qualities and cognition, desire and volition alone. While the qualities generally are attributes of one substratum only, con­ junction and disjunction, number beginning with two, and individuality, in so far as resulting from reciprocal exclusion between two or more things, must have a multiple substrate.1</p>
+<p>More important for the distinction of substance than any of these divisions is that between all pervading- (gatatva) substances which have extreme magnitude ( j x t r a m a m a h a t p v a v i d i i a v a t t v a ) and those which aie corporeal (n iu rta) and have limited magnitude (p a ilchi n im parim aiiavativa) or as is equivalent motion, sine that implies the movement of the parts or whole from place to place, which is possible only if the substance is limited in space. Corporeal substances include lie four atomic substances and their products together with mind. The other substances are unlimited, and enter into conjunction with all corporeal objects ; they are the self, time and space, and the ether. The last and th&lt; four atomic substances constitute the elemental sub­ stances (ibhuta-ilravya), which singly or by combination among themselves become the material causes of all the products in the universe. Again, substances are divided as eternal and transient: the atoms, the ether, time and space, the self and mind are eternal; the products of aggregation are transient.</p>
+<p>The special qualities fall to be considered together</p>
+<p>&gt; PBh., p- 95; BP- 86~8-</p>
+<p>TSD., § H ; NKo?a, pp. 705, 706 ; PBh., V- 22 ; Kir., pp. :ji, :}.r.; cf. BaghunStha, PTN., pp. 25-7, who claims that White and » true classes. A-if.K the subjects to which they appertain, but the eueral qualities belong to all substances alike, and, though they are real, they arc not necessarily so in the same way as the special qualities. This is most clearly seen in the case of number,1 which is defined as the cause, precisely the proximate instrumental cause, of the use of the terms one, two, three, &amp;c.</p>
+<p>Of numbers unity is eternal, and resides in the individual atoms and the other substances which are eternal: plurality exists only in products which are transient. But the Nyaya view is that duality, &amp;c., are real like unity, and are only revealed by cognition; the Vai§esika insists that all numbers above one are the creation of a relating cogni­ tion {apektid-buddIt i), and not merely made known by it. The process is thus described: first, there is contact of the sense organ with each of two jars; then the know­ ledge of the genus unity; then cognition operates relating the objects, each recognized as ‘ This is one ’; then duality is created; thence the knowledge of the genus of duality; thence the recognition of duality as a quality in the two things; and finally there is left only the impression of plurality, for, as the relating cognition is a form of consciousness, it can endure for no more than 1 ‘nee moments: as soon as it has produced the knowledge of the quality two in the objects it disappears, and with it as cause must go its effect.</p>
+<p>Other numbers are arri ved at in the same way, for, though some recognize •ndefinite multitude (bcihv.tva) as distinct from definite numbers, this view is generally rejected.</p>
+<p>But, though<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">22</a></sup> ^ ^ |^ A ' Tai9esika thus accepts all numbers over one as sl ^product of mental activity, it does not extend this view to unity itself.</p>
+<p>On dimension (jxirim dn a) 1 the school has little to say. It is the proximate instrumental cause of the use of measurement, and may be divided into four kinds minuteness (an n tva), largeness (m ahattva), length (dirijkatva) and shortness (hrasvatva). but this rough division between magnitudes or two or three dimensions, and those of one only is often dropped, and as in the Saihkhya only the first two recognized. Each class again may be subdivided as medium and extreme: the ether has extreme greatness, a product like a pot medium greatness; an atom extreme minuteness, a binary medium minuteness. Dimension is eternal in eternal substances, transient in others; in the latter the dimension is de­ termined by the number, magnitude, and arrangement or aggregation of parts,2 but in the former, as an essen­</p>
+<p>But tial part of the atomic theory, by number alone. of the precise character of extension there is no investi­ gation, though it is deemed to be absolutely real and not dependent on cognition. Individuality ( p r th a M v a )is the proximate instru­ mental cause of the practice of separating one thing from another. As against the conception of reciprocal non-existence (anyonydbhdva), with which some seek to identify it, it is real, not notional in character: ‘The pot is not a piece of cloth ’ is essentially different from<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">23</a></sup><sup id="fnref:p188-2"><a class="footnote-ref" href="#fn:p188-2">24</a></sup><sup id="fnref:p188-3"><a class="footnote-ref" href="#fn:p188-3">25</a></sup></p>
+<p>that, fclie two things are positively distinguished, i, we can say that a pot is not the quality of colour which resides in it, but not that the pot is separate from the colour.</p>
+<p>Individuality may be eternal or transient, according as the substance in which it resides, and by an adaptation of the theory of number a distinction, of iviously of no value, is made between the individuality of a single thing and that of two or more objects, which is produced by the operation of a relating cognition. But individuality itself is not due to cognition, but absolutely real, and its relation to number is no't ex­ amined, save in the unfortunate hypothesis of two kinds of individuality.</p>
+<p>Conjunction and disjunction (samyoga and vibhdga) 1 also appear as real, being caused by motion.</p>
+<p>The}7 are the proximate instrumental causes of our use of the expressions united and separate, and are artificial and transient, as they apply only to the contact of things which have been apart, and the separation of things which have been united.</p>
+<p>Contact is primarily and properly due to motion (karm aja) whether unilateral as of a bird to a tree, or bilateral as of two butting rams. Secondarily, it is due to another conjunction; thus the body is united with the tree through the conjunction of the hand and the tree, and an effect on its production thus becomes united with something already connected with its cause.</p>
+<p>Direct conjunction may be produced by a violent motion like sound, or by a gentle motion. Every kind of conjunction affects a part of the thing °nly and may be destroyed by separation or by the destruction of the things connected.<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">26</a></sup> ^''•-SjITSto'motion,'and denotes the state of separation existing’ between two things formerly in contact. It is subdivided as is conjunction, but the Vaiijesika alone accepts the doctrine of disjunction by disjunction as in the case of the disjunction of the body from the tree by disjunction of the hand. I his denial that the motion of part is the motion of the whole is repudiated by the Nyaya school.</p>
+<p>The part played by the category motion 1 in the pro­ cess of conjunction and disjunction is simple: it is the cause‘by means of separation of the conjunction of an object with another point of space after there has taken place the breaking up of its conjunction with an anterior point of space. Motion thus takes place in five stages: an object is in contact with a definite point of space; by the effect of motion it separates itself thence; thus there arises the destruction of its connexion with its first position in space; then there is conjunction with a new point of space; then the motion ceases. Motion may be vertical, throwing up or down, horizontal, ex­ pansion and contraction ; or .of any other kind, summed up in the generic term ‘ going ’. The term used for it which signifies properly activity (karm an, hriya) is significant: it suggests that it originally2 had a wider conception in which it applied both to volition and motion as the two great aspects of activity, and has come to be restricted to the latter by the designation of volition as a quality of the self. Motion as defined is in all its varieties transient, and is destroyed either by a subsequent conjunction or the destruction of its sub­ strate, substance.<sup id="fnref:p190-1"><a class="footnote-ref" href="#fn:p190-1">27</a></sup><sup id="fnref:p190-2"><a class="footnote-ref" href="#fn:p190-2">28</a></sup> %v^5EMike the other general qualities, priority and posteriority1 are restricted to the four atomic substances and to mind, and in the latter which is eternal they are spatial only.</p>
+<p>They are the proximate instrumental causes of our conceptions of near and far in space and time alike.</p>
+<p>As such obviously their attributions as qualities to objects cannot be regarded as in any way intimate: as we have seen this recognized by some members of the school who remove them from the list of qualities.</p>
+<p>An important admission as to their de­ pendence on thought is made by Prapastapada, when he recognizes that the judgement by which one object is assigned a position in time or space relative to each other is due to the operation of the relating power of cognition (a/peksadmddhi).2 While the ultimate atoms, air, the ether, time and space, the self and the mind, are inferable only in the '■ aicesika view, though the Nyaya permits the direct ! irception by the mind of the self, the qualities are for the most part the objects of perception if present in</p>
+<p>Thus the five qualities objects possessing magnitude. of temperature or touch, colour, smell, and savour and sound are perceived by one sense organ only,3 that appro­ priate in each case; the five general qualities together with the illegitimate qualities of priority and posteriority, and with fluidity and viscidity, are apprehended by the<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">29</a></sup><sup id="fnref:p191-2"><a class="footnote-ref" href="#fn:p191-2">30</a></sup><sup id="fnref:p191-3"><a class="footnote-ref" href="#fn:p191-3">31</a></sup> pain, desire and aversion by the mind; and merit ail'd* demerit, mental impression, and gravity are supersensible and must be inferred alone. Motion also is perceptible through that in which it inheres.</p>
+<p>Conjunction, disjunction, sound, and the specific quali­ ties of the self agree in extending only to part of their substratum, unlike other qualities ; when a man touches a part of a tree, he is held to be in conjunction with the tree, not merely with the part touched, for, if the latter view were pressed, we should be reduced to assert con­ junction of the ultimate atom alone, and, as that is invisible, so its conjunction would be unseen.1 Sound appears only in a part of the ether, and the qualities of the self are manifested only in connexion with mind, which, unlike the self, is not all pervading.</p>
+<p>Sound and the qualities of the self agree further in being of momentary or more precisely very brief duration, a view adapted from Buddhism by the Nyaya school as well as the Vaicesika.2 Qualities,3 also, like substances, may be classified according to their causal potency in the various classes of cause: those of mind are efficient causes only, the others are non-inherent causes,4 or both,5 or neither.</p>
+<p>3. G enerality, P a rticu la rity, a n d Inherence.</p>
+<p>From all that can be gathered from Kanada it seems as if to him the conception of generality was a mental creation depending on the mode of cognition.</p>
+<p>From his assertion that generality and particularity depend on<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">32</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">33</a></sup><sup id="fnref:p192-3"><a class="footnote-ref" href="#fn:p192-3">34</a></sup><sup id="fnref:p192-4"><a class="footnote-ref" href="#fn:p192-4">35</a></sup> ^SL^prdperty resides in many things, and if we use that property as means of grouping these things it becomes a general property (savicinya), and that if it is regarded is distinguishing these objects from other objects it is a particularity (vicesa).</p>
+<p>But on this substructure Pra- &lt;;astapada1 2 and the whole school have built a rigid realism which regards generality as eternal, one, and residing in many things, but only in the categories of substance, quality, and motion.</p>
+<p>As eternal it is distinct from such tilings as conjunction and duality which t hough residing in many are transient; as one it differs from the dimension of an atom, and it resides in many by inherence (samavaya), thus differing from absolute non-existence, which is not so connected with things. * Generality may be divided according to its degree into the major and the minor,3 the former of which consists of existence alone, which is found in the three categories of substance, quality, and motion, while these categories themselves are minor generalities.</p>
+<p>But from another point of view a threefold4 division may be preferred, that of most extensive (vyapaka), which includes essence; that of intermediate (vyapya-vyapaka), which includes \: he three categories; and that of narrowest (vydpya) which covers such generalities as the genus pot, where the term genus is to be understood as referring to the ommon characteristic and not to the individuals comprised under it.</p>
+<p>The latter division accentuates the fact<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">36</a></sup><sup id="fnref:p193-2"><a class="footnote-ref" href="#fn:p193-2">37</a></sup><sup id="fnref:p193-3"><a class="footnote-ref" href="#fn:p193-3">38</a></sup><sup id="fnref:p193-4"><a class="footnote-ref" href="#fn:p193-4">39</a></sup> that the general characteristic is deemed to be something which actually exists, and in harmony with this view it is made the object of perception either by means of all the senses in each appropriate case, or of mind alone, in the latter case falling under the concept of extraordinary or supernormal perception.1</p>
+<p>The reality of generality lies also at the basis of all predication. Generality as true is immediately connected with its substance, quality, or motion, and in this aspect can be styled a true class concept (jdti).</p>
+<p>On the other hand, there are common characteristics whose connexion with a number of things is only mediate, and which therefore rank only as mere generality (v.padhi).</p>
+<p>The causes which prevent a common characteristic or mere generality becoming a true generality or class concept are given by Udayana2 as six.</p>
+<p>If there is but one object such as ether, there can be no class.</p>
+<p>If the same object has different names such as pot and pitcher, there are not two separate classes. If there is cross-division a class concept is excluded: thus the four atomic substances and ether constitute the products (bhuta-dravya), the same four with mind the corporeal things (murtadravya), and thus neither can be a true class. Nor can there be a class of a class, on pain of a regressus ad infi nitum. Again, the notion of particularity absolutely refuses to allow of forming a class of it.</p>
+<p>Finally, as every class concept resides by inherence in its objects,<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">40</a></sup><sup id="fnref:p194-2"><a class="footnote-ref" href="#fn:p194-2">41</a></sup><sup id="fnref:p194-3"><a class="footnote-ref" href="#fn:p194-3">42</a></sup> xpjtLer6 cannot be a class of inherence, for else we would have the absurdity of inherence as a class residing by inherence in inherence.</p>
+<p>The distinction, therefore, is clearly that between real natural classes corresponding •o facts in nature and classifications based on our thought only, and it is by no means unlikely that it was this distinction which made the younger school persist in, or oven invent, the conception of generality as absolutely</p>
+<p>Such a conception afforded an answer to the r,;al. apparent difficulty why we should frame such obviously conflicting ideas as those expressed in knowledge of true ood arbitrary or shifting classes, and induced the school to adhere to their realism 1 despite the strong attacks directed against it by Buddhists and Jains alike.1 2 To particularity Kanada refers only in its connexion with generality as dependent on cognition,3 while he \: ' ewhere distinguishes it from the ultimate particulari- -i s residing in the ultimate atoms of matter.4 5</p>
+<p>On this bra^astapadac and the rest of the school of the Vai^es- 1 kas found their theory of particularity as an indepen­ dent reality residing in eternal substances, that is, the atoms and the other five substances, and distin&lt;mishin&lt;r d m from one another.</p>
+<p>The necessity for such a dis­ tinction is established thus. We can distinguish between any ordinary objects by enumerating their constituent parts, the empiric individual being that which has a ’ lily form and special qualities/' but when in the<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">43</a></sup><sup id="fnref:p195-2"><a class="footnote-ref" href="#fn:p195-2">44</a></sup><sup id="fnref:p195-3"><a class="footnote-ref" href="#fn:p195-3">45</a></sup><sup id="fnref:p195-4"><a class="footnote-ref" href="#fn:p195-4">46</a></sup> ultimate analysis we reach simple substances like the atoms or selves we can find no parts to permit of dis­ tinction ; yet, as we are assured of distinction, we must assume that there lies in each individual a quality sui * generis which makes it distinct from all others, and serves this function alone.</p>
+<p>To this view the objection was taken before Pra^astapada, and is adopted by the modern school of Isyaya, that there must be something to differentiate the particularities, and the reply is made that this is a function which they perform for themselves as well as differentiating the substances in which they</p>
+<p>It is hardly surprising that this expedient inhere. should have proved unconvincing, and that the retort should be made that there is no good ground for not attributing to the atoms themselves the inherent power of</p>
+<p>Nor self-discrimination instead of multiplying entities. has the doctrine any acceptance 1 in other schools, being rejected by both the Prabhakara and Bhatta schools of Mlmahsa, the Vedanta, Buddhism, &amp;c.</p>
+<p>In any case it is admitted that particularity cannot be the object of per­ ception, but can only be inferred. Of inherence Kanada1 2 3 tells us only that it is that through which it is said of cause and effect that the one abides in the other (literally ‘ that this is here but the principle is already developed in Pracastapada :i to the definition that it is a connexion which exists between things which cannot exist separately, and stand in the<sup id="fnref:p196-1"><a class="footnote-ref" href="#fn:p196-1">47</a></sup><sup id="fnref:p196-2"><a class="footnote-ref" href="#fn:p196-2">48</a></sup><sup id="fnref:p196-3"><a class="footnote-ref" href="#fn:p196-3">49</a></sup></p>
+<p>of substrate and that which exists in it, and which produces the concept expressed in the word \: Here</p>
+<p>There is no substantial difference in the modern definition of inherence as one, and consisting in an eternal relation between things which cannot exist separately (ayuiu-siddha).</p>
+<p>The description as one and eternal is intended to refute the objections of the Prabhakaras and the modern Nyaya which reject both appellations.</p>
+<p>The unity of inherence is proved like the unity of existence by the fact that there is no difference in principle between the different cases in which we infer the relation of inherence.</p>
+<p>The eternity is proved by the simple argument that, since every cause is linked to the effect by inherence, assuming that inherence were an effect it would be based on itself, which would lead to a regressus ad infinitum-, and therefore be absurd.</p>
+<p>But the eternity is relative, not absolute, like that of the atoms ; it denotes only that the relation can only disappear with the disappearance of the things related.</p>
+<p>Such a relation differs entirely from conjunc­ tion, which can only exist between things normally separate, and it is confined to the five cases of the rela­ tion between the product and its parts, both of which must be substances; substance and quality; substance and motion; generality and the individual: and particu­ larity and the eternal substances in which it resides. 110m the fact that it exists between things which are imperceptible such as sound and ether as well as between objects of sense the Yai?esika 1 deduces that inherence is an object of inference only, but the Nyaya insists that it can be perceived by a special process of perception. The difficulties of the doctrine have not failed to awake lively criticism, especially as the view of inherence pp. 328, 329 ; NKoya, p. 881 ; VSU. vii. 2. 28. 'stands in indissoluble connexion with the doctrine of causation.</p>
+<p>The Bhatta Mhnansa., Vedanta, Samkhya, and Buddhist alike decline to accept it, and Qankara in particular destroys the conception in his exposition of the Vedanta Sutra.1</p>
+<p>He points out the impossibility of the argument which seeks to distinguish conjunction and inherence; the former is eternal as well as the la t ter, for instance, in the case of the relation between ether and the ultimate atoms; it is useless to assert that in­ herence can exist without a third thing to unite it with the things in which it exists, while conjunction needs inherence to hold it to the things which are in conjunc­ tion, and the difficulty is not removed by the veil'd expedient of calling one a category and one a quality. Moreover, the argument that there must be this relai ion between cause and effect cannot be accepted. If cause and effect are inseparably connected as the Vaa^esdkn holds, then is it not far more simple to assume that there</p>
+<p>Moreover the is identity of essence between the two ? conception of inseparable connexion contradicts point blank the idea that cause precedes effect, which is an essential part of the Nyaya-Vai^esika doctrine of causality.</p>
+<p>4. Cause and Effect.</p>
+<p>The Nyaya-Vaipesika doctrine of cause and effi stands in immediate relation to that of inherence, which as appears from Kanada was first conceived as the rela­ tion between these two.</p>
+<p>But the development of tie. examination of cause did not adhere strictly to this<sup id="fnref:p198-1"><a class="footnote-ref" href="#fn:p198-1">50</a></sup> -dictum: the concept includes much beside the cause, which in the strict sense of the word is the inherent cause, though that always occupies an essential place in the theory.</p>
+<p>In the final form1 of the doctrine the cause is that which always precedes the effect, is necessary to it, and that not merely as an accessory cause (auyoJhasitlclha).</p>
+<p>The precise nature of accessory causes is not, however, very explicitly stated; they include matters which, though in relation of inherence with the cause proper, are not themselves directly instrumental in causation, like the colour of the threads in the production of a rug; those events prior to the cause which only remotely affect it, such as the father of the potter in relation to the pot; and generally all influences which, though in relation with the cause, are neither necessary nor sufficient to produce it, such as the ass avIio carries</p>
+<p>Vi^vanatha the clay for the fabrication of the plot. subdivides the first two classes into two each, but the last class clearly covers the whole field, and its vagueness is obvious. Causes are divided into three kinds.1 2 The first is the inherent cause, in which case the relationship is that of inseparable connexion. It is illustrated by the relation of the threads to the rug, as opposed to the shuttle which aids in the production of the fabric, and the same relation exists between all products and the substances of which they are made.</p>
+<p>It holds also between sub-<sup id="fnref:p199-1"><a class="footnote-ref" href="#fn:p199-1">51</a></sup><sup id="fnref:p199-2"><a class="footnote-ref" href="#fn:p199-2">52</a></sup></p>
+<p>ice and quality and substance and motion: the rug is the inherent cause (samavdyi-lcdmna) of its colour, and it is readily admitted that, as the cause must precede the effect at the moment of its coming into being, the rug must have no colour, and, since it can also have no dimension, cannot be perceptible at all, until these attri­ butes have come after an infinitesimal delay into being. Secondly, there is the non-inherent cause (asa/nuivdyilcdro.no.), which inheres in the same substratum with the effect or with the inherent cause.</p>
+<p>The first is the rela­ tion of the arrangement of the threads of a rug to the rug; the arrangement or conjunction as a quality is inherent in the threads, which are the inherent cause ot the rug.</p>
+<p>The relation may secondly be indirect: thus the colour of the threads of the rug stand in this relation to the colour of the rug; the colour of the threads in­ heres in them, they inhere in the rug, and the colour of the rug inheres in it.</p>
+<p>Thirdly, the category of instru­ mental cause (nimitta-kdrana) is the receptacle for every sort of cause which cannot be brought under the two preceding heads, including the agent; in it again there may be drawn a distinction between special and general causes, of which there are eight: God, his knowledge, desire, and action, antecedent non-existence, space and time, merit and demerit, to which some add absence of counteracting iufiuence.1</p>
+<p>But in this view of the third category it seems that the term cause is too . widely applied, and includes what is not necessary, and a better method is that followed by those who distinguish between primary (mulchya) and subordinate causes and<sup id="fnref:p200-1"><a class="footnote-ref" href="#fn:p200-1">53</a></sup> x^ a^ m vide the former only into the three classes, rele­ gating the other matter to the inferior category. A further effort to clarify the conception of cause is contained in the doctrine of efficient or proximate cause (karana), which is explained as that cause which most materially contributes to attain the result,1 in accordance with the grammatical definition of the term. As we have seen, the older school5 define it as a specific cause which produces the effect by an activity or function (vydpdra), which intervenes between it and the result, while the modern school describe the function itself as the proximate cause, defining it as that which is not disjoined from its appropriate effect.i * 3 4</p>
+<p>At the same time, however, the older school were precluded by the use of language from accepting as an instrumental cause an agent of any sort.</p>
+<p>So, in the case of perception, the dispute between the two schools centred itself in the question whether the organ with its functioning was to be deemed the cause, or whether the functioning in the contact of organ and object was the true cause, express words being used in the former case to exclude the agent from being deemed to be intended.</p>
+<p>The newer theory is accepted in the main by Kecava Mi?ra, Laugaksi Bhaskara, and</p>
+<p>Y icvanatha, while Anuam Bhatta shows a curious vacillation, especially obvious in his treatment of the allied questions of the proximate cause of perception and inference.5</p>
+<p>The effect may, of course, be defined in terms of cause as that which follows on that which is necessary and not accessory merely,0 but a more pregnant definition is i TB., pp. 10, 25; TS., §§ 37, 41;</p>
+<p>NVT., p. 17; NVTP., PP- 187-95.<sup id="fnref:p201-1"><a class="footnote-ref" href="#fn:p201-1">54</a></sup><sup id="fnref:p201-2"><a class="footnote-ref" href="#fn:p201-2">55</a></sup><sup id="fnref:p201-3"><a class="footnote-ref" href="#fn:p201-3">56</a></sup><sup id="fnref:p201-4"><a class="footnote-ref" href="#fn:p201-4">57</a></sup></p>
+<p>of Annain Bhatta,1 who makes it the positive corre­ late of an anterior negation, thus emphasizing the funda­ mental feature of the doctrine of causality in the Nyaya- Yak;esika, its denial that the effect always exists pre­ figured in the cause (a-sat-lcarya-vada).</p>
+<p>The doctrine is already expressly insisted upon by Kanada:2 without a cause there can be no effect, not, however, without an effect no cause. Thus the doctrine of the school is that the cause always precedes the effect, and the latter has no existence until it is brought into being. It lias, therefore, some affinity with the Buddhist doctrine of the generation of being out of not being, and it stands in absolute contradiction with the Sarhkhya3 assertion of the pre-existence of the effect in the cause (sat-kdryo.- vdda), or the Vedanta 4 view which preserved the identity of the cause, while holding that the effect was ultimately illusory. The Samkhya lays stress on such argument-; as the fact that in experience we see that there can ‘ no creation of anything new ; the blue colour can nev. be converted into red ; the sesamum can be traced in tin oil pressed from it ; no effect is ever produced from any cause as would be possible on the Nyaya view, but only from a specific cause ; if the suggestion is made that the cause possesses some power to produce the effect, is this power connected with the effect ? If so, that is as much as to say the effect is prefigured in the cause; if not, there is the fatal difficulty as to the concurrence of</p>
+<p>Finally, as cause definite effects with definite causes. and effect are correlative ideas, it is impossible to assert the existence of cause without its producing at once the effect.</p>
+<p>The Nyaya reply is not uningenious: the same<sup id="fnref:p202-1"><a class="footnote-ref" href="#fn:p202-1">58</a></sup><sup id="fnref:p202-2"><a class="footnote-ref" href="#fn:p202-2">59</a></sup><sup id="fnref:p202-3"><a class="footnote-ref" href="#fn:p202-3">60</a></sup> the atoms, pot, and saucer should all be the same which is not the case, an argument which the Vedanta meets by denying that things which are equal to the same thing are equal to one another.</p>
+<p>The shape of a pot again is not to be traced in its constituents and must lie new.</p>
+<p>Or, if it is argued that the effect is latent but is made manifest, then the manifestation itself, being an effect, must have existed previously and so on indefinitely. This argument can only be met by resort to the Vedanta theory that the whole manifested work is but the play of illusion, and that one real alone remains.</p>
+<p>Hence Qankara’s onslaught on the conception of inherence in its relation to causality escapes the difficulty of the Samkhya, which is compelled to ignore obvious facts by its insistence on the prefiguration of the real cause in a real effect.</p>
+<p>But it is difficult to hail Qankara as the predecessor of Kant1 in his treatment of cause, w hen it is remembered that it is not this category merely but everything in the universe which is projected by the cosmic power of illusion.</p>
+<p>Apart, however, from the fundamental problem of causation, there are obvious weaknesses in the doctiiuc of the Nyaya-Vaifesika.</p>
+<p>The ignoring of the agent is obvious and inexplicable, for on their own view the agency of God is an important feature in creation, and their doctrine of causality and non-existence adapts itself admirably to permit of the proof of the creative power of God.</p>
+<p>The distinction between inherent and non-inherent causes is untenable and inaccurate, as the latter are in indirect relations of inherence, while non-inherent applies properly to instrumental causes. Nor is there any recognition of the conjunction of inherent<sup id="fnref:p203-1"><a class="footnote-ref" href="#fn:p203-1">61</a></sup> x^&gt; -Causes to produce a result, despite the obvious problem presented in the familiar case of the pot in view of the presence of water in its materials,1 and the argument against the Samkhya theory which can be deduced thence is palpable.</p>
+<p>Needless to say, the more complex case of chemical compounds is ignored,1 2 3 as are also the plain facts of the same effect produced by apparently different causes or the intermixture of effects.</p>
+<p>In no case does there more clearly appear the divorce of the system from practical scientific experience.</p>
+<p>5. Non-existence.</p>
+<p>In Kanada non-existence, as we have seen, does not</p>
+<p>His own doctrine, misinterpreted appear as a category. by his commentators, amounts to this.a Absolute non­ existence or negation is not a predicable at a ll; ante­ cedent non-existence, the condition of the cause qua effect before it produces its result, subsequent non­ existence, the condition of the effect when resolved into its elements, and mutual non-existence, the relation between things possessing identity of their own, all have definite relations to reality and do not form a special category. In the Nyaya4 we find the germ of the idea of not-being as something knowable and existent in the<sup id="fnref:p204-1"><a class="footnote-ref" href="#fn:p204-1">62</a></sup><sup id="fnref:p204-2"><a class="footnote-ref" href="#fn:p204-2">63</a></sup> Bliasya on inference, but later ascribed to direct per­ ception in a peculiar form.</p>
+<p>Two forms of negation are recognized in the Sutra, explained in the Bhasya as non­ existence prior to being brought into being and non­ existence after the destruction of the form of the thing brought into existence. Harmony between tire Vaicesika and Nyaya was established before Jayanta and Vacaspati,1 the latter of whom gives the classical division of negation as based on identity or correlation, the latter comprising the three varieties of antecedent, consecpient, and absolute non-existence.1 2 3 The older Nyaya tradition, however, retained the Sutra standpoint by explaining that absolute non-existence was merely antecedent non­ existence without a determining limit, and negation of identity was similarly antecedent negation conceived of as in relation to a different thing which it never becomes. Antecedent negation explains also negation of requirement and of capacity not previously existing, while subsequent negation disposes of negation of prior capacity, if these further divisions of negation are adopted. The syncretist school, while adopting non-existence as a separate category, always recognize its correlation to being; negation is knowledge dependent on knowledge of the positive counterpart (;pratiyogin),:i an idea familiar in rhetoric, Avhere in ‘ Thy face is like the moon ’ the latter is the counterpart of the relationship of similarity abiding in the face.</p>
+<p>The pot is the counterpart of its<sup id="fnref:p205-1"><a class="footnote-ref" href="#fn:p205-1">64</a></sup><sup id="fnref:p205-2"><a class="footnote-ref" href="#fn:p205-2">65</a></sup><sup id="fnref:p205-3"><a class="footnote-ref" href="#fn:p205-3">66</a></sup> K^|Wbecedont or subsequent non-existence; it is au effectr ' of the one, and a cause of the other; in absolute nega­ tion the counterpart is determined by a relation of negation with its substrate, e. g. the ground on which the pot, once seen, is no longer present.</p>
+<p>From absolute negation mutual negation differs by resting on denial of identity not of relation. Beyond these four classes some Vaicesikas1 went by distinguishing from absolute nega­ tion temporary negation (sdrnayikdbhdva) as in the preposition ‘The pot is not on the ground’, while Annam Bhatta refutes this subdivision with the argu­ merit that the non-existence of the pot on the ground ipermanent and only temporarily obscured by being covered up with the pot when it is present. Yet another teacher, Saudanda introduced the conception of the non­ existence on the ground of a pot because there is there instead a cloth, but this futility did not win much support. Needless to say this conception of non-existence as a reality received no support from the other schools, and the Mlmansa in particular was ready to show that th position of the Nyaya-Yai^esika involved them in a fata ! TegresHV.^ ad infinitv.ru inasmuch as, if non-existenc were a reality, then the negation of non-existence must be another reality and so on indefinitely.</p>
+<p>To meet this objection, the weight of which was of course decisive fo&gt; the school, the ancient Nyaya developed the view that the negation of a negation was equivalent to the positive. The modem school, however, repudiate this view: a negation cannot, they hold, ever be equivalent to a posi­ five, but they admit that the negation of the negation of is more interesting to note the sympathy which exists between the doctrine of the school and the Buddhist view of the momentariness of existence, which finds expression in the doctrine of causation also. Cognition in the Buddhist doctrine of momentariness developed in the Sautrantika school1 persists for a moment only: it is non-existent, existent, and gone, ■nd in harmony with this we have the antecedent non­ existence, existence, and subsequent non-existence of cognitions in the Nyaya-Vaicesika, where, however, with characteristic adaptation to meet the view of the school2 the length of existence of the cognition is conceived in three aspects, that of its coming into being, that of its disappearance, and the intervening space. Sound also is subjected to the same treatment possibly already in Kanada, and certainly in the work of Pracastapadnd<sup id="fnref:p207-1"><a class="footnote-ref" href="#fn:p207-1">67</a></sup></p>
+<p>CHAPTER VIII</p>
+<p>1. The Atomic Theory.</p>
+<p>T he doctrine of the existence of real things in the universe had to face when it was first expounded in definitive form the presence of the powerful influence of the doctrine of vacuity (cunya-vcida) or philosophic nihilism of the Madhyamika school of Buddhism which owes its establishment to Nagarjuna.1</p>
+<p>The essential principle of this school, whose views may be compared usefully with the dialectic of Zeno, asserted that on analysis our ideas present such inconsistencies and incompatibilities that there can be nothing real under­ lying them; they deny therefore not only the true existence of external reality, but they do not admit that thought itself is real, so incoherent and contradictory is it. Thus, against the claim of realism that there is both truth and reality, it is argued that on investigation the true essence of things is not revealed: we form the notion of a cloth, but when we examine it wo find only a mass of threads, whence it follows that our notion was an error.</p>
+<p>Again it is urged, just as the objects seen in a dream, magic, fata Morgana, and mirage, are not real though we believe in them, so also neither is our know­ ledge nor its object real,2 The response of the Nyciya<sup id="fnref:p208-1"><a class="footnote-ref" href="#fn:p208-1">68</a></sup> ^®utra1 as expounded by Vatsyayana is effective. If here is proof, it is urged, that nothing exists, then this &gt;roof sublates its own existence. If there is no proof, how can it be established that nothing exists 1 If it is to be assumed without proof, then the opposite contention is at least as legitimate.</p>
+<p>The fact of our ability to analyse our notions confutes the belief in. their unreality and that of their objects; it cannot be expected that we should have a separate perception of the whole and its parts, or of the cause and its effect.</p>
+<p>As regards the rgument from the dream state, it is pointed out that no rgument is adduced by the nihilists to show that the knowledge we have is really comparable to that of a dream in place of that of our waking experience, nor ‘gain is it shown that our dream experience is of non-xisting tilings.</p>
+<p>To these retorts Vatsyayana adds the telling argument that the only ground on which it can "e taken that things seen in a dream do not really exist ’9 that they are seen no more in the waking state, which uiplies that our waking experience is real. Probably at a time after the production of Vatsyayana’s Bhasya the need was felt in the school to combat the further development of the nihilism of Nagarjuna, which 1 fhe hands of Asanga2 and Vasubandhu led to the ‘ octrine of idealism (vijftdna-vdda) which denied abso­ lutely the reality of external things, and accepted as the nly reality our ideas or mental acts, including per­ ception; in their view therefore external things were merely products in our consciousness due to ideas<sup id="fnref:p209-1"><a class="footnote-ref" href="#fn:p209-1">69</a></sup><sup id="fnref:p209-2"><a class="footnote-ref" href="#fn:p209-2">70</a></sup> ^''existing independently of objects, a modified form of which doctrine we have already seen in Dignaga. Avas, therefore, found necessary to reinterpret the Sutra1 to make it cover a refutation of the denial by the ner school of realism, and this Avas the more easy in that</p>
+<p><em>Scan pages 180–209 of the <a href="https://www.indianculture.gov.in/rare-books/title=Indian_Logic_and_Atomism/nid=243634">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p180-1">
+<p>Luksandvan, p. 1 ; Kir., p. 0 ; so TR., pp. 130, 1C3, 1G4.&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-2">
+<p>i. 1. 4. a Pp. 6, 7 ; Bodas, TS., pp. 30-2. Viitsyayana’s use of the categories (NB. i. 1. 5 and 9) is conclusive for their priority to Prac;astapada. The Miinahsa has the same set of four, or in Prabhakara’s case five, to which he added capacity, number, and similarity, TR., p. 163 ; Kir., p 26 ; [Skt.] pp. 88-91. Raghunatha adds fakti, saihkhyu, svatva, vaiQisthyct.</p>
+<p>yjjj# 2. 3.</p>
+<p>For the distinction of astitva in all six categories, sattasambandha in the first three, svutmasatttM in the last three, see PBh, translation, p. 49; cf. NV., pp. 323 ff,&#160;<a class="footnote-backref" href="#fnref:p180-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>is. 1. 14.&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-2">
+<p>i. 2. 3; lienee the mystorious buddhilaksanam of the lust three categories in P B h .; ef. Kir., p. 30.</p>
+<p>vii. 2. 26 ; lienee it is not very closely parallel to Plato’s napovaia (cf. Lutoslawski, Plato's Logic, p. 254).&#160;<a class="footnote-backref" href="#fnref:p181-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-3">
+<p>TB., p. 69 ; [Skt.] p. 1 ; TS., [Skt.] 3; TR., p. 132. For the Yoga view "cl. Hood’s Yoga System, pp. xv-xvii.</p>
+<p>VS. i. l. 15 has aii three.</p>
+<p>PBh,, p. 21, uses the criterion of f - ^ c t i b i l i t y by causes or effects; ef. Kir., pp. 32-4, 43, 44 ; VS. i.&#160;<a class="footnote-backref" href="#fnref:p181-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-4">
+<p>TB., p. 69; BP. 23 ; TR., p. 132.&#160;<a class="footnote-backref" href="#fnref:p181-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>VS. i. 1. 16 ; SP., [Skt.] 68 ; TB., p. 78 ; [Skt.] p. 1 ; [Skt.] 5 4.&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-2">
+<p>VS. i. 1. 17 ; PBh., p. 290; SP., [Skt.] 09 ; TB., p. 86; [Skt.] p. 1; [Skt.] 5.&#160;<a class="footnote-backref" href="#fnref:p182-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-3">
+<p>NB., p. 103; [Skt.] pp. 4, 5, 9, 16, 17 ; [Skt.] p. 7 ; of. [Skt.] xxxiv. 410; SBN'T., pp. 21 ff. ; [Skt.] p. 12; [Skt.] p. 20 ; [Skt.] pp. 387 ff.; TB., PP- 13 ff.&#160;<a class="footnote-backref" href="#fnref:p182-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-4">
+<p>iv. 1. 25-40.</p>
+<p>Cf. the Mimansa arguments, £v., pp. 119-82; £ankara on BS. ii. 2. 31; [Skt.] pp. 41, 42; SSS. i. 84 ff. For the Buddhist view see Maluiyanasuirdlamkdra, xviii. 82-103 ; Ratnakirti, [Skt.] pp- 20-77 ; [Skt.] p. 12, SSS. iv. 2. 9.&#160;<a class="footnote-backref" href="#fnref:p182-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-1">
+<p>iladhyamaka Vriti, pp. 04, 71; Aryadeva in M. Vriti, p. 71.&#160;<a class="footnote-backref" href="#fnref:p183-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-2">
+<p>M. Sutra, xv. 1 ,6 ; Aryaratndhara Sutra in Vriti, p. 90.</p>
+<p>ii. 1. 30-0 ; NB., pp.80-6; NV., pp. 219-52, insist on the argu­ merit that a whole is necessary to explain our conceptions of magnitude, conjunction, motion, and class; a curious argument as to weight as a criterion of a whole is found, NV., pp. 237 ff.&#160;<a class="footnote-backref" href="#fnref:p183-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p183-3">
+<p>hr. 2. 4-H ; Cf. 9V., pp. 329-47 ; SS. i. 42; [Skt.] pp. 95-S&#160;<a class="footnote-backref" href="#fnref:p183-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>M. Sidra, i. 6; vii. 20 ; Aryadova in M. Vrtti, p. 16; cT. ^ankrna, BS. ii. 2. 26, 27.&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-2">
+<p>iv. 1. 48-54; below, [Skt.] 4.&#160;<a class="footnote-backref" href="#fnref:p184-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-3">
+<p>CY., p. xliii; Ani. SS. i. 56; [Skt.] p. 93. t -psix, [Skt.] 3 ; BM. on BP. 3 ; see VS. v. 2, 19, 20.&#160;<a class="footnote-backref" href="#fnref:p184-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-4">
+<p>[Skt.] p. 9 ; cf- SP &gt; [Skt.] 55, 175; Kir., pp. 15-20.&#160;<a class="footnote-backref" href="#fnref:p184-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-5">
+<p>i. 1. 6.&#160;<a class="footnote-backref" href="#fnref:p184-5" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>p. 10.&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-2">
+<p>[Skt.] 4; cf. for others [Skt.] pp. 10If.</p>
+<p>[Skt.] i ! elasticity also belongs to all tangible tilings,</p>
+<p>sc*100* terminology (PBh., p. 96) this class includes priority,&#160;<a class="footnote-backref" href="#fnref:p185-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-3">
+<p>gravity, artificial fluidity, and velocity.</p>
+<p>But only the ( &gt;e ong to all substances.</p>
+<p>Comparison with primary qualities is misleading. A11 are real. [Skt.] pp. 59&gt; 9C&#160;<a class="footnote-backref" href="#fnref:p185-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>First in PBh., pp. 111-13 ; SP., [Skt.] 26, 87 ; TB„ pp. 79, 80 ; [Skt.] 1&gt;. !); TS., [Skt.] 24; BP. 106-9; [Skt.] iv. 1. 11.</p>
+<p>Kanada’s doctrine of unity is given, VS. vii. 2. 1, 2-8.</p>
+<p>Cf. TR., p. 152; ibid., p. 16b t’rabh&amp;kara’s doctrine of a special category number is refuted. Cf. Cowi-ll, [Skt.] pp. 15111’. RaghunStha (p. 75) accepts it; cf. VaA&amp;r-</p>
+<p>pp. 29, 30.&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-1">
+<p>The pot is separate from the cloth ’, which makes it J PBh., pp. 130-2; SP., [Skt.] 27, 88; TB., pp. 80, 81: [Skt.] p. 5; [Skt.] 25 ; BP. 109-13 ; TR„ p. 144 ; SS. v. 90.&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-2">
+<p>VS. vii. 1. 8, 9 with commentary.&#160;<a class="footnote-backref" href="#fnref:p188-2" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-3">
+<p>PBh., p. 138; SP., [Skt.] 89; TB., p. 81; [Skt.] p. 5 ; [Skt.] 26; BP., 113, 111. Cf. VS. vii. 2. 2, 8; TB., pp. 144, 152. It is denied the rank of a quality, as are priority and posteriority by Raghunatha, [Skt.] pp. 28-30. Disjunction for its&#160;<a class="footnote-backref" href="#fnref:p188-3" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>VS. vii. 2. 9-11 with commentary; PBh.. pp. 139-41, 151-4; f [Skt.] 29, 80, 90, 91, 187; TA., pp. 11, 12; TB., p. 81 ; [Skt.] pp. 5,0; TS., [Skt.] 27, 28; BP. 115 20; TR., p. 144; [Skt.] p. 93 ; Padurtharatnamoia, pp. 32, 88.&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-1">
+<p>vs. i. 1. 7, 14, 17; ii. 1. 23 ; PBh., pp. 290 ff.: TA., p. U ; TB p. 86 ; [Skt.] pp. 1, 20 ; TS., [Skt.] 5, 76 ; BP. 6, 7 ; TR., p. 156; PSPM.’ p. 91; Padartharatnamalu, pp. 40-2.&#160;<a class="footnote-backref" href="#fnref:p190-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-2">
+<p>So Kumarila, &lt;?V., p. 895. There is no trace of recognition of chemical action in Kanada; he recognizes &lt;popi only, not aWoiuan,&#160;<a class="footnote-backref" href="#fnref:p190-2" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>'ro senses of sight and touch; cognition, pleasure and&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-2">
+<p>VS. vii. 2. 21-3 with commentary; PBh., pp. 164-7; SP., [Skt.] 31, ■*2, 138 ; TA , p. 10 ; TB., pp. 81, 82 ; [Skt.] p.6 ; TS„ [Skt.] 29 ; BP. 121-5.&#160;<a class="footnote-backref" href="#fnref:p191-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-3">
+<p>P. 99 ; TR., p. 152.</p>
+<p>PBh., pp. 96 ff.; BP. 93, 93.</p>
+<p>VS. iv. 1. 6-12 requires colour for</p>
+<p>visual perception which it alone recognizes as perception proper ''HtS'isa) 5 so NBh. iii. 1. 67 ; NV., pp. 232, 233 ; [Skt.] pp. 23-6 ; but *h. later view is in NSara, pp. 2, 3.</p>
+<p>Cf. Kir., pp. 82-6 ; [Skt.] pp. 44,</p>
+<p>For magnitude see VS. iv. 1.6; NS. iii. 1.67 with NBh. and NV.;&#160;<a class="footnote-backref" href="#fnref:p191-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>PBli., p. 102.&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>Below, [Skt.] 5.&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-3">
+<p>PBh., pp. 99 ff.&#160;<a class="footnote-backref" href="#fnref:p192-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-4">
+<p>Viz., colour savour, odour, non-hot touch, number, dimension individuality, viscidity, sound.</p>
+<p>Viz., conjunction, disjunction, hot touch, gravity, fluidity, and velocity.&#160;<a class="footnote-backref" href="#fnref:p192-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>i. 2. 3ff.</p>
+<p>Badly explained away in Kir., p. 30, and in [Skt.] as \: leaning that their existence is proved by intellect.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-2">
+<p>pp. 11,12, 811, 312,; Kir., pp.22-4; SP., [Skt.] 7, 70, 111 ; TA., p. 14; 1-B., pp. 86, S 7;</p>
+<p>[Skt.] pp. 1, 20; TS., [Skt.] 6, 77; BP. S-10; TR., PP. 158, 159 ; Paddrtharatnamfda, pp. 42-4.&#160;<a class="footnote-backref" href="#fnref:p193-2" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-3">
+<p>PBli. l.c .: VS. treats the lower generalities also as species rela­ tively to being (6hava, saitd).&#160;<a class="footnote-backref" href="#fnref:p193-3" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-4">
+<p>TA., 7. c. ; SP., [Skt.] 111. For the Dafapadarthi see Ui, pp. 35-7, 68-71.&#160;<a class="footnote-backref" href="#fnref:p193-4" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>Cf. Plato, Soph. 254 c-255 a, for the categories of oM a ; mao it, Kivijffis ; rairiv, Bartpov; Plotinos, vi. 1 3.</p>
+<p>Generality is not dependent' on the individuals, but does not exist apart from them ; it is at once&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-2">
+<p>. Arist. if Ttapu itoXha and ip narcl iroKKwv.</p>
+<p>Cf. above, eh. ii [Skt.] K. E. i. 6. Kaghunatha [Skt.] pp. 49- 54) denies a genus to existence (salts) and quality as a whole (gnnaiva).&#160;<a class="footnote-backref" href="#fnref:p194-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-3">
+<p>= Kir., p. S3. Cited in TA., p. 14; SM. on BP. 8 ; [Skt.] 65 ; according to NS. ii. 2. 71 a ja ti is samSnaprasavatmika and has a distinct form (dkrti) as its sign.</p>
+<p>Cf. NM., pp. 297-310.&#160;<a class="footnote-backref" href="#fnref:p194-3" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>So Kum&amp;rila, £V., pp. 201 G, 216, 330-40, 464-8; of. SS. v./U-S, ''■ tiore also (04-6) similarity is rejected us a separate category, ns 1&gt;v</p>
+<p>Nynya ; [Skt.] pp. 95 ff.</p>
+<p>Acokn, S&lt;m&lt;7nyadfmnapras(7rila,SBNT., pp.04 102 ; Candraprabhn,</p>
+<p>neyaralnal.ora, cb. x ix ; NB., p. 115 ; [Skt.] p. 84; SD.S., p. 10.&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-2">
+<p>i. 2. 3 ff.&#160;<a class="footnote-backref" href="#fnref:p195-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-3">
+<p>i. 2. G.</p>
+<p>pp. 13, 321, 322 ; SP., [Skt.] 8, 71 ; TA., p. 14 ; TB., p. 87 ; [Skt.] pp. 1, '-{J ■ TS., [Skt.] 7, 78; BP. 10; TR., pp. 159, [Skt.] Kir., pp. 24. 25.&#160;<a class="footnote-backref" href="#fnref:p195-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-4">
+<p>NS. ii. 2. G9.&#160;<a class="footnote-backref" href="#fnref:p195-4" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-1">
+<p>Sgecies, of course, is accepted but not particularity ; cf. TR p 103-</p>
+<p>The schools use vifesa indiscriminately in both senses’ [Skt.] p. SO. Raghunatha [Skt.] pp. 30-32) denies particularity; cf. Padartharatnamala, pp. 44-8.&#160;<a class="footnote-backref" href="#fnref:p196-1" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-2">
+<p>vii. 2. 20 ; cf. x. 2. 1 if.&#160;<a class="footnote-backref" href="#fnref:p196-2" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p196-3">
+<p>PBh., pp. 14, 324-0 : SP., [Skt.] 9, 72; TA., p. 14 ; TB., pp 16 17. [Skt.] pp. b 20; TS., [Skt.] 8, 79 ; BP. 11 ; cf. [Skt.] 00 with Gunarntna •’ [Skt.] n . 2. 26, 27 ; TR., pp. 160-3 ; Kir., pp. 25, 26 ; NV., pp. 55 50 226 ; KKK. ii. 82-4,</p>
+<p>Raghunatha (p, 76) denies its unity.&#160;<a class="footnote-backref" href="#fnref:p196-3" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p198-1">
+<p>ii, 2. 18-17.</p>
+<p>Cf. Aooka, „4vayewinirokamna, [Skt.] pp. 78-8‘., Samkhya Siltru, v. 99, 100 with commentary; 9 v -&gt; P- 01 ; [Skt.] pp. 89, 100, who regards it as many and both eternal and noneten, perceptible and imperceptible.&#160;<a class="footnote-backref" href="#fnref:p198-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-1">
+<p>TA , p. 4 ; TB., p. 11 ; [Skt.] p. 7 ; [Skt.] 38 ; BP. 10, 19-22; of. KKK. ii. 158-79.</p>
+<p>Raghuuatha [Skt.] pp. 71-4) claims for causa­ tion the rank of a category.&#160;<a class="footnote-backref" href="#fnref:p199-1" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p199-2">
+<p>The whole doctrine is implied in [Skt.] x. 2. 1-7 ; i. 1. 18-ii. 1. 2, where the causal character of the substances, qualities, and motion is given; PBii., pp. 21, 24, 9S-102; SP., [Skt.] 62, 179; TA., p. 4; TB., PP- 15-25; [Skt.] p. 8; [Skt.] 40; BP. 17, 18; TR., pp. 152-4, 156, 157.&#160;<a class="footnote-backref" href="#fnref:p199-2" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p200-1">
+<p>Cf. Athalye, TS., pp. 207, 208. The idea is applied to the case of perception in NS. ii. 1. 22 as regards duration, space, time, and ether; as regards space and time soe PBh,, p. 25 ; Kir., pp. 38, 30 ; VS. vii. 1. 25; v. 2. 25, 20; Faddegon, Fa if. SyslcrA, p. 219.&#160;<a class="footnote-backref" href="#fnref:p200-1" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-1">
+<p>Panini, i. 4. 42.&#160;<a class="footnote-backref" href="#fnref:p201-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-2">
+<p>NKo^a, p. 175.&#160;<a class="footnote-backref" href="#fnref:p201-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-3">
+<p>Athalye, TS., pp. 189-91.&#160;<a class="footnote-backref" href="#fnref:p201-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p201-4">
+<p>TB., p. 18.&#160;<a class="footnote-backref" href="#fnref:p201-4" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-1">
+<p>vs. i. 2. 1, 2.&#160;<a class="footnote-backref" href="#fnref:p202-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-2">
+<p>TS., [Skt.] 39. s Giirbe, Samkhya, Rp. 228 ff.; SS. i. 111-22 ; Keith, Samkhya System pp. 78, 93.&#160;<a class="footnote-backref" href="#fnref:p202-2" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p202-3">
+<p>Deussen, Vedanta, eh. xix, x x i; Qankuni on BS. ii. 1. 11-20.&#160;<a class="footnote-backref" href="#fnref:p202-3" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p203-1">
+<p>Ulutiye, TS., p. 205 ; contra, Douaaen, AU'jcm, Goscli., 1. m. VS. i. J. 23 applies only to union of similar substances; combina­ tion of motions is denied, i, 1. 21, and causation of motion by motion i. 1. 11. = Thore is no trace of a recognition of chemical compounds or an organic whole, as.suggested by Chatterji, Hindu Realism, p„ 27 56 whose authorities [Skt.] p. 280 ; Kir., pp. l U , 115) do not bear on[ his contention in any way. The refusal (VS. iv. 2. 1-4) to allow of a combination of heterogeneous atoms to form (be body shows the real Contrast Seal, Positive Sciences, pp. 98-121. view of the schools.&#160;<a class="footnote-backref" href="#fnref:p203-1" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-1">
+<p>ix. 1. 1 if.&#160;<a class="footnote-backref" href="#fnref:p204-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p204-2">
+<p>NS. ii. 2. 12 with NBh. and NV.; NBh., p. 2 ; fiV., pp. io 33 • [Skt.] p. 23 ; above, chap, ii, j 2.&#160;<a class="footnote-backref" href="#fnref:p204-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-1">
+<p>NL.,pp. 126-8; [Skt.] p. 307; Kir., p. 6 ; Laks , p. 18; [Skt.] p. 230 ; NM., pp. 53-61.&#160;<a class="footnote-backref" href="#fnref:p205-1" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-2">
+<p>amjonyiibhdva; prdg-, pradhwhsa-, alyanta-abhOva; relation (twhba/ndha) covers inherence and conjunction.&#160;<a class="footnote-backref" href="#fnref:p205-2" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p205-3">
+<p>SP., [Skt.] ^0, 53, 73, 112-15; TA., p. 15; TB., p. 88; [Skt.] pp. b 31; [Skt.] 9, 80 ; BP. 12, 13 ; [Skt.] p. 163 ; [Skt.] pp. 34-58. the first negation is equivalent to the first negation.i 2 i NKo&lt;;u, pp. 7, 75; Athalye, TS., pp. 871, 872; TC. ii. 53, 575; Paddrlharalnnmdld, pp. 24, 25. - Cf. [Skt.] 80, with Athalye’,s note ; Eaghmiatha, [Skt.] pp. 55-7.&#160;<a class="footnote-backref" href="#fnref:p205-3" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p207-1">
+<p>SSS. iii. 3. C, 7 ; [Skt.] p. 10 ; NB., p. 108; NBh. v. 1. 24 ; [Skt.] pp. 103, 380; [Skt.] pp. 73, 74; Madh. Vrtti, pp. 116, n. 1, 281, n. 1, 315, n. 6.</p>
+<p>The origin of this doctrine can be seen in the three stages of a samskrta, ‘confection’, in ATig. Nikuya, i. 152 ; Kathav. i. 01; Madh. ■ rlti, p. 145, as utpcida, vyaya, sthityanyathiitm; the Vaibliasikas have four; cf. jali, jam , stliiti, anityatd (ibid. p. 545) in the Abhidharma, as occurring in ksana; the Abhidharmakofavyukhya, applies the division to the series, not the ksana. Cf. the Yoga view of time as a series of '? avis, [Skt.] iii. 52 with commentary.</p>
+<p>p. 25; Kir., p. 38.</p>
+<p>Cf. for cognition, NS. iii. 2, 1 If.</p>
+<p>To say that cognitions endure for three moments (Athalye, TS., p. 167 : Suali,</p>
+<p>p. 215, utpatti, stliiti, niifa) is the doctrine of the later texts, g. [Skt.] p. 19 ; TB.,pp. 83, 84, but it is a mere matter of terminology</p>
+<p>the doctrine is in effect in PBh,, p. 287.</p>
+<p>But the exact form of the doctrine is not proved for either Sutra.</p>
+<p>On the ksana cf. [Skt.] pp. 58-61; Paddrtharatnarmld, p. So. Contrast the view of duration</p>
+<p>real, James, Psych, i. 009ff.; Pringle Pattison, The. Idea of Oad, pp. 350 ff. i Madhyamika Saha, i. 1 ff. ; iv. 8 ; xiii. 2, 8 ; cf. [Skt.] p. 11; SSS. iii.&#160;<a class="footnote-backref" href="#fnref:p207-1" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p208-1">
+<p>; above, eh. ii, [Skt.] 2. s Mddft. S. vii. 34 ; t'rlti, pp, 178, 445 ; cf. Clfludapada, ii. 5 ft’.&#160;<a class="footnote-backref" href="#fnref:p208-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-1">
+<p>iv, 2. 26-87. Cf. ^aiikara oa BS. ii, 2. 18-27 ; Rumania, CV., \: p. 148-82; [Skt.] pp. 24, 25, 88; SS. i. 43 ff. J MahayanasutrSlankara, i. 18 ; xi. 53 ft'. ; cf. [Skt.] p. 12 ; SSS. iii. 2; tcherbatskoi, Museon, vi. 144 ff. Gaudapada in his attitude to the&#160;<a class="footnote-backref" href="#fnref:p209-1" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p209-2">
+<p>ai&#36;esika shows both Mfidhyaraika and Vijnanavada influence ; see tfiAS. 1910, pp. 129-40; [Skt.] xxxiii. 51-4.</p>
+<p>2311&#160;<a class="footnote-backref" href="#fnref:p209-2" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-dialectical-categories.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. THE DIALECTICAL CATEGORIES">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. THE DIALECTICAL CATEGORIES
+</div>
+</div>
+</a>
+<a href="the-philosophy-of-nature.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. THE PHILOSOPHY OF NATURE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. THE PHILOSOPHY OF NATURE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

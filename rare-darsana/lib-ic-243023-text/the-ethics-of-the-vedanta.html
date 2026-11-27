@@ -1,0 +1,618 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-ic-243023-text/the-ethics-of-the-vedanta.html">
+<link rel="prev" href="pantheism-and-the-vedanta.html">
+<link rel="next" href="indian-asceticism.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>7. The Ethics of the Vedanta - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#71-the-ethics-of-the-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+7. The Ethics of the Vedanta
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Studies in Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="studies-in-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+Studies in Vedanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Table of Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-learning-ideas-of-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Learning Ideas of the Vedanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vedanta-and-its-hegelian-critics.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Vedanta and Its Hegelian Critics
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-enigma.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Great Enigma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="knowing-and-being.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Knowing and Being
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tat-twam-asi-and-western-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Tat-Twam-Asi and Western Thought
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pantheism-and-the-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Pantheism and the Vedanta
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+7. The Ethics of the Vedanta
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-ethics-of-the-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+7. The Ethics of the Vedanta
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-the-ethics-of-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 The Ethics of the Vedanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="indian-asceticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Indian Asceticism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mysticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Mysticism
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sat-asat-being-and-not-being.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Sat-Asat (Being and Not-Being)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#71-the-ethics-of-the-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+7.1 The Ethics of the Vedanta
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-7-the-ethics-of-the-vedanta">Chapter 7: The Ethics of the Vedanta<a class="headerlink" href="#chapter-7-the-ethics-of-the-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="71-the-ethics-of-the-vedanta">7.1 The Ethics of the Vedanta<a class="headerlink" href="#71-the-ethics-of-the-vedanta" title="Permanent link">&para;</a></h2>
+<p>ledge (Gnosis, WH) but love it certainly is,—only ennobled by ITH, by which is understood spiritual enlightenment.</p>
+<p>It is spiritual, but it is none the less love, nor is it less intense, because there is no display of emotion in it.</p>
+<p>“ Love must be guided and taught of knowledge</p>
+<p>. This love so maketh a man one with God that he can never more be separated from Him.” 2</p>
+<p>It is Love in its purity and fulness. Devotional or what is called emotional Love is considered by the Veddnta as a means of acquiring spiritual knowledge.3 And there cannot be the slightest doubt that devotion, practised in the attitude and under the conditions prescribed in that behalf, must bring in spiritual enlightenment and ultimately, of a surety, lead to salvation.'1 ascension or union with Godhead —all mind.</p>
+<p>Instead, it is the practice of these become intelligible when thus realizing and affirming the presence of interpreted.</p>
+<p>It is interesting to note, in the Infinite, in all things, which has been this connexion, what Dr.Charles Cuthbort its oonstant inspiration. We are en- Hall, a missionary preacher who came out joinod to see whatever there is in the world to India on a lecturing tour, said in his as being enveloped by God. lecture on</p>
+<p>Mysticism.</p>
+<p>After paying</p>
+<p>I bow to God over and over again who is a compliment to the profundity of Indian in fire and in water, who permeates the thought, and referring to a Sinhalese whole world, who is in the annual student at Oxford who had told him that crops as well as in the perennial trees. he could understand the Bible because it</p>
+<p>Can this be God abstracted from the was a truly oriental book, containing the world i Instead, it signifies not merely thought and life of the East, the learned seeing Him in all things, but saluting Doctor proceeded to observe,<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">1</a></sup><sup id="fnref:p136-2"><a class="footnote-ref" href="#fn:p136-2">2</a></sup><sup id="fnref:p136-3"><a class="footnote-ref" href="#fn:p136-3">3</a></sup><sup id="fnref:p136-4"><a class="footnote-ref" href="#fn:p136-4">4</a></sup><sup id="fnref:p136-5"><a class="footnote-ref" href="#fn:p136-5">5</a></sup> Nor is our belief in such salvation a vain one.</p>
+<p>* The Gita (says Barnett) has a gospel to deliver, telling of a consecration of life’s every work to the selfless service of God, and an Infinite Love that, at every place and every time, pours forth its illimitable grace to all that seek after it.” The next objection noticed above has reference to the indifference which the Vedanta advocates to things earthly, to earthly attach­ ments, etc. It is said that a philosophy or theology which insists on the abandonment of all earthly concerns, on the killing of ail passions and desires, for the purpose of obtaining union with God, simply means an attempt to go empty-handed into an empty house, to be there left as it were alone with God without any world to mediate between the two, with the result that in the ecstatic vision of the Absolute the light of reason is extinguished.</p>
+<p>This is what Dr. Edward Caird has said of the Stoic system. We in India also consider it a true and a noble lesson that nothing on earth is ours except our own thoughts and deeds, which we carry with u s; that all things pertaining to our empiric consciousness are transient and ephemeral—wealth, fame, honors, even our domestic affections and bonds of friendship—that all these have, no doubt, their limited aims and ends, and serve as steps in our progressive develop­ ment and enlightenment; but for higher and spiritual ends they have to be left behind.</p>
+<p>No doubt, too, we insist on the practice of self-denial.</p>
+<p>The question however is whether, in doing so, we strip ourselves of all that we had, and try to reach an abstract emptiness, deluding ourselves into the belief that we have attained the goal, or that we are possibly on the way to it, when in reality we are only in a state of spiritual nudity and physical nothingness.</p>
+<p>If spiritual enlightenment pre-supposes the transcendence of the ethical standpoint as an accomplished fact, if man at this stage has already transcended the world of sense-experience, if, at this stage, as Fichte says, all wrappings disappear and the world passes away for hkn with her dead principle,1 or if, as Shankar says, the world ap- ' pears as melting away like the imagery of a dream, of what value is the mediation of such a world at that highest stage ?</p>
+<p>Of what value is a toy-elephaht to one who understands that it is only a toy ? what value is a diagram (and that too an inaccurate one) to one who is face to face with the original Reality ? Again, what is the meaning of the remark that “ the light of reason is extinguished ? ”</p>
+<p>The question here raised can only he answered with the help of what Principal John Caird terms £ the hidden logic of a spiritual process.J</p>
+<p>If what the learned Master of Balliol calls reason is extinguished, he may be assured that something better and nobler is acquired in this process of transformation.</p>
+<p>But why assume the extinction of reason, when it is admitted that nothing is annihi­ lated in the process of development, but all is assimilation and transformation ?</p>
+<p>Why not say that the potential universality of reason becomes a realised and accentuated fact in such a case 1 Similarly, as to Passions and Desires, when the Vedanta advocates Self-denial as a virtue, it does not ask us to destroy the senses or the sense-objects, but to keep the senses under proper control, while moving among sense-objects.1</p>
+<p>Nor are we asked to demolish all the desires, as is popularly believed ; for this is impossible in the very nature of things.</p>
+<p>To demolish all desires would mean the cessation of all activity, which is absolutely impossible.2 No doubt, the senses are described as very powerful, trying impe­ tuously to carry away the heart of even a prudent man who strives to restrain them.s No doubt, also, that desires and passions are said to be the greatest enemies of man.&lt; But all these are a part of our nature, though only a perverted part, and cannot be eradicated or plucked out as thorns in one’s body. They are not at peace with man, it is true, yet they cannot part com-</p>
+<p>Bhag. Git. II, 61:—“ But the disciactionless ; for helplessly is every one plined Self, moving among sense-objects, driven to action by the qualities born of with senses free from attraction and re-nature,” etc., etc. pulsion, mastered by the Self, goeth to</p>
+<p>Ibid n 60 Peaoe”</p>
+<p>Bhag. Git.</p>
+<p>Ill, 3 7 -3 9 :-“ It is</p>
+<p>Ibid. I ll, 4-7:— Man winneth degirej js wrath, begotten by the not freedom from action by abstaining c.llality 0f motion; all— consuming, all-from activity, nor by mere renunciation p0uutin£;i know now this as our foe here doth he rise to perfection.</p>
+<p>Nor can any</p>
+<p>Qn 0artb &gt;’ etc. etc. one, oven for an instapt, remain really party and virtue consists in man’s victory over them, not by killing, but by converting these enemies into friends. In other words, what is meant is, that what constitutes the lower nature of man should be made to do higher and nobler work. was well said by a celebrated poet, let the object of Kama (desire) be devotion to God, let Krodha (anger) be employed to control the senses, etc., and when so employed, they are purified and idealised by being made the natural basis of a higher spiritual satisfaction; they are brought in harmony with the self and assimilated with it. This is exactly the idea which the Bhagvat Gita means to convey. « Let him raise the self by the Self, and not let the self become depressed ; for verily is the Self the friend of the self, and also the Self the self’s enemy.</p>
+<p>The Self is the friend of the self of him in whom the self by the Self is vanquished; but to the unsubdued self, the Self verily becometh hostile as an enemy.” 1 E ven the utterances of Shankar, the greatest Advaitin, may well be referred to as showing what, according to him also, is meant by the “ raising of the self by the Self.” It is the mams which creates objects of desire, and gives rise to egoity and attachment to things earthly, and these make man a ceaseless wanderer in this phenomenal world, Samara. The pursuit of external objects being checked, evil desires are subjugated, tranquillity of the mind thus results, and thence arises the vision of the Paramdtman.</p>
+<p>Purify, therefore, the mind and strengthen it for its fitness for mukti, liberation.</p>
+<p>This is attainable by the performance of one’s duties and this world would then be, to such an one, as naught.3</p>
+<p>But why should the indifference advocated in the Indian systems to earthly attachments meet with no sympathetic response from modem Western thought ?</p>
+<p>Is it in any degree worse than the indifference advocated in the sacred writings of Christianity and by Christian saints in the name of Jesus ?<sup id="fnref:p139-1"><a class="footnote-ref" href="#fn:p139-1">6</a></sup><sup id="fnref:p139-2"><a class="footnote-ref" href="#fn:p139-2">7</a></sup></p>
+<p>So long as a man clingetli unto the elements and! fragments of this world, (and, above all, to himself) and holdeth converse with them, andmaketh great account of them, he is deceived and blinded.” 1</p>
+<p>“ A man must begin by denying himself and willingly forsaking all things for God’s sake. . . . He who will have the one, must let the other go.” 2</p>
+<p>“ Eschew bodily pleasures and rest in Me alone.</p>
+<p>. Desire to despise thyself, break thy appetites, and crush out all thy pleasures and desires.” (Suso) “ Disengage thyself so completely from all crea­ tures in all things which might hinder thine eternal salvation . .. There is no other way, however hard this may appear</p>
+<p>We must divest ourselves of external occupations and establish ourselves in a tranquil stillness of soul by an energetic resignation, as if we were dead to self and thought only of the honor of Christ and his heavenly Father.” 3</p>
+<p>It is difficult for Christian writers to escape the criticism which they are pleased so freely to pass on others.</p>
+<p>Mr. Thomson, who has translated the Bhagvat Gita, feels that some of the passages above quoted come “ from the mouth of the only unerring preceptor,” meaning Jesus Christ, and he explains in his note to B. G. XIII.-9., where similar sentiments (but couched in much milder language), occur, that such passages should not be construed literally; “ they only mean that where one’s salvation requires it, even the nearest earthly ties must be disregarded.” 4 This explanation is only superficial.</p>
+<p>The meaning of such teachings involving indifference to family ties, to earthly at­ tachments and objects, lies much deeper. When a person has learnt the lesson of<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">8</a></sup><sup id="fnref:p140-2"><a class="footnote-ref" href="#fn:p140-2">9</a></sup><sup id="fnref:p140-3"><a class="footnote-ref" href="#fn:p140-3">10</a></sup> N^ceimhcted with the mere 'personality of those around him, and so is free from ail the injustice and partiality which ordinary love so often brings in its train. This is what the Vedanta means when it desires the extinction of the Ahamvritti (egoity); what is aimed at is not the destruction but the elevation or transformation of the individual Self which brings with it the spiritual capacity of looking upon all alike1, Samadrishli. It means the expansion2 of the Self to become the Self of all.</p>
+<p>There is no “ emptiness ” in such a conception, where the Self is conceived as becoming, in the course of its development, so far expanded as to embrace within it the ‘ seifs’ of all beings.</p>
+<p>The language of one who has reached this stage, says Vasishtha, is :— “ Self fills the whole universe . . . within, without, below, above, everywhere all is Self, hero and there ; there is no Not-Self anywhere . . . There is nothing which is not in me.</p>
+<p>What should I desire, when the whole world is one web of Universal Consciousness.” 3 “ He who knows (says Shankar*) the Oneness of the Self has no desires, because for him there is no object to be desired ; as his Atman is himself, he cannot desire it.</p>
+<p>The being centred in Self is emanci­ pation. This proceeds from [spiritual] knowledge alone . . No doubt the variety of Karma prescribed in the Shastras are useful as aids to knowledge.” It is interesting to read the following description of the</p>
+<p>Indian Sage given in the MahabMrata “ He who behaves towards all creatures as if he is their kinsman, who has acquired the knowledge of the Supreme Spirit, who is free from all passions and is absorbed in the knowledge of the Self, he wh© is compassionate, whom all creatures have ceased to fear, who abstains from injuring others in thought, speech or deed, he who is free from<sup id="fnref:p141-1"><a class="footnote-ref" href="#fn:p141-1">11</a></sup><sup id="fnref:p141-2"><a class="footnote-ref" href="#fn:p141-2">12</a></sup><sup id="fnref:p141-3"><a class="footnote-ref" href="#fn:p141-3">13</a></sup><sup id="fnref:p141-4"><a class="footnote-ref" href="#fn:p141-4">14</a></sup></p>
+<p>bondage of desire, he into whose mind all sorts of desires enter like diverse streams falling into the ocean without being able to transcend its limits by their discharge—it is such an one who gains Peace—not he who cherishes desires for earthly objects.” And those who have studied the psychic constitution of man tell us that the powers of such a personage become so far developed that, while they are far-reaching, they are also so tender and sensitive, that they are capable of responding to every thrill in the outside universe. The person, who has reached this degree of enlightenment, feels and answers to everything, and just because he desires nothing for himself is able to give everything to all. Such an one, it is said, becomes more and more a channel of Divine Life to the world ; he asks nothing save to be a channel, with wider and wider bed, along which the great Life may flow, and his only wish is that he may become a larger and larger vessel with less of obstacle in himself to hinder the outward pouring of the Life, working for nothing save to be of service.1 So, too, says Shankar in Yiveka Chiidamani:— “ The great and peaceful ones live regenerating the world like the coming of spring ; and after having crossed the ocean of embodied existence, help those who try to do the same thing, without personal motives.</p>
+<p>It is the innate character of the great ones to remove the sufferings of others, as it is the character of the moon to allay the pains of those who are suffering from the intense heat of the sun.” Every great man is a living power, an impressive personality, even while living in one country or clime, he is in a sense, everywhere,</p>
+<p>Etu 0 (Shankar), and his influence on mankind continues even when he is physically dead. “.Such men (says Dr. E. Caird*) seem still to grow beyond the end which hides them from our eyes . . . The great man in his lifetime stands before his contemporaries as an external image of excellence which may, indeed, awaken a new spirit in those who are able, even partially, to appreciate i t ; but when the outward presence is removed, the awakened spirit reproduces the inmost reality of fact in an idea­ lised vision, which is truer than anything seen with the eyes of sense<sup id="fnref:p142-1"><a class="footnote-ref" href="#fn:p142-1">15</a></sup></p>
+<p>• and this new idealised image in turn re-acts in further develop­ ments of the same spiritual energy which produced it.”</p>
+<p>And why is it that such men command such an influence over people among whom their lot is cast 1</p>
+<p>What is it that makes them the pio­</p>
+<p>It is the life they live ; it is the spiri­ neers of religious movements ? tual light which shines forth through their life, which directly touches the vision and pierces the heart of every man who comes within its all embracing1 radiance.</p>
+<p>Their very presence changes sorrow into joy, fear into courage, despair into hope, weakness into power,” Inspired with the Divine Spirit, full of the Infinite Atman and Atman alone, endowed with a vision which pierces through things visible to things invisible, realising the Infinite everywhere in this finite exist­ ence, these men live the life of the Infinite, and what they think, will and act is what the Infinite thinks, wills and acts through them.3 They embrace within their fold the universe and all that is contained within it.</p>
+<p>It is this life which makes their impressive personality a living one ; it is these who have really conquered death. It is these who, though they may appear to be doing little, in reality do much much that is good and noble and of everlasting interest. India the IJpanishads, Aranyakas, and many other writings are a living monument of the work done by such choice specimens of humanity.4 Such is the ideal of the Indian Sage, and the Asceticism of the Indian Vedanta is no other than what the sage’s life represents. But, unfortunately, as said of the Greek Cynics, many sturdy beggars and ill-conditioned vagrants take up, as a convenient disguise, the ascetic’s staff and mantle and bring into disrepute the entire scheme of Hindu society and with it the wisdom that has planned that scheme.<sup id="fnref:p143-1"><a class="footnote-ref" href="#fn:p143-1">16</a></sup><sup id="fnref:p143-2"><a class="footnote-ref" href="#fn:p143-2">17</a></sup><sup id="fnref:p143-3"><a class="footnote-ref" href="#fn:p143-3">18</a></sup><sup id="fnref:p143-4"><a class="footnote-ref" href="#fn:p143-4">19</a></sup></p>
+<p>C H A P T E R</p>
+<p>V I I I.</p>
+<p>INDIAN ASCETICISM.1 I n the previous chapter on “ Hie Ethics of the Vedanta,” I gave some idea of an Indian Sage, and stated that Indian asceticism meant nothing more than what the Sage’s life represented. There is undoubtedly a good deal of misconception about Indian asceticism, and this misconception is due "partly to the degenerated form in which it is at present observable in practice and partly to the garbled accounts of unsympathetic and prejudiced writers, who offer themselves as authorities on this question. These writers invariably associate with asceticism the ideas of mortification of the flesh and retirement into solitude with no really noble end in view.</p>
+<p>The Indian ascetic is always represented as a person who renounces the world as a pessimist and seeks refuge in a jungle from the vicissitudes of life, as a discontented soul, and ekes out his existence there, doing nothing really useful.</p>
+<p>He is some­ times described as “ a bundle of negations.” This is not the correct view of Indian asceticism.</p>
+<p>The Hindu sys­ tem, in its pristine purity, did not enjoin either mortification of the flesh or bare retirement into solitude, any more than Christianity in its pristine form did. The Indian ascetic is called a tapasvin, sanydsin or yogin, none of which words connotes the notions so freely accredited to Indian asceticism by foreign writers. The term tapas (which is generally translated as mortification of the flesh) is to be found in the Rig-Veda; it literally means * glow, burning,’ and was suggestive of spiritual enlightenment about to culminate in self-realisation.</p>
+<p>If I might borrow an expression, it signified the putting on of the vesture of glory ” preparatory to<sup id="fnref:p144-1"><a class="footnote-ref" href="#fn:p144-1">20</a></sup> union with Brahma ” —somewhat like the Christian, conceptions of Crucifixion and Ascension in Esoteric Christianity.</p>
+<p>It signified the Crucifixion, so to speak, of the lower self and re-appearance in the higher self.</p>
+<p>The word tapas, no doubt, presupposed self-denial or proper control over mind and body, but the idea associated with it of mortification by “ the binning heat and bodily austerity ” is highly suggestive of degenerate asceticism.</p>
+<p>The cruel practice of mortification of the flesh was a species of fana­ ticism, which was always denounced as most reprehensible. Says the Bhagvat Gita1:—</p>
+<p>“ The men who perform severe austerities unenjoined by the Scrip­ tures, wedded to vanity and egoism, impelled by the force of their desires and passions, unintelligent, tormenting the aggregated ele­ ments forming the body, and Me also seated in the inner body, know these demoniacal in their resolves.” For a correct idea of tapas, one might refer to the Bhagvat Gita,2 which says as follows :— “ Worship given to the Shining Ones, to the twicebom, to the Teachers, and to the wise, purity, straightforwardness, continence and harmlessness, are called the austerity [tapas) of the body. Speech causing no annoyance, truthful, pleasant and beneficial, the practice of the study of the Scriptures, are called the austerity [tapas) of Speech.</p>
+<p>Mental happiness, equilibrium, silence, selfcontrol, purity of nature—this is called the austerity [tapas) of the mind.” This shows that even in the times of the Bhagvat Gita, tapas conveyed the notions of saintly life, purity, chastity, harmlessness, and generally all acts amounting to conduct, gentle, good and virtu­ ous, in thought, word and deed.</p>
+<p>Buddha himself approved of this species of asceticism, while he condemned in no measured terms what the Gita also had condemned before him. It is not mortification of the flesh (says Bhishma to Yudhishtir) that constitutes a true penance.</p>
+<p>It is truthfulness of speech, bene-<sup id="fnref:p145-1"><a class="footnote-ref" href="#fn:p145-1">21</a></sup><sup id="fnref:p145-2"><a class="footnote-ref" href="#fn:p145-2">22</a></sup></p>
+<p><em>Scan pages 136–145 of the <a href="https://www.indianculture.gov.in/rare-books/title=Studies_in_Vedanta/nid=243023">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p136-1">
+<p>I was</p>
+<p>Him in all the objects of the world, much struck with this remark of my</p>
+<p>The attitude of the God-oonscious man friend, especially bocauso since visiting</p>
+<p>of the Upanisliads towards the universe the East four years ago, and coming, in</p>
+<p>is one of a deep feeling o f adoration, sweot affection, near to the mode of</p>
+<p>His object of worship is present everythinking and feeling that govoms Eastern</p>
+<p>where.</p>
+<p>It is the one living truth that minds and hearts, I have read my Bible</p>
+<p>makes all realities true.</p>
+<p>This truth is with now intelligence and fresh delight.”</p>
+<p>not only of knowledge but of devotion. Soe ‘ Advocate of India’, 8 th January&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-2">
+<p>Namo namdh," we bow to Him every- 1907.</p>
+<p>whore, and over and over again.</p>
+<p>It is&#160;<a class="footnote-backref" href="#fnref:p136-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-3">
+<p>In this connexion, it is interesting</p>
+<p>recognised in the outburst of the liishi, to fead the views of Rabindranath Tagore,</p>
+<p>'vtl° addresses the whole worldin a sudden in his “ Sfidhana,” pp. 16-18, where that</p>
+<p>ecsteoy of jo y : Listen to me, Ye sons of eminent poet and philosopher says:</p>
+<p>immortal Spirit, le who live m the&#160;<a class="footnote-backref" href="#fnref:p136-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-4">
+<p>Some modem philosophers of Europe,</p>
+<p>heavenly abode, I have known the Supreme who are directly or indirectly indebted</p>
+<p>Person, whose light shines forth from to the Upanishada, far from realizing</p>
+<p>beyond the darkness.</p>
+<p>Do we not find their debt; maintain that the Brahma of</p>
+<p>the overwhelming delight of ar direct India is a mere abstraction, a negation of</p>
+<p>an(t positive experience, where there is all that ia in the world.</p>
+<p>In a word, that</p>
+<p>nofc the ,least trace of vagueness or pasthe Infinite Being is to be found nowhere</p>
+<p>sivity ? oxcopt in metaphysics.</p>
+<p>It may be that&#160;<a class="footnote-backref" href="#fnref:p136-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-5">
+<p>Theol. Germ.,’ p. 159. such a doctrinfi has been and still is</p>
+<p>, Shankar’s Gloss 0n Bhag. Git. XIII, prevalent, with a section of our countrymen.</p>
+<p>But this is certainly not in accord with the pervading spirit of the Indian</p>
+<p>See e.g. Bhag Git., Ch. A ll. See supra Chap. 4, and cf. Ved. Sutr. Ill, 2, 21 8. B. E. Vol. 38, p. 103,&#160;<a class="footnote-backref" href="#fnref:p136-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-1">
+<p>If any man will come after Me, let him deny himself . . . and follow Me ” (Matt. XVI. 24).&#160;<a class="footnote-backref" href="#fnref:p139-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p139-2">
+<p>If he hate not his father and mother and wife and children, yea, and his own life also, he cannot be my disciple. (Luke, XIV. 26.)</p>
+<p>Bhag. Git. VI, 6-0.</p>
+<p>Vivofea Chudftmani.&#160;<a class="footnote-backref" href="#fnref:p139-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>dying to live,” his self in the process goes on becoming larger and larger and in the end it includes within itself the seifs of all other beings.</p>
+<p>The individual identifies himself with all.</p>
+<p>With him Humanity is a big brotherhood, Vasudhaiva Kutumbakam, so that the particular relationships of father, mother, &amp;e., fall in the shade ; there is here exclusion of the relations as such, no doubt, but there is their inclusion in the larger whole.</p>
+<p>He dies</p>
+<p>to them as he dies to himself, to live a larger self.</p>
+<p>He thus rises above all considerations&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-2">
+<p>‘ Theol. Germ.,’ p. 66.</p>
+<p>s Ibid.</p>
+<p>Ibid, pp* 4B„,46.&#160;<a class="footnote-backref" href="#fnref:p140-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-3">
+<p>Thomson’s Bhag. Git. p. DO.&#160;<a class="footnote-backref" href="#fnref:p140-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-1">
+<p>Bhag. Git. II, 54-71.</p>
+<p>ram Series, 1901 Edn. p 85:—•&#160;<a class="footnote-backref" href="#fnref:p141-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-2">
+<p>I have advisedly adopted the above</p>
+<p>If iff II mode of expression to make my meaning</p>
+<p>gp* [Skt.] intelligible to those who are not Advaitim. Prom the Advaita point of view, it is not</p>
+<p>rT*nn 5Sf HT</p>
+<p>d I U 2! spitf II the Self that is expanded, for the Self is</p>
+<p>^ fWTfff q- ipffg ^ (T5I&gt;??T * if* [Skt.] eternal and ohangeloss; the expansion here referred to means the gradual</p>
+<p>W H ^P T ^iT lfk tft HfihrR rTH^ II removal of the veil of Nescience.&#160;<a class="footnote-backref" href="#fnref:p141-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-3">
+<p>Taitt. Up. r&gt; 12) 1. Anand. Series,&#160;<a class="footnote-backref" href="#fnref:p141-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p141-4">
+<p>Jivan Mukti</p>
+<p>Viveka, Anandash-</p>
+<p>No. 12, pp. 33-35.&#160;<a class="footnote-backref" href="#fnref:p141-4" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p142-1">
+<p>Annie Beaant’s ‘ Karma’,</p>
+<p>p. 69.</p>
+<p>also Tiele and D’Alviella. a “ Evol. Eel.” Vol. 2, p. 227. See&#160;<a class="footnote-backref" href="#fnref:p142-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-1">
+<p>°J- Swami VivekSnanda’s&#160;<a class="footnote-backref" href="#fnref:p143-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-2">
+<p>Raja V ^ tu:.] and cf. VirekAnanda’s [Skt.] Y oga.p. 41. on Patanjali’a Yoga Sutras, II, 10, »t&#160;<a class="footnote-backref" href="#fnref:p143-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-3">
+<p>See Jivan Mukti Viveka. PP- 166-7 of his “ Raja Yoga.” Patanjali Yoga Sutras, II, 35&#160;<a class="footnote-backref" href="#fnref:p143-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p143-4">
+<p>Cf. Tide. rrXS S S S J S&#160;<a class="footnote-backref" href="#fnref:p143-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p144-1">
+<p>Originally contributed to the‘ Indian</p>
+<p>Review ’ for 1906, pp. 258-264.&#160;<a class="footnote-backref" href="#fnref:p144-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-1">
+<p>XVII, 5-8.&#160;<a class="footnote-backref" href="#fnref:p145-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p145-2">
+<p>XVII, 14-16.&#160;<a class="footnote-backref" href="#fnref:p145-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="pantheism-and-the-vedanta.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 6. Pantheism and the Vedanta">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+6. Pantheism and the Vedanta
+</div>
+</div>
+</a>
+<a href="indian-asceticism.html" class="md-footer__link md-footer__link--next" aria-label="Next: 8. Indian Asceticism">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+8. Indian Asceticism
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
