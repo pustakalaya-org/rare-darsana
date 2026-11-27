@@ -1,0 +1,898 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-darsana/rare-darsana/lib-in-ernet-dli-2015-22640-text/the-system-of-vedanta.html">
+<link rel="prev" href="introduction.html">
+<link rel="next" href="chapter-ii-basic-reality.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=23f2d744b6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE SYSTEM OF VEDANTA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-system-of-vedanta" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE SYSTEM OF VEDANTA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Vedanta (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vedanta-or-the-science-of-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+VEDANTA OR THE SCIENCE OF REALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+FOREWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE SYSTEM OF VEDANTA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-system-of-vedanta.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE SYSTEM OF VEDANTA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-system-of-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE SYSTEM OF VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-basic-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II: BASIC REALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-modes-of-pure-consciousness.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III: MODES OF PURE CONSCIOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-god-and-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV: GOD AND REALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-ethics-of-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V: ETHICS OF VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-scepticism-and-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI: SCEPTICISM AND VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-appearance-and-reality.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII: APPEARANCE AND REALITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-knowledge-and-release.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII: KNOWLEDGE AND RELEASE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix-intuition-of-pure-consciousness.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX: INTUITION OF PURE CONSCIOUSNESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-practice-and-reflection.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X: PRACTICE AND REFLECTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-idealism-and-realism.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI: IDEALISM AND REALISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-theology-and-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII: THEOLOGY AND VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii-maya.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII: MAYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv-ethics-and-eschatology.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV: ETHICS AND ESCHATOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv-solipsism-and-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV: SOLIPSISM AND VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi-vedanta-and-positivism.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI: VEDANTA AND POSITIVISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii-the-problem-of-perception.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII: THE PROBLEM OF PERCEPTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii-aesthetics-and-vedanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII: AESTHETICS AND VEDANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix-some-western-objections.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX: SOME WESTERN OBJECTIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx-vedanta-and-greek-speculation.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX: VEDANTA AND GREEK SPECULATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi-modern-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI: MODERN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii-modern-thought-hegel.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII: MODERN THOUGHT: HEGEL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiii-british-and-american-thought.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. CHAPTER XXIII: BRITISH AND AMERICAN THOUGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxiv-italian-idealists.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CHAPTER XXIV: ITALIAN IDEALISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxv-conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. CHAPTER XXV: CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-of-names.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX OF NAMES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-system-of-vedanta" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE SYSTEM OF VEDANTA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-system-of-vedanta">Chapter 1: THE SYSTEM OF VEDANTA<a class="headerlink" href="#chapter-1-the-system-of-vedanta" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-system-of-vedanta">1.1 THE SYSTEM OF VEDANTA<a class="headerlink" href="#11-the-system-of-vedanta" title="Permanent link">&para;</a></h2>
+<p>philosophi(‘-al speculation dogwhich peculiar itself. matises on the basis of Waking experience exclusively, and theology upon faith and scriptures, they both agree in confining the application of reason to the facts of Waking</p>
+<p>Empirical sciences are life.</p>
+<p>externally by the limited bothways:</p>
+<p>smallest object, electric</p>
+<p>They internally by cannot atom, subject the ego.</p>
+<p>pass the</p>
+<p>Vedanta beyond psychology and physics.</p>
+<p>alone considers Life in our Sleeping, I)rean)ing and Waking conditions, aspects, all its and succeeds in detecting the Absolute licality which underlies all of Life and which with Life the manifestations identical its</p>
+<p>The peculiarity of the Vedantic method widest sense.</p>
+<p>clearly</p>
+<p>Widgery acknowledged by Mr.</p>
+<p>^‘With the recent follows: increase in the literature on the subject of Indian philosophy, there is hope that the attention of British philosophical thinkers will be however, of the inci easo opportunities attracted.</p>
+<p>for spite, gaining information will be oriental philosophy, properly if its methods are</p>
+<p>These are not of appreciated only understood. the same type as those of a philosophy based on the principles of a of knowledge theory of the world</p>
+<p>Only physical science. the fundamental and methods are understood is the attitude to remedy thought that oriental able help likely will our own thought. defects</p>
+<p>Although</p>
+<p>Vedanta the source the</p>
+<p>Vcdic portion known as the Upanishads, it cannot bo maintained that the rest of</p>
+<p>Vedas devoid the altogether</p>
+<p>Vedantic references the unmistakable are met suggestions truth, the with latter surprising abundance portions avowedly devoted to Works, The Upanishads, however, form a compendium, of the were, teachings bearing on Brahman or the highest Reality.</p>
+<p>It must not be imagined fact that the Vedas conthat the tain the germs of Vedanta should make latter depend the for its acceptability on the authority of the Vedas^ or that Vedanta cannot</p>
+<p>THE SYSTEM OE VEEaNTA those who appeal concern acknowledge care not that contrary, Vedanta authority.</p>
+<p>the the science</p>
+<p>Reality makes no incompatible unverifiable by assertions with reason</p>
+<p>It demands no blind allegiance to any sect experience.</p>
+<p>school, and respects no traditions or authority search biblical after its statements plain and its inferences are drawn from arc truth.</p>
+<p>Its unimpeachable facts within the every human experience being. To ignore its worth simply because it is ancient, is an aberration of mind, which visits itself with the consequences of its own folly.</p>
+<p>aspects commonly independent</p>
+<p>Life presents three recognisviz., Waking, Dream and</p>
+<p>Deep as the three states of the soul, derived from Sleep.</p>
+<p>notion</p>
+<p>Reality obsoTvation of the the Waking alone must consciousness imperfect and necessarily</p>
+<p>Our hence knowledge involve endless obtained contradictions.</p>
+<p>other two states should be placed side by side of the intuition with our waking that experience ensure correctness.</p>
+<p>its its own inimitable manner, and claims for Vedanta has done this in dictum both infallibility and will be our task its finality. examine its claims and determine how far they can be admitted.</p>
+<p>We commonly assume that presented</p>
+<p>Reality all our Waking mood and that Sleep and Dream, though unavoidable, our Waking but appendages are contributing next life,</p>
+<p>The world the grand nothing to our understanding fact evolving every moment, bringing birth innumerinto itself beings which fiourish for a time and perish in the end. able living A human being</p>
+<p>How can his Sleep and is but one among them. Dream help to unravel the mystery that surrounds him ?</p>
+<p>Besides, what and</p>
+<p>Sleep temporary but the brain inactivity organs, and what is Dream but the sensory a partial, fantastical</p>
+<p>You</p>
+<p>Vedanta. disturbance nervous system?</p>
+<p>says the</p>
+<p>You the Waking, and misjudge.</p>
+<p>unjust are too partial</p>
+<p>You start with a bias when subordinating the other states the Waking</p>
+<p>Sleep and Dream you in tenns explain intellect. Sleep is anterior to Waking, and Dreams occur at the intermediate</p>
+<p>The child when is released from the hold of sleep it is born stage.</p>
+<p>is gradually handed over to the care of the Waking consciousand</p>
+<p>During the the baby sleeps longer ness.</p>
+<p>early years of infancy it discovered than it is awake, and cries as soon as it awakes, as nature.</p>
+<p>Its suddenly condition thrust into alien itself its Breams are contentless is able to translate them into till the child the language of Waking experience.</p>
+<p>As the child grows older, the appreciated, and of Deep more value is more and old</p>
+<p>Sleep age Waking old man the decrepit regard, receives less till life grim the arms brother</p>
+<p>Death, the imperceptibly glides into of Sleep.</p>
+<p>Our Waking consciousness subject presents the antithesis object, of self and non-self, of the non-ego; and and the ego and the Dream consciousness does the same, with this difference, that while permanent reality is by us conceded to the former, the latter</p>
+<p>As to Sleep, no is dismissed as mere phantasmagoria.</p>
+<p>philosopher has hitherto attached any real significance to it except as it ma}" be</p>
+<p>The indeed necessary for refer sub-health.</p>
+<p>spiritualists sleep and the mediums are in mesmeric consciousness functioning if they had temporarily lost their sense of supposed to behave easily assuming any individual suggested.</p>
+<p>identity, individuality may Psychical science advance, revealing layer after layer the same person, either active or inactive, even in consciousness in mesmeric the aim sleep; but spiritualism only to explain the phenomena of Waking and not discover its ultimate life</p>
+<p>In the light of '^edanta these endeavours are futile as they basis. proceed from a fundamental error that underlies them, viz., that the Waking life is the only reality. THE FUEL VIEW OF</p>
+<p>LIFE</p>
+<p>The problem and from deriving the</p>
+<p>Self non-Self ulterior entity, or of deriving the one from the remains other,</p>
+<p>World with multiplex, mysterious insoluble ever.</p>
+<p>this its duality of good and evil, of pleasure and pain, of beauty and uglilove and hatred, of life and death could satisfy the ness, of intelhuman and emotional cravings mind, naive the lectual last word</p>
+<p>But pluralism pluralism would the jdiilosophy. explains nothing, reveals nothing, and condemns the higher philoto end destined there is the sophical effort despair.</p>
+<p>Still, undying human working all men, forcing incessantly in instinct, rise above the limitations of the phenomenal view, to rise to a us to Unity behind the Appearance, and we cannot, notwithstanding our refrain from making a fresh attempt to attain to repeated failures,</p>
+<p>The never become race of philosphers that Unity.</p>
+<p>extinct will although the practical-minded, those that are out for exploiting the utmost, may them with a present the regard sneer thin life playing on their lips.</p>
+<p>What</p>
+<p>Self, and then the non-Self?</p>
+<p>the correlate, its other words, what am I?</p>
+<p>And what is this World that I perceive? The Self no doubt appears in Waking to be inseparable from its</p>
+<p>Many have associates, the mind and the body, except intellectually. thus come to doubt exist by a Self can</p>
+<p>Hif©? however, itself.</p>
+<p>the! system Oi^ VEDAJfTA shows really an independent that the</p>
+<p>Self entity maintaining itself in both Sleep and Dream, and that what sees, hears, thinks, resolves and enjoys really bc^ond the senses and the mind.</p>
+<p>The Self is not a mere abstraction, is the substrate of all the rest.</p>
+<p>it would be if our view was circumscribed by Waking.</p>
+<p>its it freely takes on nature the associates with them.</p>
+<p>dispenses But the ordinary view— the view of most men who have bestowed</p>
+<p>(piestion— is very little thought upon the World the that entity whose beginning inconceivable and^ unknown, and in the, midst of which I find myself at my birth, departing from it once for l^hus my life-career may be compared to the moveall at death, the infinity of time which circumvents me ment point both sides of my</p>
+<p>TIiq term of my a few life extending over life.</p>
+<p>is as nothing compared with the eternal duration of the World years</p>
+<p>1 took my birth. in which</p>
+<p>TIow can f, a mere short-lived atom, take the exact measurements of a World which spreads backwards and</p>
+<p>My theory of the World forwards through infinite time ?</p>
+<p>and of its origin must necessarily be of the nature of a mere speculation, capacity of my intellect.</p>
+<p>But even my intellect according the of Time cannot pass beyond must and and the limits</p>
+<p>Space, to me under remain content with such notions are acceptable human conditions.</p>
+<p>Now, peculiar mode</p>
+<p>Vedanta has dealing with the problem which</p>
+<p>World, the the crux philosophical all</p>
+<p>That the idea of the World as perceived by us systems.</p>
+<p>is partly vi/.., the intellect and the determined by our organs of perception, now</p>
+<p>(commonly</p>
+<p>European accepted senses, fact all</p>
+<p>But especially after Kant. thinkers, that the percept strictly and invariably a mere concomitant of the Waking consciousness</p>
+<p>What is known as the Vcdantic. view unrecognized by the rest.</p>
+<p>World, including our body, comes and goes with our Waking. the A World by itself, that is, as divorced from Waking, chimera. Our imagination which can distort and separate images combine, the World of Logic with lordly contempt</p>
+<p>Eeality, cuts off</p>
+<p>Waking from with which inseparably the consciousness bound, and entity by contemour presents for itself a power which enables</p>
+<p>This does virtue plation.</p>
+<p>a power which to connect the events indispensable of life,</p>
+<p>Waking</p>
+<p>But none the for the practical concerns less life.</p>
+<p>influence we under its not only believe illusive for, of the World us, which is spread out before the natural, reality illogically beyond but carry the legitimate the belief limits of the Waking consciousness.</p>
+<p>continuity of the World from</p>
+<p>The all time, assumes the that inception dissolution, for its its continuity of the Waking consciousness, and all questions relating to the World must necessarily fall within the sphere of Waking.</p>
+<p>It may</p>
+<p>World comprehend asked, docs not the all</p>
+<p>Why the Waking restrict the World do you Reality?</p>
+<p>then</p>
+<p>The World does go on uninterruptedly through state?</p>
+<p>existing</p>
+<p>Now states whether Waking or Sleeping.</p>
+<p>our individual this all may what the mono-basic rests called belief itself</p>
+<p>Our based being the notion instead bias.</p>
+<p>Dream,</p>
+<p>Waking, and</p>
+<p>Sleep derived the triad states.</p>
+<p>of the Waking.</p>
+<p>The Vedantic solely from consideration interbeing the other hand, pretation tri-basic all-</p>
+<p>Hence and free from the inclusive perfect.</p>
+<p>illusion all</p>
+<p>World from partial which the the non-arising views.</p>
+<p>view, while of Sleep and Dream Self we can take but an external we must view made possible not by necessarily take the internal</p>
+<p>World, howsoever perception but by intuition alone.</p>
+<p>Besides, the we may conceive it, cannot include the perceiving consciousness which always kicks back from itself every object presented to thus taking up a position of uncompromising opposition to the World</p>
+<p>Consciousness say hence that includes mistake is to their very a comprehensive view, nature.</p>
+<p>order attain subject and object should transcended the opposition</p>
+<p>Our organs higher perception, suited only unity.</p>
+<p>unavailing when we outside view of things, are propose stud}’</p>
+<p>and</p>
+<p>Dream.</p>
+<p>Yet the</p>
+<p>Sleep these are unquesstates states be known and tionably experienced can real all,</p>
+<p>The immediately through our knowledge only thus intuition.</p>
+<p>afterwards thrown into the acquired forms intellect and of the conclude from naturally that originates the intellect. Vedanta individual and presses intuition also into service its impregnable system builds with the materials gathered states— a system from experience of Truth and the of the three Keality which no mono-basic view can overthrow. CIIANOK AND CHANG Kt.KSSNKSS</p>
+<p>But</p>
+<p>World mere movement,</p>
+<p>There the change.</p>
+<p>are</p>
+<p>Change</p>
+<p>The unceasing and real uninterrupted.</p>
+<p>states. static appearance illusion created by the of things is an intellect, activity and knowledge is for action. while</p>
+<p>Real time duration, which is existence through</p>
+<p>Even consciousness change.</p>
+<p>When change ceases, consciousness ceases. is change.</p>
+<p>Thus the whole</p>
+<p>Reality can be reduced to one principle, the principle of</p>
+<p>THE SYSl’EM OP VEDANTA</p>
+<p>The gone, but with past not its accumulated change.</p>
+<p>force present and ever presses the creates the</p>
+<p>Creation is future.</p>
+<p>Mind and Matter arc but opposed movements.</p>
+<p>Such is incessant. the view of Bergson, which may now be considered in the light of Vedanta.</p>
+<p>It may be stated the outset that prepared</p>
+<p>V'^edanta to go the whole length required by the philosophy of change, but of Waking consciousness.</p>
+<p>For, duration which within the limits is the ground-work of system existence by the the sense means of change, can be neither felt, observed, nor cognised in any other manner in .Deep Sleep, and what may be felt or perceived Dream is not taken as real and does not admit of being reduced to of the Waking</p>
+<p>When wo say, “T slept the terms consciousnoas.</p>
+<p>or “I slept very long,” we for two hours,”</p>
+<p>palpably only refer of Waking time or to the standard the feeling of duration famiour Waking experience.</p>
+<p>Sleep condition liar to precisely the which feeling and from almost sensation are entirely banished. Moreover, the averment that, really, there is no changeless state likewise true, only with reference to the Waking World.</p>
+<p>it may</p>
+<p>Though conceded that empirical presents life no real states, we that Waking must and ai’e two admit</p>
+<p>Sleep distinct characteristics, and actually opposed states with one the manner of means be can conceived interpeneti’ate all the marks of Waking blend with the</p>
+<p>Sleep other.</p>
+<p>obliterates</p>
+<p>Time being abolished in Sleep, and is not correct to viQQ. versa.</p>
+<p>at some is preparing to say that of time in Slee}) the state point and Waking even when into Waking; change dullest cannot</p>
+<p>When wo compose ourselves to sleep, our feeling conceive sleep. and sensations become fainter and duller, our volitions gradually as we slec^py, we are really awake. cease, but long onl}^ feel senses gradually foregoing Further, this feeling is the effect of the function, which taken note of by the intellect so long as the</p>
+<p>But when the intellect its turn shutting up, latter is in active. we become or sensation, and slowly unconscious of feeling sleep</p>
+<p>Hence comes when comjdeted.</p>
+<p>stage the process sleeping can we waking imagine the presence of the charac-</p>
+<p>In other words, we cannot wake of the one in the other. teristics and two the conditions arc radically sleep simultaneously, for</p>
+<p>A man bound to keep watch standing may, overpowered opposed.</p>
+<p>When he wakes the next by nature, just shut his eyes and dream. moment, he may wonder how he was in an instant transported to his distant home. In this case which is no uncommon<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">1</a></sup></p>
+<p>dream broad awake.</p>
+<p>one</p>
+<p>Sleep can while dream, since is lost labour to discover by overtook him in spite of himself and which occurs only means of the intellect the nature of the state</p>
+<p>As to the transition has been extinguished.</p>
+<p>all intellection after from Dream to Waking it is so sudden and so instantaneous, that powers explain the altogether crippled the feels intellect its</p>
+<p>Sleep, Dream</p>
+<p>Deep</p>
+<p>Hence it must concluded that change.</p>
+<p>Waking and independent each and are three distinct states, characteristics and each implying the absence of with its peculiar remembered— Pure though—and must other two, the this present in</p>
+<p>For Consciousness as the witness invariably all.</p>
+<p>a man would be impossible to refer these states to himself for Pure Consciousness as their invariable basis wore not presupposed.</p>
+<p>Waking</p>
+<p>One might urge succeeded that since the other states, change is continuous and nothing is gained that by the A'edantic mode of procedure.</p>
+<p>Not so, replies the Vedantin. Sleep and Waking sconi to succeed each other, but se(iuence demands</p>
+<p>Waking ends when Sleep begins, but a continuous basis of time.</p>
+<p>of the Waking would time imply the persistence continuity consciousness.</p>
+<p>would passing empiirc profitable greater detail into the system, of Bergson which receives the fervent support</p>
+<p>With originality and</p>
+<p>James.</p>
+<p>speculative daring, learning truly admirable, he has contributed some new ideas to metaphysics.</p>
+<p>is movement and not given once for all in experience, Reality</p>
+<p>The World but creatively evolves through all not what time. is made but what is for ever in the making.</p>
+<p>Intellectual concepts movement, live and not partake not develop</p>
+<p>Hence concept does organism.</p>
+<p>that not recognise the movement perceptual flux and perpetual which characterise Life</p>
+<p>Time and duration are integral parts can lead to ripe metaphysics.</p>
+<p>but unduly rather philosophy, hitherto itself, pronounced Time has and</p>
+<p>Space intellectualistic, illusions,</p>
+<p>Being transcend them</p>
+<p>The declaring both.</p>
+<p>doctrine</p>
+<p>.Real assumes causality equally unacceptable the identity cause and effect and regards all change</p>
+<p>Besides, Life unreal. is full of novelties, contingencies and unforeseeable creations, and has unquestionably built up a history of events in the past which have essential freedom present, proving thereby led the living its and illimitable power while the concept create, static Reality unable to reckon with these eloquent of experience facts all change of Eorm, is forced to regard all Action and Accident, as absolutely unreal.</p>
+<p>THE SYSTEM OP VEDANTA</p>
+<p>While undoubtedly this natural reaction against the exclusively treatment intellectualistic problems,</p>
+<p>Life’s the of Bergson position not from free objections.</p>
+<p>identifies consciousness with movement.</p>
+<p>The wealth biological illustrawith which he the growth tions traces consciousness from manifestation the am(ei)a appearance its glorious its man its way quite marvellous.</p>
+<p>from</p>
+<p>])asses instinct, with mechanical precision, the with its intellect hesitatits means ing choice and and liability error, lastly, itself— all which along by moveintuition accojnpanied</p>
+<p>But ment.</p>
+<p>the question can biological survey have this all been without pre-supposing consciousiu'ss, endowed with possible which this study</p>
+<p>Nature on was made the</p>
+<p>])art</p>
+<p>]-5orgson possible? The evolution of the World consciousness appeared till imagination of is the the biologist, acting on laws |)ercoived in a is primaiy. How World manifested by consciousness.</p>
+<p>The illusion can we know consciousness in itself except by feeling that wo are</p>
+<p>When he the growth of conscious?</p>
+<p>is watching consciousness the different orders of beings, he has already externalised seeks for it outside, whereas he starts his enquiry with in full-</p>
+<p>The looked upon nature of consciousness forbids its being ness. as an external object, while movement can be both felt and observmovement any other</p>
+<p>Hence, can only object. taken as a sign of consciousness, while the latter though it may be movement remains as more radical ever manifesting the itself in fact of Heality.</p>
+<p>But</p>
+<p>Consciousness always changing.</p>
+<p>true, itself what does that mean?</p>
+<p>Not of thought, certainly that the subjecit or internal changes, (ian ever change. the witness the external</p>
+<p>If my would lack that case, the assertion btisis.</p>
+<p>are changing every moment, thoughts yet conscinnsnoss of the obseuwed them from changes demands a changeless witness that moment an event must</p>
+<p>Change to moment.</p>
+<p>a concept imply a changeless consciousness.</p>
+<p>Spiritual balance is restored only when this higher</p>
+<p>Every element the unity is recognised.</p>
+<p>self can indeed be objectified.</p>
+<p>But the cannot be carried proc.ess</p>
+<p>An irreducible minimum of self must be left intact to (id infinitum. testify to the' changing process. Even supposing that the self is split into elements a &amp; b&gt; and that these alternately take the place of the subject when the other is driven out as the object, yet it implies a to report the succession of the two acts.</p>
+<p>It is thus third element exhaustively obvious cannot consciousness that the self cases the divided that can be objectified.</p>
+<p>parts all into</p>
+<p>THE SYSTEM OP VEDANTA not the witness should intact element left rei^orting</p>
+<p>When we admit the changeableness of amenable the process. consciousness, we only mean that ideas, judgments, feelings, witness, ever remains simplest basis, the pure change, while their</p>
+<p>“ In my</p>
+<p>When a man</p>
+<p>I was fond childhood says, constant. swimming ”, there is certainl}’^ a vast change between the ego as a</p>
+<p>Every part of his mind and body has child and the same as a man.</p>
+<p>But memory undergone continuous enables him, notalteration.</p>
+<p>boyish experience and withstanding the diversity, his call</p>
+<p>This would be impossible the whole belonging to him. unify illusive had conscioiisn(ss been and witnessing subject his also to change.</p>
+<p>Waking may and</p>
+<p>Again states consciousness really</p>
+<p>Hut how what can change? change.</p>
+<p>the change, testifies which witnessing and Besides, the principle, sim])le indiviand which cannot be any manner, cannot be objectified sible</p>
+<p>Anger might to good conceived as liable change.</p>
+<p>give j)lace hunger to humour, hope to fear, satisfaction, error to right judgment, ])ain to pleasure, and pride to humility.</p>
+<p>Ihitif the witnessing wluit would</p>
+<p>Only to consciousness could change, it change to</p>
+<p>And to make this assertion we have unconsciousness!</p>
+<p>again a witness of unconsciousness.</p>
+<p>This posit witness, witnessing is the concrete of concretes, and lies so deep in our nature principle uninterrupbid, even when the mind that its presence is torn by seem to occupy the whole of our mind at the feelings which violent</p>
+<p>The all the same witness though unnoticed, and time.</p>
+<p>there, fairW blown when the storm has over and the mental balance mejnory recalls all the past only on the authority of restored, the never be challenged. When witness whose declarations can</p>
+<p>I say, “ T was then mad with indignation ”, give expression to the mastered me a memory emotions that and really the past; pointing back to a real part of life would be a riddle, a hallucination, unless it were admitted to be the unlying voice of the internal</p>
+<p>No change or movement could affect it as it would then witness.</p>
+<p>With this exception its character as witness. lose is ever life companied by movement, and change rules both the internal and the universe with external power.</p>
+<p>Biology irresistible empirical deals only with science the manifestations of</p>
+<p>Life and</p>
+<p>It does not, like metaphysics, transcend the region their relations.</p>
+<p>In the next place, experience, such of empirical consciousness.</p>
+<p>Waking available the not the only state, expression</p>
+<p>The ancient as well as modern philosophers have Reality been wrong in presuming that they</p>
+<p>Reality by an could rise system oe yedaitta study movement exclusive empirical experience.</p>
+<p>Besides, can no consciousness doubt thought like object. But both cases the subject continues conscioivsuess,</p>
+<p>Even movement. not faintness referrable the manifestaand</p>
+<p>The cons(uousnesSj cannot tions degrees affect consciousness are due the greater or less which extent the viz., the mind and the senses, function conditions of manifestations, and any change in not consciousness at</p>
+<p>Wlien therefore all. we talk of faint or vivid consciousness we are only transferring</p>
+<p>(quality of the mind consciousness which the to the manifested through</p>
+<p>Kurthor, granting higher place</p>
+<p>Reality have the pcrcej)ts, concepts which dispose'</p>
+<p>still brushed mere cannot aside lightly intellectual creation. Even as must such they are real</p>
+<p>; they a pragmatic c.onced(Kl scheme movement involved the significanc.e life. were and of the being staticity trick intellect, the latter, all, must have by-product power consciousness, derived its trick from rooted tendency play the in consciousness itself. But being opposed to movement, could not have sprung staticity, from except through agency different from both, which which involves both and transcends both.</p>
+<p>means</p>
+<p>Bergson’s theory the matter origin example</p>
+<p>His already convincing.</p>
+<p>the steam-jet clear</p>
+<p>The idea plurality which he presupposes a starts to explain. mind and interpenetrating and implying each other</p>
+<p>Jiiatter</p>
+<p>J^erhaps no system subtle evasion of the point at issue.</p>
+<p>starting</p>
+<p>The place assigned from unity can rationally develoj) multiplicity. by Bergson to Ethics,</p>
+<p>/Esthetics and Theology is equally obscure. His claim of freedom for movement or life lays down no principles value genius, the nature of Jieauty, the conduct.</p>
+<p>/Esthetic a God and the Immortality of Truth and the</p>
+<p>Faith</p>
+<p>Virtue, Soul, these receive scant attention at the hands of one whose chief is to establish movement as</p>
+<p>Those ihat postulated a aim</p>
+<p>Reality.</p>
+<p>‘‘ monistic superstition,” served static Reality although led to a humanity in a far more profitable way than their modern</p>
+<p>(jritic, to whom Life, Consciousness, fi'ime. Duration, Movement and Change are synonymous terms. Again, he says, knowledge is for action. And</p>
+<p>Not for Jjife, for knowledge implies then what is action itself for ?</p>
+<p>If these are intellectual dilTiculties with which Life has little</p>
+<p>Bergson has taken is hard understand the pains</p>
+<p>The fact is that Life has establish his theory on a rational basis. many aspects besides the physical.</p>
+<p>There are the moral, religious,</p>
+<p>A theory and evolution philosophical, sides aesthetic</p>
+<p>I'fiE SYSTISM OF VEOaNTA the latter cannot satisfy all the aspirations of that does not touch the human</p>
+<p>The materialistic view could not souL evolution</p>
+<p>The latter explain the genesis of life and gave place to the biological unable to account for consciousness made way for the psychological But even this, failing to explain Sleep and Dream, must be superseded by the Vcdantic, which is the most comprehensive view attainable</p>
+<p>Reality must be immediate and eternal.</p>
+<p>Otherwise the by man. views of past thinkers, being limited to one of the changing moments of experience, can never be valid for us, nor ours for future men, nor of any one for any</p>
+<p>All philosophy assumes an immutable other.</p>
+<p>Our notion of the world is that it partakes of principle of Reality.</p>
+<p>past and the both change and persistence, including as it does the</p>
+<p>A change</p>
+<p>Without such a conception, future.</p>
+<p>unity is impossible. from nature would a guiding principle without nature require which progress and ])erfection would be illusory, and the hopes</p>
+<p>The humanism, as well as the ideals of pragmatism, unwarranted.</p>
+<p>infinitely changing world void of aim progress of an principle cannot interest present men who have no chance of participating in the privilege of an unborn race of supermen.</p>
+<p>Besides, Deality cannot</p>
+<p>Otherwise Plato, Kant and Hegel would have change, nor Truth. had with, and different deal success realities their have truth could value nor failure arrive for</p>
+<p>Behind evolution of nature and mind must be ever intelligible.</p>
+<p>all invariable background, and must be</p>
+<p>Eeality ego the the lie it so that communion between directly connected with sepasouls, rated by life, might ages, with reference the basic principle of</p>
+<p>Time and change profitable the possible.</p>
+<p>are limited</p>
+<p>The deeps below arc beyond their surface flow the universe. reach. CHAPTER ALTHOIKIH the Waking’</p>
+<p><em>Scan pages 57–67 of the <a href="https://archive.org/details/in.ernet.dli.2015.22640">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p62-1">
+<p>experience, it is after going into sleep, for however short a period, that he was able&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: INTRODUCTION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+INTRODUCTION
+</div>
+</div>
+</a>
+<a href="chapter-ii-basic-reality.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHAPTER II: BASIC REALITY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHAPTER II: BASIC REALITY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
